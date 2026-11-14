@@ -1,0 +1,57 @@
+{
+    "league": "ligue_1",
+    "total_matches": 5847,
+    "training_matches": 4199,
+    "validation_matches": 877,
+    "test_matches": 771,
+    "features": [
+        "home_team",
+        "away_team",
+        "match_month",
+        "match_day_of_week",
+        "home_matches_played",
+        "away_matches_played",
+        "home_days_since_last_match",
+        "away_days_since_last_match",
+        "home_has_previous_match",
+        "away_has_previous_match",
+        "home_form_points_last5",
+        "home_goals_for_avg_last5",
+        "home_goals_against_avg_last5",
+        "home_form_matches",
+        "away_form_points_last5",
+        "away_goals_for_avg_last5",
+        "away_goals_against_avg_last5",
+        "away_form_matches",
+        "home_home_points_last5",
+        "home_home_goals_for_avg_last5",
+        "home_home_goals_against_avg_last5",
+        "home_home_matches",
+        "away_away_points_last5",
+        "away_away_goals_for_avg_last5",
+        "away_away_goals_against_avg_last5",
+        "away_away_matches",
+        "home_elo",
+        "away_elo",
+        "elo_difference",
+        "elo_expected_home"
+    ],
+    "feature_count": 30,
+    "target_columns": [
+        "full_time_home_goals",
+        "full_time_away_goals"
+    ],
+    "split_method": "chronological",
+    "train_date_range": [
+        "2010-08-07 00:00:00",
+        "2021-10-31 00:00:00"
+    ],
+    "validation_date_range": [
+        "2021-11-05 00:00:00",
+        "2024-03-30 00:00:00"
+    ],
+    "test_date_range": [
+        "2024-03-31 00:00:00",
+        "2026-11-08 00:00:00"
+    ]
+}

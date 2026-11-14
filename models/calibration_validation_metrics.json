@@ -1,0 +1,78 @@
+{
+    "xgboost": {
+        "raw": {
+            "accuracy": 0.5592185592185592,
+            "balanced_accuracy": 0.4642091331661266,
+            "macro_f1": 0.4240966027418618,
+            "log_loss": 0.9657338926673523,
+            "draw_precision": 0.3125,
+            "draw_recall": 0.028409090909090908,
+            "predicted_draws": 16,
+            "mean_home_probability": 0.45993563903644447,
+            "mean_draw_probability": 0.23275041116627337,
+            "mean_away_probability": 0.30731394979728216
+        },
+        "temperature": {
+            "accuracy": 0.5592185592185592,
+            "balanced_accuracy": 0.4642091331661266,
+            "macro_f1": 0.4240966027418618,
+            "log_loss": 0.9680512772847162,
+            "draw_precision": 0.3125,
+            "draw_recall": 0.028409090909090908,
+            "predicted_draws": 16,
+            "mean_home_probability": 0.43780158630788213,
+            "mean_draw_probability": 0.2523917007019994,
+            "mean_away_probability": 0.30980671299011847
+        },
+        "multiclass_logistic": {
+            "accuracy": 0.5555555555555556,
+            "balanced_accuracy": 0.46721831526784346,
+            "macro_f1": 0.40988502610946825,
+            "log_loss": 0.9701100905135995,
+            "draw_precision": 0.0,
+            "draw_recall": 0.0,
+            "predicted_draws": 0,
+            "mean_home_probability": 0.41068119100127415,
+            "mean_draw_probability": 0.22989168528805137,
+            "mean_away_probability": 0.35942712371067453
+        }
+    },
+    "elo_random_forest": {
+        "raw": {
+            "accuracy": 0.5152625152625152,
+            "balanced_accuracy": 0.4571702403004621,
+            "macro_f1": 0.45107802683915094,
+            "log_loss": 0.9845338619127163,
+            "draw_precision": 0.2248062015503876,
+            "draw_recall": 0.16477272727272727,
+            "predicted_draws": 129,
+            "mean_home_probability": 0.38595083314972045,
+            "mean_draw_probability": 0.28792782753579765,
+            "mean_away_probability": 0.3261213393144819
+        },
+        "temperature": {
+            "accuracy": 0.5152625152625152,
+            "balanced_accuracy": 0.4571702403004621,
+            "macro_f1": 0.45107802683915094,
+            "log_loss": 0.98414046114182,
+            "draw_precision": 0.2248062015503876,
+            "draw_recall": 0.16477272727272727,
+            "predicted_draws": 129,
+            "mean_home_probability": 0.3871355597835157,
+            "mean_draw_probability": 0.2866546221696608,
+            "mean_away_probability": 0.3262098180468235
+        },
+        "multiclass_logistic": {
+            "accuracy": 0.5494505494505495,
+            "balanced_accuracy": 0.46045961812025404,
+            "macro_f1": 0.4043510415382719,
+            "log_loss": 0.9712073966311497,
+            "draw_precision": 0.0,
+            "draw_recall": 0.0,
+            "predicted_draws": 0,
+            "mean_home_probability": 0.41411712941098117,
+            "mean_draw_probability": 0.22898041405518066,
+            "mean_away_probability": 0.3569024565338382
+        }
+    }
+}

@@ -1,0 +1,471 @@
+{
+    "initial_training_seasons": 8,
+    "tested_seasons": [
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+    ],
+    "total_test_matches": 3040,
+    "alpha_grid": [
+        0.01,
+        0.03,
+        0.1,
+        0.3,
+        1.0,
+        3.0,
+        10.0,
+        30.0,
+        100.0
+    ],
+    "overall_metrics": [
+        {
+            "model": "Bet365_Market",
+            "matches": 3040,
+            "accuracy": 0.55,
+            "balanced_accuracy": 0.46633823985495143,
+            "macro_f1": 0.40740011742285037,
+            "log_loss": 1.4476300592378577,
+            "multiclass_brier": 0.5682702849240132,
+            "draw_precision": 0.0,
+            "draw_recall": 0.0,
+            "predicted_draws": 0,
+            "mean_draw_probability": 0.23754474145602078
+        },
+        {
+            "model": "Market_Anchored_Residual",
+            "matches": 3040,
+            "accuracy": 0.5332236842105263,
+            "balanced_accuracy": 0.45610648367465406,
+            "macro_f1": 0.41038938909347383,
+            "log_loss": 1.4438316246792329,
+            "multiclass_brier": 0.5828922833575944,
+            "draw_precision": 0.18292682926829268,
+            "draw_recall": 0.02142857142857143,
+            "predicted_draws": 82,
+            "mean_draw_probability": 0.23027617575368609
+        }
+    ],
+    "season_summaries": [
+        {
+            "season": "2018-19",
+            "season_start_year": 2018,
+            "past_matches": 3040,
+            "model_fit_matches": 2461,
+            "calibration_matches": 579,
+            "test_matches": 380,
+            "calibration_start": "2016-12-31",
+            "calibration_end": "2018-05-13",
+            "test_start": "2018-08-10",
+            "test_end": "2019-05-12",
+            "selected_alpha": 1.0,
+            "calibration_market_log_loss": 1.55044333345127,
+            "alpha_trials": [
+                {
+                    "alpha": 0.01,
+                    "calibration_log_loss": 1.5405715545347545
+                },
+                {
+                    "alpha": 0.03,
+                    "calibration_log_loss": 1.5405036807440002
+                },
+                {
+                    "alpha": 0.1,
+                    "calibration_log_loss": 1.5396546255280372
+                },
+                {
+                    "alpha": 0.3,
+                    "calibration_log_loss": 1.5381223935340214
+                },
+                {
+                    "alpha": 1.0,
+                    "calibration_log_loss": 1.5359355934295946
+                },
+                {
+                    "alpha": 3.0,
+                    "calibration_log_loss": 1.5361507068319689
+                },
+                {
+                    "alpha": 10.0,
+                    "calibration_log_loss": 1.5405674326526329
+                },
+                {
+                    "alpha": 30.0,
+                    "calibration_log_loss": 1.5450982472664676
+                },
+                {
+                    "alpha": 100.0,
+                    "calibration_log_loss": 1.546298081936567
+                }
+            ]
+        },
+        {
+            "season": "2019-20",
+            "season_start_year": 2019,
+            "past_matches": 3420,
+            "model_fit_matches": 2766,
+            "calibration_matches": 654,
+            "test_matches": 380,
+            "calibration_start": "2017-11-05",
+            "calibration_end": "2019-05-12",
+            "test_start": "2019-08-09",
+            "test_end": "2020-07-26",
+            "selected_alpha": 0.01,
+            "calibration_market_log_loss": 1.5727310130513878,
+            "alpha_trials": [
+                {
+                    "alpha": 0.01,
+                    "calibration_log_loss": 1.5216900965740907
+                },
+                {
+                    "alpha": 0.03,
+                    "calibration_log_loss": 1.5218391383272258
+                },
+                {
+                    "alpha": 0.1,
+                    "calibration_log_loss": 1.5223400503121818
+                },
+                {
+                    "alpha": 0.3,
+                    "calibration_log_loss": 1.5240414180548554
+                },
+                {
+                    "alpha": 1.0,
+                    "calibration_log_loss": 1.5307346861882696
+                },
+                {
+                    "alpha": 3.0,
+                    "calibration_log_loss": 1.5452794229437457
+                },
+                {
+                    "alpha": 10.0,
+                    "calibration_log_loss": 1.565042190880659
+                },
+                {
+                    "alpha": 30.0,
+                    "calibration_log_loss": 1.5772185970130246
+                },
+                {
+                    "alpha": 100.0,
+                    "calibration_log_loss": 1.5813008195728917
+                }
+            ]
+        },
+        {
+            "season": "2020-21",
+            "season_start_year": 2020,
+            "past_matches": 3800,
+            "model_fit_matches": 3100,
+            "calibration_matches": 700,
+            "test_matches": 380,
+            "calibration_start": "2018-09-29",
+            "calibration_end": "2020-07-26",
+            "test_start": "2020-09-12",
+            "test_end": "2021-05-23",
+            "selected_alpha": null,
+            "calibration_market_log_loss": 1.4989760763066637,
+            "alpha_trials": [
+                {
+                    "alpha": 0.01,
+                    "calibration_log_loss": 1.529103720107354
+                },
+                {
+                    "alpha": 0.03,
+                    "calibration_log_loss": 1.529050475246249
+                },
+                {
+                    "alpha": 0.1,
+                    "calibration_log_loss": 1.528700952093976
+                },
+                {
+                    "alpha": 0.3,
+                    "calibration_log_loss": 1.5280915135268573
+                },
+                {
+                    "alpha": 1.0,
+                    "calibration_log_loss": 1.5272523504172568
+                },
+                {
+                    "alpha": 3.0,
+                    "calibration_log_loss": 1.5279227026023228
+                },
+                {
+                    "alpha": 10.0,
+                    "calibration_log_loss": 1.530837116170528
+                },
+                {
+                    "alpha": 30.0,
+                    "calibration_log_loss": 1.5313760930844778
+                },
+                {
+                    "alpha": 100.0,
+                    "calibration_log_loss": 1.5266827683841995
+                }
+            ]
+        },
+        {
+            "season": "2021-22",
+            "season_start_year": 2021,
+            "past_matches": 4180,
+            "model_fit_matches": 3476,
+            "calibration_matches": 704,
+            "test_matches": 380,
+            "calibration_start": "2019-09-22",
+            "calibration_end": "2021-05-23",
+            "test_start": "2021-08-13",
+            "test_end": "2022-05-22",
+            "selected_alpha": null,
+            "calibration_market_log_loss": 1.4110334254530004,
+            "alpha_trials": [
+                {
+                    "alpha": 0.01,
+                    "calibration_log_loss": 1.4567180625766882
+                },
+                {
+                    "alpha": 0.03,
+                    "calibration_log_loss": 1.4485088394861465
+                },
+                {
+                    "alpha": 0.1,
+                    "calibration_log_loss": 1.438596369185043
+                },
+                {
+                    "alpha": 0.3,
+                    "calibration_log_loss": 1.433604117172599
+                },
+                {
+                    "alpha": 1.0,
+                    "calibration_log_loss": 1.4329444561683955
+                },
+                {
+                    "alpha": 3.0,
+                    "calibration_log_loss": 1.4380500973200132
+                },
+                {
+                    "alpha": 10.0,
+                    "calibration_log_loss": 1.4446299038614312
+                },
+                {
+                    "alpha": 30.0,
+                    "calibration_log_loss": 1.4445491039401108
+                },
+                {
+                    "alpha": 100.0,
+                    "calibration_log_loss": 1.4385269917189047
+                }
+            ]
+        },
+        {
+            "season": "2022-23",
+            "season_start_year": 2022,
+            "past_matches": 4560,
+            "model_fit_matches": 3790,
+            "calibration_matches": 770,
+            "test_matches": 380,
+            "calibration_start": "2020-07-26",
+            "calibration_end": "2022-05-22",
+            "test_start": "2022-08-05",
+            "test_end": "2023-05-28",
+            "selected_alpha": null,
+            "calibration_market_log_loss": 1.437744513925765,
+            "alpha_trials": [
+                {
+                    "alpha": 0.01,
+                    "calibration_log_loss": 1.4562203038903228
+                },
+                {
+                    "alpha": 0.03,
+                    "calibration_log_loss": 1.4562412239013924
+                },
+                {
+                    "alpha": 0.1,
+                    "calibration_log_loss": 1.456284384840396
+                },
+                {
+                    "alpha": 0.3,
+                    "calibration_log_loss": 1.4563542016783007
+                },
+                {
+                    "alpha": 1.0,
+                    "calibration_log_loss": 1.456889405048259
+                },
+                {
+                    "alpha": 3.0,
+                    "calibration_log_loss": 1.4581102436537448
+                },
+                {
+                    "alpha": 10.0,
+                    "calibration_log_loss": 1.4606359266644542
+                },
+                {
+                    "alpha": 30.0,
+                    "calibration_log_loss": 1.4623097484070844
+                },
+                {
+                    "alpha": 100.0,
+                    "calibration_log_loss": 1.4605369345932009
+                }
+            ]
+        },
+        {
+            "season": "2023-24",
+            "season_start_year": 2023,
+            "past_matches": 4940,
+            "model_fit_matches": 4076,
+            "calibration_matches": 864,
+            "test_matches": 380,
+            "calibration_start": "2021-03-12",
+            "calibration_end": "2023-05-28",
+            "test_start": "2023-08-11",
+            "test_end": "2024-05-19",
+            "selected_alpha": 3.0,
+            "calibration_market_log_loss": 1.4476721854442105,
+            "alpha_trials": [
+                {
+                    "alpha": 0.01,
+                    "calibration_log_loss": 1.4784987008348258
+                },
+                {
+                    "alpha": 0.03,
+                    "calibration_log_loss": 1.4705112368211946
+                },
+                {
+                    "alpha": 0.1,
+                    "calibration_log_loss": 1.4624945843266863
+                },
+                {
+                    "alpha": 0.3,
+                    "calibration_log_loss": 1.4553160033120194
+                },
+                {
+                    "alpha": 1.0,
+                    "calibration_log_loss": 1.4487272712640458
+                },
+                {
+                    "alpha": 3.0,
+                    "calibration_log_loss": 1.444924508665173
+                },
+                {
+                    "alpha": 10.0,
+                    "calibration_log_loss": 1.4454914009598256
+                },
+                {
+                    "alpha": 30.0,
+                    "calibration_log_loss": 1.4486190261588585
+                },
+                {
+                    "alpha": 100.0,
+                    "calibration_log_loss": 1.4512331846413415
+                }
+            ]
+        },
+        {
+            "season": "2024-25",
+            "season_start_year": 2024,
+            "past_matches": 5320,
+            "model_fit_matches": 4363,
+            "calibration_matches": 957,
+            "test_matches": 380,
+            "calibration_start": "2022-01-01",
+            "calibration_end": "2024-05-19",
+            "test_start": "2024-08-16",
+            "test_end": "2025-05-25",
+            "selected_alpha": 3.0,
+            "calibration_market_log_loss": 1.4598784161234604,
+            "alpha_trials": [
+                {
+                    "alpha": 0.01,
+                    "calibration_log_loss": 1.460561254988708
+                },
+                {
+                    "alpha": 0.03,
+                    "calibration_log_loss": 1.4601909573619756
+                },
+                {
+                    "alpha": 0.1,
+                    "calibration_log_loss": 1.4593873842299303
+                },
+                {
+                    "alpha": 0.3,
+                    "calibration_log_loss": 1.4571648965283983
+                },
+                {
+                    "alpha": 1.0,
+                    "calibration_log_loss": 1.4533008734119985
+                },
+                {
+                    "alpha": 3.0,
+                    "calibration_log_loss": 1.4513211208845909
+                },
+                {
+                    "alpha": 10.0,
+                    "calibration_log_loss": 1.454941404671353
+                },
+                {
+                    "alpha": 30.0,
+                    "calibration_log_loss": 1.4611942524040826
+                },
+                {
+                    "alpha": 100.0,
+                    "calibration_log_loss": 1.4655754077592027
+                }
+            ]
+        },
+        {
+            "season": "2025-26",
+            "season_start_year": 2025,
+            "past_matches": 5700,
+            "model_fit_matches": 4625,
+            "calibration_matches": 1075,
+            "test_matches": 380,
+            "calibration_start": "2022-09-18",
+            "calibration_end": "2025-05-25",
+            "test_start": "2025-08-15",
+            "test_end": "2026-05-24",
+            "selected_alpha": 3.0,
+            "calibration_market_log_loss": 1.4410823302276683,
+            "alpha_trials": [
+                {
+                    "alpha": 0.01,
+                    "calibration_log_loss": 1.5491555869757108
+                },
+                {
+                    "alpha": 0.03,
+                    "calibration_log_loss": 1.5123613121607018
+                },
+                {
+                    "alpha": 0.1,
+                    "calibration_log_loss": 1.4846610400746478
+                },
+                {
+                    "alpha": 0.3,
+                    "calibration_log_loss": 1.4603786367587865
+                },
+                {
+                    "alpha": 1.0,
+                    "calibration_log_loss": 1.441282066576733
+                },
+                {
+                    "alpha": 3.0,
+                    "calibration_log_loss": 1.4345250658178166
+                },
+                {
+                    "alpha": 10.0,
+                    "calibration_log_loss": 1.4381227628479525
+                },
+                {
+                    "alpha": 30.0,
+                    "calibration_log_loss": 1.4454450520151743
+                },
+                {
+                    "alpha": 100.0,
+                    "calibration_log_loss": 1.4507544999967932
+                }
+            ]
+        }
+    ]
+}

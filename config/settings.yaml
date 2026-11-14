@@ -1,0 +1,11 @@
+app:
+  name: soccer_prediction_pipeline
+  environment: development
+
+database:
+  url: sqlite:///data/database/soccer.db
+
+logging:
+  level: INFO
+  directory: logs
+  filename: pipeline.log

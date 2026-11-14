@@ -1,0 +1,262 @@
+match_date,kickoff_time,home_team,away_team
+2026-11-20,21:00,Ath Bilbao,Espanol
+2026-11-21,14:00,Alaves,La Coruna
+2026-11-21,16:15,Vallecano,Valencia
+2026-11-21,18:30,Sevilla,Betis
+2026-11-21,21:00,Real Madrid,Celta
+2026-11-22,14:00,Barcelona,Villarreal
+2026-11-22,16:15,Santander,Sociedad
+2026-11-22,18:30,Osasuna,Malaga
+2026-11-22,21:00,Getafe,Ath Madrid
+2026-11-23,21:00,Levante,Elche
+2026-11-27,21:00,Levante,Santander
+2026-11-28,14:00,Betis,Vallecano
+2026-11-28,16:15,Malaga,Ath Bilbao
+2026-11-28,18:30,Elche,Ath Madrid
+2026-11-28,21:00,Real Madrid,Alaves
+2026-11-29,14:00,Valencia,Osasuna
+2026-11-29,16:15,La Coruna,Barcelona
+2026-11-29,18:30,Celta,Villarreal
+2026-11-29,21:00,Sociedad,Sevilla
+2026-11-30,21:00,Espanol,Getafe
+2026-12-02,19:00,Sociedad,Real Madrid
+2026-12-02,21:30,Barcelona,Ath Madrid
+2026-12-06,01:00,Alaves,Espanol
+2026-12-06,01:00,Ath Bilbao,Real Madrid
+2026-12-06,01:00,Ath Madrid,Betis
+2026-12-06,01:00,Barcelona,Celta
+2026-12-06,01:00,Getafe,Valencia
+2026-12-06,01:00,Osasuna,Elche
+2026-12-06,01:00,Santander,La Coruna
+2026-12-06,01:00,Sevilla,Malaga
+2026-12-06,01:00,Vallecano,Levante
+2026-12-06,01:00,Villarreal,Sociedad
+2026-12-09,20:00,Vallecano,Ath Bilbao
+2026-12-13,01:00,Ath Madrid,Valencia
+2026-12-13,01:00,Betis,Santander
+2026-12-13,01:00,Elche,Sevilla
+2026-12-13,01:00,Espanol,Celta
+2026-12-13,01:00,La Coruna,Ath Bilbao
+2026-12-13,01:00,Levante,Alaves
+2026-12-13,01:00,Malaga,Barcelona
+2026-12-13,01:00,Real Madrid,Osasuna
+2026-12-13,01:00,Sociedad,Getafe
+2026-12-13,01:00,Villarreal,Vallecano
+2026-12-20,01:00,Alaves,Elche
+2026-12-20,01:00,Ath Bilbao,Betis
+2026-12-20,01:00,Barcelona,Sociedad
+2026-12-20,01:00,Celta,Ath Madrid
+2026-12-20,01:00,Getafe,Levante
+2026-12-20,01:00,La Coruna,Real Madrid
+2026-12-20,01:00,Osasuna,Villarreal
+2026-12-20,01:00,Sevilla,Santander
+2026-12-20,01:00,Valencia,Espanol
+2026-12-20,01:00,Vallecano,Malaga
+2027-01-03,01:00,Betis,Alaves
+2027-01-03,01:00,Celta,La Coruna
+2027-01-03,01:00,Espanol,Barcelona
+2027-01-03,01:00,Levante,Valencia
+2027-01-03,01:00,Malaga,Elche
+2027-01-03,01:00,Real Madrid,Getafe
+2027-01-03,01:00,Santander,Ath Bilbao
+2027-01-03,01:00,Sociedad,Osasuna
+2027-01-03,01:00,Vallecano,Ath Madrid
+2027-01-03,01:00,Villarreal,Sevilla
+2027-01-10,01:00,Alaves,Sociedad
+2027-01-10,01:00,Ath Bilbao,Villarreal
+2027-01-10,01:00,Ath Madrid,Santander
+2027-01-10,01:00,Elche,Getafe
+2027-01-10,01:00,Espanol,Betis
+2027-01-10,01:00,La Coruna,Vallecano
+2027-01-10,01:00,Osasuna,Barcelona
+2027-01-10,01:00,Real Madrid,Levante
+2027-01-10,01:00,Sevilla,Celta
+2027-01-10,01:00,Valencia,Malaga
+2027-01-17,01:00,Ath Madrid,Sociedad
+2027-01-17,01:00,Barcelona,Elche
+2027-01-17,01:00,Betis,La Coruna
+2027-01-17,01:00,Celta,Valencia
+2027-01-17,01:00,Getafe,Ath Bilbao
+2027-01-17,01:00,Levante,Espanol
+2027-01-17,01:00,Malaga,Real Madrid
+2027-01-17,01:00,Santander,Osasuna
+2027-01-17,01:00,Vallecano,Sevilla
+2027-01-17,01:00,Villarreal,Alaves
+2027-01-24,01:00,Alaves,Barcelona
+2027-01-24,01:00,Ath Bilbao,Levante
+2027-01-24,01:00,Elche,Vallecano
+2027-01-24,01:00,Espanol,Villarreal
+2027-01-24,01:00,Getafe,Osasuna
+2027-01-24,01:00,La Coruna,Ath Madrid
+2027-01-24,01:00,Real Madrid,Betis
+2027-01-24,01:00,Santander,Celta
+2027-01-24,01:00,Sociedad,Malaga
+2027-01-24,01:00,Valencia,Sevilla
+2027-01-31,01:00,Ath Madrid,Espanol
+2027-01-31,01:00,Barcelona,Valencia
+2027-01-31,01:00,Betis,Elche
+2027-01-31,01:00,Celta,Getafe
+2027-01-31,01:00,Levante,Sociedad
+2027-01-31,01:00,Malaga,Alaves
+2027-01-31,01:00,Osasuna,La Coruna
+2027-01-31,01:00,Sevilla,Ath Bilbao
+2027-01-31,01:00,Vallecano,Real Madrid
+2027-01-31,01:00,Villarreal,Santander
+2027-02-07,01:00,Alaves,Celta
+2027-02-07,01:00,Ath Bilbao,Osasuna
+2027-02-07,01:00,Betis,Sevilla
+2027-02-07,01:00,Elche,Levante
+2027-02-07,01:00,Espanol,Vallecano
+2027-02-07,01:00,Getafe,Villarreal
+2027-02-07,01:00,La Coruna,Malaga
+2027-02-07,01:00,Valencia,Santander
+2027-02-14,01:00,Celta,Vallecano
+2027-02-14,01:00,Elche,La Coruna
+2027-02-14,01:00,Levante,Malaga
+2027-02-14,01:00,Osasuna,Ath Madrid
+2027-02-14,01:00,Real Madrid,Ath Bilbao
+2027-02-14,01:00,Santander,Getafe
+2027-02-14,01:00,Sevilla,Espanol
+2027-02-14,01:00,Sociedad,Betis
+2027-02-14,01:00,Valencia,Alaves
+2027-02-14,01:00,Villarreal,Barcelona
+2027-02-21,01:00,Alaves,Santander
+2027-02-21,01:00,Ath Bilbao,Celta
+2027-02-21,01:00,Ath Madrid,Elche
+2027-02-21,01:00,Barcelona,Levante
+2027-02-21,01:00,Espanol,Osasuna
+2027-02-21,01:00,La Coruna,Sociedad
+2027-02-21,01:00,Malaga,Betis
+2027-02-21,01:00,Sevilla,Real Madrid
+2027-02-21,01:00,Vallecano,Getafe
+2027-02-21,01:00,Villarreal,Valencia
+2027-02-28,01:00,Ath Bilbao,Barcelona
+2027-02-28,01:00,Betis,Villarreal
+2027-02-28,01:00,Celta,Espanol
+2027-02-28,01:00,Getafe,Alaves
+2027-02-28,01:00,Levante,La Coruna
+2027-02-28,01:00,Malaga,Ath Madrid
+2027-02-28,01:00,Osasuna,Sevilla
+2027-02-28,01:00,Real Madrid,Valencia
+2027-02-28,01:00,Santander,Vallecano
+2027-02-28,01:00,Sociedad,Elche
+2027-03-07,01:00,Alaves,Ath Bilbao
+2027-03-07,01:00,Ath Madrid,Celta
+2027-03-07,01:00,Barcelona,Betis
+2027-03-07,01:00,Elche,Malaga
+2027-03-07,01:00,Espanol,Santander
+2027-03-07,01:00,La Coruna,Getafe
+2027-03-07,01:00,Sevilla,Sociedad
+2027-03-07,01:00,Valencia,Levante
+2027-03-07,01:00,Vallecano,Osasuna
+2027-03-07,01:00,Villarreal,Real Madrid
+2027-03-14,01:00,Alaves,Sevilla
+2027-03-14,01:00,Ath Bilbao,Valencia
+2027-03-14,01:00,Barcelona,La Coruna
+2027-03-14,01:00,Betis,Levante
+2027-03-14,01:00,Elche,Villarreal
+2027-03-14,01:00,Getafe,Sociedad
+2027-03-14,01:00,Malaga,Vallecano
+2027-03-14,01:00,Osasuna,Celta
+2027-03-14,01:00,Real Madrid,Espanol
+2027-03-14,01:00,Santander,Ath Madrid
+2027-03-21,01:00,Ath Madrid,Getafe
+2027-03-21,01:00,Celta,Real Madrid
+2027-03-21,01:00,Espanol,Ath Bilbao
+2027-03-21,01:00,Levante,Osasuna
+2027-03-21,01:00,Santander,Betis
+2027-03-21,01:00,Sevilla,Elche
+2027-03-21,01:00,Sociedad,Alaves
+2027-03-21,01:00,Valencia,La Coruna
+2027-03-21,01:00,Vallecano,Barcelona
+2027-03-21,01:00,Villarreal,Malaga
+2027-04-04,01:00,Ath Bilbao,Santander
+2027-04-04,01:00,Barcelona,Sevilla
+2027-04-04,01:00,Betis,Celta
+2027-04-04,01:00,Elche,Alaves
+2027-04-04,01:00,Getafe,Espanol
+2027-04-04,01:00,La Coruna,Villarreal
+2027-04-04,01:00,Levante,Vallecano
+2027-04-04,01:00,Malaga,Osasuna
+2027-04-04,01:00,Real Madrid,Ath Madrid
+2027-04-04,01:00,Sociedad,Valencia
+2027-04-11,01:00,Alaves,Betis
+2027-04-11,01:00,Ath Madrid,Levante
+2027-04-11,01:00,Celta,Elche
+2027-04-11,01:00,Espanol,Malaga
+2027-04-11,01:00,Osasuna,Real Madrid
+2027-04-11,01:00,Santander,Barcelona
+2027-04-11,01:00,Sevilla,La Coruna
+2027-04-11,01:00,Valencia,Getafe
+2027-04-11,01:00,Vallecano,Sociedad
+2027-04-11,01:00,Villarreal,Ath Bilbao
+2027-04-18,01:00,Alaves,Vallecano
+2027-04-18,01:00,Ath Madrid,Sevilla
+2027-04-18,01:00,Barcelona,Espanol
+2027-04-18,01:00,Betis,Ath Bilbao
+2027-04-18,01:00,Elche,Osasuna
+2027-04-18,01:00,Getafe,Real Madrid
+2027-04-18,01:00,La Coruna,Celta
+2027-04-18,01:00,Levante,Villarreal
+2027-04-18,01:00,Malaga,Valencia
+2027-04-18,01:00,Sociedad,Santander
+2027-04-21,01:00,Ath Bilbao,La Coruna
+2027-04-21,01:00,Celta,Barcelona
+2027-04-21,01:00,Espanol,Sociedad
+2027-04-21,01:00,Getafe,Betis
+2027-04-21,01:00,Osasuna,Alaves
+2027-04-21,01:00,Real Madrid,Elche
+2027-04-21,01:00,Santander,Malaga
+2027-04-21,01:00,Sevilla,Levante
+2027-04-21,01:00,Valencia,Vallecano
+2027-04-21,01:00,Villarreal,Ath Madrid
+2027-05-02,01:00,Ath Madrid,Alaves
+2027-05-02,01:00,Barcelona,Osasuna
+2027-05-02,01:00,Betis,Valencia
+2027-05-02,01:00,Celta,Sevilla
+2027-05-02,01:00,Elche,Espanol
+2027-05-02,01:00,La Coruna,Santander
+2027-05-02,01:00,Levante,Real Madrid
+2027-05-02,01:00,Malaga,Getafe
+2027-05-02,01:00,Sociedad,Ath Bilbao
+2027-05-02,01:00,Vallecano,Villarreal
+2027-05-09,01:00,Alaves,Levante
+2027-05-09,01:00,Ath Bilbao,Malaga
+2027-05-09,01:00,Betis,Espanol
+2027-05-09,01:00,Getafe,Elche
+2027-05-09,01:00,Osasuna,Sociedad
+2027-05-09,01:00,Real Madrid,Barcelona
+2027-05-09,01:00,Santander,Sevilla
+2027-05-09,01:00,Valencia,Ath Madrid
+2027-05-09,01:00,Vallecano,La Coruna
+2027-05-09,01:00,Villarreal,Celta
+2027-05-16,01:00,Ath Madrid,Vallecano
+2027-05-16,01:00,Elche,Ath Bilbao
+2027-05-16,01:00,Espanol,Valencia
+2027-05-16,01:00,La Coruna,Alaves
+2027-05-16,01:00,Levante,Getafe
+2027-05-16,01:00,Malaga,Celta
+2027-05-16,01:00,Osasuna,Betis
+2027-05-16,01:00,Real Madrid,Santander
+2027-05-16,01:00,Sevilla,Villarreal
+2027-05-16,01:00,Sociedad,Barcelona
+2027-05-23,01:00,Alaves,Real Madrid
+2027-05-23,01:00,Ath Madrid,Ath Bilbao
+2027-05-23,01:00,Barcelona,Malaga
+2027-05-23,01:00,Celta,Sociedad
+2027-05-23,01:00,La Coruna,Espanol
+2027-05-23,01:00,Santander,Levante
+2027-05-23,01:00,Sevilla,Getafe
+2027-05-23,01:00,Valencia,Elche
+2027-05-23,01:00,Vallecano,Betis
+2027-05-23,01:00,Villarreal,Osasuna
+2027-05-30,01:00,Ath Bilbao,Vallecano
+2027-05-30,01:00,Betis,Ath Madrid
+2027-05-30,01:00,Elche,Santander
+2027-05-30,01:00,Espanol,Alaves
+2027-05-30,01:00,Getafe,Barcelona
+2027-05-30,01:00,Levante,Celta
+2027-05-30,01:00,Malaga,Sevilla
+2027-05-30,01:00,Osasuna,Valencia
+2027-05-30,01:00,Real Madrid,La Coruna
+2027-05-30,01:00,Sociedad,Villarreal

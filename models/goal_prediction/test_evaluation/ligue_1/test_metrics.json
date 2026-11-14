@@ -1,0 +1,19 @@
+{
+    "poisson_regression": {
+        "home_goals_mae": 1.0128955881122812,
+        "away_goals_mae": 0.9248287074944292,
+        "combined_goals_mae": 0.9688621478033552,
+        "scoreline_log_loss": 3.0245408686787774,
+        "exact_score_accuracy": 0.10505836575875487,
+        "test_matches": 771
+    },
+    "random_forest": {
+        "home_goals_mae": 1.0376917588951742,
+        "away_goals_mae": 0.9404311766194753,
+        "combined_goals_mae": 0.9890614677573247,
+        "scoreline_log_loss": 3.0485109835186,
+        "exact_score_accuracy": 0.0959792477302205,
+        "test_matches": 771
+    },
+    "selected_model": "poisson_regression"
+}

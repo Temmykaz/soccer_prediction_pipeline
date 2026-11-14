@@ -1,0 +1,66 @@
+{
+    "league": "epl",
+    "total_matches": 6080,
+    "training_matches": 4371,
+    "validation_matches": 819,
+    "test_matches": 890,
+    "features": [
+        "home_team",
+        "away_team",
+        "match_month",
+        "match_day_of_week",
+        "home_team_last5_matches",
+        "home_team_last5_points",
+        "home_team_last5_wins",
+        "home_team_last5_draws",
+        "home_team_last5_losses",
+        "home_team_last5_goals_for",
+        "home_team_last5_goals_against",
+        "home_team_last5_goal_difference",
+        "away_team_last5_matches",
+        "away_team_last5_points",
+        "away_team_last5_wins",
+        "away_team_last5_draws",
+        "away_team_last5_losses",
+        "away_team_last5_goals_for",
+        "away_team_last5_goals_against",
+        "away_team_last5_goal_difference",
+        "home_team_home_last5_matches",
+        "home_team_home_last5_points",
+        "home_team_home_last5_wins",
+        "home_team_home_last5_draws",
+        "home_team_home_last5_losses",
+        "home_team_home_last5_goals_for",
+        "home_team_home_last5_goals_against",
+        "home_team_home_last5_goal_difference",
+        "away_team_away_last5_matches",
+        "away_team_away_last5_points",
+        "away_team_away_last5_wins",
+        "away_team_away_last5_draws",
+        "away_team_away_last5_losses",
+        "away_team_away_last5_goals_for",
+        "away_team_away_last5_goals_against",
+        "away_team_away_last5_goal_difference",
+        "home_team_elo",
+        "away_team_elo",
+        "elo_difference"
+    ],
+    "feature_count": 39,
+    "target_columns": [
+        "full_time_home_goals",
+        "full_time_away_goals"
+    ],
+    "split_method": "chronological",
+    "train_date_range": [
+        "2010-08-14 00:00:00",
+        "2022-01-03 00:00:00"
+    ],
+    "validation_date_range": [
+        "2022-01-11 00:00:00",
+        "2024-02-21 00:00:00"
+    ],
+    "test_date_range": [
+        "2024-02-24 00:00:00",
+        "2026-05-24 00:00:00"
+    ]
+}

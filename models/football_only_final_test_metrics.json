@@ -1,0 +1,59 @@
+{
+    "model": "football_only_random_forest",
+    "test_matches": 904,
+    "test_start": "2024-04-27",
+    "test_end": "2026-11-08",
+    "class_order": [
+        "H",
+        "D",
+        "A"
+    ],
+    "random_forest": {
+        "accuracy": 0.497787610619469,
+        "balanced_accuracy": 0.4540175931512483,
+        "macro_f1": 0.4346526209062606,
+        "log_loss": 1.0201035243694128,
+        "multiclass_brier_score": 0.6117529650136425,
+        "confusion_matrix": [
+            [
+                258,
+                38,
+                83
+            ],
+            [
+                116,
+                29,
+                87
+            ],
+            [
+                90,
+                40,
+                163
+            ]
+        ]
+    },
+    "training_frequency_baseline": {
+        "accuracy": 0.4192477876106195,
+        "balanced_accuracy": 0.3333333333333333,
+        "macro_f1": 0.19693426864120553,
+        "log_loss": 1.0803157183714514,
+        "multiclass_brier_score": 0.654546114034531,
+        "confusion_matrix": [
+            [
+                379,
+                0,
+                0
+            ],
+            [
+                232,
+                0,
+                0
+            ],
+            [
+                293,
+                0,
+                0
+            ]
+        ]
+    }
+}

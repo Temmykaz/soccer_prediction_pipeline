@@ -1,0 +1,38 @@
+[
+    {
+        "model": "Bet365_Market_Only",
+        "matches": 819,
+        "accuracy": 0.5738705738705738,
+        "balanced_accuracy": 0.47557318693941886,
+        "macro_f1": 0.4201456349018307,
+        "log_loss": 0.9466040922356136,
+        "multiclass_brier": 0.5601078066029349,
+        "draw_recall": 0.0,
+        "predicted_draws": 0,
+        "mean_draw_probability": 0.238094074819388
+    },
+    {
+        "model": "Hybrid_XGBoost",
+        "matches": 819,
+        "accuracy": 0.557997557997558,
+        "balanced_accuracy": 0.4668593809101413,
+        "macro_f1": 0.4217579046648006,
+        "log_loss": 0.9481385946273804,
+        "multiclass_brier": 0.560539820741358,
+        "draw_recall": 0.017045454545454544,
+        "predicted_draws": 17,
+        "mean_draw_probability": 0.23117102682590485
+    },
+    {
+        "model": "Hybrid_Random_Forest",
+        "matches": 819,
+        "accuracy": 0.5347985347985348,
+        "balanced_accuracy": 0.47819937670872337,
+        "macro_f1": 0.47083943133613876,
+        "log_loss": 0.9746264164656872,
+        "multiclass_brier": 0.57797203137648,
+        "draw_recall": 0.18181818181818182,
+        "predicted_draws": 123,
+        "mean_draw_probability": 0.2836370685580281
+    }
+]

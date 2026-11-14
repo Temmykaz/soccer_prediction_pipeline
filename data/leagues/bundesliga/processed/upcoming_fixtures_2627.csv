@@ -1,0 +1,226 @@
+match_date,kickoff_time,home_team,away_team
+2026-11-20,20:30,Bayern Munich,FC Koln
+2026-11-21,15:30,Ein Frankfurt,Hoffenheim
+2026-11-21,15:30,Leverkusen,Paderborn
+2026-11-21,15:30,M'gladbach,Dortmund
+2026-11-21,15:30,SV 07 Elversberg,Freiburg
+2026-11-21,15:30,Union Berlin,RB Leipzig
+2026-11-21,18:30,Schalke 04,Stuttgart
+2026-11-22,15:30,Augsburg,Mainz
+2026-11-22,17:30,Werder Bremen,Hamburg
+2026-11-27,20:30,Werder Bremen,M'gladbach
+2026-11-28,15:30,FC Koln,SV 07 Elversberg
+2026-11-28,15:30,Hamburg,Bayern Munich
+2026-11-28,15:30,Mainz,Union Berlin
+2026-11-28,15:30,Paderborn,Schalke 04
+2026-11-28,18:30,Stuttgart,Ein Frankfurt
+2026-11-29,15:30,Freiburg,RB Leipzig
+2026-11-29,17:30,Hoffenheim,Augsburg
+2026-11-29,19:30,Dortmund,Leverkusen
+2026-12-04,20:30,Bayern Munich,Paderborn
+2026-12-05,15:30,Augsburg,FC Koln
+2026-12-05,15:30,Freiburg,Hoffenheim
+2026-12-05,15:30,Leverkusen,M'gladbach
+2026-12-05,15:30,RB Leipzig,Mainz
+2026-12-05,15:30,Union Berlin,Hamburg
+2026-12-05,18:30,Ein Frankfurt,Werder Bremen
+2026-12-06,15:30,Schalke 04,Dortmund
+2026-12-06,17:30,SV 07 Elversberg,Stuttgart
+2026-12-11,20:30,Hamburg,Schalke 04
+2026-12-12,15:30,Dortmund,Augsburg
+2026-12-12,15:30,FC Koln,RB Leipzig
+2026-12-12,15:30,Paderborn,SV 07 Elversberg
+2026-12-12,15:30,Stuttgart,Union Berlin
+2026-12-12,18:30,M'gladbach,Ein Frankfurt
+2026-12-13,15:30,Mainz,Freiburg
+2026-12-13,17:30,Hoffenheim,Bayern Munich
+2026-12-13,19:30,Werder Bremen,Leverkusen
+2026-12-18,20:30,Bayern Munich,Werder Bremen
+2026-12-19,15:30,Augsburg,Paderborn
+2026-12-19,15:30,Leverkusen,Ein Frankfurt
+2026-12-19,15:30,Mainz,FC Koln
+2026-12-19,15:30,SV 07 Elversberg,Hamburg
+2026-12-19,18:30,RB Leipzig,Dortmund
+2026-12-20,15:30,Freiburg,Stuttgart
+2026-12-20,17:30,Union Berlin,Hoffenheim
+2026-12-20,19:30,Schalke 04,M'gladbach
+2027-01-08,20:30,Dortmund,Mainz
+2027-01-09,15:30,Ein Frankfurt,Schalke 04
+2027-01-09,15:30,FC Koln,Freiburg
+2027-01-09,15:30,Hoffenheim,SV 07 Elversberg
+2027-01-09,15:30,Paderborn,RB Leipzig
+2027-01-09,15:30,Stuttgart,Augsburg
+2027-01-09,18:30,M'gladbach,Bayern Munich
+2027-01-10,15:30,Werder Bremen,Union Berlin
+2027-01-10,17:30,Hamburg,Leverkusen
+2027-01-12,18:30,RB Leipzig,Stuttgart
+2027-01-12,20:30,Augsburg,M'gladbach
+2027-01-12,20:30,FC Koln,Dortmund
+2027-01-12,20:30,Mainz,Hoffenheim
+2027-01-13,18:30,SV 07 Elversberg,Ein Frankfurt
+2027-01-13,20:30,Bayern Munich,Leverkusen
+2027-01-13,20:30,Freiburg,Hamburg
+2027-01-13,20:30,Schalke 04,Werder Bremen
+2027-01-13,20:30,Union Berlin,Paderborn
+2027-01-15,20:30,Stuttgart,Mainz
+2027-01-16,15:30,Dortmund,Freiburg
+2027-01-16,15:30,Hamburg,Augsburg
+2027-01-16,15:30,Hoffenheim,RB Leipzig
+2027-01-16,15:30,M'gladbach,Union Berlin
+2027-01-16,15:30,Paderborn,FC Koln
+2027-01-16,18:30,Ein Frankfurt,Bayern Munich
+2027-01-17,15:30,Werder Bremen,SV 07 Elversberg
+2027-01-17,17:30,Leverkusen,Schalke 04
+2027-01-22,20:30,Werder Bremen,Freiburg
+2027-01-23,15:30,M'gladbach,RB Leipzig
+2027-01-23,15:30,Paderborn,Mainz
+2027-01-23,15:30,Schalke 04,Augsburg
+2027-01-23,15:30,Stuttgart,Bayern Munich
+2027-01-23,18:30,Hamburg,Dortmund
+2027-01-24,15:30,Ein Frankfurt,Union Berlin
+2027-01-24,17:30,Leverkusen,SV 07 Elversberg
+2027-01-24,19:30,Hoffenheim,FC Koln
+2027-01-30,15:30,Augsburg,Ein Frankfurt
+2027-01-30,15:30,Bayern Munich,Schalke 04
+2027-01-30,15:30,Dortmund,Hoffenheim
+2027-01-30,15:30,FC Koln,Stuttgart
+2027-01-30,15:30,Freiburg,Paderborn
+2027-01-30,15:30,Mainz,Hamburg
+2027-01-30,15:30,RB Leipzig,Werder Bremen
+2027-01-30,15:30,SV 07 Elversberg,M'gladbach
+2027-01-30,15:30,Union Berlin,Leverkusen
+2027-02-06,15:30,Bayern Munich,SV 07 Elversberg
+2027-02-06,15:30,Ein Frankfurt,Mainz
+2027-02-06,15:30,Hamburg,RB Leipzig
+2027-02-06,15:30,Leverkusen,Augsburg
+2027-02-06,15:30,M'gladbach,Freiburg
+2027-02-06,15:30,Paderborn,Dortmund
+2027-02-06,15:30,Schalke 04,Union Berlin
+2027-02-06,15:30,Stuttgart,Hoffenheim
+2027-02-06,15:30,Werder Bremen,FC Koln
+2027-02-13,15:30,Augsburg,Werder Bremen
+2027-02-13,15:30,Dortmund,Stuttgart
+2027-02-13,15:30,FC Koln,Hamburg
+2027-02-13,15:30,Freiburg,Ein Frankfurt
+2027-02-13,15:30,Hoffenheim,Paderborn
+2027-02-13,15:30,Mainz,M'gladbach
+2027-02-13,15:30,RB Leipzig,Leverkusen
+2027-02-13,15:30,SV 07 Elversberg,Schalke 04
+2027-02-13,15:30,Union Berlin,Bayern Munich
+2027-02-20,15:30,Bayern Munich,Augsburg
+2027-02-20,15:30,Ein Frankfurt,RB Leipzig
+2027-02-20,15:30,Hamburg,Hoffenheim
+2027-02-20,15:30,Leverkusen,Mainz
+2027-02-20,15:30,M'gladbach,FC Koln
+2027-02-20,15:30,SV 07 Elversberg,Union Berlin
+2027-02-20,15:30,Schalke 04,Freiburg
+2027-02-20,15:30,Stuttgart,Paderborn
+2027-02-20,15:30,Werder Bremen,Dortmund
+2027-02-27,15:30,Augsburg,SV 07 Elversberg
+2027-02-27,15:30,Dortmund,Union Berlin
+2027-02-27,15:30,FC Koln,Ein Frankfurt
+2027-02-27,15:30,Freiburg,Leverkusen
+2027-02-27,15:30,Hoffenheim,M'gladbach
+2027-02-27,15:30,Mainz,Schalke 04
+2027-02-27,15:30,Paderborn,Werder Bremen
+2027-02-27,15:30,RB Leipzig,Bayern Munich
+2027-02-27,15:30,Stuttgart,Hamburg
+2027-03-02,20:30,Bayern Munich,Freiburg
+2027-03-02,20:30,Ein Frankfurt,Dortmund
+2027-03-02,20:30,Hamburg,Paderborn
+2027-03-02,20:30,Leverkusen,Hoffenheim
+2027-03-02,20:30,M'gladbach,Stuttgart
+2027-03-02,20:30,SV 07 Elversberg,RB Leipzig
+2027-03-02,20:30,Schalke 04,FC Koln
+2027-03-02,20:30,Union Berlin,Augsburg
+2027-03-02,20:30,Werder Bremen,Mainz
+2027-03-06,15:30,Dortmund,Bayern Munich
+2027-03-06,15:30,FC Koln,Union Berlin
+2027-03-06,15:30,Freiburg,Augsburg
+2027-03-06,15:30,Hamburg,Ein Frankfurt
+2027-03-06,15:30,Hoffenheim,Werder Bremen
+2027-03-06,15:30,Mainz,SV 07 Elversberg
+2027-03-06,15:30,Paderborn,M'gladbach
+2027-03-06,15:30,RB Leipzig,Schalke 04
+2027-03-06,15:30,Stuttgart,Leverkusen
+2027-03-13,15:30,Augsburg,RB Leipzig
+2027-03-13,15:30,Bayern Munich,Mainz
+2027-03-13,15:30,Ein Frankfurt,Paderborn
+2027-03-13,15:30,Leverkusen,FC Koln
+2027-03-13,15:30,M'gladbach,Hamburg
+2027-03-13,15:30,SV 07 Elversberg,Dortmund
+2027-03-13,15:30,Schalke 04,Hoffenheim
+2027-03-13,15:30,Union Berlin,Freiburg
+2027-03-13,15:30,Werder Bremen,Stuttgart
+2027-03-20,15:30,Dortmund,M'gladbach
+2027-03-20,15:30,FC Koln,Bayern Munich
+2027-03-20,15:30,Freiburg,SV 07 Elversberg
+2027-03-20,15:30,Hamburg,Werder Bremen
+2027-03-20,15:30,Hoffenheim,Ein Frankfurt
+2027-03-20,15:30,Mainz,Augsburg
+2027-03-20,15:30,Paderborn,Leverkusen
+2027-03-20,15:30,RB Leipzig,Union Berlin
+2027-03-20,15:30,Stuttgart,Schalke 04
+2027-04-03,14:30,Augsburg,Hoffenheim
+2027-04-03,14:30,Bayern Munich,Hamburg
+2027-04-03,14:30,Ein Frankfurt,Stuttgart
+2027-04-03,14:30,Leverkusen,Dortmund
+2027-04-03,14:30,M'gladbach,Werder Bremen
+2027-04-03,14:30,RB Leipzig,Freiburg
+2027-04-03,14:30,SV 07 Elversberg,FC Koln
+2027-04-03,14:30,Schalke 04,Paderborn
+2027-04-03,14:30,Union Berlin,Mainz
+2027-04-10,14:30,Dortmund,Schalke 04
+2027-04-10,14:30,FC Koln,Augsburg
+2027-04-10,14:30,Hamburg,Union Berlin
+2027-04-10,14:30,Hoffenheim,Freiburg
+2027-04-10,14:30,M'gladbach,Leverkusen
+2027-04-10,14:30,Mainz,RB Leipzig
+2027-04-10,14:30,Paderborn,Bayern Munich
+2027-04-10,14:30,Stuttgart,SV 07 Elversberg
+2027-04-10,14:30,Werder Bremen,Ein Frankfurt
+2027-04-17,14:30,Augsburg,Dortmund
+2027-04-17,14:30,Bayern Munich,Hoffenheim
+2027-04-17,14:30,Ein Frankfurt,M'gladbach
+2027-04-17,14:30,Freiburg,Mainz
+2027-04-17,14:30,Leverkusen,Werder Bremen
+2027-04-17,14:30,RB Leipzig,FC Koln
+2027-04-17,14:30,SV 07 Elversberg,Paderborn
+2027-04-17,14:30,Schalke 04,Hamburg
+2027-04-17,14:30,Union Berlin,Stuttgart
+2027-04-24,14:30,Dortmund,RB Leipzig
+2027-04-24,14:30,Ein Frankfurt,Leverkusen
+2027-04-24,14:30,FC Koln,Mainz
+2027-04-24,14:30,Hamburg,SV 07 Elversberg
+2027-04-24,14:30,Hoffenheim,Union Berlin
+2027-04-24,14:30,M'gladbach,Schalke 04
+2027-04-24,14:30,Paderborn,Augsburg
+2027-04-24,14:30,Stuttgart,Freiburg
+2027-04-24,14:30,Werder Bremen,Bayern Munich
+2027-05-08,14:30,Augsburg,Stuttgart
+2027-05-08,14:30,Bayern Munich,M'gladbach
+2027-05-08,14:30,Freiburg,FC Koln
+2027-05-08,14:30,Leverkusen,Hamburg
+2027-05-08,14:30,Mainz,Dortmund
+2027-05-08,14:30,RB Leipzig,Paderborn
+2027-05-08,14:30,SV 07 Elversberg,Hoffenheim
+2027-05-08,14:30,Schalke 04,Ein Frankfurt
+2027-05-08,14:30,Union Berlin,Werder Bremen
+2027-05-15,14:30,Dortmund,FC Koln
+2027-05-15,14:30,Ein Frankfurt,SV 07 Elversberg
+2027-05-15,14:30,Hamburg,Freiburg
+2027-05-15,14:30,Hoffenheim,Mainz
+2027-05-15,14:30,Leverkusen,Bayern Munich
+2027-05-15,14:30,M'gladbach,Augsburg
+2027-05-15,14:30,Paderborn,Union Berlin
+2027-05-15,14:30,Stuttgart,RB Leipzig
+2027-05-15,14:30,Werder Bremen,Schalke 04
+2027-05-22,14:30,Augsburg,Hamburg
+2027-05-22,14:30,Bayern Munich,Ein Frankfurt
+2027-05-22,14:30,FC Koln,Paderborn
+2027-05-22,14:30,Freiburg,Dortmund
+2027-05-22,14:30,Mainz,Stuttgart
+2027-05-22,14:30,RB Leipzig,Hoffenheim
+2027-05-22,14:30,SV 07 Elversberg,Werder Bremen
+2027-05-22,14:30,Schalke 04,Leverkusen
+2027-05-22,14:30,Union Berlin,M'gladbach

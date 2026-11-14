@@ -1,0 +1,97 @@
+{
+    "epl": {
+        "poisson_regression": {
+            "home_goals_mae": 0.9688193144549924,
+            "away_goals_mae": 0.8582744427793233,
+            "combined_goals_mae": 0.9135468786171579,
+            "scoreline_log_loss": 2.9549583339388943,
+            "exact_score_accuracy": 0.12134831460674157,
+            "test_matches": 890
+        },
+        "random_forest": {
+            "home_goals_mae": 0.9853755412270295,
+            "away_goals_mae": 0.8649968595621449,
+            "combined_goals_mae": 0.9251862003945872,
+            "scoreline_log_loss": 2.9794945498892282,
+            "exact_score_accuracy": 0.1258426966292135,
+            "test_matches": 890
+        },
+        "selected_model": "poisson_regression"
+    },
+    "laliga": {
+        "poisson_regression": {
+            "home_goals_mae": 0.8825176853119925,
+            "away_goals_mae": 0.7839202514275312,
+            "combined_goals_mae": 0.8332189683697618,
+            "scoreline_log_loss": 2.8118419215782837,
+            "exact_score_accuracy": 0.13959085439229843,
+            "test_matches": 831
+        },
+        "random_forest": {
+            "home_goals_mae": 0.9102758433483638,
+            "away_goals_mae": 0.78111529323591,
+            "combined_goals_mae": 0.8456955682921369,
+            "scoreline_log_loss": 2.8127063789729543,
+            "exact_score_accuracy": 0.14681107099879662,
+            "test_matches": 831
+        },
+        "selected_model": "poisson_regression"
+    },
+    "bundesliga": {
+        "poisson_regression": {
+            "home_goals_mae": 1.070354811007678,
+            "away_goals_mae": 0.9597997481523493,
+            "combined_goals_mae": 1.0150772795800136,
+            "scoreline_log_loss": 3.112324570820921,
+            "exact_score_accuracy": 0.1002710027100271,
+            "test_matches": 738
+        },
+        "random_forest": {
+            "home_goals_mae": 1.0834171006040159,
+            "away_goals_mae": 0.9988002668143376,
+            "combined_goals_mae": 1.0411086837091768,
+            "scoreline_log_loss": 3.13855545800123,
+            "exact_score_accuracy": 0.09620596205962059,
+            "test_matches": 738
+        },
+        "selected_model": "poisson_regression"
+    },
+    "serie_a": {
+        "poisson_regression": {
+            "home_goals_mae": 0.8749400481456039,
+            "away_goals_mae": 0.85798078762435,
+            "combined_goals_mae": 0.866460417884977,
+            "scoreline_log_loss": 2.79616456394159,
+            "exact_score_accuracy": 0.1314060446780552,
+            "test_matches": 761
+        },
+        "random_forest": {
+            "home_goals_mae": 0.9031570509682532,
+            "away_goals_mae": 0.8775887517966175,
+            "combined_goals_mae": 0.8903729013824353,
+            "scoreline_log_loss": 2.833805625499087,
+            "exact_score_accuracy": 0.1287779237844941,
+            "test_matches": 761
+        },
+        "selected_model": "poisson_regression"
+    },
+    "ligue_1": {
+        "poisson_regression": {
+            "home_goals_mae": 1.0128955881122812,
+            "away_goals_mae": 0.9248287074944292,
+            "combined_goals_mae": 0.9688621478033552,
+            "scoreline_log_loss": 3.0245408686787774,
+            "exact_score_accuracy": 0.10505836575875487,
+            "test_matches": 771
+        },
+        "random_forest": {
+            "home_goals_mae": 1.0376917588951742,
+            "away_goals_mae": 0.9404311766194753,
+            "combined_goals_mae": 0.9890614677573247,
+            "scoreline_log_loss": 3.0485109835186,
+            "exact_score_accuracy": 0.0959792477302205,
+            "test_matches": 771
+        },
+        "selected_model": "poisson_regression"
+    }
+}

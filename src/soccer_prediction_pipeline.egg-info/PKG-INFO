@@ -1,0 +1,121 @@
+Metadata-Version: 2.4
+Name: soccer-prediction-pipeline
+Version: 0.1.0
+Summary: Local-first EPL soccer match prediction and analytics pipeline
+Requires-Python: >=3.11
+Description-Content-Type: text/markdown
+
+# Soccer Match Prediction Pipeline
+
+A local-first Python project for EPL match analytics and prediction.
+
+## Current milestone
+Milestone 1: project foundation only.
+
+This milestone establishes:
+- Python package structure
+- YAML configuration and `.env` support
+- SQLite connectivity
+- application logging
+- a pipeline health-check command
+- pytest smoke tests
+
+No football data ingestion, feature engineering, or machine-learning models are implemented yet.
+
+## Requirements
+- Python 3.11+
+- Windows 10/11
+- PowerShell
+- Optional: Visual Studio Code
+
+## 1. Create and activate the virtual environment
+
+Open PowerShell in this project folder:
+
+```powershell
+py -3.11 -m venv .venv
+.\.venv\Scripts\Activate.ps1
+```
+
+If PowerShell blocks activation for this terminal session, run:
+
+```powershell
+Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass
+.\.venv\Scripts\Activate.ps1
+```
+
+You should see `(.venv)` at the beginning of your terminal prompt.
+
+## 2. Install dependencies
+
+```powershell
+python -m pip install --upgrade pip
+pip install -r requirements.txt
+pip install -e .
+```
+
+## 3. Configure the project
+
+Copy the example environment file:
+
+```powershell
+Copy-Item .env.example .env
+```
+
+The default configuration uses a local SQLite database. No API key is required for Milestone 1.
+
+Review `config/settings.yaml` if you want to change the database path or logging level.
+
+## 4. Run the health check
+
+From the project root:
+
+```powershell
+python -m soccer_pipeline.main
+```
+
+Expected output includes:
+- configuration loaded
+- database connection successful
+- SQLite database initialised
+- pipeline health check passed
+
+The database file is created at `data/database/soccer.db` by default.
+
+## 5. Run automated tests
+
+```powershell
+python -m pytest
+```
+
+All tests should pass before proceeding.
+
+## 6. VS Code setup (optional)
+
+1. Open this folder in VS Code.
+2. Install the Microsoft Python extension.
+3. Press `Ctrl+Shift+P`.
+4. Select **Python: Select Interpreter**.
+5. Choose `.venv\Scripts\python.exe`.
+6. Open a new integrated terminal and confirm `(.venv)` appears.
+
+## Project conventions
+
+- Keep raw source files unchanged once imported.
+- Keep credentials in `.env`; never commit `.env`.
+- Keep configuration in `config/settings.yaml`.
+- Keep application code inside `src/soccer_pipeline/`.
+- Run commands from the project root.
+- Add tests for new functionality before relying on it.
+
+## Milestone 1 completion checklist
+
+- [ ] Python version is 3.11+
+- [ ] Virtual environment created and activated
+- [ ] Dependencies installed
+- [ ] `.env` created
+- [ ] Health check passes
+- [ ] Pytest passes
+- [ ] SQLite database file created
+
+Do not proceed to Milestone 2 until these checks pass.

@@ -1,0 +1,114 @@
+{
+    "training_fit_matches": 3655,
+    "calibration_matches": 716,
+    "validation_matches": 819,
+    "calibration_start_date": "2020-01-22",
+    "temperature": 0.996597262521244,
+    "draw_thresholds": {
+        "raw": {
+            "threshold": 0.3600000000000002,
+            "calibration_macro_f1": 0.4675103475124989
+        },
+        "temperature": {
+            "threshold": 0.3600000000000002,
+            "calibration_macro_f1": 0.4675103475124989
+        },
+        "multiclass_logistic": {
+            "threshold": 0.27000000000000013,
+            "calibration_macro_f1": 0.4843679579604851
+        }
+    },
+    "validation_metrics": [
+        {
+            "model": "Bet365_Market_Only",
+            "matches": 819,
+            "accuracy": 0.5738705738705738,
+            "balanced_accuracy": 0.47557318693941886,
+            "macro_f1": 0.4201456349018307,
+            "log_loss": 1.4494869413923765,
+            "multiclass_brier": 0.5601078066029349,
+            "draw_precision": 0.0,
+            "draw_recall": 0.0,
+            "predicted_draws": 0,
+            "mean_draw_probability": 0.23809407481938807
+        },
+        {
+            "model": "Hybrid_RF_raw",
+            "matches": 819,
+            "accuracy": 0.5262515262515263,
+            "balanced_accuracy": 0.4725237437790783,
+            "macro_f1": 0.4672916961919898,
+            "log_loss": 1.4090402094447503,
+            "multiclass_brier": 0.5774813755342071,
+            "draw_precision": 0.2463768115942029,
+            "draw_recall": 0.19318181818181818,
+            "predicted_draws": 138,
+            "mean_draw_probability": 0.2863591004274174
+        },
+        {
+            "model": "Hybrid_RF_raw_draw_threshold",
+            "matches": 819,
+            "accuracy": 0.5079365079365079,
+            "balanced_accuracy": 0.46273305878402954,
+            "macro_f1": 0.46017122576462305,
+            "log_loss": 1.4090402094447503,
+            "multiclass_brier": 0.5774813755342071,
+            "draw_precision": 0.24539877300613497,
+            "draw_recall": 0.22727272727272727,
+            "predicted_draws": 163,
+            "mean_draw_probability": 0.2863591004274174
+        },
+        {
+            "model": "Hybrid_RF_temperature",
+            "matches": 819,
+            "accuracy": 0.5262515262515263,
+            "balanced_accuracy": 0.4725237437790783,
+            "macro_f1": 0.4672916961919898,
+            "log_loss": 1.4104864356237004,
+            "multiclass_brier": 0.577448762738909,
+            "draw_precision": 0.2463768115942029,
+            "draw_recall": 0.19318181818181818,
+            "predicted_draws": 138,
+            "mean_draw_probability": 0.2861757364635329
+        },
+        {
+            "model": "Hybrid_RF_temperature_draw_threshold",
+            "matches": 819,
+            "accuracy": 0.5079365079365079,
+            "balanced_accuracy": 0.46273305878402954,
+            "macro_f1": 0.46017122576462305,
+            "log_loss": 1.4104864356237004,
+            "multiclass_brier": 0.577448762738909,
+            "draw_precision": 0.24539877300613497,
+            "draw_recall": 0.22727272727272727,
+            "predicted_draws": 163,
+            "mean_draw_probability": 0.2861757364635329
+        },
+        {
+            "model": "Hybrid_RF_multiclass_logistic",
+            "matches": 819,
+            "accuracy": 0.5592185592185592,
+            "balanced_accuracy": 0.4698429871838539,
+            "macro_f1": 0.4123861566484517,
+            "log_loss": 1.4006391429134761,
+            "multiclass_brier": 0.5651374115277068,
+            "draw_precision": 0.0,
+            "draw_recall": 0.0,
+            "predicted_draws": 0,
+            "mean_draw_probability": 0.2293267316396005
+        },
+        {
+            "model": "Hybrid_RF_multiclass_logistic_draw_threshold",
+            "matches": 819,
+            "accuracy": 0.518925518925519,
+            "balanced_accuracy": 0.45569932661956464,
+            "macro_f1": 0.4540459602952566,
+            "log_loss": 1.4006391429134761,
+            "multiclass_brier": 0.5651374115277068,
+            "draw_precision": 0.2206896551724138,
+            "draw_recall": 0.18181818181818182,
+            "predicted_draws": 145,
+            "mean_draw_probability": 0.2293267316396005
+        }
+    ]
+}

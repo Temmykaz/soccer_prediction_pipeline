@@ -1,0 +1,48 @@
+{
+    "football_only_logistic_regression": {
+        "accuracy": 0.48642266824085006,
+        "balanced_accuracy": 0.4630098638893481,
+        "macro_f1": 0.4562240076237836,
+        "log_loss": 1.0311632793388947,
+        "confusion_matrix": [
+            [
+                204,
+                79,
+                117
+            ],
+            [
+                53,
+                54,
+                77
+            ],
+            [
+                46,
+                63,
+                154
+            ]
+        ]
+    },
+    "football_only_random_forest": {
+        "accuracy": 0.526564344746163,
+        "balanced_accuracy": 0.4631875792141951,
+        "macro_f1": 0.44893608223916165,
+        "log_loss": 0.9838713573967747,
+        "confusion_matrix": [
+            [
+                264,
+                50,
+                86
+            ],
+            [
+                85,
+                23,
+                76
+            ],
+            [
+                72,
+                32,
+                159
+            ]
+        ]
+    }
+}

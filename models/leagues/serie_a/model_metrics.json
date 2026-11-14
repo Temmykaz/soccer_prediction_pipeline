@@ -1,0 +1,73 @@
+{
+    "league": "Serie A",
+    "model_type": "RandomForestClassifier",
+    "target_column": "target",
+    "classes": [
+        "A",
+        "D",
+        "H"
+    ],
+    "feature_columns": [
+        "match_month",
+        "match_day_of_week",
+        "home_matches_played",
+        "away_matches_played",
+        "home_days_since_last_match",
+        "away_days_since_last_match",
+        "home_has_previous_match",
+        "away_has_previous_match",
+        "home_form_points_last5",
+        "home_goals_for_avg_last5",
+        "home_goals_against_avg_last5",
+        "home_form_matches",
+        "away_form_points_last5",
+        "away_goals_for_avg_last5",
+        "away_goals_against_avg_last5",
+        "away_form_matches",
+        "home_home_points_last5",
+        "home_home_goals_for_avg_last5",
+        "home_home_goals_against_avg_last5",
+        "home_home_matches",
+        "away_away_points_last5",
+        "away_away_goals_for_avg_last5",
+        "away_away_goals_against_avg_last5",
+        "away_away_matches",
+        "home_elo",
+        "away_elo",
+        "elo_difference",
+        "elo_expected_home"
+    ],
+    "excluded_columns": [
+        "away_team",
+        "full_time_away_goals",
+        "full_time_home_goals",
+        "home_team",
+        "match_date",
+        "season",
+        "target"
+    ],
+    "total_matches": 6190,
+    "training_matches": 4333,
+    "validation_matches": 928,
+    "test_matches": 929,
+    "training_start": "2010-08-28",
+    "training_end": "2021-12-04",
+    "validation_start": "2021-12-05",
+    "validation_end": "2024-04-20",
+    "test_start": "2024-04-20",
+    "test_end": "2026-11-08",
+    "validation_metrics": {
+        "accuracy": 0.42887931034482757,
+        "balanced_accuracy": 0.40169845740062815,
+        "macro_f1": 0.3823927682623334,
+        "log_loss": 1.0758084547954712,
+        "multiclass_brier_score": 0.6492433876683728
+    },
+    "test_metrics": {
+        "accuracy": 0.46609257265877285,
+        "balanced_accuracy": 0.4315649657754921,
+        "macro_f1": 0.407110115892307,
+        "log_loss": 1.0538483063069395,
+        "multiclass_brier_score": 0.6344726835506329
+    }
+}
