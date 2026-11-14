@@ -1,0 +1,15 @@
+<!doctype html><html><head><meta charset="utf-8">
+<title>Five-League Goal Model Validation</title>
+<style>body{font:15px Arial;margin:32px;color:#222}table{border-collapse:collapse;width:100%}
+th,td{border:1px solid #ddd;padding:8px;text-align:left}th{background:#eee}
+.note{max-width:1000px;line-height:1.5}</style></head><body>
+<h1>Five-League Goal Model Validation & Calibration</h1>
+<p class="note">Chronological out-of-sample protocol: models are fitted on training splits;
+validation splits are used for model selection and probability temperature scaling;
+test splits are held out for final evaluation. The selected model is not retrained on
+validation before test, preserving a clean untouched test evaluation.</p>
+<table><thead><tr><th>League</th><th>Model</th><th>Goals MAE</th><th>Goals RMSE</th>
+<th>H/D/A log loss</th><th>Calibrated H/D/A log loss</th><th>Scoreline log loss</th>
+<th>Selected on validation</th></tr></thead><tbody><tr><td>epl</td><td>poisson_regression</td><td>0.9135</td><td>1.1517</td><td>0.9930</td><td>0.9941</td><td>2.9550</td><td>YES</td></tr><tr><td>epl</td><td>random_forest</td><td>0.9292</td><td>1.1700</td><td>1.0057</td><td>1.0045</td><td>2.9857</td><td></td></tr><tr><td>epl</td><td>dixon_coles</td><td>0.9510</td><td>1.2046</td><td>1.0670</td><td>1.0654</td><td>3.0515</td><td></td></tr><tr><td>laliga</td><td>poisson_regression</td><td>0.8332</td><td>1.0739</td><td>0.9758</td><td>0.9756</td><td>2.8118</td><td>YES</td></tr><tr><td>laliga</td><td>random_forest</td><td>0.8436</td><td>1.0741</td><td>0.9748</td><td>0.9760</td><td>2.8095</td><td></td></tr><tr><td>laliga</td><td>dixon_coles</td><td>0.8560</td><td>1.0906</td><td>0.9819</td><td>0.9826</td><td>2.8297</td><td></td></tr><tr><td>bundesliga</td><td>dixon_coles</td><td>1.0130</td><td>1.2767</td><td>1.0040</td><td>1.0030</td><td>3.1440</td><td>YES</td></tr><tr><td>bundesliga</td><td>poisson_regression</td><td>1.0151</td><td>1.2559</td><td>0.9933</td><td>0.9919</td><td>3.1123</td><td></td></tr><tr><td>bundesliga</td><td>random_forest</td><td>1.0461</td><td>1.2774</td><td>1.0129</td><td>1.0084</td><td>3.1424</td><td></td></tr><tr><td>serie_a</td><td>poisson_regression</td><td>0.8665</td><td>1.0762</td><td>0.9784</td><td>0.9791</td><td>2.7962</td><td>YES</td></tr><tr><td>serie_a</td><td>dixon_coles</td><td>0.8848</td><td>1.1055</td><td>1.0058</td><td>1.0057</td><td>2.8418</td><td></td></tr><tr><td>serie_a</td><td>random_forest</td><td>0.8896</td><td>1.0997</td><td>0.9930</td><td>0.9924</td><td>2.8316</td><td></td></tr><tr><td>ligue_1</td><td>dixon_coles</td><td>0.9661</td><td>1.2511</td><td>1.0027</td><td>1.0077</td><td>3.0712</td><td></td></tr><tr><td>ligue_1</td><td>poisson_regression</td><td>0.9689</td><td>1.2264</td><td>0.9827</td><td>0.9836</td><td>3.0245</td><td>YES</td></tr><tr><td>ligue_1</td><td>random_forest</td><td>0.9924</td><td>1.2478</td><td>0.9934</td><td>0.9935</td><td>3.0553</td><td></td></tr></tbody></table>
+<p>Lower MAE, RMSE, log loss and Brier scores are better. Higher outcome accuracy and exact-score accuracy are better.
+The calibrated figures use a scalar temperature learned on validation only.</p></body></html>

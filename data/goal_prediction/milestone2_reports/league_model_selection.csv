@@ -1,0 +1,6 @@
+league,selected_model,train_matches,validation_matches,test_matches
+epl,poisson_regression,4371,819,890
+laliga,poisson_regression,4498,870,831
+bundesliga,dixon_coles,3501,738,738
+serie_a,poisson_regression,4649,780,761
+ligue_1,poisson_regression,4199,877,771

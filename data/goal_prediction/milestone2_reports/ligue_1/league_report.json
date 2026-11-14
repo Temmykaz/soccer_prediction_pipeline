@@ -1,0 +1,253 @@
+{
+  "league": "ligue_1",
+  "train_matches": 4199,
+  "validation_matches": 877,
+  "test_matches": 771,
+  "train_date_range": [
+    "2010-08-07",
+    "2021-10-31"
+  ],
+  "validation_date_range": [
+    "2021-11-05",
+    "2024-03-30"
+  ],
+  "test_date_range": [
+    "2024-03-31",
+    "2026-11-08"
+  ],
+  "selected_model_by_validation": "poisson_regression",
+  "dixon_coles": {
+    "rho": -0.07197535484361507,
+    "home_advantage_multiplier": 1.324220135179204,
+    "baseline_goals": 1.059834439385886,
+    "optimizer_success": true,
+    "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+  },
+  "validation_comparison": [
+    {
+      "league": "ligue_1",
+      "model": "poisson_regression",
+      "home_goals_mae": 0.9583207044383236,
+      "away_goals_mae": 0.8558729476868239,
+      "combined_goals_mae": 0.9070968260625738,
+      "home_goals_rmse": 1.216246923645114,
+      "away_goals_rmse": 1.108491522944187,
+      "combined_goals_rmse": 1.1623692232946505,
+      "home_poisson_deviance": 1.1396870897179048,
+      "away_poisson_deviance": 1.1228685493856967,
+      "matches": 877,
+      "validation_outcome_log_loss": 1.0106816448859046,
+      "validation_scoreline_log_loss": 2.919897745805692,
+      "validation_temperature": 1.0544872175890525
+    },
+    {
+      "league": "ligue_1",
+      "model": "random_forest",
+      "home_goals_mae": 0.9647256239224578,
+      "away_goals_mae": 0.8603598092774875,
+      "combined_goals_mae": 0.9125427165999727,
+      "home_goals_rmse": 1.2231760775253808,
+      "away_goals_rmse": 1.1098655815726775,
+      "combined_goals_rmse": 1.1665208295490292,
+      "home_poisson_deviance": 1.1431402667247335,
+      "away_poisson_deviance": 1.121131658582569,
+      "matches": 877,
+      "validation_outcome_log_loss": 1.0055234237066895,
+      "validation_scoreline_log_loss": 2.9207436905842057,
+      "validation_temperature": 1.068278386228508
+    },
+    {
+      "league": "ligue_1",
+      "model": "dixon_coles",
+      "home_goals_mae": 0.9830604559242153,
+      "away_goals_mae": 0.8531072553607564,
+      "combined_goals_mae": 0.9180838556424858,
+      "home_goals_rmse": 1.252699678850927,
+      "away_goals_rmse": 1.1174185409821136,
+      "combined_goals_rmse": 1.1850591099165202,
+      "home_poisson_deviance": 1.1901036862417564,
+      "away_poisson_deviance": 1.1472522454305916,
+      "matches": 877,
+      "validation_outcome_log_loss": 1.0364274580159756,
+      "validation_scoreline_log_loss": 2.9562922030378194,
+      "validation_temperature": 1.218821660838771
+    }
+  ],
+  "test_comparison": [
+    {
+      "league": "ligue_1",
+      "model": "dixon_coles",
+      "validation_selected": false,
+      "home_goals_mae": 1.0000992248598453,
+      "away_goals_mae": 0.9321442913758067,
+      "combined_goals_mae": 0.966121758117826,
+      "home_goals_rmse": 1.282803244556863,
+      "away_goals_rmse": 1.219440905331484,
+      "combined_goals_rmse": 1.2511220749441736,
+      "home_poisson_deviance": 1.1780285923973486,
+      "away_poisson_deviance": 1.2753819191987248,
+      "matches": 771,
+      "test_outcome_log_loss": 1.0027477322531166,
+      "test_outcome_brier_score": 0.5991107443896853,
+      "test_outcome_accuracy": 0.5175097276264592,
+      "test_scoreline_log_loss": 3.0711624430056013,
+      "test_exact_score_accuracy": 0.10765239948119326,
+      "test_calibrated_outcome_log_loss": 1.0076825561908063,
+      "test_calibrated_brier_score": 0.6026960241477273,
+      "test_calibrated_accuracy": 0.5175097276264592,
+      "test_calibrated_ece": 0.056477204505128865,
+      "validation_temperature": 1.218821660838771,
+      "dixon_coles_rho": -0.07197535484361507
+    },
+    {
+      "league": "ligue_1",
+      "model": "poisson_regression",
+      "validation_selected": true,
+      "home_goals_mae": 1.012895588112281,
+      "away_goals_mae": 0.9248287074944291,
+      "combined_goals_mae": 0.968862147803355,
+      "home_goals_rmse": 1.2756573866780856,
+      "away_goals_rmse": 1.1771859269272074,
+      "combined_goals_rmse": 1.2264216568026465,
+      "home_poisson_deviance": 1.1644515157882869,
+      "away_poisson_deviance": 1.1963281966077444,
+      "matches": 771,
+      "test_outcome_log_loss": 0.9826649610029476,
+      "test_outcome_brier_score": 0.5853270790294187,
+      "test_outcome_accuracy": 0.5278858625162127,
+      "test_scoreline_log_loss": 3.024540868678778,
+      "test_exact_score_accuracy": 0.10505836575875487,
+      "test_calibrated_outcome_log_loss": 0.983632903234363,
+      "test_calibrated_brier_score": 0.5859870153081737,
+      "test_calibrated_accuracy": 0.5278858625162127,
+      "test_calibrated_ece": 0.02303436944923952,
+      "validation_temperature": 1.0544872175890525,
+      "dixon_coles_rho": 0.0
+    },
+    {
+      "league": "ligue_1",
+      "model": "random_forest",
+      "validation_selected": false,
+      "home_goals_mae": 1.0436420651559026,
+      "away_goals_mae": 0.9410677596711767,
+      "combined_goals_mae": 0.9923549124135397,
+      "home_goals_rmse": 1.3070411912777755,
+      "away_goals_rmse": 1.1886336316057036,
+      "combined_goals_rmse": 1.2478374114417394,
+      "home_poisson_deviance": 1.2092527535955484,
+      "away_poisson_deviance": 1.2130458668723445,
+      "matches": 771,
+      "test_outcome_log_loss": 0.9933997090670513,
+      "test_outcome_brier_score": 0.5918546056307689,
+      "test_outcome_accuracy": 0.5447470817120622,
+      "test_scoreline_log_loss": 3.0552836523220748,
+      "test_exact_score_accuracy": 0.10765239948119326,
+      "test_calibrated_outcome_log_loss": 0.9935382712268842,
+      "test_calibrated_brier_score": 0.5920287847912367,
+      "test_calibrated_accuracy": 0.5447470817120622,
+      "test_calibrated_ece": 0.026908726128286233,
+      "validation_temperature": 1.068278386228508,
+      "dixon_coles_rho": 0.0
+    }
+  ],
+  "calibration": {
+    "selected_model": "poisson_regression",
+    "validation_temperature": 1.0544872175890525,
+    "test_raw_calibration_bins": [
+      {
+        "lower": 0.30000000000000004,
+        "upper": 0.4,
+        "count": 110,
+        "mean_confidence": 0.3836893778506932,
+        "accuracy": 0.38181818181818183
+      },
+      {
+        "lower": 0.4,
+        "upper": 0.5,
+        "count": 285,
+        "mean_confidence": 0.4503756349660694,
+        "accuracy": 0.45614035087719296
+      },
+      {
+        "lower": 0.5,
+        "upper": 0.6000000000000001,
+        "count": 196,
+        "mean_confidence": 0.5468550089594085,
+        "accuracy": 0.5357142857142857
+      },
+      {
+        "lower": 0.6000000000000001,
+        "upper": 0.7000000000000001,
+        "count": 119,
+        "mean_confidence": 0.6422372792497187,
+        "accuracy": 0.7142857142857143
+      },
+      {
+        "lower": 0.7000000000000001,
+        "upper": 0.8,
+        "count": 48,
+        "mean_confidence": 0.7369905843211688,
+        "accuracy": 0.7291666666666666
+      },
+      {
+        "lower": 0.8,
+        "upper": 0.9,
+        "count": 12,
+        "mean_confidence": 0.8428859631399906,
+        "accuracy": 0.75
+      },
+      {
+        "lower": 0.9,
+        "upper": 1.0,
+        "count": 1,
+        "mean_confidence": 0.9093705926461603,
+        "accuracy": 1.0
+      }
+    ],
+    "test_calibrated_calibration_bins": [
+      {
+        "lower": 0.30000000000000004,
+        "upper": 0.4,
+        "count": 119,
+        "mean_confidence": 0.38240718763767034,
+        "accuracy": 0.37815126050420167
+      },
+      {
+        "lower": 0.4,
+        "upper": 0.5,
+        "count": 291,
+        "mean_confidence": 0.44822396067097225,
+        "accuracy": 0.46735395189003437
+      },
+      {
+        "lower": 0.5,
+        "upper": 0.6000000000000001,
+        "count": 207,
+        "mean_confidence": 0.5456689956129908,
+        "accuracy": 0.5507246376811594
+      },
+      {
+        "lower": 0.6000000000000001,
+        "upper": 0.7000000000000001,
+        "count": 110,
+        "mean_confidence": 0.6451731652580154,
+        "accuracy": 0.7272727272727273
+      },
+      {
+        "lower": 0.7000000000000001,
+        "upper": 0.8,
+        "count": 34,
+        "mean_confidence": 0.7402905870427295,
+        "accuracy": 0.7058823529411765
+      },
+      {
+        "lower": 0.8,
+        "upper": 0.9,
+        "count": 10,
+        "mean_confidence": 0.8438866382551795,
+        "accuracy": 0.8
+      }
+    ]
+  },
+  "protocol": "Fit on train; select and temperature-calibrate on validation; evaluate on untouched test."
+}

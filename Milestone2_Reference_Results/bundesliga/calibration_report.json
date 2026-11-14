@@ -1,0 +1,106 @@
+{
+  "selected_model": "dixon_coles",
+  "validation_temperature": 1.0810463528009955,
+  "test_raw_calibration_bins": [
+    {
+      "lower": 0.30000000000000004,
+      "upper": 0.4,
+      "count": 112,
+      "mean_confidence": 0.3804430641312975,
+      "accuracy": 0.38392857142857145
+    },
+    {
+      "lower": 0.4,
+      "upper": 0.5,
+      "count": 285,
+      "mean_confidence": 0.4497839169715761,
+      "accuracy": 0.4456140350877193
+    },
+    {
+      "lower": 0.5,
+      "upper": 0.6000000000000001,
+      "count": 148,
+      "mean_confidence": 0.5425926541286703,
+      "accuracy": 0.40540540540540543
+    },
+    {
+      "lower": 0.6000000000000001,
+      "upper": 0.7000000000000001,
+      "count": 100,
+      "mean_confidence": 0.6470602440628739,
+      "accuracy": 0.6
+    },
+    {
+      "lower": 0.7000000000000001,
+      "upper": 0.8,
+      "count": 59,
+      "mean_confidence": 0.7332166681583886,
+      "accuracy": 0.7796610169491526
+    },
+    {
+      "lower": 0.8,
+      "upper": 0.9,
+      "count": 32,
+      "mean_confidence": 0.8359209923020162,
+      "accuracy": 0.875
+    },
+    {
+      "lower": 0.9,
+      "upper": 1.0,
+      "count": 2,
+      "mean_confidence": 0.9264717328088073,
+      "accuracy": 1.0
+    }
+  ],
+  "test_calibrated_calibration_bins": [
+    {
+      "lower": 0.30000000000000004,
+      "upper": 0.4,
+      "count": 129,
+      "mean_confidence": 0.3796480734378546,
+      "accuracy": 0.3798449612403101
+    },
+    {
+      "lower": 0.4,
+      "upper": 0.5,
+      "count": 292,
+      "mean_confidence": 0.44750497201888206,
+      "accuracy": 0.4486301369863014
+    },
+    {
+      "lower": 0.5,
+      "upper": 0.6000000000000001,
+      "count": 155,
+      "mean_confidence": 0.5446954410810321,
+      "accuracy": 0.43870967741935485
+    },
+    {
+      "lower": 0.6000000000000001,
+      "upper": 0.7000000000000001,
+      "count": 97,
+      "mean_confidence": 0.6543523699061442,
+      "accuracy": 0.6701030927835051
+    },
+    {
+      "lower": 0.7000000000000001,
+      "upper": 0.8,
+      "count": 43,
+      "mean_confidence": 0.7431820930259435,
+      "accuracy": 0.7906976744186046
+    },
+    {
+      "lower": 0.8,
+      "upper": 0.9,
+      "count": 20,
+      "mean_confidence": 0.8254674758135774,
+      "accuracy": 0.85
+    },
+    {
+      "lower": 0.9,
+      "upper": 1.0,
+      "count": 2,
+      "mean_confidence": 0.9091785097139508,
+      "accuracy": 1.0
+    }
+  ]
+}

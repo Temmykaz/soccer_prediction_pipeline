@@ -1,0 +1,47 @@
+{
+  "completed_leagues": [
+    "epl",
+    "laliga",
+    "bundesliga",
+    "serie_a",
+    "ligue_1"
+  ],
+  "failed_leagues": [],
+  "selection": [
+    {
+      "league": "epl",
+      "selected_model": "poisson_regression",
+      "train_matches": 4371,
+      "validation_matches": 819,
+      "test_matches": 890
+    },
+    {
+      "league": "laliga",
+      "selected_model": "poisson_regression",
+      "train_matches": 4498,
+      "validation_matches": 870,
+      "test_matches": 831
+    },
+    {
+      "league": "bundesliga",
+      "selected_model": "dixon_coles",
+      "train_matches": 3501,
+      "validation_matches": 738,
+      "test_matches": 738
+    },
+    {
+      "league": "serie_a",
+      "selected_model": "poisson_regression",
+      "train_matches": 4649,
+      "validation_matches": 780,
+      "test_matches": 761
+    },
+    {
+      "league": "ligue_1",
+      "selected_model": "poisson_regression",
+      "train_matches": 4199,
+      "validation_matches": 877,
+      "test_matches": 771
+    }
+  ]
+}
