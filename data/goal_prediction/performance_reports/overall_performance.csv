@@ -1,0 +1,2 @@
+evaluated_matches,home_goal_mae,away_goal_mae,combined_goal_mae,exact_score_accuracy,hda_accuracy,hda_log_loss,hda_brier_score,scoreline_log_loss,missing_scoreline_probabilities,snapshots_evaluated,pending_predictions,total_prediction_records,evaluation_timestamp_utc
+0,,,,,,,,,0,0,1252,1252,2026-11-14T11:55:49.279075+00:00

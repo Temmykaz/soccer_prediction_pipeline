@@ -1,0 +1,16 @@
+{
+    "evaluated_matches": 0,
+    "home_goal_mae": NaN,
+    "away_goal_mae": NaN,
+    "combined_goal_mae": NaN,
+    "exact_score_accuracy": NaN,
+    "hda_accuracy": NaN,
+    "hda_log_loss": NaN,
+    "hda_brier_score": NaN,
+    "scoreline_log_loss": NaN,
+    "missing_scoreline_probabilities": 0,
+    "snapshots_evaluated": 0,
+    "pending_predictions": 1252,
+    "total_prediction_records": 1252,
+    "evaluation_timestamp_utc": "2026-11-14T11:55:49.279075+00:00"
+}

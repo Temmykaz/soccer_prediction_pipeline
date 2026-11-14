@@ -1,0 +1,6 @@
+evaluated_matches,home_goal_mae,away_goal_mae,combined_goal_mae,exact_score_accuracy,hda_accuracy,hda_log_loss,hda_brier_score,scoreline_log_loss,missing_scoreline_probabilities,league
+0,,,,,,,,,0,Premier League
+0,,,,,,,,,0,La Liga
+0,,,,,,,,,0,Bundesliga
+0,,,,,,,,,0,Serie A
+0,,,,,,,,,0,Ligue 1
