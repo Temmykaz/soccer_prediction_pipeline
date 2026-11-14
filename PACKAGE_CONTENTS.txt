@@ -1,0 +1,18 @@
+Milestone 3 package contents
+
+run_milestone3.ps1
+    Windows launcher. Uses the existing project .venv Python interpreter.
+
+scripts/goal_prediction/run_milestone3_walkforward.py
+    Main walk-forward backtesting, validation, calibration and reporting runner.
+
+scripts/goal_prediction/milestone3_support.py
+    Self-contained copy of the goal-model fitting/evaluation support used by
+    Milestone 2, with reduced Random Forest tree count and optimizer iterations
+    for the repeated multi-season experiment. It does not write model files.
+
+README_MILESTONE3.txt
+    Installation, execution, safeguards and interpretation guidance.
+
+No historical datasets, model binaries, virtual environment, or existing
+pipeline files are included in this package. Extract it into the project root.

@@ -1,0 +1,126 @@
+[
+  {
+    "league": "laliga",
+    "test_season": 2023,
+    "validation_season": 2022,
+    "train_matches": 4560,
+    "validation_matches": 380,
+    "validation_calibration_fit_matches": 228,
+    "validation_selection_matches": 152,
+    "test_matches": 380,
+    "train_end": "2022-05-22",
+    "validation_start": "2022-08-12",
+    "validation_end": "2023-06-04",
+    "test_start": "2023-08-11",
+    "test_end": "2024-05-26",
+    "selected_model": "poisson_regression",
+    "calibration": {
+      "method": "none",
+      "validation_selection_candidates": [
+        {
+          "method": "none",
+          "validation_log_loss": 0.9996425949554038
+        },
+        {
+          "method": "temperature",
+          "temperature": 0.9673019710864742,
+          "validation_log_loss": 0.9999475277617715
+        },
+        {
+          "method": "logistic",
+          "validation_log_loss": 1.0152170839854917
+        }
+      ],
+      "validation_selected_method": "none",
+      "validation_selected_log_loss": 0.9996425949554038,
+      "test_original_log_loss": 0.9656750705553538,
+      "test_calibrated_log_loss": 0.9656750705553538,
+      "test_original_brier": 0.5746340031287167,
+      "test_calibrated_brier": 0.5746340031287167,
+      "test_calibration_improved_log_loss": false
+    }
+  },
+  {
+    "league": "laliga",
+    "test_season": 2024,
+    "validation_season": 2023,
+    "train_matches": 4940,
+    "validation_matches": 380,
+    "validation_calibration_fit_matches": 228,
+    "validation_selection_matches": 152,
+    "test_matches": 380,
+    "train_end": "2023-06-04",
+    "validation_start": "2023-08-11",
+    "validation_end": "2024-05-26",
+    "test_start": "2024-08-15",
+    "test_end": "2025-05-25",
+    "selected_model": "poisson_regression",
+    "calibration": {
+      "method": "temperature",
+      "temperature": 0.8725604859644069,
+      "validation_selection_candidates": [
+        {
+          "method": "none",
+          "validation_log_loss": 0.9674688226251684
+        },
+        {
+          "method": "temperature",
+          "temperature": 0.8718180652909098,
+          "validation_log_loss": 0.9656165881346223
+        },
+        {
+          "method": "logistic",
+          "validation_log_loss": 0.9835187372733377
+        }
+      ],
+      "validation_selected_method": "temperature",
+      "validation_selected_log_loss": 0.9656165881346223,
+      "test_original_log_loss": 0.9746355678308928,
+      "test_calibrated_log_loss": 0.9733740734436259,
+      "test_original_brier": 0.5788181901493301,
+      "test_calibrated_brier": 0.5780262160986271,
+      "test_calibration_improved_log_loss": true
+    }
+  },
+  {
+    "league": "laliga",
+    "test_season": 2025,
+    "validation_season": 2024,
+    "train_matches": 5320,
+    "validation_matches": 380,
+    "validation_calibration_fit_matches": 228,
+    "validation_selection_matches": 152,
+    "test_matches": 380,
+    "train_end": "2024-05-26",
+    "validation_start": "2024-08-15",
+    "validation_end": "2025-05-25",
+    "test_start": "2025-08-15",
+    "test_end": "2026-05-24",
+    "selected_model": "random_forest",
+    "calibration": {
+      "method": "none",
+      "validation_selection_candidates": [
+        {
+          "method": "none",
+          "validation_log_loss": 0.9619194003017234
+        },
+        {
+          "method": "temperature",
+          "temperature": 1.0030586401692112,
+          "validation_log_loss": 0.962002784837315
+        },
+        {
+          "method": "logistic",
+          "validation_log_loss": 0.9823215910898738
+        }
+      ],
+      "validation_selected_method": "none",
+      "validation_selected_log_loss": 0.9619194003017234,
+      "test_original_log_loss": 0.9879180302937174,
+      "test_calibrated_log_loss": 0.9879180302937174,
+      "test_original_brier": 0.5869129174933297,
+      "test_calibrated_brier": 0.5869129174933297,
+      "test_calibration_improved_log_loss": false
+    }
+  }
+]

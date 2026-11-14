@@ -1,0 +1,126 @@
+[
+  {
+    "league": "epl",
+    "test_season": 2023,
+    "validation_season": 2022,
+    "train_matches": 4560,
+    "validation_matches": 380,
+    "validation_calibration_fit_matches": 228,
+    "validation_selection_matches": 152,
+    "test_matches": 380,
+    "train_end": "2022-05-22",
+    "validation_start": "2022-08-05",
+    "validation_end": "2023-05-28",
+    "test_start": "2023-08-11",
+    "test_end": "2024-05-19",
+    "selected_model": "poisson_regression",
+    "calibration": {
+      "method": "none",
+      "validation_selection_candidates": [
+        {
+          "method": "none",
+          "validation_log_loss": 0.9369100207976334
+        },
+        {
+          "method": "temperature",
+          "temperature": 1.1389424110990245,
+          "validation_log_loss": 0.944670282859707
+        },
+        {
+          "method": "logistic",
+          "validation_log_loss": 0.9396324318548936
+        }
+      ],
+      "validation_selected_method": "none",
+      "validation_selected_log_loss": 0.9369100207976334,
+      "test_original_log_loss": 0.9316161193693913,
+      "test_calibrated_log_loss": 0.9316161193693913,
+      "test_original_brier": 0.5489650390279993,
+      "test_calibrated_brier": 0.5489650390279993,
+      "test_calibration_improved_log_loss": false
+    }
+  },
+  {
+    "league": "epl",
+    "test_season": 2024,
+    "validation_season": 2023,
+    "train_matches": 4940,
+    "validation_matches": 380,
+    "validation_calibration_fit_matches": 228,
+    "validation_selection_matches": 152,
+    "test_matches": 380,
+    "train_end": "2023-05-28",
+    "validation_start": "2023-08-11",
+    "validation_end": "2024-05-19",
+    "test_start": "2024-08-16",
+    "test_end": "2025-05-25",
+    "selected_model": "poisson_regression",
+    "calibration": {
+      "method": "temperature",
+      "temperature": 0.7850441253558631,
+      "validation_selection_candidates": [
+        {
+          "method": "none",
+          "validation_log_loss": 0.9056163969996536
+        },
+        {
+          "method": "temperature",
+          "temperature": 0.8207859672503283,
+          "validation_log_loss": 0.8956033035302084
+        },
+        {
+          "method": "logistic",
+          "validation_log_loss": 0.8996579818898089
+        }
+      ],
+      "validation_selected_method": "temperature",
+      "validation_selected_log_loss": 0.8956033035302084,
+      "test_original_log_loss": 0.9873748053665342,
+      "test_calibrated_log_loss": 0.9952119337271776,
+      "test_original_brier": 0.5897366070875498,
+      "test_calibrated_brier": 0.5956364116508218,
+      "test_calibration_improved_log_loss": false
+    }
+  },
+  {
+    "league": "epl",
+    "test_season": 2025,
+    "validation_season": 2024,
+    "train_matches": 5320,
+    "validation_matches": 380,
+    "validation_calibration_fit_matches": 228,
+    "validation_selection_matches": 152,
+    "test_matches": 380,
+    "train_end": "2024-05-19",
+    "validation_start": "2024-08-16",
+    "validation_end": "2025-05-25",
+    "test_start": "2025-08-15",
+    "test_end": "2026-05-24",
+    "selected_model": "poisson_regression",
+    "calibration": {
+      "method": "none",
+      "validation_selection_candidates": [
+        {
+          "method": "none",
+          "validation_log_loss": 0.9681936525276423
+        },
+        {
+          "method": "temperature",
+          "temperature": 1.082751551021169,
+          "validation_log_loss": 0.9701033360848691
+        },
+        {
+          "method": "logistic",
+          "validation_log_loss": 0.9817938765230567
+        }
+      ],
+      "validation_selected_method": "none",
+      "validation_selected_log_loss": 0.9681936525276423,
+      "test_original_log_loss": 1.026934055709883,
+      "test_calibrated_log_loss": 1.026934055709883,
+      "test_original_brier": 0.6173995491331561,
+      "test_calibrated_brier": 0.6173995491331561,
+      "test_calibration_improved_log_loss": false
+    }
+  }
+]

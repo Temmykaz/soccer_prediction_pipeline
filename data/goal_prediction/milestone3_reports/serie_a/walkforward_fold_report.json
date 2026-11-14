@@ -1,0 +1,126 @@
+[
+  {
+    "league": "serie_a",
+    "test_season": 2023,
+    "validation_season": 2022,
+    "train_matches": 4560,
+    "validation_matches": 380,
+    "validation_calibration_fit_matches": 228,
+    "validation_selection_matches": 152,
+    "test_matches": 380,
+    "train_end": "2022-05-22",
+    "validation_start": "2022-08-13",
+    "validation_end": "2023-06-04",
+    "test_start": "2023-08-19",
+    "test_end": "2024-06-02",
+    "selected_model": "random_forest",
+    "calibration": {
+      "method": "temperature",
+      "temperature": 1.1325890521029212,
+      "validation_selection_candidates": [
+        {
+          "method": "none",
+          "validation_log_loss": 1.0309533696666768
+        },
+        {
+          "method": "temperature",
+          "temperature": 1.0711500185364597,
+          "validation_log_loss": 1.0285322388908176
+        },
+        {
+          "method": "logistic",
+          "validation_log_loss": 1.0457957042840647
+        }
+      ],
+      "validation_selected_method": "temperature",
+      "validation_selected_log_loss": 1.0285322388908176,
+      "test_original_log_loss": 1.0128741883590908,
+      "test_calibrated_log_loss": 1.0114205815532333,
+      "test_original_brier": 0.6063577413469808,
+      "test_calibrated_brier": 0.6054644779746342,
+      "test_calibration_improved_log_loss": true
+    }
+  },
+  {
+    "league": "serie_a",
+    "test_season": 2024,
+    "validation_season": 2023,
+    "train_matches": 4940,
+    "validation_matches": 380,
+    "validation_calibration_fit_matches": 228,
+    "validation_selection_matches": 152,
+    "test_matches": 380,
+    "train_end": "2023-06-04",
+    "validation_start": "2023-08-19",
+    "validation_end": "2024-06-02",
+    "test_start": "2024-08-17",
+    "test_end": "2025-05-25",
+    "selected_model": "poisson_regression",
+    "calibration": {
+      "method": "none",
+      "validation_selection_candidates": [
+        {
+          "method": "none",
+          "validation_log_loss": 1.0449637643870777
+        },
+        {
+          "method": "temperature",
+          "temperature": 0.8385446867191437,
+          "validation_log_loss": 1.060115968881999
+        },
+        {
+          "method": "logistic",
+          "validation_log_loss": 1.0704767365521344
+        }
+      ],
+      "validation_selected_method": "none",
+      "validation_selected_log_loss": 1.0449637643870777,
+      "test_original_log_loss": 0.9783206743680227,
+      "test_calibrated_log_loss": 0.9783206743680227,
+      "test_original_brier": 0.5835298230234117,
+      "test_calibrated_brier": 0.5835298230234117,
+      "test_calibration_improved_log_loss": false
+    }
+  },
+  {
+    "league": "serie_a",
+    "test_season": 2025,
+    "validation_season": 2024,
+    "train_matches": 5320,
+    "validation_matches": 380,
+    "validation_calibration_fit_matches": 228,
+    "validation_selection_matches": 152,
+    "test_matches": 380,
+    "train_end": "2024-06-02",
+    "validation_start": "2024-08-17",
+    "validation_end": "2025-05-25",
+    "test_start": "2025-08-23",
+    "test_end": "2026-05-24",
+    "selected_model": "poisson_regression",
+    "calibration": {
+      "method": "logistic",
+      "validation_selection_candidates": [
+        {
+          "method": "none",
+          "validation_log_loss": 0.9819361664490595
+        },
+        {
+          "method": "temperature",
+          "temperature": 0.9486692419689073,
+          "validation_log_loss": 0.982111952314935
+        },
+        {
+          "method": "logistic",
+          "validation_log_loss": 0.9805774791228474
+        }
+      ],
+      "validation_selected_method": "logistic",
+      "validation_selected_log_loss": 0.9805774791228474,
+      "test_original_log_loss": 1.001339435599439,
+      "test_calibrated_log_loss": 1.0033403291274916,
+      "test_original_brier": 0.5981990978274351,
+      "test_calibrated_brier": 0.5977404611552931,
+      "test_calibration_improved_log_loss": false
+    }
+  }
+]

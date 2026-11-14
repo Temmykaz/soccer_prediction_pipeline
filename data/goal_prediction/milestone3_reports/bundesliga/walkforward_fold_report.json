@@ -1,0 +1,126 @@
+[
+  {
+    "league": "bundesliga",
+    "test_season": 2023,
+    "validation_season": 2022,
+    "train_matches": 3672,
+    "validation_matches": 306,
+    "validation_calibration_fit_matches": 183,
+    "validation_selection_matches": 123,
+    "test_matches": 306,
+    "train_end": "2022-05-14",
+    "validation_start": "2022-08-05",
+    "validation_end": "2023-05-27",
+    "test_start": "2023-08-18",
+    "test_end": "2024-05-18",
+    "selected_model": "dixon_coles",
+    "calibration": {
+      "method": "none",
+      "validation_selection_candidates": [
+        {
+          "method": "none",
+          "validation_log_loss": 0.9938152653859266
+        },
+        {
+          "method": "temperature",
+          "temperature": 1.0693074642154419,
+          "validation_log_loss": 0.9941775266747934
+        },
+        {
+          "method": "logistic",
+          "validation_log_loss": 1.0109943498750602
+        }
+      ],
+      "validation_selected_method": "none",
+      "validation_selected_log_loss": 0.9938152653859266,
+      "test_original_log_loss": 1.0025353248069648,
+      "test_calibrated_log_loss": 1.0025353248069648,
+      "test_original_brier": 0.5977127396421867,
+      "test_calibrated_brier": 0.5977127396421867,
+      "test_calibration_improved_log_loss": false
+    }
+  },
+  {
+    "league": "bundesliga",
+    "test_season": 2024,
+    "validation_season": 2023,
+    "train_matches": 3978,
+    "validation_matches": 306,
+    "validation_calibration_fit_matches": 183,
+    "validation_selection_matches": 123,
+    "test_matches": 306,
+    "train_end": "2023-05-27",
+    "validation_start": "2023-08-18",
+    "validation_end": "2024-05-18",
+    "test_start": "2024-08-23",
+    "test_end": "2025-05-17",
+    "selected_model": "poisson_regression",
+    "calibration": {
+      "method": "logistic",
+      "validation_selection_candidates": [
+        {
+          "method": "none",
+          "validation_log_loss": 0.9953748526026118
+        },
+        {
+          "method": "temperature",
+          "temperature": 0.9862407235159856,
+          "validation_log_loss": 0.9956271061326949
+        },
+        {
+          "method": "logistic",
+          "validation_log_loss": 0.9788559101407655
+        }
+      ],
+      "validation_selected_method": "logistic",
+      "validation_selected_log_loss": 0.9788559101407655,
+      "test_original_log_loss": 1.017090569273433,
+      "test_calibrated_log_loss": 1.032551836171607,
+      "test_original_brier": 0.6084554706885111,
+      "test_calibrated_brier": 0.6126819662413663,
+      "test_calibration_improved_log_loss": false
+    }
+  },
+  {
+    "league": "bundesliga",
+    "test_season": 2025,
+    "validation_season": 2024,
+    "train_matches": 4284,
+    "validation_matches": 306,
+    "validation_calibration_fit_matches": 183,
+    "validation_selection_matches": 123,
+    "test_matches": 306,
+    "train_end": "2024-05-18",
+    "validation_start": "2024-08-23",
+    "validation_end": "2025-05-17",
+    "test_start": "2025-08-22",
+    "test_end": "2026-05-16",
+    "selected_model": "dixon_coles",
+    "calibration": {
+      "method": "temperature",
+      "temperature": 1.3263627905808848,
+      "validation_selection_candidates": [
+        {
+          "method": "none",
+          "validation_log_loss": 1.11219495540671
+        },
+        {
+          "method": "temperature",
+          "temperature": 1.0203795562734872,
+          "validation_log_loss": 1.1097144620687498
+        },
+        {
+          "method": "logistic",
+          "validation_log_loss": 1.118055666020766
+        }
+      ],
+      "validation_selected_method": "temperature",
+      "validation_selected_log_loss": 1.1097144620687498,
+      "test_original_log_loss": 0.9626307840695913,
+      "test_calibrated_log_loss": 0.9755509511158486,
+      "test_original_brier": 0.5710893394072257,
+      "test_calibrated_brier": 0.5796700769785081,
+      "test_calibration_improved_log_loss": false
+    }
+  }
+]

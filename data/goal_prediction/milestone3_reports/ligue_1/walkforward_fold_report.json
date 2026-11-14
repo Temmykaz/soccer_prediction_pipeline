@@ -1,0 +1,127 @@
+[
+  {
+    "league": "ligue_1",
+    "test_season": 2023,
+    "validation_season": 2022,
+    "train_matches": 4459,
+    "validation_matches": 380,
+    "validation_calibration_fit_matches": 228,
+    "validation_selection_matches": 152,
+    "test_matches": 306,
+    "train_end": "2022-05-21",
+    "validation_start": "2022-08-05",
+    "validation_end": "2023-06-03",
+    "test_start": "2023-08-11",
+    "test_end": "2024-05-19",
+    "selected_model": "poisson_regression",
+    "calibration": {
+      "method": "temperature",
+      "temperature": 1.0127721672919647,
+      "validation_selection_candidates": [
+        {
+          "method": "none",
+          "validation_log_loss": 0.9888306637920131
+        },
+        {
+          "method": "temperature",
+          "temperature": 1.0036330681148,
+          "validation_log_loss": 0.9888124787982107
+        },
+        {
+          "method": "logistic",
+          "validation_log_loss": 0.9933069308823245
+        }
+      ],
+      "validation_selected_method": "temperature",
+      "validation_selected_log_loss": 0.9888124787982107,
+      "test_original_log_loss": 1.0339609764890239,
+      "test_calibrated_log_loss": 1.0337924856210536,
+      "test_original_brier": 0.6223270492208131,
+      "test_calibrated_brier": 0.6222120359158881,
+      "test_calibration_improved_log_loss": true
+    }
+  },
+  {
+    "league": "ligue_1",
+    "test_season": 2024,
+    "validation_season": 2023,
+    "train_matches": 4839,
+    "validation_matches": 306,
+    "validation_calibration_fit_matches": 183,
+    "validation_selection_matches": 123,
+    "test_matches": 306,
+    "train_end": "2023-06-03",
+    "validation_start": "2023-08-11",
+    "validation_end": "2024-05-19",
+    "test_start": "2024-08-16",
+    "test_end": "2025-05-17",
+    "selected_model": "dixon_coles",
+    "calibration": {
+      "method": "none",
+      "validation_selection_candidates": [
+        {
+          "method": "none",
+          "validation_log_loss": 1.024671995248197
+        },
+        {
+          "method": "temperature",
+          "temperature": 1.2079524266198032,
+          "validation_log_loss": 1.02567071706522
+        },
+        {
+          "method": "logistic",
+          "validation_log_loss": 1.0348434933450064
+        }
+      ],
+      "validation_selected_method": "none",
+      "validation_selected_log_loss": 1.024671995248197,
+      "test_original_log_loss": 0.992805193188133,
+      "test_calibrated_log_loss": 0.992805193188133,
+      "test_original_brier": 0.5921137690594881,
+      "test_calibrated_brier": 0.5921137690594881,
+      "test_calibration_improved_log_loss": false
+    }
+  },
+  {
+    "league": "ligue_1",
+    "test_season": 2025,
+    "validation_season": 2024,
+    "train_matches": 5145,
+    "validation_matches": 306,
+    "validation_calibration_fit_matches": 183,
+    "validation_selection_matches": 123,
+    "test_matches": 306,
+    "train_end": "2024-05-19",
+    "validation_start": "2024-08-16",
+    "validation_end": "2025-05-17",
+    "test_start": "2025-08-15",
+    "test_end": "2026-05-17",
+    "selected_model": "poisson_regression",
+    "calibration": {
+      "method": "temperature",
+      "temperature": 0.8864558438814176,
+      "validation_selection_candidates": [
+        {
+          "method": "none",
+          "validation_log_loss": 0.954270917513312
+        },
+        {
+          "method": "temperature",
+          "temperature": 0.9240811022328157,
+          "validation_log_loss": 0.9519498026533163
+        },
+        {
+          "method": "logistic",
+          "validation_log_loss": 0.9742180854100758
+        }
+      ],
+      "validation_selected_method": "temperature",
+      "validation_selected_log_loss": 0.9519498026533163,
+      "test_original_log_loss": 0.9963692908869447,
+      "test_calibrated_log_loss": 0.9979736365889559,
+      "test_original_brier": 0.5960181681335004,
+      "test_calibrated_brier": 0.5976576641768206,
+      "test_calibration_improved_log_loss": false
+    }
+  }
+]

@@ -1,0 +1,16 @@
+league,test_season,selected_model,test_matches,calibration_method,original_log_loss,calibrated_log_loss,calibration_improved
+epl,2023,poisson_regression,380,none,0.9316161193693913,0.9316161193693913,False
+epl,2024,poisson_regression,380,temperature,0.9873748053665342,0.9952119337271776,False
+epl,2025,poisson_regression,380,none,1.026934055709883,1.026934055709883,False
+laliga,2023,poisson_regression,380,none,0.9656750705553538,0.9656750705553538,False
+laliga,2024,poisson_regression,380,temperature,0.9746355678308928,0.9733740734436259,True
+laliga,2025,random_forest,380,none,0.9879180302937174,0.9879180302937174,False
+bundesliga,2023,dixon_coles,306,none,1.0025353248069648,1.0025353248069648,False
+bundesliga,2024,poisson_regression,306,logistic,1.017090569273433,1.032551836171607,False
+bundesliga,2025,dixon_coles,306,temperature,0.9626307840695913,0.9755509511158486,False
+serie_a,2023,random_forest,380,temperature,1.0128741883590908,1.0114205815532333,True
+serie_a,2024,poisson_regression,380,none,0.9783206743680227,0.9783206743680227,False
+serie_a,2025,poisson_regression,380,logistic,1.001339435599439,1.0033403291274916,False
+ligue_1,2023,poisson_regression,306,temperature,1.0339609764890239,1.0337924856210536,True
+ligue_1,2024,dixon_coles,306,none,0.992805193188133,0.992805193188133,False
+ligue_1,2025,poisson_regression,306,temperature,0.9963692908869447,0.9979736365889559,False
