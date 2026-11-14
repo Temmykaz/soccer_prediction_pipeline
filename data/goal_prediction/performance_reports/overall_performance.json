@@ -10,7 +10,7 @@
     "scoreline_log_loss": NaN,
     "missing_scoreline_probabilities": 0,
     "snapshots_evaluated": 0,
-    "pending_predictions": 1252,
-    "total_prediction_records": 1252,
-    "evaluation_timestamp_utc": "2026-11-14T11:55:49.279075+00:00"
+    "pending_predictions": 3756,
+    "total_prediction_records": 3756,
+    "evaluation_timestamp_utc": "2026-11-14T12:13:12.081267+00:00"
 }

@@ -1,6 +1,6 @@
 league,evaluated_predictions,pending_predictions,monitoring_status,warning
-Premier League,0,280,INSUFFICIENT_DATA,Only 0 completed predictions. At least 100 are required for routine monitoring.
-La Liga,0,261,INSUFFICIENT_DATA,Only 0 completed predictions. At least 100 are required for routine monitoring.
-Bundesliga,0,225,INSUFFICIENT_DATA,Only 0 completed predictions. At least 100 are required for routine monitoring.
-Serie A,0,270,INSUFFICIENT_DATA,Only 0 completed predictions. At least 100 are required for routine monitoring.
-Ligue 1,0,216,INSUFFICIENT_DATA,Only 0 completed predictions. At least 100 are required for routine monitoring.
+Premier League,0,840,INSUFFICIENT_DATA,Only 0 completed predictions. At least 100 are required for routine monitoring.
+La Liga,0,783,INSUFFICIENT_DATA,Only 0 completed predictions. At least 100 are required for routine monitoring.
+Bundesliga,0,675,INSUFFICIENT_DATA,Only 0 completed predictions. At least 100 are required for routine monitoring.
+Serie A,0,810,INSUFFICIENT_DATA,Only 0 completed predictions. At least 100 are required for routine monitoring.
+Ligue 1,0,648,INSUFFICIENT_DATA,Only 0 completed predictions. At least 100 are required for routine monitoring.

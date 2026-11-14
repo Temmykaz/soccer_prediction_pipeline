@@ -1,0 +1,569 @@
+2026-11-14 13:05:21,715 | INFO | ========================================================================
+2026-11-14 13:05:21,715 | INFO | FIVE-LEAGUE PREDICTION MAINTENANCE RUN
+2026-11-14 13:05:21,716 | INFO | Project root: C:\Users\HP\Desktop\soccer_prediction_pipeline_milestone1\soccer_prediction_pipeline
+2026-11-14 13:05:21,716 | INFO | Python: C:\Users\HP\Desktop\soccer_prediction_pipeline_milestone1\soccer_prediction_pipeline\.venv\Scripts\python.exe
+2026-11-14 13:05:21,716 | INFO | Log file: C:\Users\HP\Desktop\soccer_prediction_pipeline_milestone1\soccer_prediction_pipeline\data\goal_prediction\automation_logs\maintenance_runner.log
+2026-11-14 13:05:21,750 | INFO | Starting: Snapshot capture
+2026-11-14 13:05:23,608 | INFO | [Snapshot capture] ======================================================================
+2026-11-14 13:05:23,608 | INFO | [Snapshot capture] GOAL PREDICTION SNAPSHOT
+2026-11-14 13:05:23,608 | INFO | [Snapshot capture] ======================================================================
+2026-11-14 13:05:23,609 | INFO | [Snapshot capture] 
+2026-11-14 13:05:23,609 | INFO | [Snapshot capture] Validating prediction files...
+2026-11-14 13:05:23,609 | INFO | [Snapshot capture] Prediction fixtures: 1,252
+2026-11-14 13:05:23,610 | INFO | [Snapshot capture] Scoreline records: 108,549
+2026-11-14 13:05:23,610 | INFO | [Snapshot capture] Leagues: 5
+2026-11-14 13:05:23,610 | INFO | [Snapshot capture] 
+2026-11-14 13:05:23,610 | INFO | [Snapshot capture] Creating immutable snapshot...
+2026-11-14 13:05:23,611 | INFO | [Snapshot capture] 
+2026-11-14 13:05:23,611 | INFO | [Snapshot capture] SNAPSHOT CREATED SUCCESSFULLY
+2026-11-14 13:05:23,611 | INFO | [Snapshot capture] ----------------------------------------------------------------------
+2026-11-14 13:05:23,611 | INFO | [Snapshot capture] Snapshot ID: 20261114T120523426368Z
+2026-11-14 13:05:23,612 | INFO | [Snapshot capture] Fixtures: 1,252
+2026-11-14 13:05:23,612 | INFO | [Snapshot capture] Scoreline records: 108,549
+2026-11-14 13:05:23,612 | INFO | [Snapshot capture] 
+2026-11-14 13:05:23,612 | INFO | [Snapshot capture] League counts:
+2026-11-14 13:05:23,613 | INFO | [Snapshot capture]   Premier League: 280
+2026-11-14 13:05:23,613 | INFO | [Snapshot capture]   Serie A: 270
+2026-11-14 13:05:23,613 | INFO | [Snapshot capture]   La Liga: 261
+2026-11-14 13:05:23,613 | INFO | [Snapshot capture]   Bundesliga: 225
+2026-11-14 13:05:23,614 | INFO | [Snapshot capture]   Ligue 1: 216
+2026-11-14 13:05:23,614 | INFO | [Snapshot capture] 
+2026-11-14 13:05:23,614 | INFO | [Snapshot capture] Saved files:
+2026-11-14 13:05:23,614 | INFO | [Snapshot capture] C:\Users\HP\Desktop\soccer_prediction_pipeline_milestone1\soccer_prediction_pipeline\data\goal_prediction\history\snapshots\20261114T120523426368Z\predictions.csv
+2026-11-14 13:05:23,614 | INFO | [Snapshot capture] C:\Users\HP\Desktop\soccer_prediction_pipeline_milestone1\soccer_prediction_pipeline\data\goal_prediction\history\snapshots\20261114T120523426368Z\scoreline_probabilities.csv
+2026-11-14 13:05:23,615 | INFO | [Snapshot capture] C:\Users\HP\Desktop\soccer_prediction_pipeline_milestone1\soccer_prediction_pipeline\data\goal_prediction\history\snapshots\20261114T120523426368Z\metadata.json
+2026-11-14 13:05:23,615 | INFO | [Snapshot capture] 
+2026-11-14 13:05:23,615 | INFO | [Snapshot capture] ======================================================================
+2026-11-14 13:05:23,615 | INFO | Completed successfully: Snapshot capture
+2026-11-14 13:05:23,615 | INFO | Starting: Prediction history evaluation
+2026-11-14 13:05:42,843 | INFO | [Prediction history evaluation] ======================================================================
+2026-11-14 13:05:42,843 | INFO | [Prediction history evaluation] FIVE-LEAGUE PREDICTION HISTORY EVALUATION
+2026-11-14 13:05:42,843 | INFO | [Prediction history evaluation] ======================================================================
+2026-11-14 13:05:42,844 | INFO | [Prediction history evaluation] 
+2026-11-14 13:05:42,844 | INFO | [Prediction history evaluation] Loading historical match results...
+2026-11-14 13:05:42,844 | INFO | [Prediction history evaluation] Premier League: 6,080 valid actual results
+2026-11-14 13:05:42,845 | INFO | [Prediction history evaluation] La Liga: 6,199 valid actual results
+2026-11-14 13:05:42,845 | INFO | [Prediction history evaluation] Bundesliga: 4,977 valid actual results
+2026-11-14 13:05:42,845 | INFO | [Prediction history evaluation] Serie A: 6,190 valid actual results
+2026-11-14 13:05:42,846 | INFO | [Prediction history evaluation] Ligue 1: 5,847 valid actual results
+2026-11-14 13:05:42,846 | INFO | [Prediction history evaluation] Unique actual results available: 29,293
+2026-11-14 13:05:42,846 | INFO | [Prediction history evaluation] 
+2026-11-14 13:05:42,846 | INFO | [Prediction history evaluation] Prediction snapshots found: 2
+2026-11-14 13:05:42,847 | INFO | [Prediction history evaluation] 20261114T114153445680Z: 1,252 prediction fixtures loaded
+2026-11-14 13:05:42,847 | INFO | [Prediction history evaluation] 20261114T120523426368Z: 1,252 prediction fixtures loaded
+2026-11-14 13:05:42,847 | INFO | [Prediction history evaluation] 
+2026-11-14 13:05:42,848 | INFO | [Prediction history evaluation] Total prediction records: 2,504
+2026-11-14 13:05:42,848 | INFO | [Prediction history evaluation] 
+2026-11-14 13:05:42,848 | INFO | [Prediction history evaluation] Reconciliation summary:
+2026-11-14 13:05:42,849 | INFO | [Prediction history evaluation] -----------------------------------------------------------------
+2026-11-14 13:05:42,849 | INFO | [Prediction history evaluation] Completed predictions: 0
+2026-11-14 13:05:42,849 | INFO | [Prediction history evaluation] Pending predictions: 2,504
+2026-11-14 13:05:42,849 | INFO | [Prediction history evaluation] 
+2026-11-14 13:05:42,849 | INFO | [Prediction history evaluation] Generating performance reports...
+2026-11-14 13:05:42,850 | INFO | [Prediction history evaluation] 
+2026-11-14 13:05:42,850 | INFO | [Prediction history evaluation] REPORTS CREATED
+2026-11-14 13:05:42,850 | INFO | [Prediction history evaluation] -----------------------------------------------------------------
+2026-11-14 13:05:42,850 | INFO | [Prediction history evaluation] Evaluated prediction records: 0
+2026-11-14 13:05:42,850 | INFO | [Prediction history evaluation] Pending prediction records: 2,504
+2026-11-14 13:05:42,850 | INFO | [Prediction history evaluation] 
+2026-11-14 13:05:42,851 | INFO | [Prediction history evaluation] League performance:
+2026-11-14 13:05:42,851 | INFO | [Prediction history evaluation] Premier League: 0 evaluated
+2026-11-14 13:05:42,851 | INFO | [Prediction history evaluation] La Liga: 0 evaluated
+2026-11-14 13:05:42,851 | INFO | [Prediction history evaluation] Bundesliga: 0 evaluated
+2026-11-14 13:05:42,851 | INFO | [Prediction history evaluation] Serie A: 0 evaluated
+2026-11-14 13:05:42,852 | INFO | [Prediction history evaluation] Ligue 1: 0 evaluated
+2026-11-14 13:05:42,852 | INFO | [Prediction history evaluation] 
+2026-11-14 13:05:42,852 | INFO | [Prediction history evaluation] Saved reports:
+2026-11-14 13:05:42,852 | INFO | [Prediction history evaluation] C:\Users\HP\Desktop\soccer_prediction_pipeline_milestone1\soccer_prediction_pipeline\data\goal_prediction\performance_reports\evaluated_predictions.csv
+2026-11-14 13:05:42,852 | INFO | [Prediction history evaluation] C:\Users\HP\Desktop\soccer_prediction_pipeline_milestone1\soccer_prediction_pipeline\data\goal_prediction\performance_reports\pending_predictions.csv
+2026-11-14 13:05:42,852 | INFO | [Prediction history evaluation] C:\Users\HP\Desktop\soccer_prediction_pipeline_milestone1\soccer_prediction_pipeline\data\goal_prediction\performance_reports\league_performance.csv
+2026-11-14 13:05:42,853 | INFO | [Prediction history evaluation] C:\Users\HP\Desktop\soccer_prediction_pipeline_milestone1\soccer_prediction_pipeline\data\goal_prediction\performance_reports\overall_performance.csv
+2026-11-14 13:05:42,853 | INFO | [Prediction history evaluation] C:\Users\HP\Desktop\soccer_prediction_pipeline_milestone1\soccer_prediction_pipeline\data\goal_prediction\performance_reports\overall_performance.json
+2026-11-14 13:05:42,853 | INFO | [Prediction history evaluation] 
+2026-11-14 13:05:42,853 | INFO | [Prediction history evaluation] EVALUATION COMPLETED SUCCESSFULLY
+2026-11-14 13:05:42,853 | INFO | [Prediction history evaluation] ======================================================================
+2026-11-14 13:05:42,854 | INFO | Completed successfully: Prediction history evaluation
+2026-11-14 13:05:42,854 | INFO | Starting: Performance monitoring
+2026-11-14 13:05:44,153 | INFO | [Performance monitoring] =================================================================
+2026-11-14 13:05:44,153 | INFO | [Performance monitoring] FIVE-LEAGUE PREDICTION PERFORMANCE MONITOR
+2026-11-14 13:05:44,153 | INFO | [Performance monitoring] =================================================================
+2026-11-14 13:05:44,154 | INFO | [Performance monitoring] 
+2026-11-14 13:05:44,154 | INFO | [Performance monitoring] Loading evaluation reports...
+2026-11-14 13:05:44,154 | INFO | [Performance monitoring] Notice: evaluated_predictions.csv contains no records yet.
+2026-11-14 13:05:44,155 | INFO | [Performance monitoring] Evaluated records: 0
+2026-11-14 13:05:44,155 | INFO | [Performance monitoring] Pending records: 2,504
+2026-11-14 13:05:44,155 | INFO | [Performance monitoring] League report rows: 5
+2026-11-14 13:05:44,156 | INFO | [Performance monitoring] 
+2026-11-14 13:05:44,156 | INFO | [Performance monitoring] MONITORING REPORTS CREATED
+2026-11-14 13:05:44,156 | INFO | [Performance monitoring] -----------------------------------------------------------------
+2026-11-14 13:05:44,156 | INFO | [Performance monitoring] League report: C:\Users\HP\Desktop\soccer_prediction_pipeline_milestone1\soccer_prediction_pipeline\data\goal_prediction\monitoring\league_monitoring.csv
+2026-11-14 13:05:44,157 | INFO | [Performance monitoring] Overall report: C:\Users\HP\Desktop\soccer_prediction_pipeline_milestone1\soccer_prediction_pipeline\data\goal_prediction\monitoring\overall_monitoring.json
+2026-11-14 13:05:44,157 | INFO | [Performance monitoring] 
+2026-11-14 13:05:44,157 | INFO | [Performance monitoring] FIVE-LEAGUE PERFORMANCE MONITOR
+2026-11-14 13:05:44,157 | INFO | [Performance monitoring] =================================================================
+2026-11-14 13:05:44,157 | INFO | [Performance monitoring] Monitoring status: INSUFFICIENT_DATA
+2026-11-14 13:05:44,158 | INFO | [Performance monitoring] Evaluated predictions: 0
+2026-11-14 13:05:44,158 | INFO | [Performance monitoring] Pending predictions: 2,504
+2026-11-14 13:05:44,158 | INFO | [Performance monitoring] Evaluation coverage: 0.00%
+2026-11-14 13:05:44,158 | INFO | [Performance monitoring] 
+2026-11-14 13:05:44,159 | INFO | [Performance monitoring] LEAGUE STATUS
+2026-11-14 13:05:44,159 | INFO | [Performance monitoring] -----------------------------------------------------------------
+2026-11-14 13:05:44,159 | INFO | [Performance monitoring] Premier League: INSUFFICIENT_DATA | Evaluated: 0 | Pending: 560
+2026-11-14 13:05:44,159 | INFO | [Performance monitoring] La Liga: INSUFFICIENT_DATA | Evaluated: 0 | Pending: 522
+2026-11-14 13:05:44,159 | INFO | [Performance monitoring] Bundesliga: INSUFFICIENT_DATA | Evaluated: 0 | Pending: 450
+2026-11-14 13:05:44,159 | INFO | [Performance monitoring] Serie A: INSUFFICIENT_DATA | Evaluated: 0 | Pending: 540
+2026-11-14 13:05:44,160 | INFO | [Performance monitoring] Ligue 1: INSUFFICIENT_DATA | Evaluated: 0 | Pending: 432
+2026-11-14 13:05:44,160 | INFO | [Performance monitoring] 
+2026-11-14 13:05:44,160 | INFO | [Performance monitoring] MONITORING NOTE
+2026-11-14 13:05:44,160 | INFO | [Performance monitoring] Not enough completed predictions for reliable performance monitoring.
+2026-11-14 13:05:44,160 | INFO | [Performance monitoring] 
+2026-11-14 13:05:44,160 | INFO | [Performance monitoring] No model retraining or prediction changes were made.
+2026-11-14 13:05:44,161 | INFO | [Performance monitoring] 
+2026-11-14 13:05:44,161 | INFO | [Performance monitoring] MONITORING COMPLETED SUCCESSFULLY
+2026-11-14 13:05:44,161 | INFO | [Performance monitoring] =================================================================
+2026-11-14 13:05:44,161 | INFO | Completed successfully: Performance monitoring
+2026-11-14 13:05:44,162 | ERROR | Maintenance run failed.
+Traceback (most recent call last):
+  File "C:\Users\HP\Desktop\soccer_prediction_pipeline_milestone1\soccer_prediction_pipeline\scripts\goal_prediction\run_prediction_maintenance.py", line 219, in main
+    verify_outputs()
+    ~~~~~~~~~~~~~~^^
+  File "C:\Users\HP\Desktop\soccer_prediction_pipeline_milestone1\soccer_prediction_pipeline\scripts\goal_prediction\run_prediction_maintenance.py", line 164, in verify_outputs
+    raise RuntimeError(
+    ...<2 lines>...
+    )
+RuntimeError: Workflow finished, but expected report files are missing:
+  - C:\Users\HP\Desktop\soccer_prediction_pipeline_milestone1\soccer_prediction_pipeline\data\goal_prediction\actual_results.csv
+2026-11-14 13:05:44,174 | INFO | Correct the reported issue and run the maintenance script again.
+2026-11-14 13:05:44,174 | INFO | ========================================================================
+2026-11-14 13:05:49,251 | INFO | ========================================================================
+2026-11-14 13:05:49,251 | INFO | FIVE-LEAGUE PREDICTION MAINTENANCE RUN
+2026-11-14 13:05:49,251 | INFO | Project root: C:\Users\HP\Desktop\soccer_prediction_pipeline_milestone1\soccer_prediction_pipeline
+2026-11-14 13:05:49,252 | INFO | Python: C:\Users\HP\Desktop\soccer_prediction_pipeline_milestone1\soccer_prediction_pipeline\.venv\Scripts\python.exe
+2026-11-14 13:05:49,252 | INFO | Log file: C:\Users\HP\Desktop\soccer_prediction_pipeline_milestone1\soccer_prediction_pipeline\data\goal_prediction\automation_logs\maintenance_runner.log
+2026-11-14 13:05:49,282 | INFO | Starting: Snapshot capture
+2026-11-14 13:05:50,828 | INFO | [Snapshot capture] ======================================================================
+2026-11-14 13:05:50,829 | INFO | [Snapshot capture] GOAL PREDICTION SNAPSHOT
+2026-11-14 13:05:50,829 | INFO | [Snapshot capture] ======================================================================
+2026-11-14 13:05:50,829 | INFO | [Snapshot capture] 
+2026-11-14 13:05:50,829 | INFO | [Snapshot capture] Validating prediction files...
+2026-11-14 13:05:50,829 | INFO | [Snapshot capture] Prediction fixtures: 1,252
+2026-11-14 13:05:50,830 | INFO | [Snapshot capture] Scoreline records: 108,549
+2026-11-14 13:05:50,830 | INFO | [Snapshot capture] Leagues: 5
+2026-11-14 13:05:50,830 | INFO | [Snapshot capture] 
+2026-11-14 13:05:50,830 | INFO | [Snapshot capture] Creating immutable snapshot...
+2026-11-14 13:05:50,831 | INFO | [Snapshot capture] 
+2026-11-14 13:05:50,831 | INFO | [Snapshot capture] SNAPSHOT CREATED SUCCESSFULLY
+2026-11-14 13:05:50,831 | INFO | [Snapshot capture] ----------------------------------------------------------------------
+2026-11-14 13:05:50,831 | INFO | [Snapshot capture] Snapshot ID: 20261114T120550647874Z
+2026-11-14 13:05:50,831 | INFO | [Snapshot capture] Fixtures: 1,252
+2026-11-14 13:05:50,832 | INFO | [Snapshot capture] Scoreline records: 108,549
+2026-11-14 13:05:50,832 | INFO | [Snapshot capture] 
+2026-11-14 13:05:50,832 | INFO | [Snapshot capture] League counts:
+2026-11-14 13:05:50,832 | INFO | [Snapshot capture]   Premier League: 280
+2026-11-14 13:05:50,833 | INFO | [Snapshot capture]   Serie A: 270
+2026-11-14 13:05:50,833 | INFO | [Snapshot capture]   La Liga: 261
+2026-11-14 13:05:50,833 | INFO | [Snapshot capture]   Bundesliga: 225
+2026-11-14 13:05:50,833 | INFO | [Snapshot capture]   Ligue 1: 216
+2026-11-14 13:05:50,833 | INFO | [Snapshot capture] 
+2026-11-14 13:05:50,833 | INFO | [Snapshot capture] Saved files:
+2026-11-14 13:05:50,834 | INFO | [Snapshot capture] C:\Users\HP\Desktop\soccer_prediction_pipeline_milestone1\soccer_prediction_pipeline\data\goal_prediction\history\snapshots\20261114T120550647874Z\predictions.csv
+2026-11-14 13:05:50,834 | INFO | [Snapshot capture] C:\Users\HP\Desktop\soccer_prediction_pipeline_milestone1\soccer_prediction_pipeline\data\goal_prediction\history\snapshots\20261114T120550647874Z\scoreline_probabilities.csv
+2026-11-14 13:05:50,834 | INFO | [Snapshot capture] C:\Users\HP\Desktop\soccer_prediction_pipeline_milestone1\soccer_prediction_pipeline\data\goal_prediction\history\snapshots\20261114T120550647874Z\metadata.json
+2026-11-14 13:05:50,834 | INFO | [Snapshot capture] 
+2026-11-14 13:05:50,835 | INFO | [Snapshot capture] ======================================================================
+2026-11-14 13:05:50,835 | INFO | Completed successfully: Snapshot capture
+2026-11-14 13:05:50,835 | INFO | Starting: Prediction history evaluation
+2026-11-14 13:06:15,637 | INFO | [Prediction history evaluation] ======================================================================
+2026-11-14 13:06:15,637 | INFO | [Prediction history evaluation] FIVE-LEAGUE PREDICTION HISTORY EVALUATION
+2026-11-14 13:06:15,637 | INFO | [Prediction history evaluation] ======================================================================
+2026-11-14 13:06:15,638 | INFO | [Prediction history evaluation] 
+2026-11-14 13:06:15,638 | INFO | [Prediction history evaluation] Loading historical match results...
+2026-11-14 13:06:15,638 | INFO | [Prediction history evaluation] Premier League: 6,080 valid actual results
+2026-11-14 13:06:15,639 | INFO | [Prediction history evaluation] La Liga: 6,199 valid actual results
+2026-11-14 13:06:15,639 | INFO | [Prediction history evaluation] Bundesliga: 4,977 valid actual results
+2026-11-14 13:06:15,639 | INFO | [Prediction history evaluation] Serie A: 6,190 valid actual results
+2026-11-14 13:06:15,639 | INFO | [Prediction history evaluation] Ligue 1: 5,847 valid actual results
+2026-11-14 13:06:15,640 | INFO | [Prediction history evaluation] Unique actual results available: 29,293
+2026-11-14 13:06:15,640 | INFO | [Prediction history evaluation] 
+2026-11-14 13:06:15,640 | INFO | [Prediction history evaluation] Prediction snapshots found: 3
+2026-11-14 13:06:15,641 | INFO | [Prediction history evaluation] 20261114T114153445680Z: 1,252 prediction fixtures loaded
+2026-11-14 13:06:15,641 | INFO | [Prediction history evaluation] 20261114T120523426368Z: 1,252 prediction fixtures loaded
+2026-11-14 13:06:15,641 | INFO | [Prediction history evaluation] 20261114T120550647874Z: 1,252 prediction fixtures loaded
+2026-11-14 13:06:15,642 | INFO | [Prediction history evaluation] 
+2026-11-14 13:06:15,642 | INFO | [Prediction history evaluation] Total prediction records: 3,756
+2026-11-14 13:06:15,642 | INFO | [Prediction history evaluation] 
+2026-11-14 13:06:15,642 | INFO | [Prediction history evaluation] Reconciliation summary:
+2026-11-14 13:06:15,643 | INFO | [Prediction history evaluation] -----------------------------------------------------------------
+2026-11-14 13:06:15,643 | INFO | [Prediction history evaluation] Completed predictions: 0
+2026-11-14 13:06:15,643 | INFO | [Prediction history evaluation] Pending predictions: 3,756
+2026-11-14 13:06:15,643 | INFO | [Prediction history evaluation] 
+2026-11-14 13:06:15,643 | INFO | [Prediction history evaluation] Generating performance reports...
+2026-11-14 13:06:15,643 | INFO | [Prediction history evaluation] 
+2026-11-14 13:06:15,644 | INFO | [Prediction history evaluation] REPORTS CREATED
+2026-11-14 13:06:15,644 | INFO | [Prediction history evaluation] -----------------------------------------------------------------
+2026-11-14 13:06:15,644 | INFO | [Prediction history evaluation] Evaluated prediction records: 0
+2026-11-14 13:06:15,644 | INFO | [Prediction history evaluation] Pending prediction records: 3,756
+2026-11-14 13:06:15,644 | INFO | [Prediction history evaluation] 
+2026-11-14 13:06:15,645 | INFO | [Prediction history evaluation] League performance:
+2026-11-14 13:06:15,645 | INFO | [Prediction history evaluation] Premier League: 0 evaluated
+2026-11-14 13:06:15,645 | INFO | [Prediction history evaluation] La Liga: 0 evaluated
+2026-11-14 13:06:15,645 | INFO | [Prediction history evaluation] Bundesliga: 0 evaluated
+2026-11-14 13:06:15,645 | INFO | [Prediction history evaluation] Serie A: 0 evaluated
+2026-11-14 13:06:15,646 | INFO | [Prediction history evaluation] Ligue 1: 0 evaluated
+2026-11-14 13:06:15,646 | INFO | [Prediction history evaluation] 
+2026-11-14 13:06:15,646 | INFO | [Prediction history evaluation] Saved reports:
+2026-11-14 13:06:15,646 | INFO | [Prediction history evaluation] C:\Users\HP\Desktop\soccer_prediction_pipeline_milestone1\soccer_prediction_pipeline\data\goal_prediction\performance_reports\evaluated_predictions.csv
+2026-11-14 13:06:15,646 | INFO | [Prediction history evaluation] C:\Users\HP\Desktop\soccer_prediction_pipeline_milestone1\soccer_prediction_pipeline\data\goal_prediction\performance_reports\pending_predictions.csv
+2026-11-14 13:06:15,647 | INFO | [Prediction history evaluation] C:\Users\HP\Desktop\soccer_prediction_pipeline_milestone1\soccer_prediction_pipeline\data\goal_prediction\performance_reports\league_performance.csv
+2026-11-14 13:06:15,647 | INFO | [Prediction history evaluation] C:\Users\HP\Desktop\soccer_prediction_pipeline_milestone1\soccer_prediction_pipeline\data\goal_prediction\performance_reports\overall_performance.csv
+2026-11-14 13:06:15,647 | INFO | [Prediction history evaluation] C:\Users\HP\Desktop\soccer_prediction_pipeline_milestone1\soccer_prediction_pipeline\data\goal_prediction\performance_reports\overall_performance.json
+2026-11-14 13:06:15,647 | INFO | [Prediction history evaluation] 
+2026-11-14 13:06:15,647 | INFO | [Prediction history evaluation] EVALUATION COMPLETED SUCCESSFULLY
+2026-11-14 13:06:15,647 | INFO | [Prediction history evaluation] ======================================================================
+2026-11-14 13:06:15,647 | INFO | Completed successfully: Prediction history evaluation
+2026-11-14 13:06:15,648 | INFO | Starting: Performance monitoring
+2026-11-14 13:06:16,974 | INFO | [Performance monitoring] =================================================================
+2026-11-14 13:06:16,974 | INFO | [Performance monitoring] FIVE-LEAGUE PREDICTION PERFORMANCE MONITOR
+2026-11-14 13:06:16,974 | INFO | [Performance monitoring] =================================================================
+2026-11-14 13:06:16,975 | INFO | [Performance monitoring] 
+2026-11-14 13:06:16,975 | INFO | [Performance monitoring] Loading evaluation reports...
+2026-11-14 13:06:16,975 | INFO | [Performance monitoring] Notice: evaluated_predictions.csv contains no records yet.
+2026-11-14 13:06:16,976 | INFO | [Performance monitoring] Evaluated records: 0
+2026-11-14 13:06:16,976 | INFO | [Performance monitoring] Pending records: 3,756
+2026-11-14 13:06:16,976 | INFO | [Performance monitoring] League report rows: 5
+2026-11-14 13:06:16,977 | INFO | [Performance monitoring] 
+2026-11-14 13:06:16,977 | INFO | [Performance monitoring] MONITORING REPORTS CREATED
+2026-11-14 13:06:16,977 | INFO | [Performance monitoring] -----------------------------------------------------------------
+2026-11-14 13:06:16,977 | INFO | [Performance monitoring] League report: C:\Users\HP\Desktop\soccer_prediction_pipeline_milestone1\soccer_prediction_pipeline\data\goal_prediction\monitoring\league_monitoring.csv
+2026-11-14 13:06:16,978 | INFO | [Performance monitoring] Overall report: C:\Users\HP\Desktop\soccer_prediction_pipeline_milestone1\soccer_prediction_pipeline\data\goal_prediction\monitoring\overall_monitoring.json
+2026-11-14 13:06:16,978 | INFO | [Performance monitoring] 
+2026-11-14 13:06:16,978 | INFO | [Performance monitoring] FIVE-LEAGUE PERFORMANCE MONITOR
+2026-11-14 13:06:16,978 | INFO | [Performance monitoring] =================================================================
+2026-11-14 13:06:16,979 | INFO | [Performance monitoring] Monitoring status: INSUFFICIENT_DATA
+2026-11-14 13:06:16,979 | INFO | [Performance monitoring] Evaluated predictions: 0
+2026-11-14 13:06:16,979 | INFO | [Performance monitoring] Pending predictions: 3,756
+2026-11-14 13:06:16,979 | INFO | [Performance monitoring] Evaluation coverage: 0.00%
+2026-11-14 13:06:16,979 | INFO | [Performance monitoring] 
+2026-11-14 13:06:16,979 | INFO | [Performance monitoring] LEAGUE STATUS
+2026-11-14 13:06:16,980 | INFO | [Performance monitoring] -----------------------------------------------------------------
+2026-11-14 13:06:16,980 | INFO | [Performance monitoring] Premier League: INSUFFICIENT_DATA | Evaluated: 0 | Pending: 840
+2026-11-14 13:06:16,980 | INFO | [Performance monitoring] La Liga: INSUFFICIENT_DATA | Evaluated: 0 | Pending: 783
+2026-11-14 13:06:16,980 | INFO | [Performance monitoring] Bundesliga: INSUFFICIENT_DATA | Evaluated: 0 | Pending: 675
+2026-11-14 13:06:16,980 | INFO | [Performance monitoring] Serie A: INSUFFICIENT_DATA | Evaluated: 0 | Pending: 810
+2026-11-14 13:06:16,981 | INFO | [Performance monitoring] Ligue 1: INSUFFICIENT_DATA | Evaluated: 0 | Pending: 648
+2026-11-14 13:06:16,981 | INFO | [Performance monitoring] 
+2026-11-14 13:06:16,981 | INFO | [Performance monitoring] MONITORING NOTE
+2026-11-14 13:06:16,981 | INFO | [Performance monitoring] Not enough completed predictions for reliable performance monitoring.
+2026-11-14 13:06:16,982 | INFO | [Performance monitoring] 
+2026-11-14 13:06:16,982 | INFO | [Performance monitoring] No model retraining or prediction changes were made.
+2026-11-14 13:06:16,982 | INFO | [Performance monitoring] 
+2026-11-14 13:06:16,982 | INFO | [Performance monitoring] MONITORING COMPLETED SUCCESSFULLY
+2026-11-14 13:06:16,983 | INFO | [Performance monitoring] =================================================================
+2026-11-14 13:06:16,983 | INFO | Completed successfully: Performance monitoring
+2026-11-14 13:06:16,984 | ERROR | Maintenance run failed.
+Traceback (most recent call last):
+  File "C:\Users\HP\Desktop\soccer_prediction_pipeline_milestone1\soccer_prediction_pipeline\scripts\goal_prediction\run_prediction_maintenance.py", line 219, in main
+    verify_outputs()
+    ~~~~~~~~~~~~~~^^
+  File "C:\Users\HP\Desktop\soccer_prediction_pipeline_milestone1\soccer_prediction_pipeline\scripts\goal_prediction\run_prediction_maintenance.py", line 164, in verify_outputs
+    raise RuntimeError(
+    ...<2 lines>...
+    )
+RuntimeError: Workflow finished, but expected report files are missing:
+  - C:\Users\HP\Desktop\soccer_prediction_pipeline_milestone1\soccer_prediction_pipeline\data\goal_prediction\actual_results.csv
+2026-11-14 13:06:16,996 | INFO | Correct the reported issue and run the maintenance script again.
+2026-11-14 13:06:16,997 | INFO | ========================================================================
+2026-11-14 13:08:44,322 | INFO | ========================================================================
+2026-11-14 13:08:44,323 | INFO | FIVE-LEAGUE PREDICTION MAINTENANCE RUN
+2026-11-14 13:08:44,323 | INFO | Project root: C:\Users\HP\Desktop\soccer_prediction_pipeline_milestone1\soccer_prediction_pipeline
+2026-11-14 13:08:44,323 | INFO | Python: C:\Users\HP\Desktop\soccer_prediction_pipeline_milestone1\soccer_prediction_pipeline\.venv\Scripts\python.exe
+2026-11-14 13:08:44,324 | INFO | Log file: C:\Users\HP\Desktop\soccer_prediction_pipeline_milestone1\soccer_prediction_pipeline\data\goal_prediction\automation_logs\maintenance_runner.log
+2026-11-14 13:08:44,380 | INFO | Current prediction files already exist in snapshot 20261114T120550647874Z; skipping duplicate snapshot.
+2026-11-14 13:08:44,380 | INFO | Snapshot step skipped: prediction files have not changed.
+2026-11-14 13:08:44,380 | INFO | Starting: Prediction history evaluation
+2026-11-14 13:09:09,674 | INFO | [Prediction history evaluation] ======================================================================
+2026-11-14 13:09:09,674 | INFO | [Prediction history evaluation] FIVE-LEAGUE PREDICTION HISTORY EVALUATION
+2026-11-14 13:09:09,675 | INFO | [Prediction history evaluation] ======================================================================
+2026-11-14 13:09:09,675 | INFO | [Prediction history evaluation] 
+2026-11-14 13:09:09,675 | INFO | [Prediction history evaluation] Loading historical match results...
+2026-11-14 13:09:09,676 | INFO | [Prediction history evaluation] Premier League: 6,080 valid actual results
+2026-11-14 13:09:09,676 | INFO | [Prediction history evaluation] La Liga: 6,199 valid actual results
+2026-11-14 13:09:09,676 | INFO | [Prediction history evaluation] Bundesliga: 4,977 valid actual results
+2026-11-14 13:09:09,677 | INFO | [Prediction history evaluation] Serie A: 6,190 valid actual results
+2026-11-14 13:09:09,677 | INFO | [Prediction history evaluation] Ligue 1: 5,847 valid actual results
+2026-11-14 13:09:09,677 | INFO | [Prediction history evaluation] Unique actual results available: 29,293
+2026-11-14 13:09:09,678 | INFO | [Prediction history evaluation] 
+2026-11-14 13:09:09,678 | INFO | [Prediction history evaluation] Prediction snapshots found: 3
+2026-11-14 13:09:09,678 | INFO | [Prediction history evaluation] 20261114T114153445680Z: 1,252 prediction fixtures loaded
+2026-11-14 13:09:09,679 | INFO | [Prediction history evaluation] 20261114T120523426368Z: 1,252 prediction fixtures loaded
+2026-11-14 13:09:09,679 | INFO | [Prediction history evaluation] 20261114T120550647874Z: 1,252 prediction fixtures loaded
+2026-11-14 13:09:09,679 | INFO | [Prediction history evaluation] 
+2026-11-14 13:09:09,679 | INFO | [Prediction history evaluation] Total prediction records: 3,756
+2026-11-14 13:09:09,680 | INFO | [Prediction history evaluation] 
+2026-11-14 13:09:09,680 | INFO | [Prediction history evaluation] Reconciliation summary:
+2026-11-14 13:09:09,680 | INFO | [Prediction history evaluation] -----------------------------------------------------------------
+2026-11-14 13:09:09,680 | INFO | [Prediction history evaluation] Completed predictions: 0
+2026-11-14 13:09:09,681 | INFO | [Prediction history evaluation] Pending predictions: 3,756
+2026-11-14 13:09:09,681 | INFO | [Prediction history evaluation] 
+2026-11-14 13:09:09,681 | INFO | [Prediction history evaluation] Generating performance reports...
+2026-11-14 13:09:09,681 | INFO | [Prediction history evaluation] 
+2026-11-14 13:09:09,681 | INFO | [Prediction history evaluation] REPORTS CREATED
+2026-11-14 13:09:09,682 | INFO | [Prediction history evaluation] -----------------------------------------------------------------
+2026-11-14 13:09:09,682 | INFO | [Prediction history evaluation] Evaluated prediction records: 0
+2026-11-14 13:09:09,682 | INFO | [Prediction history evaluation] Pending prediction records: 3,756
+2026-11-14 13:09:09,682 | INFO | [Prediction history evaluation] 
+2026-11-14 13:09:09,682 | INFO | [Prediction history evaluation] League performance:
+2026-11-14 13:09:09,683 | INFO | [Prediction history evaluation] Premier League: 0 evaluated
+2026-11-14 13:09:09,683 | INFO | [Prediction history evaluation] La Liga: 0 evaluated
+2026-11-14 13:09:09,683 | INFO | [Prediction history evaluation] Bundesliga: 0 evaluated
+2026-11-14 13:09:09,683 | INFO | [Prediction history evaluation] Serie A: 0 evaluated
+2026-11-14 13:09:09,683 | INFO | [Prediction history evaluation] Ligue 1: 0 evaluated
+2026-11-14 13:09:09,684 | INFO | [Prediction history evaluation] 
+2026-11-14 13:09:09,684 | INFO | [Prediction history evaluation] Saved reports:
+2026-11-14 13:09:09,684 | INFO | [Prediction history evaluation] C:\Users\HP\Desktop\soccer_prediction_pipeline_milestone1\soccer_prediction_pipeline\data\goal_prediction\performance_reports\evaluated_predictions.csv
+2026-11-14 13:09:09,684 | INFO | [Prediction history evaluation] C:\Users\HP\Desktop\soccer_prediction_pipeline_milestone1\soccer_prediction_pipeline\data\goal_prediction\performance_reports\pending_predictions.csv
+2026-11-14 13:09:09,685 | INFO | [Prediction history evaluation] C:\Users\HP\Desktop\soccer_prediction_pipeline_milestone1\soccer_prediction_pipeline\data\goal_prediction\performance_reports\league_performance.csv
+2026-11-14 13:09:09,685 | INFO | [Prediction history evaluation] C:\Users\HP\Desktop\soccer_prediction_pipeline_milestone1\soccer_prediction_pipeline\data\goal_prediction\performance_reports\overall_performance.csv
+2026-11-14 13:09:09,685 | INFO | [Prediction history evaluation] C:\Users\HP\Desktop\soccer_prediction_pipeline_milestone1\soccer_prediction_pipeline\data\goal_prediction\performance_reports\overall_performance.json
+2026-11-14 13:09:09,685 | INFO | [Prediction history evaluation] 
+2026-11-14 13:09:09,686 | INFO | [Prediction history evaluation] EVALUATION COMPLETED SUCCESSFULLY
+2026-11-14 13:09:09,686 | INFO | [Prediction history evaluation] ======================================================================
+2026-11-14 13:09:09,686 | INFO | Completed successfully: Prediction history evaluation
+2026-11-14 13:09:09,686 | INFO | Starting: Performance monitoring
+2026-11-14 13:09:11,023 | INFO | [Performance monitoring] =================================================================
+2026-11-14 13:09:11,024 | INFO | [Performance monitoring] FIVE-LEAGUE PREDICTION PERFORMANCE MONITOR
+2026-11-14 13:09:11,024 | INFO | [Performance monitoring] =================================================================
+2026-11-14 13:09:11,024 | INFO | [Performance monitoring] 
+2026-11-14 13:09:11,024 | INFO | [Performance monitoring] Loading evaluation reports...
+2026-11-14 13:09:11,024 | INFO | [Performance monitoring] Notice: evaluated_predictions.csv contains no records yet.
+2026-11-14 13:09:11,025 | INFO | [Performance monitoring] Evaluated records: 0
+2026-11-14 13:09:11,025 | INFO | [Performance monitoring] Pending records: 3,756
+2026-11-14 13:09:11,025 | INFO | [Performance monitoring] League report rows: 5
+2026-11-14 13:09:11,025 | INFO | [Performance monitoring] 
+2026-11-14 13:09:11,025 | INFO | [Performance monitoring] MONITORING REPORTS CREATED
+2026-11-14 13:09:11,026 | INFO | [Performance monitoring] -----------------------------------------------------------------
+2026-11-14 13:09:11,026 | INFO | [Performance monitoring] League report: C:\Users\HP\Desktop\soccer_prediction_pipeline_milestone1\soccer_prediction_pipeline\data\goal_prediction\monitoring\league_monitoring.csv
+2026-11-14 13:09:11,026 | INFO | [Performance monitoring] Overall report: C:\Users\HP\Desktop\soccer_prediction_pipeline_milestone1\soccer_prediction_pipeline\data\goal_prediction\monitoring\overall_monitoring.json
+2026-11-14 13:09:11,026 | INFO | [Performance monitoring] 
+2026-11-14 13:09:11,026 | INFO | [Performance monitoring] FIVE-LEAGUE PERFORMANCE MONITOR
+2026-11-14 13:09:11,027 | INFO | [Performance monitoring] =================================================================
+2026-11-14 13:09:11,027 | INFO | [Performance monitoring] Monitoring status: INSUFFICIENT_DATA
+2026-11-14 13:09:11,027 | INFO | [Performance monitoring] Evaluated predictions: 0
+2026-11-14 13:09:11,027 | INFO | [Performance monitoring] Pending predictions: 3,756
+2026-11-14 13:09:11,028 | INFO | [Performance monitoring] Evaluation coverage: 0.00%
+2026-11-14 13:09:11,028 | INFO | [Performance monitoring] 
+2026-11-14 13:09:11,028 | INFO | [Performance monitoring] LEAGUE STATUS
+2026-11-14 13:09:11,028 | INFO | [Performance monitoring] -----------------------------------------------------------------
+2026-11-14 13:09:11,028 | INFO | [Performance monitoring] Premier League: INSUFFICIENT_DATA | Evaluated: 0 | Pending: 840
+2026-11-14 13:09:11,028 | INFO | [Performance monitoring] La Liga: INSUFFICIENT_DATA | Evaluated: 0 | Pending: 783
+2026-11-14 13:09:11,028 | INFO | [Performance monitoring] Bundesliga: INSUFFICIENT_DATA | Evaluated: 0 | Pending: 675
+2026-11-14 13:09:11,029 | INFO | [Performance monitoring] Serie A: INSUFFICIENT_DATA | Evaluated: 0 | Pending: 810
+2026-11-14 13:09:11,029 | INFO | [Performance monitoring] Ligue 1: INSUFFICIENT_DATA | Evaluated: 0 | Pending: 648
+2026-11-14 13:09:11,029 | INFO | [Performance monitoring] 
+2026-11-14 13:09:11,029 | INFO | [Performance monitoring] MONITORING NOTE
+2026-11-14 13:09:11,030 | INFO | [Performance monitoring] Not enough completed predictions for reliable performance monitoring.
+2026-11-14 13:09:11,030 | INFO | [Performance monitoring] 
+2026-11-14 13:09:11,030 | INFO | [Performance monitoring] No model retraining or prediction changes were made.
+2026-11-14 13:09:11,030 | INFO | [Performance monitoring] 
+2026-11-14 13:09:11,031 | INFO | [Performance monitoring] MONITORING COMPLETED SUCCESSFULLY
+2026-11-14 13:09:11,031 | INFO | [Performance monitoring] =================================================================
+2026-11-14 13:09:11,031 | INFO | Completed successfully: Performance monitoring
+2026-11-14 13:09:11,040 | INFO | Output verification passed.
+2026-11-14 13:09:11,041 | INFO | Maintenance run completed successfully in 26.7 seconds.
+2026-11-14 13:09:11,041 | INFO | ========================================================================
+2026-11-14 13:09:18,973 | INFO | ========================================================================
+2026-11-14 13:09:18,974 | INFO | FIVE-LEAGUE PREDICTION MAINTENANCE RUN
+2026-11-14 13:09:18,974 | INFO | Project root: C:\Users\HP\Desktop\soccer_prediction_pipeline_milestone1\soccer_prediction_pipeline
+2026-11-14 13:09:18,974 | INFO | Python: C:\Users\HP\Desktop\soccer_prediction_pipeline_milestone1\soccer_prediction_pipeline\.venv\Scripts\python.exe
+2026-11-14 13:09:18,975 | INFO | Log file: C:\Users\HP\Desktop\soccer_prediction_pipeline_milestone1\soccer_prediction_pipeline\data\goal_prediction\automation_logs\maintenance_runner.log
+2026-11-14 13:09:19,049 | INFO | Current prediction files already exist in snapshot 20261114T120550647874Z; skipping duplicate snapshot.
+2026-11-14 13:09:19,050 | INFO | Snapshot step skipped: prediction files have not changed.
+2026-11-14 13:09:19,050 | INFO | Starting: Prediction history evaluation
+2026-11-14 13:09:46,080 | INFO | [Prediction history evaluation] ======================================================================
+2026-11-14 13:09:46,081 | INFO | [Prediction history evaluation] FIVE-LEAGUE PREDICTION HISTORY EVALUATION
+2026-11-14 13:09:46,081 | INFO | [Prediction history evaluation] ======================================================================
+2026-11-14 13:09:46,081 | INFO | [Prediction history evaluation] 
+2026-11-14 13:09:46,082 | INFO | [Prediction history evaluation] Loading historical match results...
+2026-11-14 13:09:46,082 | INFO | [Prediction history evaluation] Premier League: 6,080 valid actual results
+2026-11-14 13:09:46,082 | INFO | [Prediction history evaluation] La Liga: 6,199 valid actual results
+2026-11-14 13:09:46,082 | INFO | [Prediction history evaluation] Bundesliga: 4,977 valid actual results
+2026-11-14 13:09:46,083 | INFO | [Prediction history evaluation] Serie A: 6,190 valid actual results
+2026-11-14 13:09:46,083 | INFO | [Prediction history evaluation] Ligue 1: 5,847 valid actual results
+2026-11-14 13:09:46,083 | INFO | [Prediction history evaluation] Unique actual results available: 29,293
+2026-11-14 13:09:46,084 | INFO | [Prediction history evaluation] 
+2026-11-14 13:09:46,084 | INFO | [Prediction history evaluation] Prediction snapshots found: 3
+2026-11-14 13:09:46,084 | INFO | [Prediction history evaluation] 20261114T114153445680Z: 1,252 prediction fixtures loaded
+2026-11-14 13:09:46,085 | INFO | [Prediction history evaluation] 20261114T120523426368Z: 1,252 prediction fixtures loaded
+2026-11-14 13:09:46,085 | INFO | [Prediction history evaluation] 20261114T120550647874Z: 1,252 prediction fixtures loaded
+2026-11-14 13:09:46,085 | INFO | [Prediction history evaluation] 
+2026-11-14 13:09:46,086 | INFO | [Prediction history evaluation] Total prediction records: 3,756
+2026-11-14 13:09:46,086 | INFO | [Prediction history evaluation] 
+2026-11-14 13:09:46,086 | INFO | [Prediction history evaluation] Reconciliation summary:
+2026-11-14 13:09:46,087 | INFO | [Prediction history evaluation] -----------------------------------------------------------------
+2026-11-14 13:09:46,087 | INFO | [Prediction history evaluation] Completed predictions: 0
+2026-11-14 13:09:46,087 | INFO | [Prediction history evaluation] Pending predictions: 3,756
+2026-11-14 13:09:46,087 | INFO | [Prediction history evaluation] 
+2026-11-14 13:09:46,088 | INFO | [Prediction history evaluation] Generating performance reports...
+2026-11-14 13:09:46,088 | INFO | [Prediction history evaluation] 
+2026-11-14 13:09:46,088 | INFO | [Prediction history evaluation] REPORTS CREATED
+2026-11-14 13:09:46,088 | INFO | [Prediction history evaluation] -----------------------------------------------------------------
+2026-11-14 13:09:46,089 | INFO | [Prediction history evaluation] Evaluated prediction records: 0
+2026-11-14 13:09:46,089 | INFO | [Prediction history evaluation] Pending prediction records: 3,756
+2026-11-14 13:09:46,089 | INFO | [Prediction history evaluation] 
+2026-11-14 13:09:46,089 | INFO | [Prediction history evaluation] League performance:
+2026-11-14 13:09:46,089 | INFO | [Prediction history evaluation] Premier League: 0 evaluated
+2026-11-14 13:09:46,089 | INFO | [Prediction history evaluation] La Liga: 0 evaluated
+2026-11-14 13:09:46,090 | INFO | [Prediction history evaluation] Bundesliga: 0 evaluated
+2026-11-14 13:09:46,090 | INFO | [Prediction history evaluation] Serie A: 0 evaluated
+2026-11-14 13:09:46,090 | INFO | [Prediction history evaluation] Ligue 1: 0 evaluated
+2026-11-14 13:09:46,090 | INFO | [Prediction history evaluation] 
+2026-11-14 13:09:46,090 | INFO | [Prediction history evaluation] Saved reports:
+2026-11-14 13:09:46,091 | INFO | [Prediction history evaluation] C:\Users\HP\Desktop\soccer_prediction_pipeline_milestone1\soccer_prediction_pipeline\data\goal_prediction\performance_reports\evaluated_predictions.csv
+2026-11-14 13:09:46,091 | INFO | [Prediction history evaluation] C:\Users\HP\Desktop\soccer_prediction_pipeline_milestone1\soccer_prediction_pipeline\data\goal_prediction\performance_reports\pending_predictions.csv
+2026-11-14 13:09:46,091 | INFO | [Prediction history evaluation] C:\Users\HP\Desktop\soccer_prediction_pipeline_milestone1\soccer_prediction_pipeline\data\goal_prediction\performance_reports\league_performance.csv
+2026-11-14 13:09:46,091 | INFO | [Prediction history evaluation] C:\Users\HP\Desktop\soccer_prediction_pipeline_milestone1\soccer_prediction_pipeline\data\goal_prediction\performance_reports\overall_performance.csv
+2026-11-14 13:09:46,091 | INFO | [Prediction history evaluation] C:\Users\HP\Desktop\soccer_prediction_pipeline_milestone1\soccer_prediction_pipeline\data\goal_prediction\performance_reports\overall_performance.json
+2026-11-14 13:09:46,092 | INFO | [Prediction history evaluation] 
+2026-11-14 13:09:46,092 | INFO | [Prediction history evaluation] EVALUATION COMPLETED SUCCESSFULLY
+2026-11-14 13:09:46,092 | INFO | [Prediction history evaluation] ======================================================================
+2026-11-14 13:09:46,092 | INFO | Completed successfully: Prediction history evaluation
+2026-11-14 13:09:46,092 | INFO | Starting: Performance monitoring
+2026-11-14 13:09:47,477 | INFO | [Performance monitoring] =================================================================
+2026-11-14 13:09:47,477 | INFO | [Performance monitoring] FIVE-LEAGUE PREDICTION PERFORMANCE MONITOR
+2026-11-14 13:09:47,477 | INFO | [Performance monitoring] =================================================================
+2026-11-14 13:09:47,478 | INFO | [Performance monitoring] 
+2026-11-14 13:09:47,478 | INFO | [Performance monitoring] Loading evaluation reports...
+2026-11-14 13:09:47,478 | INFO | [Performance monitoring] Notice: evaluated_predictions.csv contains no records yet.
+2026-11-14 13:09:47,479 | INFO | [Performance monitoring] Evaluated records: 0
+2026-11-14 13:09:47,479 | INFO | [Performance monitoring] Pending records: 3,756
+2026-11-14 13:09:47,479 | INFO | [Performance monitoring] League report rows: 5
+2026-11-14 13:09:47,479 | INFO | [Performance monitoring] 
+2026-11-14 13:09:47,480 | INFO | [Performance monitoring] MONITORING REPORTS CREATED
+2026-11-14 13:09:47,480 | INFO | [Performance monitoring] -----------------------------------------------------------------
+2026-11-14 13:09:47,480 | INFO | [Performance monitoring] League report: C:\Users\HP\Desktop\soccer_prediction_pipeline_milestone1\soccer_prediction_pipeline\data\goal_prediction\monitoring\league_monitoring.csv
+2026-11-14 13:09:47,481 | INFO | [Performance monitoring] Overall report: C:\Users\HP\Desktop\soccer_prediction_pipeline_milestone1\soccer_prediction_pipeline\data\goal_prediction\monitoring\overall_monitoring.json
+2026-11-14 13:09:47,481 | INFO | [Performance monitoring] 
+2026-11-14 13:09:47,481 | INFO | [Performance monitoring] FIVE-LEAGUE PERFORMANCE MONITOR
+2026-11-14 13:09:47,482 | INFO | [Performance monitoring] =================================================================
+2026-11-14 13:09:47,482 | INFO | [Performance monitoring] Monitoring status: INSUFFICIENT_DATA
+2026-11-14 13:09:47,482 | INFO | [Performance monitoring] Evaluated predictions: 0
+2026-11-14 13:09:47,482 | INFO | [Performance monitoring] Pending predictions: 3,756
+2026-11-14 13:09:47,482 | INFO | [Performance monitoring] Evaluation coverage: 0.00%
+2026-11-14 13:09:47,483 | INFO | [Performance monitoring] 
+2026-11-14 13:09:47,483 | INFO | [Performance monitoring] LEAGUE STATUS
+2026-11-14 13:09:47,483 | INFO | [Performance monitoring] -----------------------------------------------------------------
+2026-11-14 13:09:47,483 | INFO | [Performance monitoring] Premier League: INSUFFICIENT_DATA | Evaluated: 0 | Pending: 840
+2026-11-14 13:09:47,483 | INFO | [Performance monitoring] La Liga: INSUFFICIENT_DATA | Evaluated: 0 | Pending: 783
+2026-11-14 13:09:47,484 | INFO | [Performance monitoring] Bundesliga: INSUFFICIENT_DATA | Evaluated: 0 | Pending: 675
+2026-11-14 13:09:47,484 | INFO | [Performance monitoring] Serie A: INSUFFICIENT_DATA | Evaluated: 0 | Pending: 810
+2026-11-14 13:09:47,484 | INFO | [Performance monitoring] Ligue 1: INSUFFICIENT_DATA | Evaluated: 0 | Pending: 648
+2026-11-14 13:09:47,485 | INFO | [Performance monitoring] 
+2026-11-14 13:09:47,485 | INFO | [Performance monitoring] MONITORING NOTE
+2026-11-14 13:09:47,485 | INFO | [Performance monitoring] Not enough completed predictions for reliable performance monitoring.
+2026-11-14 13:09:47,485 | INFO | [Performance monitoring] 
+2026-11-14 13:09:47,485 | INFO | [Performance monitoring] No model retraining or prediction changes were made.
+2026-11-14 13:09:47,486 | INFO | [Performance monitoring] 
+2026-11-14 13:09:47,486 | INFO | [Performance monitoring] MONITORING COMPLETED SUCCESSFULLY
+2026-11-14 13:09:47,486 | INFO | [Performance monitoring] =================================================================
+2026-11-14 13:09:47,486 | INFO | Completed successfully: Performance monitoring
+2026-11-14 13:09:47,500 | INFO | Output verification passed.
+2026-11-14 13:09:47,500 | INFO | Maintenance run completed successfully in 28.5 seconds.
+2026-11-14 13:09:47,501 | INFO | ========================================================================
+2026-11-14 13:12:45,629 | INFO | ========================================================================
+2026-11-14 13:12:45,629 | INFO | FIVE-LEAGUE PREDICTION MAINTENANCE RUN
+2026-11-14 13:12:45,630 | INFO | Project root: C:\Users\HP\Desktop\soccer_prediction_pipeline_milestone1\soccer_prediction_pipeline
+2026-11-14 13:12:45,630 | INFO | Python: C:\Users\HP\Desktop\soccer_prediction_pipeline_milestone1\soccer_prediction_pipeline\.venv\Scripts\python.exe
+2026-11-14 13:12:45,630 | INFO | Log file: C:\Users\HP\Desktop\soccer_prediction_pipeline_milestone1\soccer_prediction_pipeline\data\goal_prediction\automation_logs\maintenance_runner.log
+2026-11-14 13:12:45,687 | INFO | Current prediction files already exist in snapshot 20261114T120550647874Z; skipping duplicate snapshot.
+2026-11-14 13:12:45,687 | INFO | Snapshot step skipped: prediction files have not changed.
+2026-11-14 13:12:45,687 | INFO | Starting: Prediction history evaluation
+2026-11-14 13:13:12,220 | INFO | [Prediction history evaluation] ======================================================================
+2026-11-14 13:13:12,221 | INFO | [Prediction history evaluation] FIVE-LEAGUE PREDICTION HISTORY EVALUATION
+2026-11-14 13:13:12,221 | INFO | [Prediction history evaluation] ======================================================================
+2026-11-14 13:13:12,221 | INFO | [Prediction history evaluation] 
+2026-11-14 13:13:12,222 | INFO | [Prediction history evaluation] Loading historical match results...
+2026-11-14 13:13:12,222 | INFO | [Prediction history evaluation] Premier League: 6,080 valid actual results
+2026-11-14 13:13:12,222 | INFO | [Prediction history evaluation] La Liga: 6,199 valid actual results
+2026-11-14 13:13:12,223 | INFO | [Prediction history evaluation] Bundesliga: 4,977 valid actual results
+2026-11-14 13:13:12,223 | INFO | [Prediction history evaluation] Serie A: 6,190 valid actual results
+2026-11-14 13:13:12,223 | INFO | [Prediction history evaluation] Ligue 1: 5,847 valid actual results
+2026-11-14 13:13:12,224 | INFO | [Prediction history evaluation] Unique actual results available: 29,293
+2026-11-14 13:13:12,224 | INFO | [Prediction history evaluation] 
+2026-11-14 13:13:12,224 | INFO | [Prediction history evaluation] Prediction snapshots found: 3
+2026-11-14 13:13:12,225 | INFO | [Prediction history evaluation] 20261114T114153445680Z: 1,252 prediction fixtures loaded
+2026-11-14 13:13:12,225 | INFO | [Prediction history evaluation] 20261114T120523426368Z: 1,252 prediction fixtures loaded
+2026-11-14 13:13:12,225 | INFO | [Prediction history evaluation] 20261114T120550647874Z: 1,252 prediction fixtures loaded
+2026-11-14 13:13:12,226 | INFO | [Prediction history evaluation] 
+2026-11-14 13:13:12,226 | INFO | [Prediction history evaluation] Total prediction records: 3,756
+2026-11-14 13:13:12,226 | INFO | [Prediction history evaluation] 
+2026-11-14 13:13:12,226 | INFO | [Prediction history evaluation] Reconciliation summary:
+2026-11-14 13:13:12,227 | INFO | [Prediction history evaluation] -----------------------------------------------------------------
+2026-11-14 13:13:12,227 | INFO | [Prediction history evaluation] Completed predictions: 0
+2026-11-14 13:13:12,227 | INFO | [Prediction history evaluation] Pending predictions: 3,756
+2026-11-14 13:13:12,228 | INFO | [Prediction history evaluation] 
+2026-11-14 13:13:12,228 | INFO | [Prediction history evaluation] Generating performance reports...
+2026-11-14 13:13:12,228 | INFO | [Prediction history evaluation] 
+2026-11-14 13:13:12,228 | INFO | [Prediction history evaluation] REPORTS CREATED
+2026-11-14 13:13:12,228 | INFO | [Prediction history evaluation] -----------------------------------------------------------------
+2026-11-14 13:13:12,229 | INFO | [Prediction history evaluation] Evaluated prediction records: 0
+2026-11-14 13:13:12,229 | INFO | [Prediction history evaluation] Pending prediction records: 3,756
+2026-11-14 13:13:12,229 | INFO | [Prediction history evaluation] 
+2026-11-14 13:13:12,229 | INFO | [Prediction history evaluation] League performance:
+2026-11-14 13:13:12,230 | INFO | [Prediction history evaluation] Premier League: 0 evaluated
+2026-11-14 13:13:12,230 | INFO | [Prediction history evaluation] La Liga: 0 evaluated
+2026-11-14 13:13:12,230 | INFO | [Prediction history evaluation] Bundesliga: 0 evaluated
+2026-11-14 13:13:12,231 | INFO | [Prediction history evaluation] Serie A: 0 evaluated
+2026-11-14 13:13:12,231 | INFO | [Prediction history evaluation] Ligue 1: 0 evaluated
+2026-11-14 13:13:12,231 | INFO | [Prediction history evaluation] 
+2026-11-14 13:13:12,231 | INFO | [Prediction history evaluation] Saved reports:
+2026-11-14 13:13:12,231 | INFO | [Prediction history evaluation] C:\Users\HP\Desktop\soccer_prediction_pipeline_milestone1\soccer_prediction_pipeline\data\goal_prediction\performance_reports\evaluated_predictions.csv
+2026-11-14 13:13:12,232 | INFO | [Prediction history evaluation] C:\Users\HP\Desktop\soccer_prediction_pipeline_milestone1\soccer_prediction_pipeline\data\goal_prediction\performance_reports\pending_predictions.csv
+2026-11-14 13:13:12,232 | INFO | [Prediction history evaluation] C:\Users\HP\Desktop\soccer_prediction_pipeline_milestone1\soccer_prediction_pipeline\data\goal_prediction\performance_reports\league_performance.csv
+2026-11-14 13:13:12,232 | INFO | [Prediction history evaluation] C:\Users\HP\Desktop\soccer_prediction_pipeline_milestone1\soccer_prediction_pipeline\data\goal_prediction\performance_reports\overall_performance.csv
+2026-11-14 13:13:12,232 | INFO | [Prediction history evaluation] C:\Users\HP\Desktop\soccer_prediction_pipeline_milestone1\soccer_prediction_pipeline\data\goal_prediction\performance_reports\overall_performance.json
+2026-11-14 13:13:12,232 | INFO | [Prediction history evaluation] 
+2026-11-14 13:13:12,233 | INFO | [Prediction history evaluation] EVALUATION COMPLETED SUCCESSFULLY
+2026-11-14 13:13:12,233 | INFO | [Prediction history evaluation] ======================================================================
+2026-11-14 13:13:12,233 | INFO | Completed successfully: Prediction history evaluation
+2026-11-14 13:13:12,234 | INFO | Starting: Performance monitoring
+2026-11-14 13:13:13,541 | INFO | [Performance monitoring] =================================================================
+2026-11-14 13:13:13,541 | INFO | [Performance monitoring] FIVE-LEAGUE PREDICTION PERFORMANCE MONITOR
+2026-11-14 13:13:13,542 | INFO | [Performance monitoring] =================================================================
+2026-11-14 13:13:13,542 | INFO | [Performance monitoring] 
+2026-11-14 13:13:13,542 | INFO | [Performance monitoring] Loading evaluation reports...
+2026-11-14 13:13:13,542 | INFO | [Performance monitoring] Notice: evaluated_predictions.csv contains no records yet.
+2026-11-14 13:13:13,543 | INFO | [Performance monitoring] Evaluated records: 0
+2026-11-14 13:13:13,543 | INFO | [Performance monitoring] Pending records: 3,756
+2026-11-14 13:13:13,543 | INFO | [Performance monitoring] League report rows: 5
+2026-11-14 13:13:13,544 | INFO | [Performance monitoring] 
+2026-11-14 13:13:13,544 | INFO | [Performance monitoring] MONITORING REPORTS CREATED
+2026-11-14 13:13:13,544 | INFO | [Performance monitoring] -----------------------------------------------------------------
+2026-11-14 13:13:13,544 | INFO | [Performance monitoring] League report: C:\Users\HP\Desktop\soccer_prediction_pipeline_milestone1\soccer_prediction_pipeline\data\goal_prediction\monitoring\league_monitoring.csv
+2026-11-14 13:13:13,545 | INFO | [Performance monitoring] Overall report: C:\Users\HP\Desktop\soccer_prediction_pipeline_milestone1\soccer_prediction_pipeline\data\goal_prediction\monitoring\overall_monitoring.json
+2026-11-14 13:13:13,545 | INFO | [Performance monitoring] 
+2026-11-14 13:13:13,545 | INFO | [Performance monitoring] FIVE-LEAGUE PERFORMANCE MONITOR
+2026-11-14 13:13:13,545 | INFO | [Performance monitoring] =================================================================
+2026-11-14 13:13:13,545 | INFO | [Performance monitoring] Monitoring status: INSUFFICIENT_DATA
+2026-11-14 13:13:13,546 | INFO | [Performance monitoring] Evaluated predictions: 0
+2026-11-14 13:13:13,546 | INFO | [Performance monitoring] Pending predictions: 3,756
+2026-11-14 13:13:13,546 | INFO | [Performance monitoring] Evaluation coverage: 0.00%
+2026-11-14 13:13:13,546 | INFO | [Performance monitoring] 
+2026-11-14 13:13:13,547 | INFO | [Performance monitoring] LEAGUE STATUS
+2026-11-14 13:13:13,547 | INFO | [Performance monitoring] -----------------------------------------------------------------
+2026-11-14 13:13:13,547 | INFO | [Performance monitoring] Premier League: INSUFFICIENT_DATA | Evaluated: 0 | Pending: 840
+2026-11-14 13:13:13,547 | INFO | [Performance monitoring] La Liga: INSUFFICIENT_DATA | Evaluated: 0 | Pending: 783
+2026-11-14 13:13:13,548 | INFO | [Performance monitoring] Bundesliga: INSUFFICIENT_DATA | Evaluated: 0 | Pending: 675
+2026-11-14 13:13:13,548 | INFO | [Performance monitoring] Serie A: INSUFFICIENT_DATA | Evaluated: 0 | Pending: 810
+2026-11-14 13:13:13,548 | INFO | [Performance monitoring] Ligue 1: INSUFFICIENT_DATA | Evaluated: 0 | Pending: 648
+2026-11-14 13:13:13,548 | INFO | [Performance monitoring] 
+2026-11-14 13:13:13,548 | INFO | [Performance monitoring] MONITORING NOTE
+2026-11-14 13:13:13,548 | INFO | [Performance monitoring] Not enough completed predictions for reliable performance monitoring.
+2026-11-14 13:13:13,549 | INFO | [Performance monitoring] 
+2026-11-14 13:13:13,549 | INFO | [Performance monitoring] No model retraining or prediction changes were made.
+2026-11-14 13:13:13,549 | INFO | [Performance monitoring] 
+2026-11-14 13:13:13,550 | INFO | [Performance monitoring] MONITORING COMPLETED SUCCESSFULLY
+2026-11-14 13:13:13,550 | INFO | [Performance monitoring] =================================================================
+2026-11-14 13:13:13,550 | INFO | Completed successfully: Performance monitoring
+2026-11-14 13:13:13,559 | INFO | Output verification passed.
+2026-11-14 13:13:13,559 | INFO | Maintenance run completed successfully in 27.9 seconds.
+2026-11-14 13:13:13,559 | INFO | ========================================================================
