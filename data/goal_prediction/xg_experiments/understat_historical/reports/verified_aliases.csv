@@ -1,0 +1,40 @@
+league,source,target,status
+epl,Man City,Manchester City,VERIFIED
+epl,Man United,Manchester United,VERIFIED
+epl,Newcastle,Newcastle United,VERIFIED
+epl,Nott'm Forest,Nottingham Forest,VERIFIED
+epl,West Brom,West Bromwich Albion,VERIFIED
+epl,Wolves,Wolverhampton Wanderers,VERIFIED
+laliga,Celta,Celta Vigo,VERIFIED
+laliga,Sociedad,Real Sociedad,VERIFIED
+laliga,Betis,Real Betis,VERIFIED
+laliga,Ath Madrid,Atletico Madrid,VERIFIED
+laliga,Ath Bilbao,Athletic Club,VERIFIED
+laliga,Espanol,Espanyol,VERIFIED
+laliga,Vallecano,Rayo Vallecano,VERIFIED
+laliga,Valladolid,Real Valladolid,VERIFIED
+laliga,Huesca,SD Huesca,VERIFIED
+laliga,La Coruna,Deportivo La Coruna,VERIFIED
+laliga,Oviedo,Real Oviedo,VERIFIED
+bundesliga,Mainz,Mainz 05,VERIFIED
+bundesliga,M'gladbach,Borussia M.Gladbach,VERIFIED
+bundesliga,Dortmund,Borussia Dortmund,VERIFIED
+bundesliga,Ein Frankfurt,Eintracht Frankfurt,VERIFIED
+bundesliga,Leverkusen,Bayer Leverkusen,VERIFIED
+bundesliga,RB Leipzig,RasenBallsport Leipzig,VERIFIED
+bundesliga,Stuttgart,VfB Stuttgart,VERIFIED
+bundesliga,FC Koln,FC Cologne,VERIFIED
+bundesliga,Hertha,Hertha Berlin,VERIFIED
+bundesliga,Heidenheim,FC Heidenheim,VERIFIED
+bundesliga,Hamburg,Hamburger SV,VERIFIED
+bundesliga,Hannover,Hannover 96,VERIFIED
+bundesliga,Fortuna Dusseldorf,Fortuna Duesseldorf,VERIFIED
+bundesliga,Bielefeld,Arminia Bielefeld,VERIFIED
+bundesliga,Nurnberg,Nuernberg,VERIFIED
+bundesliga,Greuther Furth,Greuther Fuerth,VERIFIED
+serie_a,Milan,AC Milan,VERIFIED
+serie_a,Parma,Parma Calcio 1913,VERIFIED
+serie_a,Spal,SPAL 2013,VERIFIED
+ligue_1,Paris SG,Paris Saint Germain,VERIFIED
+ligue_1,St Etienne,Saint-Etienne,VERIFIED
+ligue_1,Clermont,Clermont Foot,VERIFIED

@@ -1,0 +1,381 @@
+fixture_id,date,kickoff_utc,phase,stage_id,stage,state_id,status,home_id,home,away_id,away,home_goals,away_goals,home_xg,away_xg,home_xpts,away_xpts,home_shots,away_shots,home_shots_on_target,away_shots_on_target,home_goals_90,away_goals_90,home_penalties,away_penalties,home_played_goals,away_played_goals,awarded_winner,result_note,source,home_derived,away_derived,divergence_status,review_basis,review_cohort,team_xg_source
+19722203,2026-08-21,2026-08-21T19:00:00Z,league,77482558,League,5,full_time,19,Arsenal,117,Coventry City,3.0,0.0,2.1039,0.1931,2.63,0.22,20.0,4.0,6.0,1.0,3.0,0.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19722198,2026-08-22,2026-08-22T16:30:00Z,league,77482558,League,5,full_time,236,Brentford,6,Tottenham Hotspur,3.0,0.0,3.8659,0.5923999999999999,2.81,0.13,26.0,9.0,8.0,4.0,3.0,0.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19722199,2026-08-22,2026-08-22T14:00:00Z,league,77482558,League,5,full_time,63,Nottingham Forest,71,Leeds United,0.0,1.0,0.7458,0.7509,1.31,1.32,12.0,11.0,2.0,3.0,0.0,1.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19722200,2026-08-22,2026-08-22T14:00:00Z,league,77482558,League,5,full_time,116,Ipswich Town,3,Sunderland,2.0,1.0,1.4309999999999998,0.9148,1.74,0.99,10.0,11.0,3.0,4.0,2.0,1.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19722201,2026-08-22,2026-08-22T14:00:00Z,league,77482558,League,5,full_time,13,Everton,51,Crystal Palace,2.0,0.0,1.4768000000000001,1.7149,1.23,1.54,16.0,11.0,5.0,4.0,2.0,0.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19722202,2026-08-22,2026-08-22T11:30:00Z,league,77482558,League,5,full_time,22,Hull City,14,Manchester United,2.0,0.0,0.9868999999999999,2.1916,0.67,2.14,8.0,21.0,4.0,5.0,2.0,0.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19722195,2026-08-23,2026-08-23T15:30:00Z,league,77482558,League,5,full_time,20,Newcastle United,8,Liverpool,2.0,2.0,1.2652,3.641,0.37,2.52,13.0,27.0,4.0,7.0,2.0,2.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19722196,2026-08-23,2026-08-23T13:00:00Z,league,77482558,League,5,full_time,9,Manchester City,52,AFC Bournemouth,2.0,1.0,2.1297,0.5652999999999999,2.39,0.43,13.0,5.0,6.0,4.0,2.0,1.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19722197,2026-08-23,2026-08-23T13:00:00Z,league,77482558,League,5,full_time,78,Brighton & Hove Albion,15,Aston Villa,4.0,0.0,3.1923,0.3329,2.8,0.13,21.0,6.0,6.0,0.0,4.0,0.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19722194,2026-08-24,2026-08-24T19:00:00Z,league,77482558,League,5,full_time,11,Fulham,18,Chelsea,2.0,3.0,1.5098,1.9196,1.14,1.64,14.0,18.0,6.0,6.0,2.0,3.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19722189,2026-08-28,2026-08-28T19:00:00Z,league,77482558,League,5,full_time,51,Crystal Palace,9,Manchester City,1.0,4.0,0.5855,2.6652,0.3,2.57,9.0,18.0,1.0,9.0,1.0,4.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19722184,2026-08-29,2026-08-29T16:30:00Z,league,77482558,League,5,full_time,6,Tottenham Hotspur,20,Newcastle United,0.0,2.0,1.2848000000000002,0.9429000000000001,1.61,1.1,17.0,11.0,6.0,2.0,0.0,2.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19722187,2026-08-29,2026-08-29T11:30:00Z,league,77482558,League,5,full_time,8,Liverpool,63,Nottingham Forest,2.0,2.0,1.8692,2.4141000000000004,1.1,1.7,13.0,12.0,4.0,3.0,2.0,2.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19722190,2026-08-29,2026-08-29T14:00:00Z,league,77482558,League,5,full_time,117,Coventry City,22,Hull City,0.0,1.0,1.1844,0.5526000000000001,1.86,0.83,11.0,6.0,3.0,2.0,0.0,1.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19722193,2026-08-29,2026-08-29T14:00:00Z,league,77482558,League,5,full_time,52,AFC Bournemouth,13,Everton,1.0,1.0,2.66,1.1384,2.25,0.58,17.0,13.0,5.0,7.0,1.0,1.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19722185,2026-08-30,2026-08-30T13:00:00Z,league,77482558,League,5,full_time,3,Sunderland,11,Fulham,1.0,0.0,1.3319999999999999,0.6552,1.88,0.83,12.0,11.0,4.0,0.0,1.0,0.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19722186,2026-08-30,2026-08-30T15:30:00Z,league,77482558,League,5,full_time,14,Manchester United,116,Ipswich Town,5.0,2.0,4.4166,0.8825000000000001,2.8,0.14,33.0,9.0,11.0,5.0,5.0,2.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19722188,2026-08-30,2026-08-30T13:00:00Z,league,77482558,League,5,full_time,71,Leeds United,236,Brentford,1.0,1.0,1.1112,1.8862,0.89,1.89,12.0,22.0,2.0,5.0,1.0,1.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19722191,2026-08-30,2026-08-30T13:00:00Z,league,77482558,League,5,full_time,18,Chelsea,78,Brighton & Hove Albion,4.0,3.0,3.3590000000000004,1.2608,2.44,0.44,17.0,15.0,6.0,6.0,4.0,3.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19722192,2026-08-31,2026-08-31T19:00:00Z,league,77482558,League,5,full_time,15,Aston Villa,19,Arsenal,0.0,1.0,0.4289,1.2487,0.68,2.02,7.0,7.0,0.0,2.0,0.0,1.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19722177,2026-09-04,2026-09-04T19:00:00Z,league,77482558,League,5,full_time,116,Ipswich Town,8,Liverpool,0.0,2.0,1.0333999999999999,0.7098,1.6,1.07,14.0,10.0,5.0,7.0,0.0,2.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19722174,2026-09-05,2026-09-05T14:00:00Z,league,77482558,League,5,full_time,63,Nottingham Forest,6,Tottenham Hotspur,0.0,0.0,0.7194,1.1619000000000002,0.99,1.7,12.0,11.0,2.0,0.0,0.0,0.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19722175,2026-09-05,2026-09-05T11:30:00Z,league,77482558,League,5,full_time,20,Newcastle United,52,AFC Bournemouth,2.0,2.0,0.7863,1.3603,0.93,1.79,8.0,17.0,2.0,5.0,2.0,2.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19722176,2026-09-05,2026-09-05T14:00:00Z,league,77482558,League,5,full_time,9,Manchester City,117,Coventry City,1.0,0.0,1.8816,0.7541,2.14,0.64,15.0,12.0,4.0,3.0,1.0,0.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19722178,2026-09-05,2026-09-05T16:30:00Z,league,77482558,League,5,full_time,22,Hull City,15,Aston Villa,0.0,0.0,0.7026,1.3109000000000002,0.89,1.82,11.0,13.0,4.0,1.0,0.0,0.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19722179,2026-09-05,2026-09-05T14:00:00Z,league,77482558,League,5,full_time,11,Fulham,51,Crystal Palace,2.0,3.0,3.8756999999999997,1.0293999999999999,2.67,0.25,25.0,10.0,6.0,5.0,2.0,3.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19722181,2026-09-05,2026-09-05T14:00:00Z,league,77482558,League,5,full_time,78,Brighton & Hove Albion,71,Leeds United,1.0,1.0,2.3903,2.0392,1.6,1.21,20.0,10.0,5.0,5.0,1.0,1.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19722182,2026-09-05,2026-09-05T14:00:00Z,league,77482558,League,5,full_time,236,Brentford,3,Sunderland,1.0,1.0,1.3658,2.4034,0.81,2.0,12.0,14.0,2.0,5.0,1.0,1.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19722180,2026-09-06,2026-09-06T13:00:00Z,league,77482558,League,5,full_time,13,Everton,14,Manchester United,2.0,2.0,1.0671,0.8444999999999999,1.52,1.17,18.0,14.0,6.0,3.0,2.0,2.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19722183,2026-09-06,2026-09-06T15:30:00Z,league,77482558,League,5,full_time,19,Arsenal,18,Chelsea,2.0,1.0,2.2655,0.49560000000000004,2.49,0.35,16.0,13.0,9.0,5.0,2.0,1.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19722164,2026-09-12,2026-09-12T16:30:00Z,league,77482558,League,5,full_time,6,Tottenham Hotspur,13,Everton,0.0,0.0,0.7237,1.2937,0.92,1.79,14.0,12.0,2.0,3.0,0.0,0.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19722165,2026-09-12,2026-09-12T19:00:00Z,league,77482558,League,5,full_time,3,Sunderland,19,Arsenal,0.0,2.0,1.8724,1.9533999999999998,1.35,1.44,12.0,11.0,3.0,5.0,0.0,2.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19722167,2026-09-12,2026-09-12T14:00:00Z,league,77482558,League,5,full_time,8,Liverpool,11,Fulham,0.0,0.0,1.4456,0.7706,1.86,0.87,14.0,10.0,3.0,4.0,0.0,0.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19722169,2026-09-12,2026-09-12T14:00:00Z,league,77482558,League,5,full_time,51,Crystal Palace,116,Ipswich Town,2.0,3.0,0.9224,1.8313000000000001,0.78,1.99,11.0,12.0,4.0,6.0,2.0,3.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19722171,2026-09-12,2026-09-12T14:00:00Z,league,77482558,League,5,full_time,18,Chelsea,22,Hull City,2.0,2.0,1.0793,1.3941,1.14,1.59,12.0,14.0,7.0,5.0,2.0,2.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19722172,2026-09-12,2026-09-12T14:00:00Z,league,77482558,League,5,full_time,15,Aston Villa,63,Nottingham Forest,1.0,2.0,1.0647,2.2672,0.68,2.12,7.0,22.0,5.0,7.0,1.0,2.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19722173,2026-09-12,2026-09-12T14:00:00Z,league,77482558,League,5,full_time,52,AFC Bournemouth,236,Brentford,2.0,2.0,1.8842,0.5304,2.3,0.49,20.0,8.0,10.0,2.0,2.0,2.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19722166,2026-09-13,2026-09-13T15:30:00Z,league,77482558,League,5,full_time,14,Manchester United,9,Manchester City,0.0,1.0,0.8344,0.7686999999999999,1.38,1.27,16.0,6.0,3.0,2.0,0.0,1.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19722170,2026-09-13,2026-09-13T13:00:00Z,league,77482558,League,5,full_time,117,Coventry City,78,Brighton & Hove Albion,0.0,5.0,1.5013,2.5327,0.84,1.98,14.0,22.0,6.0,7.0,0.0,5.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19722168,2026-09-14,2026-09-14T19:00:00Z,league,77482558,League,5,full_time,71,Leeds United,20,Newcastle United,4.0,1.0,1.896,0.786,2.12,0.66,14.0,7.0,6.0,5.0,4.0,1.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19722162,2026-09-18,2026-09-18T19:00:00Z,league,77482558,League,5,full_time,236,Brentford,18,Chelsea,3.0,0.0,2.1301,0.8855,2.17,0.63,13.0,12.0,6.0,2.0,3.0,0.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19722154,2026-09-19,2026-09-19T11:30:00Z,league,77482558,League,5,full_time,6,Tottenham Hotspur,15,Aston Villa,2.0,3.0,1.4478,1.5259,1.33,1.43,20.0,15.0,7.0,6.0,2.0,3.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19722155,2026-09-19,2026-09-19T16:30:00Z,league,77482558,League,5,full_time,63,Nottingham Forest,117,Coventry City,0.0,1.0,1.4067999999999998,0.5629,2.01,0.72,24.0,10.0,3.0,3.0,0.0,1.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19722156,2026-09-19,2026-09-19T14:00:00Z,league,77482558,League,5,full_time,20,Newcastle United,22,Hull City,2.0,1.0,1.4279,1.7426,1.18,1.58,12.0,22.0,5.0,4.0,2.0,1.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19722160,2026-09-19,2026-09-19T14:00:00Z,league,77482558,League,5,full_time,13,Everton,116,Ipswich Town,1.0,0.0,1.5892000000000002,1.2881,1.58,1.18,21.0,13.0,2.0,4.0,1.0,0.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19722161,2026-09-19,2026-09-19T14:00:00Z,league,77482558,League,5,full_time,78,Brighton & Hove Albion,19,Arsenal,3.0,0.0,1.5954000000000002,1.4849,1.45,1.31,17.0,11.0,5.0,2.0,3.0,0.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19722157,2026-09-20,2026-09-20T13:00:00Z,league,77482558,League,5,full_time,9,Manchester City,3,Sunderland,5.0,3.0,2.5747,2.7893,1.3,1.52,16.0,17.0,6.0,9.0,5.0,3.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19722158,2026-09-20,2026-09-20T13:00:00Z,league,77482558,League,5,full_time,71,Leeds United,51,Crystal Palace,0.0,0.0,1.4223,1.151,1.56,1.18,13.0,12.0,2.0,4.0,0.0,0.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19722159,2026-09-20,2026-09-20T15:30:00Z,league,77482558,League,5,full_time,11,Fulham,14,Manchester United,1.0,1.0,1.4952,2.0805,1.04,1.75,12.0,29.0,6.0,6.0,1.0,1.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19722163,2026-09-20,2026-09-20T13:00:00Z,league,77482558,League,5,full_time,52,AFC Bournemouth,8,Liverpool,0.0,1.0,1.1335,1.5497,1.09,1.66,9.0,12.0,2.0,3.0,0.0,1.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19722144,2026-10-10,2026-10-10T14:00:00Z,league,77482558,League,5,full_time,3,Sunderland,78,Brighton & Hove Albion,0.0,2.0,0.978,0.9938,1.33,1.36,12.0,13.0,3.0,4.0,0.0,2.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19722145,2026-10-10,2026-10-10T16:30:00Z,league,77482558,League,5,full_time,14,Manchester United,6,Tottenham Hotspur,1.0,1.0,0.7477,1.6617,0.74,2.02,12.0,12.0,4.0,3.0,1.0,1.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19722147,2026-10-10,2026-10-10T14:00:00Z,league,77482558,League,5,full_time,116,Ipswich Town,11,Fulham,2.0,1.0,1.2167,1.3894,1.25,1.49,11.0,13.0,5.0,5.0,2.0,1.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19722151,2026-10-10,2026-10-10T14:00:00Z,league,77482558,League,5,full_time,18,Chelsea,52,AFC Bournemouth,5.0,1.0,1.0938999999999999,1.0469,1.39,1.32,10.0,9.0,6.0,4.0,5.0,1.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19722152,2026-10-10,2026-10-10T14:00:00Z,league,77482558,League,5,full_time,15,Aston Villa,236,Brentford,2.0,2.0,1.9575,1.458,1.7,1.08,20.0,14.0,7.0,4.0,2.0,2.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19722153,2026-10-10,2026-10-10T11:30:00Z,league,77482558,League,5,full_time,19,Arsenal,71,Leeds United,2.0,1.0,2.1255,0.7238000000000001,2.28,0.53,13.0,11.0,6.0,5.0,2.0,1.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19722146,2026-10-11,2026-10-11T15:30:00Z,league,77482558,League,5,full_time,8,Liverpool,9,Manchester City,0.0,3.0,1.2652999999999999,1.0571000000000002,1.51,1.21,13.0,15.0,6.0,4.0,0.0,3.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19722148,2026-10-11,2026-10-11T13:00:00Z,league,77482558,League,5,full_time,22,Hull City,13,Everton,2.0,2.0,1.1564,1.7917,0.97,1.8,9.0,15.0,5.0,7.0,2.0,2.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19722149,2026-10-11,2026-10-11T13:00:00Z,league,77482558,League,5,full_time,51,Crystal Palace,63,Nottingham Forest,3.0,1.0,2.2544,2.5700000000000003,1.24,1.57,13.0,24.0,7.0,6.0,3.0,1.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19722150,2026-10-12,2026-10-12T19:00:00Z,league,77482558,League,5,full_time,117,Coventry City,20,Newcastle United,4.0,1.0,1.6938,2.268,1.07,1.73,9.0,19.0,6.0,6.0,4.0,1.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19722136,2026-10-17,2026-10-17T16:30:00Z,league,77482558,League,5,full_time,20,Newcastle United,15,Aston Villa,0.0,1.0,1.3046,1.7222,1.11,1.66,16.0,15.0,1.0,3.0,0.0,1.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19722137,2026-10-17,2026-10-17T14:00:00Z,league,77482558,League,5,full_time,9,Manchester City,116,Ipswich Town,3.0,2.0,3.1761999999999997,1.3801,2.32,0.54,19.0,8.0,6.0,3.0,3.0,2.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19722139,2026-10-17,2026-10-17T14:00:00Z,league,77482558,League,5,full_time,11,Fulham,22,Hull City,1.0,0.0,1.6569,0.15949999999999998,2.49,0.3,18.0,5.0,6.0,0.0,1.0,0.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19722140,2026-10-17,2026-10-17T11:30:00Z,league,77482558,League,5,full_time,13,Everton,18,Chelsea,0.0,2.0,0.4909,1.3714,0.68,2.05,6.0,18.0,5.0,7.0,0.0,2.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19722142,2026-10-17,2026-10-17T14:00:00Z,league,77482558,League,5,full_time,236,Brentford,8,Liverpool,1.0,2.0,1.5202,1.7629000000000001,1.23,1.54,10.0,21.0,2.0,5.0,1.0,2.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19722135,2026-10-18,2026-10-18T15:30:00Z,league,77482558,League,5,full_time,63,Nottingham Forest,19,Arsenal,0.0,1.0,1.0070999999999999,1.3349,1.12,1.6,14.0,9.0,2.0,1.0,0.0,1.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19722138,2026-10-18,2026-10-18T13:00:00Z,league,77482558,League,5,full_time,71,Leeds United,14,Manchester United,1.0,1.0,1.3065,0.8597,1.69,1.02,12.0,13.0,5.0,3.0,1.0,1.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19722141,2026-10-18,2026-10-18T13:00:00Z,league,77482558,League,5,full_time,78,Brighton & Hove Albion,51,Crystal Palace,5.0,0.0,2.4084,0.5606,2.5,0.35,17.0,5.0,9.0,1.0,5.0,0.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19722143,2026-10-18,2026-10-18T13:00:00Z,league,77482558,League,5,full_time,52,AFC Bournemouth,3,Sunderland,2.0,0.0,3.2499000000000002,0.08270000000000001,2.9,0.06,29.0,3.0,6.0,0.0,2.0,0.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19722134,2026-10-19,2026-10-19T19:00:00Z,league,77482558,League,5,full_time,6,Tottenham Hotspur,117,Coventry City,3.0,1.0,1.0983,1.0776,1.37,1.34,16.0,12.0,5.0,1.0,3.0,1.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19722127,2026-10-23,2026-10-23T19:00:00Z,league,77482558,League,5,full_time,116,Ipswich Town,63,Nottingham Forest,1.0,1.0,0.6384000000000001,2.6536,0.33,2.54,7.0,17.0,3.0,5.0,1.0,1.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19722130,2026-10-24,2026-10-24T14:00:00Z,league,77482558,League,5,full_time,117,Coventry City,11,Fulham,0.0,1.0,0.6297,0.7712,1.18,1.44,13.0,12.0,2.0,3.0,0.0,1.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19722131,2026-10-24,2026-10-24T16:30:00Z,league,77482558,League,5,full_time,18,Chelsea,6,Tottenham Hotspur,0.0,2.0,0.5256,0.8359,1.03,1.59,7.0,15.0,4.0,4.0,0.0,2.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19722132,2026-10-24,2026-10-24T11:30:00Z,league,77482558,League,5,full_time,15,Aston Villa,9,Manchester City,2.0,1.0,0.6586000000000001,1.793,0.62,2.16,8.0,15.0,2.0,7.0,2.0,1.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19722133,2026-10-24,2026-10-24T14:00:00Z,league,77482558,League,5,full_time,19,Arsenal,13,Everton,2.0,0.0,2.3933000000000004,0.5634,2.49,0.36,20.0,8.0,4.0,3.0,2.0,0.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19722124,2026-10-25,2026-10-25T16:30:00Z,league,77482558,League,5,full_time,3,Sunderland,71,Leeds United,0.0,0.0,1.0263,1.1088000000000002,1.29,1.42,15.0,11.0,4.0,4.0,0.0,0.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19722125,2026-10-25,2026-10-25T14:00:00Z,league,77482558,League,5,full_time,14,Manchester United,52,AFC Bournemouth,0.0,3.0,1.2618,1.3921000000000001,1.28,1.46,17.0,10.0,5.0,4.0,0.0,3.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19722126,2026-10-25,2026-10-25T14:00:00Z,league,77482558,League,5,full_time,8,Liverpool,78,Brighton & Hove Albion,2.0,0.0,1.2737,1.6927999999999999,1.11,1.66,13.0,17.0,4.0,1.0,2.0,0.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19722128,2026-10-25,2026-10-25T14:00:00Z,league,77482558,League,5,full_time,22,Hull City,236,Brentford,1.0,1.0,1.8622,1.7539,1.46,1.33,12.0,14.0,2.0,6.0,1.0,1.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19722129,2026-10-25,2026-10-25T14:00:00Z,league,77482558,League,5,full_time,51,Crystal Palace,20,Newcastle United,0.0,2.0,1.8296999999999999,1.1105,1.86,0.92,17.0,10.0,4.0,2.0,0.0,2.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19722114,2026-10-31,2026-10-31T17:30:00Z,league,77482558,League,5,full_time,6,Tottenham Hotspur,51,Crystal Palace,2.0,0.0,4.0815,0.2076,2.93,0.04,34.0,2.0,9.0,1.0,2.0,0.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19722116,2026-10-31,2026-10-31T15:00:00Z,league,77482558,League,5,full_time,9,Manchester City,78,Brighton & Hove Albion,0.0,1.0,2.0612,0.9691000000000001,2.08,0.71,21.0,7.0,6.0,3.0,0.0,1.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19722118,2026-10-31,2026-10-31T15:00:00Z,league,77482558,League,5,full_time,22,Hull City,116,Ipswich Town,2.0,2.0,0.6795,1.1158000000000001,0.99,1.69,9.0,15.0,3.0,3.0,2.0,2.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19722119,2026-10-31,2026-10-31T15:00:00Z,league,77482558,League,5,full_time,117,Coventry City,3,Sunderland,3.0,1.0,0.7577,2.0733,0.57,2.24,12.0,17.0,4.0,2.0,3.0,1.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19722120,2026-10-31,2026-10-31T12:30:00Z,league,77482558,League,5,full_time,18,Chelsea,14,Manchester United,2.0,0.0,2.4425,1.1151,2.17,0.65,19.0,12.0,10.0,5.0,2.0,0.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19722121,2026-10-31,2026-10-31T15:00:00Z,league,77482558,League,5,full_time,236,Brentford,63,Nottingham Forest,2.0,0.0,0.7253,1.0782,1.05,1.63,7.0,15.0,1.0,1.0,2.0,0.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19722122,2026-10-31,2026-10-31T20:00:00Z,league,77482558,League,5,full_time,15,Aston Villa,11,Fulham,1.0,1.0,1.7956999999999999,2.8598999999999997,0.86,1.97,16.0,14.0,3.0,5.0,1.0,1.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19722123,2026-10-31,2026-10-31T15:00:00Z,league,77482558,League,5,full_time,52,AFC Bournemouth,71,Leeds United,2.0,0.0,1.0265,0.9921,1.38,1.32,11.0,10.0,5.0,1.0,2.0,0.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19722117,2026-11-01,2026-11-01T16:30:00Z,league,77482558,League,5,full_time,8,Liverpool,19,Arsenal,0.0,1.0,1.7063000000000001,0.8067,2.0,0.76,17.0,10.0,0.0,3.0,0.0,1.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19722115,2026-11-02,2026-11-02T20:00:00Z,league,77482558,League,5,full_time,20,Newcastle United,13,Everton,0.0,1.0,1.6539,2.3834999999999997,0.99,1.82,17.0,16.0,2.0,5.0,0.0,1.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19722110,2026-11-06,2026-11-06T20:00:00Z,league,77482558,League,5,full_time,13,Everton,117,Coventry City,3.0,1.0,1.59,1.3700999999999999,1.52,1.23,15.0,15.0,7.0,4.0,3.0,1.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19722105,2026-11-07,2026-11-07T17:30:00Z,league,77482558,League,5,full_time,63,Nottingham Forest,9,Manchester City,3.0,1.0,1.0581,1.5615999999999999,1.02,1.72,11.0,12.0,5.0,4.0,3.0,1.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19722107,2026-11-07,2026-11-07T12:30:00Z,league,77482558,League,5,full_time,71,Leeds United,6,Tottenham Hotspur,1.0,0.0,2.1156,0.5581,2.39,0.43,16.0,7.0,4.0,4.0,1.0,0.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19722109,2026-11-07,2026-11-07T15:00:00Z,league,77482558,League,5,full_time,11,Fulham,20,Newcastle United,1.0,1.0,0.8655,1.0331,1.21,1.48,11.0,9.0,5.0,5.0,1.0,1.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19722113,2026-11-07,2026-11-07T15:00:00Z,league,77482558,League,5,full_time,19,Arsenal,22,Hull City,1.0,0.0,1.6278,0.3489,2.32,0.45,21.0,7.0,10.0,2.0,1.0,0.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19722104,2026-11-08,2026-11-08T14:00:00Z,league,77482558,League,5,full_time,3,Sunderland,18,Chelsea,1.0,0.0,2.3194,0.6868000000000001,2.39,0.45,9.0,10.0,2.0,4.0,1.0,0.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19722106,2026-11-08,2026-11-08T16:30:00Z,league,77482558,League,5,full_time,14,Manchester United,15,Aston Villa,4.0,4.0,3.2054,2.935,1.55,1.29,26.0,12.0,9.0,6.0,4.0,4.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19722108,2026-11-08,2026-11-08T14:00:00Z,league,77482558,League,5,full_time,116,Ipswich Town,52,AFC Bournemouth,1.0,2.0,1.2572,1.6389,1.12,1.63,10.0,15.0,2.0,4.0,1.0,2.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19722111,2026-11-08,2026-11-08T14:00:00Z,league,77482558,League,5,full_time,51,Crystal Palace,8,Liverpool,1.0,3.0,2.5819,2.7372000000000005,1.33,1.49,19.0,20.0,7.0,8.0,1.0,3.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19722112,2026-11-08,2026-11-08T14:00:00Z,league,77482558,League,5,full_time,78,Brighton & Hove Albion,236,Brentford,2.0,0.0,2.6689,0.5985,2.56,0.31,20.0,5.0,6.0,0.0,2.0,0.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19722094,2026-11-21,2026-11-21T15:00:00Z,league,77482558,League,1,unplayed,6,Tottenham Hotspur,116,Ipswich Town,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19722095,2026-11-21,2026-11-21T17:30:00Z,league,77482558,League,1,unplayed,20,Newcastle United,19,Arsenal,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19722096,2026-11-21,2026-11-21T12:30:00Z,league,77482558,League,1,unplayed,9,Manchester City,11,Fulham,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19722099,2026-11-21,2026-11-21T15:00:00Z,league,77482558,League,1,unplayed,117,Coventry City,51,Crystal Palace,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19722100,2026-11-21,2026-11-21T15:00:00Z,league,77482558,League,1,unplayed,18,Chelsea,71,Leeds United,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19722102,2026-11-21,2026-11-21T15:00:00Z,league,77482558,League,1,unplayed,15,Aston Villa,3,Sunderland,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19722103,2026-11-21,2026-11-21T15:00:00Z,league,77482558,League,1,unplayed,52,AFC Bournemouth,63,Nottingham Forest,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19722097,2026-11-22,2026-11-22T16:30:00Z,league,77482558,League,1,unplayed,8,Liverpool,14,Manchester United,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19722098,2026-11-22,2026-11-22T14:00:00Z,league,77482558,League,1,unplayed,22,Hull City,78,Brighton & Hove Albion,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19722101,2026-11-23,2026-11-23T20:00:00Z,league,77482558,League,1,unplayed,236,Brentford,13,Everton,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19722085,2026-11-27,2026-11-27T20:00:00Z,league,77482558,League,1,unplayed,63,Nottingham Forest,18,Chelsea,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19722086,2026-11-28,2026-11-28T15:00:00Z,league,77482558,League,1,unplayed,14,Manchester United,236,Brentford,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19722087,2026-11-28,2026-11-28T15:00:00Z,league,77482558,League,1,unplayed,71,Leeds United,117,Coventry City,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19722088,2026-11-28,2026-11-28T17:30:00Z,league,77482558,League,1,unplayed,116,Ipswich Town,15,Aston Villa,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19722084,2026-11-29,2026-11-29T14:05:00Z,league,77482558,League,1,unplayed,3,Sunderland,6,Tottenham Hotspur,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19722089,2026-11-29,2026-11-29T14:05:00Z,league,77482558,League,1,unplayed,11,Fulham,52,AFC Bournemouth,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19722090,2026-11-29,2026-11-29T12:00:00Z,league,77482558,League,1,unplayed,13,Everton,8,Liverpool,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19722091,2026-11-29,2026-11-29T14:05:00Z,league,77482558,League,1,unplayed,51,Crystal Palace,22,Hull City,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19722092,2026-11-29,2026-11-29T14:05:00Z,league,77482558,League,1,unplayed,78,Brighton & Hove Albion,20,Newcastle United,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19722093,2026-11-29,2026-11-29T16:30:00Z,league,77482558,League,1,unplayed,19,Arsenal,9,Manchester City,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19722079,2026-12-01,2026-12-01T20:00:00Z,league,77482558,League,1,unplayed,117,Coventry City,116,Ipswich Town,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19722075,2026-12-02,2026-12-02T20:15:00Z,league,77482558,League,1,unplayed,20,Newcastle United,14,Manchester United,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19722076,2026-12-02,2026-12-02T19:30:00Z,league,77482558,League,1,unplayed,9,Manchester City,71,Leeds United,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19722077,2026-12-02,2026-12-02T19:30:00Z,league,77482558,League,1,unplayed,8,Liverpool,3,Sunderland,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19722078,2026-12-02,2026-12-02T19:30:00Z,league,77482558,League,1,unplayed,22,Hull City,63,Nottingham Forest,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19722080,2026-12-02,2026-12-02T19:30:00Z,league,77482558,League,1,unplayed,18,Chelsea,51,Crystal Palace,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19722081,2026-12-02,2026-12-02T20:15:00Z,league,77482558,League,1,unplayed,236,Brentford,19,Arsenal,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19722082,2026-12-02,2026-12-02T20:15:00Z,league,77482558,League,1,unplayed,15,Aston Villa,13,Everton,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19722083,2026-12-02,2026-12-02T20:15:00Z,league,77482558,League,1,unplayed,52,AFC Bournemouth,78,Brighton & Hove Albion,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19722074,2026-12-03,2026-12-03T20:00:00Z,league,77482558,League,1,unplayed,6,Tottenham Hotspur,11,Fulham,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19722065,2026-12-05,2026-12-05T17:30:00Z,league,77482558,League,1,unplayed,63,Nottingham Forest,78,Brighton & Hove Albion,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19722067,2026-12-05,2026-12-05T15:00:00Z,league,77482558,League,1,unplayed,14,Manchester United,117,Coventry City,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19722068,2026-12-05,2026-12-05T15:00:00Z,league,77482558,League,1,unplayed,71,Leeds United,116,Ipswich Town,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19722070,2026-12-05,2026-12-05T12:30:00Z,league,77482558,League,1,unplayed,18,Chelsea,8,Liverpool,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19722071,2026-12-05,2026-12-05T20:00:00Z,league,77482558,League,1,unplayed,236,Brentford,9,Manchester City,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19722072,2026-12-05,2026-12-05T15:00:00Z,league,77482558,League,1,unplayed,15,Aston Villa,51,Crystal Palace,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19722073,2026-12-05,2026-12-05T15:00:00Z,league,77482558,League,1,unplayed,52,AFC Bournemouth,22,Hull City,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19722064,2026-12-06,2026-12-06T16:30:00Z,league,77482558,League,1,unplayed,6,Tottenham Hotspur,19,Arsenal,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19722066,2026-12-06,2026-12-06T14:00:00Z,league,77482558,League,1,unplayed,20,Newcastle United,3,Sunderland,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19722069,2026-12-06,2026-12-06T14:00:00Z,league,77482558,League,1,unplayed,13,Everton,11,Fulham,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19722055,2026-12-12,2026-12-12T17:30:00Z,league,77482558,League,1,unplayed,9,Manchester City,18,Chelsea,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19722056,2026-12-12,2026-12-12T15:00:00Z,league,77482558,League,1,unplayed,8,Liverpool,71,Leeds United,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19722057,2026-12-12,2026-12-12T15:00:00Z,league,77482558,League,1,unplayed,116,Ipswich Town,20,Newcastle United,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19722059,2026-12-12,2026-12-12T15:00:00Z,league,77482558,League,1,unplayed,11,Fulham,236,Brentford,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19722054,2026-12-13,2026-12-13T14:00:00Z,league,77482558,League,1,unplayed,3,Sunderland,63,Nottingham Forest,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19722060,2026-12-13,2026-12-13T19:00:00Z,league,77482558,League,1,unplayed,51,Crystal Palace,14,Manchester United,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19722061,2026-12-13,2026-12-13T16:30:00Z,league,77482558,League,1,unplayed,117,Coventry City,15,Aston Villa,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19722062,2026-12-13,2026-12-13T14:00:00Z,league,77482558,League,1,unplayed,78,Brighton & Hove Albion,13,Everton,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19722063,2026-12-13,2026-12-13T14:00:00Z,league,77482558,League,1,unplayed,19,Arsenal,52,AFC Bournemouth,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19722058,2026-12-14,2026-12-14T20:00:00Z,league,77482558,League,1,unplayed,22,Hull City,6,Tottenham Hotspur,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19722046,2026-12-19,2026-12-19T15:00:00Z,league,77482558,League,1,unplayed,9,Manchester City,22,Hull City,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19722047,2026-12-19,2026-12-19T17:30:00Z,league,77482558,League,1,unplayed,8,Liverpool,6,Tottenham Hotspur,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19722048,2026-12-19,2026-12-19T15:00:00Z,league,77482558,League,1,unplayed,71,Leeds United,11,Fulham,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19722051,2026-12-19,2026-12-19T12:30:00Z,league,77482558,League,1,unplayed,236,Brentford,20,Newcastle United,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19722053,2026-12-19,2026-12-19T15:00:00Z,league,77482558,League,1,unplayed,52,AFC Bournemouth,117,Coventry City,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19722044,2026-12-20,2026-12-20T14:00:00Z,league,77482558,League,1,unplayed,3,Sunderland,51,Crystal Palace,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19722045,2026-12-20,2026-12-20T14:00:00Z,league,77482558,League,1,unplayed,63,Nottingham Forest,13,Everton,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19722050,2026-12-20,2026-12-20T14:00:00Z,league,77482558,League,1,unplayed,78,Brighton & Hove Albion,116,Ipswich Town,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19722052,2026-12-20,2026-12-20T16:30:00Z,league,77482558,League,1,unplayed,19,Arsenal,14,Manchester United,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19722049,2026-12-21,2026-12-21T20:00:00Z,league,77482558,League,10,unplayed,18,Chelsea,15,Aston Villa,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19722034,2026-12-26,2026-12-26T15:00:00Z,league,77482558,League,1,unplayed,6,Tottenham Hotspur,52,AFC Bournemouth,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19722035,2026-12-26,2026-12-26T20:00:00Z,league,77482558,League,1,unplayed,20,Newcastle United,9,Manchester City,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19722037,2026-12-26,2026-12-26T15:00:00Z,league,77482558,League,1,unplayed,116,Ipswich Town,236,Brentford,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19722038,2026-12-26,2026-12-26T17:30:00Z,league,77482558,League,1,unplayed,22,Hull City,8,Liverpool,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19722039,2026-12-26,2026-12-26T15:00:00Z,league,77482558,League,1,unplayed,11,Fulham,78,Brighton & Hove Albion,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19722040,2026-12-26,2026-12-26T15:00:00Z,league,77482558,League,1,unplayed,13,Everton,3,Sunderland,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19722043,2026-12-26,2026-12-26T12:30:00Z,league,77482558,League,1,unplayed,15,Aston Villa,71,Leeds United,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19722036,2026-12-27,2026-12-27T16:30:00Z,league,77482558,League,1,unplayed,14,Manchester United,63,Nottingham Forest,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19722041,2026-12-27,2026-12-27T19:00:00Z,league,77482558,League,1,unplayed,51,Crystal Palace,19,Arsenal,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19722042,2026-12-27,2026-12-27T14:00:00Z,league,77482558,League,1,unplayed,117,Coventry City,18,Chelsea,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19722024,2026-12-29,2026-12-29T19:30:00Z,league,77482558,League,1,unplayed,6,Tottenham Hotspur,78,Brighton & Hove Albion,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19722028,2026-12-29,2026-12-29T19:30:00Z,league,77482558,League,1,unplayed,22,Hull City,71,Leeds United,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19722030,2026-12-29,2026-12-29T20:15:00Z,league,77482558,League,1,unplayed,13,Everton,9,Manchester City,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19722025,2026-12-30,2026-12-30T19:30:00Z,league,77482558,League,1,unplayed,20,Newcastle United,63,Nottingham Forest,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19722026,2026-12-30,2026-12-30T19:30:00Z,league,77482558,League,1,unplayed,14,Manchester United,3,Sunderland,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19722027,2026-12-30,2026-12-30T20:15:00Z,league,77482558,League,1,unplayed,116,Ipswich Town,18,Chelsea,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19722029,2026-12-30,2026-12-30T19:30:00Z,league,77482558,League,1,unplayed,11,Fulham,19,Arsenal,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19722031,2026-12-30,2026-12-30T19:30:00Z,league,77482558,League,1,unplayed,51,Crystal Palace,52,AFC Bournemouth,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19722032,2026-12-30,2026-12-30T19:30:00Z,league,77482558,League,1,unplayed,117,Coventry City,236,Brentford,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19722033,2026-12-30,2026-12-30T20:15:00Z,league,77482558,League,1,unplayed,15,Aston Villa,8,Liverpool,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19722018,2027-01-01,2027-01-01T20:00:00Z,league,77482558,League,1,unplayed,71,Leeds United,13,Everton,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19722014,2027-01-02,2027-01-02T15:00:00Z,league,77482558,League,1,unplayed,3,Sunderland,22,Hull City,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19722015,2027-01-02,2027-01-02T15:00:00Z,league,77482558,League,1,unplayed,63,Nottingham Forest,11,Fulham,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19722017,2027-01-02,2027-01-02T15:00:00Z,league,77482558,League,1,unplayed,8,Liverpool,117,Coventry City,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19722020,2027-01-02,2027-01-02T12:30:00Z,league,77482558,League,1,unplayed,78,Brighton & Hove Albion,14,Manchester United,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19722021,2027-01-02,2027-01-02T15:00:00Z,league,77482558,League,1,unplayed,236,Brentford,51,Crystal Palace,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19722022,2027-01-02,2027-01-02T15:00:00Z,league,77482558,League,1,unplayed,19,Arsenal,116,Ipswich Town,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19722023,2027-01-02,2027-01-02T17:30:00Z,league,77482558,League,1,unplayed,52,AFC Bournemouth,15,Aston Villa,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19722016,2027-01-03,2027-01-03T16:30:00Z,league,77482558,League,1,unplayed,9,Manchester City,6,Tottenham Hotspur,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19722019,2027-01-03,2027-01-03T14:00:00Z,league,77482558,League,1,unplayed,18,Chelsea,20,Newcastle United,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19722004,2027-01-05,2027-01-05T20:15:00Z,league,77482558,League,1,unplayed,3,Sunderland,8,Liverpool,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19722005,2027-01-05,2027-01-05T19:30:00Z,league,77482558,League,1,unplayed,63,Nottingham Forest,22,Hull City,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19722010,2027-01-05,2027-01-05T19:30:00Z,league,77482558,League,1,unplayed,13,Everton,15,Aston Villa,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19722012,2027-01-05,2027-01-05T19:30:00Z,league,77482558,League,1,unplayed,78,Brighton & Hove Albion,52,AFC Bournemouth,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19722013,2027-01-05,2027-01-05T19:30:00Z,league,77482558,League,1,unplayed,19,Arsenal,236,Brentford,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19722007,2027-01-06,2027-01-06T20:15:00Z,league,77482558,League,1,unplayed,71,Leeds United,9,Manchester City,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19722008,2027-01-06,2027-01-06T19:30:00Z,league,77482558,League,1,unplayed,116,Ipswich Town,117,Coventry City,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19722009,2027-01-06,2027-01-06T19:30:00Z,league,77482558,League,1,unplayed,11,Fulham,6,Tottenham Hotspur,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19722011,2027-01-06,2027-01-06T19:30:00Z,league,77482558,League,1,unplayed,51,Crystal Palace,18,Chelsea,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19722006,2027-01-07,2027-01-07T20:00:00Z,league,77482558,League,1,unplayed,14,Manchester United,20,Newcastle United,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19721994,2027-01-16,2027-01-16T15:00:00Z,league,77482558,League,1,unplayed,6,Tottenham Hotspur,71,Leeds United,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19721995,2027-01-16,2027-01-16T15:00:00Z,league,77482558,League,1,unplayed,20,Newcastle United,11,Fulham,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19721996,2027-01-16,2027-01-16T15:00:00Z,league,77482558,League,1,unplayed,9,Manchester City,63,Nottingham Forest,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19721997,2027-01-16,2027-01-16T15:00:00Z,league,77482558,League,1,unplayed,8,Liverpool,51,Crystal Palace,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19721998,2027-01-16,2027-01-16T15:00:00Z,league,77482558,League,1,unplayed,22,Hull City,19,Arsenal,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19721999,2027-01-16,2027-01-16T15:00:00Z,league,77482558,League,1,unplayed,117,Coventry City,13,Everton,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19722000,2027-01-16,2027-01-16T15:00:00Z,league,77482558,League,1,unplayed,18,Chelsea,3,Sunderland,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19722001,2027-01-16,2027-01-16T15:00:00Z,league,77482558,League,1,unplayed,236,Brentford,78,Brighton & Hove Albion,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19722002,2027-01-16,2027-01-16T15:00:00Z,league,77482558,League,1,unplayed,15,Aston Villa,14,Manchester United,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19722003,2027-01-16,2027-01-16T15:00:00Z,league,77482558,League,1,unplayed,52,AFC Bournemouth,116,Ipswich Town,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19721984,2027-01-23,2027-01-23T15:00:00Z,league,77482558,League,1,unplayed,3,Sunderland,117,Coventry City,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19721985,2027-01-23,2027-01-23T15:00:00Z,league,77482558,League,1,unplayed,63,Nottingham Forest,52,AFC Bournemouth,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19721986,2027-01-23,2027-01-23T15:00:00Z,league,77482558,League,1,unplayed,14,Manchester United,8,Liverpool,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19721987,2027-01-23,2027-01-23T15:00:00Z,league,77482558,League,1,unplayed,71,Leeds United,18,Chelsea,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19721988,2027-01-23,2027-01-23T15:00:00Z,league,77482558,League,1,unplayed,116,Ipswich Town,22,Hull City,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19721989,2027-01-23,2027-01-23T15:00:00Z,league,77482558,League,1,unplayed,11,Fulham,15,Aston Villa,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19721990,2027-01-23,2027-01-23T15:00:00Z,league,77482558,League,1,unplayed,13,Everton,236,Brentford,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19721991,2027-01-23,2027-01-23T15:00:00Z,league,77482558,League,1,unplayed,51,Crystal Palace,6,Tottenham Hotspur,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19721992,2027-01-23,2027-01-23T15:00:00Z,league,77482558,League,1,unplayed,78,Brighton & Hove Albion,9,Manchester City,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19721993,2027-01-23,2027-01-23T15:00:00Z,league,77482558,League,1,unplayed,19,Arsenal,20,Newcastle United,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19721974,2027-01-30,2027-01-30T15:00:00Z,league,77482558,League,1,unplayed,6,Tottenham Hotspur,3,Sunderland,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19721975,2027-01-30,2027-01-30T15:00:00Z,league,77482558,League,1,unplayed,20,Newcastle United,78,Brighton & Hove Albion,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19721976,2027-01-30,2027-01-30T15:00:00Z,league,77482558,League,1,unplayed,9,Manchester City,19,Arsenal,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19721977,2027-01-30,2027-01-30T15:00:00Z,league,77482558,League,1,unplayed,8,Liverpool,13,Everton,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19721978,2027-01-30,2027-01-30T15:00:00Z,league,77482558,League,1,unplayed,22,Hull City,51,Crystal Palace,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19721979,2027-01-30,2027-01-30T15:00:00Z,league,77482558,League,1,unplayed,117,Coventry City,71,Leeds United,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19721980,2027-01-30,2027-01-30T15:00:00Z,league,77482558,League,1,unplayed,18,Chelsea,63,Nottingham Forest,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19721981,2027-01-30,2027-01-30T15:00:00Z,league,77482558,League,1,unplayed,236,Brentford,14,Manchester United,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19721982,2027-01-30,2027-01-30T15:00:00Z,league,77482558,League,1,unplayed,15,Aston Villa,116,Ipswich Town,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19721983,2027-01-30,2027-01-30T15:00:00Z,league,77482558,League,1,unplayed,52,AFC Bournemouth,11,Fulham,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19721964,2027-02-06,2027-02-06T15:00:00Z,league,77482558,League,1,unplayed,3,Sunderland,15,Aston Villa,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19721965,2027-02-06,2027-02-06T15:00:00Z,league,77482558,League,1,unplayed,63,Nottingham Forest,236,Brentford,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19721966,2027-02-06,2027-02-06T15:00:00Z,league,77482558,League,1,unplayed,14,Manchester United,18,Chelsea,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19721967,2027-02-06,2027-02-06T15:00:00Z,league,77482558,League,1,unplayed,71,Leeds United,52,AFC Bournemouth,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19721968,2027-02-06,2027-02-06T15:00:00Z,league,77482558,League,1,unplayed,116,Ipswich Town,6,Tottenham Hotspur,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19721969,2027-02-06,2027-02-06T15:00:00Z,league,77482558,League,1,unplayed,11,Fulham,9,Manchester City,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19721970,2027-02-06,2027-02-06T15:00:00Z,league,77482558,League,1,unplayed,13,Everton,20,Newcastle United,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19721971,2027-02-06,2027-02-06T15:00:00Z,league,77482558,League,1,unplayed,51,Crystal Palace,117,Coventry City,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19721972,2027-02-06,2027-02-06T15:00:00Z,league,77482558,League,1,unplayed,78,Brighton & Hove Albion,22,Hull City,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19721973,2027-02-06,2027-02-06T15:00:00Z,league,77482558,League,1,unplayed,19,Arsenal,8,Liverpool,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19721954,2027-02-10,2027-02-10T20:00:00Z,league,77482558,League,1,unplayed,6,Tottenham Hotspur,9,Manchester City,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19721955,2027-02-10,2027-02-10T20:00:00Z,league,77482558,League,1,unplayed,20,Newcastle United,18,Chelsea,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19721956,2027-02-10,2027-02-10T20:00:00Z,league,77482558,League,1,unplayed,14,Manchester United,78,Brighton & Hove Albion,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19721957,2027-02-10,2027-02-10T20:00:00Z,league,77482558,League,1,unplayed,116,Ipswich Town,19,Arsenal,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19721958,2027-02-10,2027-02-10T20:00:00Z,league,77482558,League,1,unplayed,22,Hull City,3,Sunderland,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19721959,2027-02-10,2027-02-10T20:00:00Z,league,77482558,League,1,unplayed,11,Fulham,63,Nottingham Forest,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19721960,2027-02-10,2027-02-10T20:00:00Z,league,77482558,League,1,unplayed,13,Everton,71,Leeds United,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19721961,2027-02-10,2027-02-10T20:00:00Z,league,77482558,League,1,unplayed,51,Crystal Palace,236,Brentford,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19721962,2027-02-10,2027-02-10T20:00:00Z,league,77482558,League,1,unplayed,117,Coventry City,8,Liverpool,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19721963,2027-02-10,2027-02-10T20:00:00Z,league,77482558,League,1,unplayed,15,Aston Villa,52,AFC Bournemouth,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19721944,2027-02-20,2027-02-20T15:00:00Z,league,77482558,League,1,unplayed,3,Sunderland,13,Everton,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19721945,2027-02-20,2027-02-20T15:00:00Z,league,77482558,League,1,unplayed,63,Nottingham Forest,14,Manchester United,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19721946,2027-02-20,2027-02-20T15:00:00Z,league,77482558,League,1,unplayed,9,Manchester City,20,Newcastle United,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19721947,2027-02-20,2027-02-20T15:00:00Z,league,77482558,League,1,unplayed,8,Liverpool,22,Hull City,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19721948,2027-02-20,2027-02-20T15:00:00Z,league,77482558,League,1,unplayed,71,Leeds United,15,Aston Villa,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19721949,2027-02-20,2027-02-20T15:00:00Z,league,77482558,League,1,unplayed,18,Chelsea,116,Ipswich Town,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19721950,2027-02-20,2027-02-20T15:00:00Z,league,77482558,League,1,unplayed,78,Brighton & Hove Albion,6,Tottenham Hotspur,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19721951,2027-02-20,2027-02-20T15:00:00Z,league,77482558,League,1,unplayed,236,Brentford,117,Coventry City,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19721952,2027-02-20,2027-02-20T15:00:00Z,league,77482558,League,1,unplayed,19,Arsenal,11,Fulham,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19721953,2027-02-20,2027-02-20T15:00:00Z,league,77482558,League,1,unplayed,52,AFC Bournemouth,51,Crystal Palace,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19721934,2027-02-27,2027-02-27T15:00:00Z,league,77482558,League,1,unplayed,6,Tottenham Hotspur,8,Liverpool,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19721935,2027-02-27,2027-02-27T15:00:00Z,league,77482558,League,1,unplayed,20,Newcastle United,236,Brentford,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19721936,2027-02-27,2027-02-27T15:00:00Z,league,77482558,League,1,unplayed,14,Manchester United,19,Arsenal,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19721937,2027-02-27,2027-02-27T15:00:00Z,league,77482558,League,1,unplayed,116,Ipswich Town,78,Brighton & Hove Albion,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19721938,2027-02-27,2027-02-27T15:00:00Z,league,77482558,League,1,unplayed,22,Hull City,9,Manchester City,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19721939,2027-02-27,2027-02-27T15:00:00Z,league,77482558,League,1,unplayed,11,Fulham,71,Leeds United,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19721940,2027-02-27,2027-02-27T15:00:00Z,league,77482558,League,1,unplayed,13,Everton,63,Nottingham Forest,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19721941,2027-02-27,2027-02-27T15:00:00Z,league,77482558,League,1,unplayed,51,Crystal Palace,3,Sunderland,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19721942,2027-02-27,2027-02-27T15:00:00Z,league,77482558,League,1,unplayed,117,Coventry City,52,AFC Bournemouth,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19721943,2027-02-27,2027-02-27T15:00:00Z,league,77482558,League,1,unplayed,15,Aston Villa,18,Chelsea,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19721924,2027-03-03,2027-03-03T20:00:00Z,league,77482558,League,1,unplayed,3,Sunderland,14,Manchester United,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19721925,2027-03-03,2027-03-03T20:00:00Z,league,77482558,League,1,unplayed,63,Nottingham Forest,20,Newcastle United,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19721926,2027-03-03,2027-03-03T20:00:00Z,league,77482558,League,1,unplayed,9,Manchester City,13,Everton,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19721927,2027-03-03,2027-03-03T20:00:00Z,league,77482558,League,1,unplayed,8,Liverpool,15,Aston Villa,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19721928,2027-03-03,2027-03-03T20:00:00Z,league,77482558,League,1,unplayed,71,Leeds United,22,Hull City,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19721929,2027-03-03,2027-03-03T20:00:00Z,league,77482558,League,1,unplayed,18,Chelsea,117,Coventry City,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19721930,2027-03-03,2027-03-03T20:00:00Z,league,77482558,League,1,unplayed,78,Brighton & Hove Albion,11,Fulham,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19721931,2027-03-03,2027-03-03T20:00:00Z,league,77482558,League,1,unplayed,236,Brentford,116,Ipswich Town,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19721932,2027-03-03,2027-03-03T20:00:00Z,league,77482558,League,1,unplayed,19,Arsenal,51,Crystal Palace,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19721933,2027-03-03,2027-03-03T20:00:00Z,league,77482558,League,1,unplayed,52,AFC Bournemouth,6,Tottenham Hotspur,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19721914,2027-03-13,2027-03-13T15:00:00Z,league,77482558,League,1,unplayed,6,Tottenham Hotspur,63,Nottingham Forest,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19721915,2027-03-13,2027-03-13T15:00:00Z,league,77482558,League,1,unplayed,3,Sunderland,236,Brentford,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19721916,2027-03-13,2027-03-13T15:00:00Z,league,77482558,League,1,unplayed,14,Manchester United,13,Everton,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19721917,2027-03-13,2027-03-13T15:00:00Z,league,77482558,League,1,unplayed,8,Liverpool,116,Ipswich Town,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19721918,2027-03-13,2027-03-13T15:00:00Z,league,77482558,League,1,unplayed,71,Leeds United,78,Brighton & Hove Albion,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19721919,2027-03-13,2027-03-13T15:00:00Z,league,77482558,League,1,unplayed,51,Crystal Palace,11,Fulham,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19721920,2027-03-13,2027-03-13T15:00:00Z,league,77482558,League,1,unplayed,117,Coventry City,9,Manchester City,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19721921,2027-03-13,2027-03-13T15:00:00Z,league,77482558,League,1,unplayed,18,Chelsea,19,Arsenal,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19721922,2027-03-13,2027-03-13T15:00:00Z,league,77482558,League,1,unplayed,15,Aston Villa,22,Hull City,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19721923,2027-03-13,2027-03-13T15:00:00Z,league,77482558,League,1,unplayed,52,AFC Bournemouth,20,Newcastle United,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19721904,2027-03-20,2027-03-20T15:00:00Z,league,77482558,League,1,unplayed,63,Nottingham Forest,15,Aston Villa,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19721905,2027-03-20,2027-03-20T15:00:00Z,league,77482558,League,1,unplayed,20,Newcastle United,71,Leeds United,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19721906,2027-03-20,2027-03-20T15:00:00Z,league,77482558,League,1,unplayed,9,Manchester City,14,Manchester United,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19721907,2027-03-20,2027-03-20T15:00:00Z,league,77482558,League,1,unplayed,116,Ipswich Town,51,Crystal Palace,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19721908,2027-03-20,2027-03-20T15:00:00Z,league,77482558,League,1,unplayed,22,Hull City,18,Chelsea,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19721909,2027-03-20,2027-03-20T15:00:00Z,league,77482558,League,1,unplayed,11,Fulham,8,Liverpool,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19721910,2027-03-20,2027-03-20T15:00:00Z,league,77482558,League,1,unplayed,13,Everton,6,Tottenham Hotspur,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19721911,2027-03-20,2027-03-20T15:00:00Z,league,77482558,League,1,unplayed,78,Brighton & Hove Albion,117,Coventry City,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19721912,2027-03-20,2027-03-20T15:00:00Z,league,77482558,League,1,unplayed,236,Brentford,52,AFC Bournemouth,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19721913,2027-03-20,2027-03-20T15:00:00Z,league,77482558,League,1,unplayed,19,Arsenal,3,Sunderland,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19721894,2027-04-10,2027-04-10T14:00:00Z,league,77482558,League,1,unplayed,6,Tottenham Hotspur,236,Brentford,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19721895,2027-04-10,2027-04-10T14:00:00Z,league,77482558,League,1,unplayed,3,Sunderland,116,Ipswich Town,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19721896,2027-04-10,2027-04-10T14:00:00Z,league,77482558,League,1,unplayed,14,Manchester United,22,Hull City,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19721897,2027-04-10,2027-04-10T14:00:00Z,league,77482558,League,1,unplayed,8,Liverpool,20,Newcastle United,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19721898,2027-04-10,2027-04-10T14:00:00Z,league,77482558,League,1,unplayed,71,Leeds United,63,Nottingham Forest,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19721899,2027-04-10,2027-04-10T14:00:00Z,league,77482558,League,1,unplayed,51,Crystal Palace,13,Everton,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19721900,2027-04-10,2027-04-10T14:00:00Z,league,77482558,League,1,unplayed,117,Coventry City,19,Arsenal,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19721901,2027-04-10,2027-04-10T14:00:00Z,league,77482558,League,1,unplayed,18,Chelsea,11,Fulham,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19721902,2027-04-10,2027-04-10T14:00:00Z,league,77482558,League,1,unplayed,15,Aston Villa,78,Brighton & Hove Albion,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19721903,2027-04-10,2027-04-10T14:00:00Z,league,77482558,League,1,unplayed,52,AFC Bournemouth,9,Manchester City,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19721884,2027-04-17,2027-04-17T14:00:00Z,league,77482558,League,1,unplayed,63,Nottingham Forest,8,Liverpool,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19721885,2027-04-17,2027-04-17T14:00:00Z,league,77482558,League,1,unplayed,20,Newcastle United,6,Tottenham Hotspur,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19721886,2027-04-17,2027-04-17T14:00:00Z,league,77482558,League,1,unplayed,9,Manchester City,51,Crystal Palace,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19721887,2027-04-17,2027-04-17T14:00:00Z,league,77482558,League,1,unplayed,116,Ipswich Town,14,Manchester United,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19721888,2027-04-17,2027-04-17T14:00:00Z,league,77482558,League,1,unplayed,22,Hull City,117,Coventry City,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19721889,2027-04-17,2027-04-17T14:00:00Z,league,77482558,League,1,unplayed,11,Fulham,3,Sunderland,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19721890,2027-04-17,2027-04-17T14:00:00Z,league,77482558,League,1,unplayed,13,Everton,52,AFC Bournemouth,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19721891,2027-04-17,2027-04-17T14:00:00Z,league,77482558,League,1,unplayed,78,Brighton & Hove Albion,18,Chelsea,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19721892,2027-04-17,2027-04-17T14:00:00Z,league,77482558,League,1,unplayed,236,Brentford,71,Leeds United,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19721893,2027-04-17,2027-04-17T14:00:00Z,league,77482558,League,1,unplayed,19,Arsenal,15,Aston Villa,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19721874,2027-04-24,2027-04-24T14:00:00Z,league,77482558,League,1,unplayed,6,Tottenham Hotspur,22,Hull City,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19721875,2027-04-24,2027-04-24T14:00:00Z,league,77482558,League,1,unplayed,63,Nottingham Forest,3,Sunderland,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19721876,2027-04-24,2027-04-24T14:00:00Z,league,77482558,League,1,unplayed,20,Newcastle United,116,Ipswich Town,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19721877,2027-04-24,2027-04-24T14:00:00Z,league,77482558,League,1,unplayed,14,Manchester United,51,Crystal Palace,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19721878,2027-04-24,2027-04-24T14:00:00Z,league,77482558,League,1,unplayed,71,Leeds United,8,Liverpool,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19721879,2027-04-24,2027-04-24T14:00:00Z,league,77482558,League,1,unplayed,13,Everton,78,Brighton & Hove Albion,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19721880,2027-04-24,2027-04-24T14:00:00Z,league,77482558,League,1,unplayed,18,Chelsea,9,Manchester City,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19721881,2027-04-24,2027-04-24T14:00:00Z,league,77482558,League,1,unplayed,236,Brentford,11,Fulham,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19721882,2027-04-24,2027-04-24T14:00:00Z,league,77482558,League,1,unplayed,15,Aston Villa,117,Coventry City,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19721883,2027-04-24,2027-04-24T14:00:00Z,league,77482558,League,1,unplayed,52,AFC Bournemouth,19,Arsenal,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19721864,2027-05-01,2027-05-01T14:00:00Z,league,77482558,League,1,unplayed,3,Sunderland,20,Newcastle United,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19721865,2027-05-01,2027-05-01T14:00:00Z,league,77482558,League,1,unplayed,9,Manchester City,236,Brentford,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19721866,2027-05-01,2027-05-01T14:00:00Z,league,77482558,League,1,unplayed,8,Liverpool,18,Chelsea,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19721867,2027-05-01,2027-05-01T14:00:00Z,league,77482558,League,1,unplayed,116,Ipswich Town,71,Leeds United,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19721868,2027-05-01,2027-05-01T14:00:00Z,league,77482558,League,1,unplayed,22,Hull City,52,AFC Bournemouth,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19721869,2027-05-01,2027-05-01T14:00:00Z,league,77482558,League,1,unplayed,11,Fulham,13,Everton,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19721870,2027-05-01,2027-05-01T14:00:00Z,league,77482558,League,1,unplayed,51,Crystal Palace,15,Aston Villa,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19721871,2027-05-01,2027-05-01T14:00:00Z,league,77482558,League,1,unplayed,117,Coventry City,14,Manchester United,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19721872,2027-05-01,2027-05-01T14:00:00Z,league,77482558,League,1,unplayed,78,Brighton & Hove Albion,63,Nottingham Forest,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19721873,2027-05-01,2027-05-01T14:00:00Z,league,77482558,League,1,unplayed,19,Arsenal,6,Tottenham Hotspur,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19721854,2027-05-08,2027-05-08T14:00:00Z,league,77482558,League,1,unplayed,6,Tottenham Hotspur,18,Chelsea,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19721855,2027-05-08,2027-05-08T14:00:00Z,league,77482558,League,1,unplayed,63,Nottingham Forest,51,Crystal Palace,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19721856,2027-05-08,2027-05-08T14:00:00Z,league,77482558,League,1,unplayed,20,Newcastle United,117,Coventry City,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19721857,2027-05-08,2027-05-08T14:00:00Z,league,77482558,League,1,unplayed,9,Manchester City,8,Liverpool,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19721858,2027-05-08,2027-05-08T14:00:00Z,league,77482558,League,1,unplayed,71,Leeds United,19,Arsenal,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19721859,2027-05-08,2027-05-08T14:00:00Z,league,77482558,League,1,unplayed,11,Fulham,116,Ipswich Town,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19721860,2027-05-08,2027-05-08T14:00:00Z,league,77482558,League,1,unplayed,13,Everton,22,Hull City,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19721861,2027-05-08,2027-05-08T14:00:00Z,league,77482558,League,1,unplayed,78,Brighton & Hove Albion,3,Sunderland,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19721862,2027-05-08,2027-05-08T14:00:00Z,league,77482558,League,1,unplayed,236,Brentford,15,Aston Villa,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19721863,2027-05-08,2027-05-08T14:00:00Z,league,77482558,League,1,unplayed,52,AFC Bournemouth,14,Manchester United,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19721844,2027-05-15,2027-05-15T14:00:00Z,league,77482558,League,1,unplayed,3,Sunderland,52,AFC Bournemouth,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19721845,2027-05-15,2027-05-15T14:00:00Z,league,77482558,League,1,unplayed,14,Manchester United,71,Leeds United,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19721846,2027-05-15,2027-05-15T14:00:00Z,league,77482558,League,1,unplayed,8,Liverpool,236,Brentford,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19721847,2027-05-15,2027-05-15T14:00:00Z,league,77482558,League,1,unplayed,116,Ipswich Town,9,Manchester City,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19721848,2027-05-15,2027-05-15T14:00:00Z,league,77482558,League,1,unplayed,22,Hull City,11,Fulham,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19721849,2027-05-15,2027-05-15T14:00:00Z,league,77482558,League,1,unplayed,51,Crystal Palace,78,Brighton & Hove Albion,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19721850,2027-05-15,2027-05-15T14:00:00Z,league,77482558,League,1,unplayed,117,Coventry City,6,Tottenham Hotspur,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19721851,2027-05-15,2027-05-15T14:00:00Z,league,77482558,League,1,unplayed,18,Chelsea,13,Everton,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19721852,2027-05-15,2027-05-15T14:00:00Z,league,77482558,League,1,unplayed,15,Aston Villa,20,Newcastle United,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19721853,2027-05-15,2027-05-15T14:00:00Z,league,77482558,League,1,unplayed,19,Arsenal,63,Nottingham Forest,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19721834,2027-05-23,2027-05-23T14:00:00Z,league,77482558,League,1,unplayed,6,Tottenham Hotspur,14,Manchester United,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19721835,2027-05-23,2027-05-23T14:00:00Z,league,77482558,League,1,unplayed,63,Nottingham Forest,116,Ipswich Town,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19721836,2027-05-23,2027-05-23T14:00:00Z,league,77482558,League,1,unplayed,20,Newcastle United,51,Crystal Palace,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19721837,2027-05-23,2027-05-23T14:00:00Z,league,77482558,League,1,unplayed,9,Manchester City,15,Aston Villa,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19721838,2027-05-23,2027-05-23T14:00:00Z,league,77482558,League,1,unplayed,71,Leeds United,3,Sunderland,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19721839,2027-05-23,2027-05-23T14:00:00Z,league,77482558,League,1,unplayed,11,Fulham,117,Coventry City,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19721840,2027-05-23,2027-05-23T14:00:00Z,league,77482558,League,1,unplayed,13,Everton,19,Arsenal,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19721841,2027-05-23,2027-05-23T14:00:00Z,league,77482558,League,1,unplayed,78,Brighton & Hove Albion,8,Liverpool,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19721842,2027-05-23,2027-05-23T14:00:00Z,league,77482558,League,1,unplayed,236,Brentford,22,Hull City,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19721843,2027-05-23,2027-05-23T14:00:00Z,league,77482558,League,1,unplayed,52,AFC Bournemouth,18,Chelsea,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19721824,2027-05-30,2027-05-30T15:00:00Z,league,77482558,League,1,unplayed,3,Sunderland,9,Manchester City,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19721825,2027-05-30,2027-05-30T15:00:00Z,league,77482558,League,1,unplayed,14,Manchester United,11,Fulham,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19721826,2027-05-30,2027-05-30T15:00:00Z,league,77482558,League,1,unplayed,8,Liverpool,52,AFC Bournemouth,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19721827,2027-05-30,2027-05-30T15:00:00Z,league,77482558,League,1,unplayed,116,Ipswich Town,13,Everton,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19721828,2027-05-30,2027-05-30T15:00:00Z,league,77482558,League,1,unplayed,22,Hull City,20,Newcastle United,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19721829,2027-05-30,2027-05-30T15:00:00Z,league,77482558,League,1,unplayed,51,Crystal Palace,71,Leeds United,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19721830,2027-05-30,2027-05-30T15:00:00Z,league,77482558,League,1,unplayed,117,Coventry City,63,Nottingham Forest,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19721831,2027-05-30,2027-05-30T15:00:00Z,league,77482558,League,1,unplayed,18,Chelsea,236,Brentford,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19721832,2027-05-30,2027-05-30T15:00:00Z,league,77482558,League,1,unplayed,15,Aston Villa,6,Tottenham Hotspur,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19721833,2027-05-30,2027-05-30T15:00:00Z,league,77482558,League,1,unplayed,19,Arsenal,78,Brighton & Hove Albion,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks

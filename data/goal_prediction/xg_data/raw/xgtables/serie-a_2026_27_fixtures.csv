@@ -1,0 +1,381 @@
+fixture_id,date,kickoff_utc,phase,stage_id,stage,state_id,status,home_id,home,away_id,away,home_goals,away_goals,home_xg,away_xg,home_xpts,away_xpts,home_shots,away_shots,home_shots_on_target,away_shots_on_target,home_goals_90,away_goals_90,home_penalties,away_penalties,home_played_goals,away_played_goals,awarded_winner,result_note,source,home_derived,away_derived,divergence_status,review_basis,review_cohort,team_xg_source
+19713609,2026-08-22,2026-08-22T16:30:00Z,league,77482399,League,5,full_time,346,Udinese,268,Como,1.0,1.0,1.6323999999999999,1.8489,1.25,1.52,17.0,20.0,3.0,6.0,1.0,1.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19713612,2026-08-22,2026-08-22T18:45:00Z,league,77482399,League,5,full_time,398,Parma,585,Cagliari,0.0,1.0,0.8673,1.2511,1.06,1.65,13.0,14.0,2.0,5.0,0.0,1.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19713613,2026-08-22,2026-08-22T16:30:00Z,league,77482399,League,5,full_time,2930,Inter,1628,Monza,4.0,1.0,1.1974,1.1096,1.42,1.29,13.0,7.0,5.0,3.0,4.0,1.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19713614,2026-08-22,2026-08-22T18:45:00Z,league,77482399,League,5,full_time,102,Genoa,597,Napoli,0.0,2.0,0.6343,0.9238,1.07,1.57,11.0,13.0,2.0,4.0,0.0,2.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19713608,2026-08-23,2026-08-23T16:30:00Z,league,77482399,League,5,full_time,267,Venezia,7790,Lecce,0.0,2.0,2.2093,1.9028999999999998,1.57,1.23,19.0,12.0,7.0,5.0,0.0,2.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19713610,2026-08-23,2026-08-23T18:45:00Z,league,77482399,League,5,full_time,613,Torino,113,AC Milan,1.0,2.0,1.1306,2.5434,0.62,2.21,8.0,19.0,1.0,4.0,1.0,2.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19713615,2026-08-23,2026-08-23T16:30:00Z,league,77482399,League,5,full_time,4070,Frosinone,625,Juventus,0.0,1.0,0.5475,1.9586000000000001,0.48,2.33,11.0,20.0,2.0,5.0,0.0,1.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19713617,2026-08-23,2026-08-23T18:45:00Z,league,77482399,League,5,full_time,708,Atalanta,2714,Sassuolo,2.0,1.0,0.9007000000000001,2.5441000000000003,0.49,2.35,14.0,22.0,7.0,8.0,2.0,1.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19713611,2026-08-24,2026-08-24T18:45:00Z,league,77482399,League,5,full_time,37,Roma,109,Fiorentina,4.0,0.0,3.101,0.3559,2.78,0.14,17.0,9.0,8.0,4.0,4.0,0.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19713616,2026-08-24,2026-08-24T16:30:00Z,league,77482399,League,5,full_time,8513,Bologna,43,Lazio,0.0,1.0,2.3065,0.6405,2.41,0.42,14.0,10.0,5.0,3.0,0.0,1.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19713601,2026-08-28,2026-08-28T18:45:00Z,league,77482399,League,5,full_time,113,AC Milan,267,Venezia,2.0,0.0,2.4445,1.0314,2.23,0.6,16.0,9.0,5.0,2.0,2.0,0.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19713598,2026-08-29,2026-08-29T16:30:00Z,league,77482399,League,5,full_time,2714,Sassuolo,613,Torino,2.0,1.0,2.1323,1.1157000000000001,2.02,0.78,19.0,10.0,7.0,4.0,2.0,1.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19713600,2026-08-29,2026-08-29T16:30:00Z,league,77482399,League,5,full_time,1628,Monza,346,Udinese,2.0,3.0,1.6072000000000002,1.0993,1.72,1.03,15.0,12.0,5.0,5.0,2.0,3.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19713604,2026-08-29,2026-08-29T18:45:00Z,league,77482399,League,5,full_time,625,Juventus,398,Parma,2.0,0.0,1.6378,0.3159,2.35,0.43,21.0,4.0,6.0,3.0,2.0,0.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19713605,2026-08-29,2026-08-29T16:30:00Z,league,77482399,League,5,full_time,109,Fiorentina,4070,Frosinone,0.0,3.0,2.2759,1.5839,1.8,1.0,25.0,12.0,4.0,6.0,0.0,3.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19713599,2026-08-30,2026-08-30T16:30:00Z,league,77482399,League,5,full_time,597,Napoli,268,Como,1.0,2.0,1.8821,1.1496,1.86,0.92,13.0,21.0,2.0,6.0,1.0,2.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19713603,2026-08-30,2026-08-30T18:45:00Z,league,77482399,League,5,full_time,43,Lazio,102,Genoa,1.0,0.0,1.1909,0.5851,1.84,0.86,15.0,8.0,2.0,1.0,1.0,0.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19713606,2026-08-30,2026-08-30T18:45:00Z,league,77482399,League,5,full_time,585,Cagliari,2930,Inter,0.0,1.0,0.5748,3.2840999999999996,0.19,2.73,10.0,31.0,0.0,7.0,0.0,1.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19713602,2026-08-31,2026-08-31T16:30:00Z,league,77482399,League,5,full_time,7790,Lecce,37,Roma,0.0,4.0,0.7695,2.5286,0.43,2.42,7.0,15.0,3.0,8.0,0.0,4.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19713607,2026-08-31,2026-08-31T18:45:00Z,league,77482399,League,5,full_time,708,Atalanta,8513,Bologna,1.0,0.0,0.255,0.7908,0.76,1.81,6.0,16.0,2.0,3.0,1.0,0.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19713593,2026-09-04,2026-09-04T18:45:00Z,league,77482399,League,5,full_time,102,Genoa,268,Como,1.0,4.0,1.1337,1.8245,0.93,1.83,11.0,20.0,2.0,9.0,1.0,4.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19713589,2026-09-05,2026-09-05T18:45:00Z,league,77482399,League,5,full_time,37,Roma,708,Atalanta,2.0,1.0,3.2654,0.9736,2.55,0.34,39.0,6.0,10.0,2.0,2.0,1.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19713592,2026-09-05,2026-09-05T16:00:00Z,league,77482399,League,5,full_time,2930,Inter,597,Napoli,3.0,2.0,4.3866,1.9087999999999998,2.46,0.44,29.0,16.0,8.0,7.0,3.0,2.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19713595,2026-09-05,2026-09-05T13:00:00Z,league,77482399,League,5,full_time,109,Fiorentina,613,Torino,1.0,2.0,1.4975,0.8389,1.84,0.9,14.0,7.0,6.0,4.0,1.0,2.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19713590,2026-09-06,2026-09-06T13:00:00Z,league,77482399,League,5,full_time,398,Parma,1628,Monza,1.0,1.0,1.0875,1.387,1.15,1.58,7.0,16.0,3.0,5.0,1.0,1.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19713591,2026-09-06,2026-09-06T18:45:00Z,league,77482399,League,5,full_time,625,Juventus,113,AC Milan,1.0,1.0,1.3719999999999999,0.1078,2.39,0.35,14.0,3.0,5.0,1.0,1.0,1.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19713594,2026-09-06,2026-09-06T13:00:00Z,league,77482399,League,5,full_time,4070,Frosinone,267,Venezia,3.0,2.0,1.4855,2.2175,0.97,1.83,13.0,15.0,8.0,4.0,3.0,2.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19713597,2026-09-06,2026-09-06T16:00:00Z,league,77482399,League,5,full_time,8513,Bologna,2714,Sassuolo,2.0,2.0,2.3409,1.4888000000000001,1.89,0.91,21.0,15.0,5.0,6.0,2.0,2.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19713588,2026-09-07,2026-09-07T18:45:00Z,league,77482399,League,5,full_time,346,Udinese,43,Lazio,1.0,2.0,0.9572,1.8592,0.79,1.98,10.0,19.0,6.0,6.0,1.0,2.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19713596,2026-09-07,2026-09-07T16:30:00Z,league,77482399,League,5,full_time,585,Cagliari,7790,Lecce,1.0,0.0,1.3032,0.8668,1.68,1.03,20.0,10.0,9.0,3.0,1.0,0.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19713578,2026-09-11,2026-09-11T18:45:00Z,league,77482399,League,5,full_time,267,Venezia,109,Fiorentina,2.0,4.0,0.6354000000000001,2.9915,0.26,2.63,10.0,19.0,3.0,10.0,2.0,4.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19713583,2026-09-12,2026-09-12T16:00:00Z,league,77482399,League,5,full_time,43,Lazio,113,AC Milan,2.0,2.0,1.7139,1.4008,1.58,1.18,8.0,16.0,6.0,7.0,2.0,2.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19713585,2026-09-12,2026-09-12T13:00:00Z,league,77482399,League,5,full_time,102,Genoa,4070,Frosinone,1.0,1.0,1.9498000000000004,1.8936,1.43,1.36,17.0,26.0,5.0,6.0,1.0,1.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19713587,2026-09-12,2026-09-12T18:45:00Z,league,77482399,League,5,full_time,708,Atalanta,585,Cagliari,1.0,2.0,1.5836000000000001,1.1242,1.69,1.06,22.0,5.0,4.0,5.0,1.0,2.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19713580,2026-09-13,2026-09-13T18:45:00Z,league,77482399,League,5,full_time,2714,Sassuolo,625,Juventus,3.0,2.0,1.0803,1.2988,1.2,1.52,10.0,19.0,6.0,8.0,3.0,2.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19713581,2026-09-13,2026-09-13T16:00:00Z,league,77482399,League,5,full_time,597,Napoli,8513,Bologna,1.0,0.0,1.2400000000000002,0.2713,2.16,0.54,14.0,5.0,3.0,2.0,1.0,0.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19713582,2026-09-13,2026-09-13T13:00:00Z,league,77482399,League,5,full_time,7790,Lecce,1628,Monza,3.0,2.0,1.214,2.8657000000000004,0.55,2.29,7.0,19.0,3.0,11.0,3.0,2.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19713579,2026-09-14,2026-09-14T16:30:00Z,league,77482399,League,5,full_time,613,Torino,37,Roma,0.0,2.0,0.7478,2.0239,0.58,2.22,8.0,14.0,3.0,5.0,0.0,2.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19713584,2026-09-14,2026-09-14T18:45:00Z,league,77482399,League,5,full_time,2930,Inter,346,Udinese,5.0,3.0,2.8274,0.7601,2.53,0.35,27.0,6.0,12.0,5.0,5.0,3.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19713586,2026-09-14,2026-09-14T16:30:00Z,league,77482399,League,5,full_time,268,Como,398,Parma,2.0,1.0,2.7214,1.3147,2.18,0.66,29.0,12.0,7.0,4.0,2.0,1.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19713572,2026-09-18,2026-09-18T18:45:00Z,league,77482399,League,5,full_time,1628,Monza,2714,Sassuolo,2.0,1.0,1.696,1.8088,1.32,1.46,15.0,20.0,6.0,8.0,2.0,1.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19713568,2026-09-19,2026-09-19T18:45:00Z,league,77482399,League,5,full_time,267,Venezia,43,Lazio,0.0,2.0,1.8988,1.9303,1.38,1.41,17.0,12.0,6.0,2.0,0.0,2.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19713569,2026-09-19,2026-09-19T13:00:00Z,league,77482399,League,5,full_time,346,Udinese,585,Cagliari,0.0,1.0,2.0392,0.4639,2.42,0.4,26.0,5.0,5.0,2.0,0.0,1.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19713570,2026-09-19,2026-09-19T16:00:00Z,league,77482399,League,5,full_time,37,Roma,2930,Inter,2.0,2.0,1.8329,2.4240000000000004,1.08,1.73,18.0,16.0,4.0,5.0,2.0,2.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19713577,2026-09-19,2026-09-19T13:00:00Z,league,77482399,League,5,full_time,8513,Bologna,613,Torino,1.0,1.0,0.9852000000000001,0.8473,1.45,1.23,11.0,14.0,1.0,3.0,1.0,1.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19713571,2026-09-20,2026-09-20T13:00:00Z,league,77482399,League,5,full_time,398,Parma,102,Genoa,2.0,1.0,0.5038,0.4777,1.29,1.24,5.0,12.0,2.0,5.0,2.0,1.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19713573,2026-09-20,2026-09-20T18:45:00Z,league,77482399,League,5,full_time,113,AC Milan,7790,Lecce,3.0,0.0,1.2867,0.3075,2.15,0.56,10.0,6.0,4.0,3.0,3.0,0.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19713574,2026-09-20,2026-09-20T16:00:00Z,league,77482399,League,5,full_time,625,Juventus,708,Atalanta,2.0,0.0,1.3581,0.9778,1.64,1.08,14.0,11.0,5.0,2.0,2.0,0.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19713575,2026-09-20,2026-09-20T13:00:00Z,league,77482399,League,5,full_time,4070,Frosinone,268,Como,2.0,0.0,2.4545,1.9353,1.69,1.12,22.0,27.0,6.0,8.0,2.0,0.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19713576,2026-09-20,2026-09-20T10:30:00Z,league,77482399,League,5,full_time,109,Fiorentina,597,Napoli,1.0,1.0,1.5178,1.4712999999999998,1.41,1.35,17.0,13.0,4.0,5.0,1.0,1.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19713560,2026-10-10,2026-10-10T18:45:00Z,league,77482399,League,5,full_time,597,Napoli,4070,Frosinone,3.0,0.0,3.1346,1.028,2.49,0.39,19.0,17.0,8.0,1.0,3.0,0.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19713563,2026-10-10,2026-10-10T16:00:00Z,league,77482399,League,5,full_time,2930,Inter,398,Parma,3.0,0.0,2.7255000000000003,0.48240000000000005,2.64,0.25,19.0,9.0,6.0,2.0,3.0,0.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19713564,2026-10-10,2026-10-10T13:00:00Z,league,77482399,League,5,full_time,102,Genoa,109,Fiorentina,2.0,1.0,1.0205,1.1707,1.24,1.47,10.0,13.0,4.0,3.0,2.0,1.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19713559,2026-10-11,2026-10-11T16:00:00Z,league,77482399,League,5,full_time,2714,Sassuolo,113,AC Milan,1.0,1.0,1.1384,1.2685000000000002,1.27,1.46,10.0,11.0,4.0,6.0,1.0,1.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19713561,2026-10-11,2026-10-11T13:00:00Z,league,77482399,League,5,full_time,7790,Lecce,8513,Bologna,1.0,2.0,1.2689,1.7754,1.06,1.71,19.0,9.0,5.0,5.0,1.0,2.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19713562,2026-10-11,2026-10-11T13:00:00Z,league,77482399,League,5,full_time,43,Lazio,1628,Monza,3.0,1.0,1.7008999999999999,1.2844000000000002,1.65,1.11,17.0,14.0,7.0,6.0,3.0,1.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19713565,2026-10-11,2026-10-11T10:30:00Z,league,77482399,League,5,full_time,268,Como,37,Roma,0.0,0.0,1.457,0.7381,1.9,0.83,19.0,9.0,4.0,2.0,0.0,0.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19713566,2026-10-11,2026-10-11T18:45:00Z,league,77482399,League,5,full_time,585,Cagliari,625,Juventus,1.0,1.0,0.5359,2.0290999999999997,0.45,2.37,4.0,22.0,2.0,10.0,1.0,1.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19713558,2026-10-12,2026-10-12T18:45:00Z,league,77482399,League,5,full_time,613,Torino,346,Udinese,2.0,1.0,1.7427000000000001,0.7992,2.03,0.74,12.0,15.0,4.0,1.0,2.0,1.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19713567,2026-10-12,2026-10-12T16:30:00Z,league,77482399,League,5,full_time,708,Atalanta,267,Venezia,3.0,1.0,1.9653,2.1639,1.29,1.51,22.0,19.0,11.0,4.0,3.0,1.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19713555,2026-10-16,2026-10-16T18:45:00Z,league,77482399,League,5,full_time,4070,Frosinone,2714,Sassuolo,4.0,2.0,2.1013,1.5501,1.72,1.06,21.0,14.0,10.0,6.0,4.0,2.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19713548,2026-10-17,2026-10-17T13:00:00Z,league,77482399,League,5,full_time,267,Venezia,597,Napoli,1.0,0.0,1.0529,2.4221000000000004,0.62,2.2,9.0,29.0,4.0,10.0,1.0,0.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19713550,2026-10-17,2026-10-17T18:45:00Z,league,77482399,League,5,full_time,37,Roma,102,Genoa,2.0,0.0,1.6292,0.6063999999999999,2.11,0.65,15.0,9.0,5.0,1.0,2.0,0.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19713557,2026-10-17,2026-10-17T16:00:00Z,league,77482399,League,5,full_time,8513,Bologna,2930,Inter,1.0,3.0,1.052,2.6477,0.54,2.3,11.0,17.0,4.0,8.0,1.0,3.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19713549,2026-10-18,2026-10-18T10:30:00Z,league,77482399,League,5,full_time,346,Udinese,7790,Lecce,0.0,3.0,0.43279999999999996,2.573,0.25,2.63,14.0,17.0,2.0,11.0,0.0,3.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19713553,2026-10-18,2026-10-18T16:00:00Z,league,77482399,League,5,full_time,113,AC Milan,708,Atalanta,3.0,2.0,2.7075,1.1031,2.29,0.55,11.0,12.0,6.0,4.0,3.0,2.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19713554,2026-10-18,2026-10-18T18:45:00Z,league,77482399,League,5,full_time,625,Juventus,43,Lazio,0.0,3.0,1.2496,0.5612,1.9,0.8,9.0,9.0,2.0,3.0,0.0,3.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19713556,2026-10-18,2026-10-18T13:00:00Z,league,77482399,League,5,full_time,109,Fiorentina,268,Como,1.0,3.0,1.8042,1.8014999999999999,1.39,1.39,19.0,16.0,7.0,8.0,1.0,3.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19713551,2026-10-19,2026-10-19T18:45:00Z,league,77482399,League,5,full_time,398,Parma,613,Torino,0.0,3.0,1.8376,1.2911000000000001,1.73,1.03,25.0,9.0,8.0,3.0,0.0,3.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19713552,2026-10-19,2026-10-19T16:30:00Z,league,77482399,League,5,full_time,1628,Monza,585,Cagliari,4.0,0.0,1.3916,2.0513,0.99,1.8,14.0,16.0,6.0,5.0,4.0,0.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19713539,2026-10-23,2026-10-23T18:45:00Z,league,77482399,League,5,full_time,613,Torino,1628,Monza,3.0,2.0,1.3909,0.3752,2.16,0.57,17.0,7.0,7.0,3.0,3.0,2.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19713540,2026-10-24,2026-10-24T16:00:00Z,league,77482399,League,5,full_time,597,Napoli,37,Roma,3.0,3.0,2.3364999999999996,1.8788999999999998,1.66,1.14,15.0,24.0,9.0,4.0,3.0,3.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19713542,2026-10-24,2026-10-24T18:45:00Z,league,77482399,League,5,full_time,43,Lazio,398,Parma,2.0,1.0,1.8856000000000002,0.7976000000000001,2.11,0.67,21.0,10.0,5.0,4.0,2.0,1.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19713545,2026-10-24,2026-10-24T13:00:00Z,league,77482399,League,5,full_time,268,Como,2714,Sassuolo,2.0,0.0,1.9113,0.4573,2.37,0.43,14.0,7.0,6.0,0.0,2.0,0.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19713546,2026-10-24,2026-10-24T13:00:00Z,league,77482399,League,5,full_time,585,Cagliari,8513,Bologna,0.0,2.0,0.6417999999999999,1.477,0.75,1.99,4.0,10.0,1.0,5.0,0.0,2.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19713538,2026-10-25,2026-10-25T19:45:00Z,league,77482399,League,5,full_time,346,Udinese,113,AC Milan,0.0,2.0,0.5415000000000001,3.0999999999999996,0.21,2.7,12.0,19.0,5.0,7.0,0.0,2.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19713541,2026-10-25,2026-10-25T17:00:00Z,league,77482399,League,5,full_time,7790,Lecce,625,Juventus,0.0,2.0,1.065,0.7277,1.61,1.06,16.0,8.0,4.0,2.0,0.0,2.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19713543,2026-10-25,2026-10-25T11:30:00Z,league,77482399,League,5,full_time,2930,Inter,109,Fiorentina,2.0,1.0,3.6536,0.35919999999999996,2.86,0.09,33.0,7.0,11.0,2.0,2.0,1.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19713544,2026-10-25,2026-10-25T14:00:00Z,league,77482399,League,5,full_time,102,Genoa,267,Venezia,1.0,0.0,0.38859999999999995,1.7062,0.45,2.33,7.0,19.0,4.0,5.0,1.0,0.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19713547,2026-10-25,2026-10-25T14:00:00Z,league,77482399,League,5,full_time,708,Atalanta,4070,Frosinone,4.0,4.0,4.4241,1.6513,2.57,0.34,22.0,24.0,9.0,10.0,4.0,4.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19713529,2026-10-27,2026-10-27T19:45:00Z,league,77482399,League,5,full_time,613,Torino,268,Como,1.0,3.0,1.1317,2.0823,0.81,1.98,11.0,18.0,5.0,5.0,1.0,3.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19713530,2026-10-27,2026-10-27T17:30:00Z,league,77482399,League,5,full_time,2714,Sassuolo,43,Lazio,2.0,6.0,0.6415,3.2596999999999996,0.22,2.69,9.0,16.0,1.0,8.0,2.0,6.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19713531,2026-10-27,2026-10-27T19:45:00Z,league,77482399,League,5,full_time,37,Roma,585,Cagliari,4.0,2.0,2.9085,2.2072000000000003,1.77,1.06,20.0,19.0,8.0,8.0,4.0,2.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19713528,2026-10-28,2026-10-28T17:30:00Z,league,77482399,League,5,full_time,267,Venezia,2930,Inter,0.0,2.0,1.3234000000000001,2.1154,0.92,1.88,12.0,16.0,4.0,2.0,0.0,2.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19713532,2026-10-28,2026-10-28T17:30:00Z,league,77482399,League,5,full_time,398,Parma,346,Udinese,0.0,0.0,1.1851,1.6519,1.06,1.69,8.0,20.0,2.0,5.0,0.0,0.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19713533,2026-10-28,2026-10-28T19:45:00Z,league,77482399,League,5,full_time,1628,Monza,597,Napoli,1.0,4.0,1.0184,1.8152,0.86,1.91,12.0,16.0,5.0,7.0,1.0,4.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19713534,2026-10-28,2026-10-28T17:30:00Z,league,77482399,League,5,full_time,113,AC Milan,8513,Bologna,2.0,4.0,1.0812,1.26,1.23,1.49,8.0,9.0,3.0,5.0,2.0,4.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19713535,2026-10-28,2026-10-28T19:45:00Z,league,77482399,League,5,full_time,102,Genoa,625,Juventus,2.0,0.0,1.2932000000000001,1.5343,1.21,1.54,14.0,17.0,2.0,4.0,2.0,0.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19713536,2026-10-29,2026-10-29T17:30:00Z,league,77482399,League,5,full_time,4070,Frosinone,7790,Lecce,5.0,1.0,3.4374,1.4195,2.39,0.48,26.0,15.0,9.0,6.0,5.0,1.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19713537,2026-10-29,2026-10-29T19:45:00Z,league,77482399,League,5,full_time,109,Fiorentina,708,Atalanta,2.0,2.0,1.9476,1.1196000000000002,1.92,0.86,26.0,10.0,4.0,5.0,2.0,2.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19713518,2026-10-31,2026-10-31T17:00:00Z,league,77482399,League,5,full_time,346,Udinese,37,Roma,2.0,5.0,1.1915,2.2027,0.79,2.01,15.0,14.0,7.0,9.0,2.0,5.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19713520,2026-10-31,2026-10-31T19:45:00Z,league,77482399,League,5,full_time,113,AC Milan,2930,Inter,3.0,1.0,0.5086999999999999,1.6090000000000002,0.58,2.18,7.0,19.0,4.0,8.0,3.0,1.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19713526,2026-10-31,2026-10-31T14:00:00Z,league,77482399,League,5,full_time,8513,Bologna,1628,Monza,2.0,1.0,2.222,1.8273000000000001,1.62,1.17,10.0,6.0,5.0,4.0,2.0,1.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19713521,2026-11-01,2026-11-01T17:00:00Z,league,77482399,League,5,full_time,7790,Lecce,102,Genoa,1.0,2.0,1.3344,1.5043,1.26,1.49,18.0,13.0,7.0,3.0,1.0,2.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19713522,2026-11-01,2026-11-01T14:00:00Z,league,77482399,League,5,full_time,43,Lazio,585,Cagliari,2.0,1.0,1.3117999999999999,1.2656000000000003,1.4,1.34,11.0,9.0,4.0,3.0,2.0,1.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19713523,2026-11-01,2026-11-01T19:45:00Z,league,77482399,League,5,full_time,625,Juventus,597,Napoli,2.0,0.0,1.1040999999999999,0.7458999999999999,1.63,1.05,18.0,8.0,4.0,1.0,2.0,0.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19713524,2026-11-01,2026-11-01T14:00:00Z,league,77482399,League,5,full_time,4070,Frosinone,613,Torino,2.0,0.0,2.4005,0.8933,2.29,0.54,20.0,12.0,8.0,3.0,2.0,0.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19713525,2026-11-01,2026-11-01T11:30:00Z,league,77482399,League,5,full_time,268,Como,267,Venezia,1.0,0.0,1.8089,0.235,2.49,0.32,19.0,7.0,4.0,1.0,1.0,0.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19713519,2026-11-02,2026-11-02T17:30:00Z,league,77482399,League,5,full_time,2714,Sassuolo,109,Fiorentina,2.0,4.0,0.6546,2.0839,0.5,2.31,7.0,15.0,2.0,6.0,2.0,4.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19713527,2026-11-02,2026-11-02T19:45:00Z,league,77482399,League,5,full_time,708,Atalanta,398,Parma,0.0,3.0,2.8190999999999997,0.4577,2.68,0.22,20.0,6.0,6.0,3.0,0.0,3.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19713508,2026-11-06,2026-11-06T19:45:00Z,league,77482399,League,5,full_time,267,Venezia,346,Udinese,2.0,1.0,1.2761000000000002,1.0966,1.49,1.23,15.0,13.0,4.0,5.0,2.0,1.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19713509,2026-11-07,2026-11-07T14:00:00Z,league,77482399,League,5,full_time,613,Torino,7790,Lecce,1.0,1.0,0.8888,0.2194,1.94,0.66,9.0,6.0,2.0,1.0,1.0,1.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19713510,2026-11-07,2026-11-07T19:45:00Z,league,77482399,League,5,full_time,37,Roma,2714,Sassuolo,3.0,0.0,3.3613,0.44279999999999997,2.79,0.14,28.0,6.0,9.0,1.0,3.0,0.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19713511,2026-11-07,2026-11-07T17:00:00Z,league,77482399,League,5,full_time,398,Parma,8513,Bologna,1.0,2.0,1.5451000000000001,3.4981999999999998,0.52,2.35,11.0,33.0,2.0,10.0,1.0,2.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19713517,2026-11-07,2026-11-07T14:00:00Z,league,77482399,League,5,full_time,585,Cagliari,4070,Frosinone,1.0,0.0,1.4937,2.3156000000000003,0.93,1.88,14.0,29.0,4.0,9.0,1.0,0.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19713512,2026-11-08,2026-11-08T11:30:00Z,league,77482399,League,5,full_time,597,Napoli,43,Lazio,1.0,1.0,1.8057,1.2364000000000002,1.75,1.02,15.0,15.0,6.0,6.0,1.0,1.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19713513,2026-11-08,2026-11-08T14:00:00Z,league,77482399,League,5,full_time,1628,Monza,708,Atalanta,0.0,1.0,2.0212999999999997,1.4386999999999999,1.75,1.04,22.0,13.0,7.0,7.0,0.0,1.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19713514,2026-11-08,2026-11-08T17:00:00Z,league,77482399,League,5,full_time,2930,Inter,268,Como,2.0,0.0,1.8993,0.258,2.51,0.31,14.0,5.0,4.0,1.0,2.0,0.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19713515,2026-11-08,2026-11-08T14:00:00Z,league,77482399,League,5,full_time,102,Genoa,113,AC Milan,1.0,2.0,1.1394,0.6067,1.78,0.91,17.0,6.0,5.0,2.0,1.0,2.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19713516,2026-11-08,2026-11-08T19:45:00Z,league,77482399,League,5,full_time,109,Fiorentina,625,Juventus,2.0,2.0,2.8979,2.0678,1.84,0.99,22.0,18.0,6.0,6.0,2.0,2.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19713499,2026-11-21,2026-11-21T17:00:00Z,league,77482399,League,1,unplayed,398,Parma,37,Roma,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19713500,2026-11-21,2026-11-21T19:45:00Z,league,77482399,League,1,unplayed,597,Napoli,613,Torino,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19713503,2026-11-21,2026-11-21T14:00:00Z,league,77482399,League,1,unplayed,43,Lazio,7790,Lecce,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19713505,2026-11-21,2026-11-21T14:00:00Z,league,77482399,League,1,unplayed,268,Como,585,Cagliari,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19713498,2026-11-22,2026-11-22T14:00:00Z,league,77482399,League,1,unplayed,2714,Sassuolo,102,Genoa,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19713502,2026-11-22,2026-11-22T17:00:00Z,league,77482399,League,1,unplayed,113,AC Milan,4070,Frosinone,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19713504,2026-11-22,2026-11-22T11:30:00Z,league,77482399,League,1,unplayed,625,Juventus,267,Venezia,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19713506,2026-11-22,2026-11-22T14:00:00Z,league,77482399,League,1,unplayed,8513,Bologna,346,Udinese,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19713507,2026-11-22,2026-11-22T19:45:00Z,league,77482399,League,1,unplayed,708,Atalanta,2930,Inter,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19713501,2026-11-23,2026-11-23T19:45:00Z,league,77482399,League,1,unplayed,1628,Monza,109,Fiorentina,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19713488,2026-11-27,2026-11-27T19:45:00Z,league,77482399,League,1,unplayed,267,Venezia,8513,Bologna,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19713490,2026-11-28,2026-11-28T17:00:00Z,league,77482399,League,1,unplayed,613,Torino,43,Lazio,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19713494,2026-11-28,2026-11-28T19:45:00Z,league,77482399,League,1,unplayed,2930,Inter,102,Genoa,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19713495,2026-11-28,2026-11-28T14:00:00Z,league,77482399,League,1,unplayed,4070,Frosinone,398,Parma,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19713489,2026-11-29,2026-11-29T11:30:00Z,league,77482399,League,1,unplayed,346,Udinese,109,Fiorentina,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19713491,2026-11-29,2026-11-29T14:00:00Z,league,77482399,League,1,unplayed,2714,Sassuolo,597,Napoli,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19713492,2026-11-29,2026-11-29T17:00:00Z,league,77482399,League,1,unplayed,37,Roma,1628,Monza,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19713496,2026-11-29,2026-11-29T19:45:00Z,league,77482399,League,1,unplayed,268,Como,625,Juventus,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19713493,2026-11-30,2026-11-30T17:30:00Z,league,77482399,League,1,unplayed,7790,Lecce,708,Atalanta,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19713497,2026-11-30,2026-11-30T19:45:00Z,league,77482399,League,1,unplayed,585,Cagliari,113,AC Milan,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19713487,2026-12-04,2026-12-04T19:45:00Z,league,77482399,League,1,unplayed,8513,Bologna,37,Roma,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19713479,2026-12-05,2026-12-05T19:45:00Z,league,77482399,League,1,unplayed,597,Napoli,7790,Lecce,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19713480,2026-12-05,2026-12-05T14:00:00Z,league,77482399,League,1,unplayed,1628,Monza,268,Como,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19713485,2026-12-05,2026-12-05T17:00:00Z,league,77482399,League,1,unplayed,4070,Frosinone,2930,Inter,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19713481,2026-12-06,2026-12-06T19:45:00Z,league,77482399,League,1,unplayed,113,AC Milan,398,Parma,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19713482,2026-12-06,2026-12-06T14:00:00Z,league,77482399,League,1,unplayed,43,Lazio,708,Atalanta,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19713483,2026-12-06,2026-12-06T17:00:00Z,league,77482399,League,1,unplayed,625,Juventus,346,Udinese,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19713484,2026-12-06,2026-12-06T11:30:00Z,league,77482399,League,1,unplayed,102,Genoa,613,Torino,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19713478,2026-12-07,2026-12-07T17:30:00Z,league,77482399,League,1,unplayed,267,Venezia,2714,Sassuolo,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19713486,2026-12-07,2026-12-07T19:45:00Z,league,77482399,League,1,unplayed,109,Fiorentina,585,Cagliari,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19713468,2026-12-11,2026-12-11T19:45:00Z,league,77482399,League,1,unplayed,346,Udinese,4070,Frosinone,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19713471,2026-12-12,2026-12-12T17:00:00Z,league,77482399,League,1,unplayed,7790,Lecce,2714,Sassuolo,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19713475,2026-12-12,2026-12-12T19:45:00Z,league,77482399,League,1,unplayed,268,Como,8513,Bologna,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19713476,2026-12-12,2026-12-12T14:00:00Z,league,77482399,League,1,unplayed,585,Cagliari,267,Venezia,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19713469,2026-12-13,2026-12-13T17:00:00Z,league,77482399,League,1,unplayed,398,Parma,109,Fiorentina,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19713470,2026-12-13,2026-12-13T19:45:00Z,league,77482399,League,1,unplayed,597,Napoli,113,AC Milan,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19713472,2026-12-13,2026-12-13T11:30:00Z,league,77482399,League,1,unplayed,43,Lazio,37,Roma,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19713474,2026-12-13,2026-12-13T14:00:00Z,league,77482399,League,1,unplayed,2930,Inter,613,Torino,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19713473,2026-12-14,2026-12-14T19:45:00Z,league,77482399,League,1,unplayed,625,Juventus,1628,Monza,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19713477,2026-12-14,2026-12-14T17:30:00Z,league,77482399,League,1,unplayed,708,Atalanta,102,Genoa,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19713463,2026-12-18,2026-12-18T19:45:00Z,league,77482399,League,1,unplayed,7790,Lecce,2930,Inter,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19713465,2026-12-18,2026-12-18T17:30:00Z,league,77482399,League,1,unplayed,4070,Frosinone,43,Lazio,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19713460,2026-12-19,2026-12-19T14:00:00Z,league,77482399,League,1,unplayed,2714,Sassuolo,398,Parma,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19713461,2026-12-19,2026-12-19T19:45:00Z,league,77482399,League,1,unplayed,37,Roma,625,Juventus,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19713462,2026-12-19,2026-12-19T17:00:00Z,league,77482399,League,1,unplayed,113,AC Milan,268,Como,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19713458,2026-12-20,2026-12-20T14:00:00Z,league,77482399,League,1,unplayed,267,Venezia,1628,Monza,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19713459,2026-12-20,2026-12-20T14:00:00Z,league,77482399,League,1,unplayed,613,Torino,585,Cagliari,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19713464,2026-12-20,2026-12-20T17:00:00Z,league,77482399,League,1,unplayed,102,Genoa,346,Udinese,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19713466,2026-12-20,2026-12-20T11:30:00Z,league,77482399,League,1,unplayed,109,Fiorentina,8513,Bologna,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19713467,2026-12-20,2026-12-20T19:45:00Z,league,77482399,League,1,unplayed,708,Atalanta,597,Napoli,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19713449,2027-01-02,2027-01-02T14:00:00Z,league,77482399,League,1,unplayed,613,Torino,267,Venezia,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19713450,2027-01-02,2027-01-02T17:00:00Z,league,77482399,League,1,unplayed,37,Roma,4070,Frosinone,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19713452,2027-01-02,2027-01-02T19:45:00Z,league,77482399,League,1,unplayed,1628,Monza,113,AC Milan,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19713454,2027-01-02,2027-01-02T14:00:00Z,league,77482399,League,1,unplayed,109,Fiorentina,43,Lazio,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19713456,2027-01-02,2027-01-02T11:30:00Z,league,77482399,League,1,unplayed,585,Cagliari,102,Genoa,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19713448,2027-01-03,2027-01-03T14:00:00Z,league,77482399,League,1,unplayed,346,Udinese,708,Atalanta,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19713451,2027-01-03,2027-01-03T17:00:00Z,league,77482399,League,1,unplayed,398,Parma,597,Napoli,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19713453,2027-01-03,2027-01-03T11:30:00Z,league,77482399,League,1,unplayed,2930,Inter,2714,Sassuolo,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19713455,2027-01-03,2027-01-03T14:00:00Z,league,77482399,League,1,unplayed,268,Como,7790,Lecce,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19713457,2027-01-03,2027-01-03T19:45:00Z,league,77482399,League,1,unplayed,8513,Bologna,625,Juventus,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19713438,2027-01-05,2027-01-05T17:30:00Z,league,77482399,League,1,unplayed,267,Venezia,37,Roma,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19713441,2027-01-05,2027-01-05T19:45:00Z,league,77482399,League,1,unplayed,113,AC Milan,109,Fiorentina,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19713445,2027-01-05,2027-01-05T17:30:00Z,league,77482399,League,1,unplayed,102,Genoa,1628,Monza,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19713442,2027-01-06,2027-01-06T14:00:00Z,league,77482399,League,1,unplayed,7790,Lecce,398,Parma,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19713443,2027-01-06,2027-01-06T19:45:00Z,league,77482399,League,1,unplayed,43,Lazio,2930,Inter,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19713444,2027-01-06,2027-01-06T11:30:00Z,league,77482399,League,1,unplayed,625,Juventus,613,Torino,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19713446,2027-01-06,2027-01-06T14:00:00Z,league,77482399,League,1,unplayed,4070,Frosinone,8513,Bologna,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19713447,2027-01-06,2027-01-06T17:00:00Z,league,77482399,League,1,unplayed,708,Atalanta,268,Como,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19713439,2027-01-07,2027-01-07T17:30:00Z,league,77482399,League,1,unplayed,2714,Sassuolo,346,Udinese,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19713440,2027-01-07,2027-01-07T19:45:00Z,league,77482399,League,1,unplayed,597,Napoli,585,Cagliari,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19713430,2027-01-09,2027-01-09T17:00:00Z,league,77482399,League,1,unplayed,37,Roma,113,AC Milan,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19713432,2027-01-09,2027-01-09T14:00:00Z,league,77482399,League,1,unplayed,1628,Monza,4070,Frosinone,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19713437,2027-01-09,2027-01-09T19:45:00Z,league,77482399,League,1,unplayed,8513,Bologna,102,Genoa,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19713429,2027-01-10,2027-01-10T17:00:00Z,league,77482399,League,1,unplayed,613,Torino,708,Atalanta,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19713431,2027-01-10,2027-01-10T14:00:00Z,league,77482399,League,1,unplayed,398,Parma,267,Venezia,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19713433,2027-01-10,2027-01-10T19:45:00Z,league,77482399,League,1,unplayed,2930,Inter,625,Juventus,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19713434,2027-01-10,2027-01-10T14:00:00Z,league,77482399,League,1,unplayed,109,Fiorentina,7790,Lecce,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19713435,2027-01-10,2027-01-10T11:30:00Z,league,77482399,League,1,unplayed,268,Como,43,Lazio,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19713428,2027-01-11,2027-01-11T19:45:00Z,league,77482399,League,1,unplayed,346,Udinese,597,Napoli,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19713436,2027-01-11,2027-01-11T17:30:00Z,league,77482399,League,1,unplayed,585,Cagliari,2714,Sassuolo,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19713418,2027-01-17,2027-01-17T00:00:00Z,league,77482399,League,1,unplayed,267,Venezia,4070,Frosinone,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19713419,2027-01-17,2027-01-17T00:00:00Z,league,77482399,League,1,unplayed,2714,Sassuolo,1628,Monza,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19713420,2027-01-17,2027-01-17T00:00:00Z,league,77482399,League,1,unplayed,398,Parma,2930,Inter,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19713421,2027-01-17,2027-01-17T00:00:00Z,league,77482399,League,1,unplayed,597,Napoli,109,Fiorentina,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19713422,2027-01-17,2027-01-17T00:00:00Z,league,77482399,League,1,unplayed,113,AC Milan,613,Torino,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19713423,2027-01-17,2027-01-17T00:00:00Z,league,77482399,League,1,unplayed,7790,Lecce,346,Udinese,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19713424,2027-01-17,2027-01-17T00:00:00Z,league,77482399,League,1,unplayed,43,Lazio,8513,Bologna,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19713425,2027-01-17,2027-01-17T00:00:00Z,league,77482399,League,1,unplayed,625,Juventus,102,Genoa,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19713426,2027-01-17,2027-01-17T00:00:00Z,league,77482399,League,1,unplayed,585,Cagliari,268,Como,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19713427,2027-01-17,2027-01-17T00:00:00Z,league,77482399,League,1,unplayed,708,Atalanta,37,Roma,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19713408,2027-01-24,2027-01-24T00:00:00Z,league,77482399,League,1,unplayed,37,Roma,346,Udinese,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19713409,2027-01-24,2027-01-24T00:00:00Z,league,77482399,League,1,unplayed,1628,Monza,43,Lazio,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19713410,2027-01-24,2027-01-24T00:00:00Z,league,77482399,League,1,unplayed,7790,Lecce,613,Torino,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19713411,2027-01-24,2027-01-24T00:00:00Z,league,77482399,League,1,unplayed,625,Juventus,585,Cagliari,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19713412,2027-01-24,2027-01-24T00:00:00Z,league,77482399,League,1,unplayed,2930,Inter,267,Venezia,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19713413,2027-01-24,2027-01-24T00:00:00Z,league,77482399,League,1,unplayed,102,Genoa,398,Parma,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19713414,2027-01-24,2027-01-24T00:00:00Z,league,77482399,League,1,unplayed,4070,Frosinone,113,AC Milan,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19713415,2027-01-24,2027-01-24T00:00:00Z,league,77482399,League,1,unplayed,109,Fiorentina,2714,Sassuolo,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19713416,2027-01-24,2027-01-24T00:00:00Z,league,77482399,League,1,unplayed,268,Como,597,Napoli,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19713417,2027-01-24,2027-01-24T00:00:00Z,league,77482399,League,1,unplayed,8513,Bologna,708,Atalanta,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19713398,2027-01-31,2027-01-31T00:00:00Z,league,77482399,League,1,unplayed,346,Udinese,8513,Bologna,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19713399,2027-01-31,2027-01-31T00:00:00Z,league,77482399,League,1,unplayed,613,Torino,4070,Frosinone,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19713400,2027-01-31,2027-01-31T00:00:00Z,league,77482399,League,1,unplayed,2714,Sassuolo,268,Como,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19713401,2027-01-31,2027-01-31T00:00:00Z,league,77482399,League,1,unplayed,597,Napoli,2930,Inter,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19713402,2027-01-31,2027-01-31T00:00:00Z,league,77482399,League,1,unplayed,1628,Monza,37,Roma,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19713403,2027-01-31,2027-01-31T00:00:00Z,league,77482399,League,1,unplayed,113,AC Milan,625,Juventus,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19713404,2027-01-31,2027-01-31T00:00:00Z,league,77482399,League,1,unplayed,43,Lazio,267,Venezia,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19713405,2027-01-31,2027-01-31T00:00:00Z,league,77482399,League,1,unplayed,102,Genoa,7790,Lecce,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19713406,2027-01-31,2027-01-31T00:00:00Z,league,77482399,League,1,unplayed,585,Cagliari,398,Parma,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19713407,2027-01-31,2027-01-31T00:00:00Z,league,77482399,League,1,unplayed,708,Atalanta,109,Fiorentina,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19713388,2027-02-07,2027-02-07T00:00:00Z,league,77482399,League,1,unplayed,267,Venezia,102,Genoa,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19713389,2027-02-07,2027-02-07T00:00:00Z,league,77482399,League,1,unplayed,37,Roma,613,Torino,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19713390,2027-02-07,2027-02-07T00:00:00Z,league,77482399,League,1,unplayed,398,Parma,4070,Frosinone,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19713391,2027-02-07,2027-02-07T00:00:00Z,league,77482399,League,1,unplayed,7790,Lecce,597,Napoli,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19713392,2027-02-07,2027-02-07T00:00:00Z,league,77482399,League,1,unplayed,625,Juventus,2714,Sassuolo,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19713393,2027-02-07,2027-02-07T00:00:00Z,league,77482399,League,1,unplayed,2930,Inter,585,Cagliari,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19713394,2027-02-07,2027-02-07T00:00:00Z,league,77482399,League,1,unplayed,109,Fiorentina,346,Udinese,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19713395,2027-02-07,2027-02-07T00:00:00Z,league,77482399,League,1,unplayed,268,Como,1628,Monza,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19713396,2027-02-07,2027-02-07T00:00:00Z,league,77482399,League,1,unplayed,8513,Bologna,113,AC Milan,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19713397,2027-02-07,2027-02-07T00:00:00Z,league,77482399,League,1,unplayed,708,Atalanta,43,Lazio,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19713378,2027-02-14,2027-02-14T00:00:00Z,league,77482399,League,1,unplayed,346,Udinese,267,Venezia,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19713379,2027-02-14,2027-02-14T00:00:00Z,league,77482399,League,1,unplayed,613,Torino,2714,Sassuolo,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19713380,2027-02-14,2027-02-14T00:00:00Z,league,77482399,League,1,unplayed,37,Roma,398,Parma,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19713381,2027-02-14,2027-02-14T00:00:00Z,league,77482399,League,1,unplayed,597,Napoli,625,Juventus,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19713382,2027-02-14,2027-02-14T00:00:00Z,league,77482399,League,1,unplayed,1628,Monza,7790,Lecce,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19713383,2027-02-14,2027-02-14T00:00:00Z,league,77482399,League,1,unplayed,2930,Inter,113,AC Milan,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19713384,2027-02-14,2027-02-14T00:00:00Z,league,77482399,League,1,unplayed,102,Genoa,708,Atalanta,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19713385,2027-02-14,2027-02-14T00:00:00Z,league,77482399,League,1,unplayed,4070,Frosinone,109,Fiorentina,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19713386,2027-02-14,2027-02-14T00:00:00Z,league,77482399,League,1,unplayed,585,Cagliari,43,Lazio,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19713387,2027-02-14,2027-02-14T00:00:00Z,league,77482399,League,1,unplayed,8513,Bologna,268,Como,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19713368,2027-02-21,2027-02-21T00:00:00Z,league,77482399,League,1,unplayed,267,Venezia,585,Cagliari,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19713369,2027-02-21,2027-02-21T00:00:00Z,league,77482399,League,1,unplayed,346,Udinese,398,Parma,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19713370,2027-02-21,2027-02-21T00:00:00Z,league,77482399,League,1,unplayed,2714,Sassuolo,37,Roma,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19713371,2027-02-21,2027-02-21T00:00:00Z,league,77482399,League,1,unplayed,113,AC Milan,102,Genoa,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19713372,2027-02-21,2027-02-21T00:00:00Z,league,77482399,League,1,unplayed,7790,Lecce,4070,Frosinone,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19713373,2027-02-21,2027-02-21T00:00:00Z,league,77482399,League,1,unplayed,43,Lazio,597,Napoli,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19713374,2027-02-21,2027-02-21T00:00:00Z,league,77482399,League,1,unplayed,625,Juventus,8513,Bologna,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19713375,2027-02-21,2027-02-21T00:00:00Z,league,77482399,League,1,unplayed,109,Fiorentina,2930,Inter,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19713376,2027-02-21,2027-02-21T00:00:00Z,league,77482399,League,1,unplayed,268,Como,613,Torino,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19713377,2027-02-21,2027-02-21T00:00:00Z,league,77482399,League,1,unplayed,708,Atalanta,1628,Monza,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19713358,2027-02-28,2027-02-28T00:00:00Z,league,77482399,League,1,unplayed,613,Torino,109,Fiorentina,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19713359,2027-02-28,2027-02-28T00:00:00Z,league,77482399,League,1,unplayed,37,Roma,267,Venezia,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19713360,2027-02-28,2027-02-28T00:00:00Z,league,77482399,League,1,unplayed,398,Parma,2714,Sassuolo,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19713361,2027-02-28,2027-02-28T00:00:00Z,league,77482399,League,1,unplayed,1628,Monza,625,Juventus,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19713362,2027-02-28,2027-02-28T00:00:00Z,league,77482399,League,1,unplayed,2930,Inter,708,Atalanta,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19713363,2027-02-28,2027-02-28T00:00:00Z,league,77482399,League,1,unplayed,102,Genoa,43,Lazio,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19713364,2027-02-28,2027-02-28T00:00:00Z,league,77482399,League,1,unplayed,4070,Frosinone,597,Napoli,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19713365,2027-02-28,2027-02-28T00:00:00Z,league,77482399,League,1,unplayed,268,Como,113,AC Milan,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19713366,2027-02-28,2027-02-28T00:00:00Z,league,77482399,League,1,unplayed,585,Cagliari,346,Udinese,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19713367,2027-02-28,2027-02-28T00:00:00Z,league,77482399,League,1,unplayed,8513,Bologna,7790,Lecce,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19713348,2027-03-07,2027-03-07T00:00:00Z,league,77482399,League,1,unplayed,346,Udinese,2930,Inter,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19713349,2027-03-07,2027-03-07T00:00:00Z,league,77482399,League,1,unplayed,2714,Sassuolo,8513,Bologna,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19713350,2027-03-07,2027-03-07T00:00:00Z,league,77482399,League,1,unplayed,597,Napoli,398,Parma,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19713351,2027-03-07,2027-03-07T00:00:00Z,league,77482399,League,1,unplayed,1628,Monza,102,Genoa,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19713352,2027-03-07,2027-03-07T00:00:00Z,league,77482399,League,1,unplayed,113,AC Milan,585,Cagliari,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19713353,2027-03-07,2027-03-07T00:00:00Z,league,77482399,League,1,unplayed,7790,Lecce,268,Como,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19713354,2027-03-07,2027-03-07T00:00:00Z,league,77482399,League,1,unplayed,43,Lazio,4070,Frosinone,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19713355,2027-03-07,2027-03-07T00:00:00Z,league,77482399,League,1,unplayed,625,Juventus,37,Roma,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19713356,2027-03-07,2027-03-07T00:00:00Z,league,77482399,League,1,unplayed,109,Fiorentina,267,Venezia,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19713357,2027-03-07,2027-03-07T00:00:00Z,league,77482399,League,1,unplayed,708,Atalanta,613,Torino,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19713338,2027-03-14,2027-03-14T00:00:00Z,league,77482399,League,1,unplayed,267,Venezia,708,Atalanta,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19713339,2027-03-14,2027-03-14T00:00:00Z,league,77482399,League,1,unplayed,613,Torino,2930,Inter,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19713340,2027-03-14,2027-03-14T00:00:00Z,league,77482399,League,1,unplayed,398,Parma,7790,Lecce,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19713341,2027-03-14,2027-03-14T00:00:00Z,league,77482399,League,1,unplayed,113,AC Milan,2714,Sassuolo,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19713342,2027-03-14,2027-03-14T00:00:00Z,league,77482399,League,1,unplayed,43,Lazio,625,Juventus,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19713343,2027-03-14,2027-03-14T00:00:00Z,league,77482399,League,1,unplayed,102,Genoa,37,Roma,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19713344,2027-03-14,2027-03-14T00:00:00Z,league,77482399,League,1,unplayed,4070,Frosinone,1628,Monza,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19713345,2027-03-14,2027-03-14T00:00:00Z,league,77482399,League,1,unplayed,268,Como,346,Udinese,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19713346,2027-03-14,2027-03-14T00:00:00Z,league,77482399,League,1,unplayed,585,Cagliari,109,Fiorentina,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19713347,2027-03-14,2027-03-14T00:00:00Z,league,77482399,League,1,unplayed,8513,Bologna,597,Napoli,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19713328,2027-03-21,2027-03-21T00:00:00Z,league,77482399,League,1,unplayed,346,Udinese,613,Torino,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19713329,2027-03-21,2027-03-21T00:00:00Z,league,77482399,League,1,unplayed,2714,Sassuolo,585,Cagliari,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19713330,2027-03-21,2027-03-21T00:00:00Z,league,77482399,League,1,unplayed,37,Roma,7790,Lecce,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19713331,2027-03-21,2027-03-21T00:00:00Z,league,77482399,League,1,unplayed,398,Parma,43,Lazio,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19713332,2027-03-21,2027-03-21T00:00:00Z,league,77482399,League,1,unplayed,597,Napoli,267,Venezia,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19713333,2027-03-21,2027-03-21T00:00:00Z,league,77482399,League,1,unplayed,1628,Monza,8513,Bologna,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19713334,2027-03-21,2027-03-21T00:00:00Z,league,77482399,League,1,unplayed,625,Juventus,268,Como,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19713335,2027-03-21,2027-03-21T00:00:00Z,league,77482399,League,1,unplayed,2930,Inter,4070,Frosinone,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19713336,2027-03-21,2027-03-21T00:00:00Z,league,77482399,League,1,unplayed,109,Fiorentina,102,Genoa,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19713337,2027-03-21,2027-03-21T00:00:00Z,league,77482399,League,1,unplayed,708,Atalanta,113,AC Milan,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19713318,2027-04-04,2027-04-04T00:00:00Z,league,77482399,League,1,unplayed,267,Venezia,398,Parma,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19713319,2027-04-04,2027-04-04T00:00:00Z,league,77482399,League,1,unplayed,613,Torino,625,Juventus,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19713320,2027-04-04,2027-04-04T00:00:00Z,league,77482399,League,1,unplayed,2714,Sassuolo,708,Atalanta,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19713321,2027-04-04,2027-04-04T00:00:00Z,league,77482399,League,1,unplayed,37,Roma,8513,Bologna,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19713322,2027-04-04,2027-04-04T00:00:00Z,league,77482399,League,1,unplayed,113,AC Milan,1628,Monza,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19713323,2027-04-04,2027-04-04T00:00:00Z,league,77482399,League,1,unplayed,7790,Lecce,43,Lazio,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19713324,2027-04-04,2027-04-04T00:00:00Z,league,77482399,League,1,unplayed,102,Genoa,2930,Inter,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19713325,2027-04-04,2027-04-04T00:00:00Z,league,77482399,League,1,unplayed,4070,Frosinone,346,Udinese,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19713326,2027-04-04,2027-04-04T00:00:00Z,league,77482399,League,1,unplayed,268,Como,109,Fiorentina,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19713327,2027-04-04,2027-04-04T00:00:00Z,league,77482399,League,1,unplayed,585,Cagliari,597,Napoli,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19713308,2027-04-11,2027-04-11T00:00:00Z,league,77482399,League,1,unplayed,346,Udinese,1628,Monza,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19713309,2027-04-11,2027-04-11T00:00:00Z,league,77482399,League,1,unplayed,398,Parma,268,Como,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19713310,2027-04-11,2027-04-11T00:00:00Z,league,77482399,League,1,unplayed,597,Napoli,2714,Sassuolo,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19713311,2027-04-11,2027-04-11T00:00:00Z,league,77482399,League,1,unplayed,43,Lazio,613,Torino,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19713312,2027-04-11,2027-04-11T00:00:00Z,league,77482399,League,1,unplayed,625,Juventus,7790,Lecce,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19713313,2027-04-11,2027-04-11T00:00:00Z,league,77482399,League,1,unplayed,2930,Inter,37,Roma,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19713314,2027-04-11,2027-04-11T00:00:00Z,league,77482399,League,1,unplayed,4070,Frosinone,102,Genoa,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19713315,2027-04-11,2027-04-11T00:00:00Z,league,77482399,League,1,unplayed,109,Fiorentina,113,AC Milan,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19713316,2027-04-11,2027-04-11T00:00:00Z,league,77482399,League,1,unplayed,585,Cagliari,708,Atalanta,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19713317,2027-04-11,2027-04-11T00:00:00Z,league,77482399,League,1,unplayed,8513,Bologna,267,Venezia,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19713298,2027-04-18,2027-04-18T00:00:00Z,league,77482399,League,1,unplayed,267,Venezia,625,Juventus,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19713299,2027-04-18,2027-04-18T00:00:00Z,league,77482399,League,1,unplayed,613,Torino,102,Genoa,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19713300,2027-04-18,2027-04-18T00:00:00Z,league,77482399,League,1,unplayed,2714,Sassuolo,7790,Lecce,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19713301,2027-04-18,2027-04-18T00:00:00Z,league,77482399,League,1,unplayed,37,Roma,43,Lazio,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19713302,2027-04-18,2027-04-18T00:00:00Z,league,77482399,League,1,unplayed,1628,Monza,2930,Inter,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19713303,2027-04-18,2027-04-18T00:00:00Z,league,77482399,League,1,unplayed,113,AC Milan,597,Napoli,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19713304,2027-04-18,2027-04-18T00:00:00Z,league,77482399,League,1,unplayed,109,Fiorentina,398,Parma,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19713305,2027-04-18,2027-04-18T00:00:00Z,league,77482399,League,1,unplayed,268,Como,4070,Frosinone,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19713306,2027-04-18,2027-04-18T00:00:00Z,league,77482399,League,1,unplayed,8513,Bologna,585,Cagliari,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19713307,2027-04-18,2027-04-18T00:00:00Z,league,77482399,League,1,unplayed,708,Atalanta,346,Udinese,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19713288,2027-04-25,2027-04-25T00:00:00Z,league,77482399,League,1,unplayed,267,Venezia,613,Torino,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19713289,2027-04-25,2027-04-25T00:00:00Z,league,77482399,League,1,unplayed,398,Parma,708,Atalanta,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19713290,2027-04-25,2027-04-25T00:00:00Z,league,77482399,League,1,unplayed,597,Napoli,346,Udinese,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19713291,2027-04-25,2027-04-25T00:00:00Z,league,77482399,League,1,unplayed,7790,Lecce,113,AC Milan,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19713292,2027-04-25,2027-04-25T00:00:00Z,league,77482399,League,1,unplayed,43,Lazio,268,Como,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19713293,2027-04-25,2027-04-25T00:00:00Z,league,77482399,League,1,unplayed,625,Juventus,109,Fiorentina,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19713294,2027-04-25,2027-04-25T00:00:00Z,league,77482399,League,1,unplayed,2930,Inter,8513,Bologna,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19713295,2027-04-25,2027-04-25T00:00:00Z,league,77482399,League,1,unplayed,102,Genoa,2714,Sassuolo,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19713296,2027-04-25,2027-04-25T00:00:00Z,league,77482399,League,1,unplayed,4070,Frosinone,37,Roma,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19713297,2027-04-25,2027-04-25T00:00:00Z,league,77482399,League,1,unplayed,585,Cagliari,1628,Monza,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19713278,2027-05-02,2027-05-02T00:00:00Z,league,77482399,League,1,unplayed,346,Udinese,102,Genoa,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19713279,2027-05-02,2027-05-02T00:00:00Z,league,77482399,League,1,unplayed,613,Torino,398,Parma,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19713280,2027-05-02,2027-05-02T00:00:00Z,league,77482399,League,1,unplayed,2714,Sassuolo,4070,Frosinone,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19713281,2027-05-02,2027-05-02T00:00:00Z,league,77482399,League,1,unplayed,37,Roma,597,Napoli,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19713282,2027-05-02,2027-05-02T00:00:00Z,league,77482399,League,1,unplayed,1628,Monza,267,Venezia,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19713283,2027-05-02,2027-05-02T00:00:00Z,league,77482399,League,1,unplayed,113,AC Milan,43,Lazio,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19713284,2027-05-02,2027-05-02T00:00:00Z,league,77482399,League,1,unplayed,7790,Lecce,585,Cagliari,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19713285,2027-05-02,2027-05-02T00:00:00Z,league,77482399,League,1,unplayed,268,Como,2930,Inter,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19713286,2027-05-02,2027-05-02T00:00:00Z,league,77482399,League,1,unplayed,8513,Bologna,109,Fiorentina,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19713287,2027-05-02,2027-05-02T00:00:00Z,league,77482399,League,1,unplayed,708,Atalanta,625,Juventus,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19713268,2027-05-09,2027-05-09T00:00:00Z,league,77482399,League,1,unplayed,267,Venezia,268,Como,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19713269,2027-05-09,2027-05-09T00:00:00Z,league,77482399,League,1,unplayed,346,Udinese,625,Juventus,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19713270,2027-05-09,2027-05-09T00:00:00Z,league,77482399,League,1,unplayed,613,Torino,8513,Bologna,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19713271,2027-05-09,2027-05-09T00:00:00Z,league,77482399,League,1,unplayed,398,Parma,113,AC Milan,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19713272,2027-05-09,2027-05-09T00:00:00Z,league,77482399,League,1,unplayed,597,Napoli,1628,Monza,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19713273,2027-05-09,2027-05-09T00:00:00Z,league,77482399,League,1,unplayed,43,Lazio,2714,Sassuolo,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19713274,2027-05-09,2027-05-09T00:00:00Z,league,77482399,League,1,unplayed,2930,Inter,7790,Lecce,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19713275,2027-05-09,2027-05-09T00:00:00Z,league,77482399,League,1,unplayed,102,Genoa,585,Cagliari,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19713276,2027-05-09,2027-05-09T00:00:00Z,league,77482399,League,1,unplayed,4070,Frosinone,708,Atalanta,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19713277,2027-05-09,2027-05-09T00:00:00Z,league,77482399,League,1,unplayed,109,Fiorentina,37,Roma,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19713258,2027-05-16,2027-05-16T00:00:00Z,league,77482399,League,1,unplayed,2714,Sassuolo,267,Venezia,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19713259,2027-05-16,2027-05-16T00:00:00Z,league,77482399,League,1,unplayed,597,Napoli,102,Genoa,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19713260,2027-05-16,2027-05-16T00:00:00Z,league,77482399,League,1,unplayed,1628,Monza,398,Parma,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19713261,2027-05-16,2027-05-16T00:00:00Z,league,77482399,League,1,unplayed,113,AC Milan,37,Roma,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19713262,2027-05-16,2027-05-16T00:00:00Z,league,77482399,League,1,unplayed,7790,Lecce,109,Fiorentina,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19713263,2027-05-16,2027-05-16T00:00:00Z,league,77482399,League,1,unplayed,43,Lazio,346,Udinese,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19713264,2027-05-16,2027-05-16T00:00:00Z,league,77482399,League,1,unplayed,625,Juventus,2930,Inter,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19713265,2027-05-16,2027-05-16T00:00:00Z,league,77482399,League,1,unplayed,268,Como,708,Atalanta,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19713266,2027-05-16,2027-05-16T00:00:00Z,league,77482399,League,1,unplayed,585,Cagliari,613,Torino,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19713267,2027-05-16,2027-05-16T00:00:00Z,league,77482399,League,1,unplayed,8513,Bologna,4070,Frosinone,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19713248,2027-05-23,2027-05-23T00:00:00Z,league,77482399,League,1,unplayed,267,Venezia,113,AC Milan,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19713249,2027-05-23,2027-05-23T00:00:00Z,league,77482399,League,1,unplayed,346,Udinese,2714,Sassuolo,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19713250,2027-05-23,2027-05-23T00:00:00Z,league,77482399,League,1,unplayed,613,Torino,597,Napoli,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19713251,2027-05-23,2027-05-23T00:00:00Z,league,77482399,League,1,unplayed,37,Roma,268,Como,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19713252,2027-05-23,2027-05-23T00:00:00Z,league,77482399,League,1,unplayed,398,Parma,625,Juventus,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19713253,2027-05-23,2027-05-23T00:00:00Z,league,77482399,League,1,unplayed,2930,Inter,43,Lazio,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19713254,2027-05-23,2027-05-23T00:00:00Z,league,77482399,League,1,unplayed,102,Genoa,8513,Bologna,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19713255,2027-05-23,2027-05-23T00:00:00Z,league,77482399,League,1,unplayed,4070,Frosinone,585,Cagliari,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19713256,2027-05-23,2027-05-23T00:00:00Z,league,77482399,League,1,unplayed,109,Fiorentina,1628,Monza,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19713257,2027-05-23,2027-05-23T00:00:00Z,league,77482399,League,1,unplayed,708,Atalanta,7790,Lecce,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19713238,2027-05-30,2027-05-30T00:00:00Z,league,77482399,League,1,unplayed,2714,Sassuolo,2930,Inter,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19713239,2027-05-30,2027-05-30T00:00:00Z,league,77482399,League,1,unplayed,597,Napoli,708,Atalanta,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19713240,2027-05-30,2027-05-30T00:00:00Z,league,77482399,League,1,unplayed,1628,Monza,613,Torino,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19713241,2027-05-30,2027-05-30T00:00:00Z,league,77482399,League,1,unplayed,113,AC Milan,346,Udinese,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19713242,2027-05-30,2027-05-30T00:00:00Z,league,77482399,League,1,unplayed,7790,Lecce,267,Venezia,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19713243,2027-05-30,2027-05-30T00:00:00Z,league,77482399,League,1,unplayed,43,Lazio,109,Fiorentina,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19713244,2027-05-30,2027-05-30T00:00:00Z,league,77482399,League,1,unplayed,625,Juventus,4070,Frosinone,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19713245,2027-05-30,2027-05-30T00:00:00Z,league,77482399,League,1,unplayed,268,Como,102,Genoa,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19713246,2027-05-30,2027-05-30T00:00:00Z,league,77482399,League,1,unplayed,585,Cagliari,37,Roma,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19713247,2027-05-30,2027-05-30T00:00:00Z,league,77482399,League,1,unplayed,8513,Bologna,398,Parma,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks

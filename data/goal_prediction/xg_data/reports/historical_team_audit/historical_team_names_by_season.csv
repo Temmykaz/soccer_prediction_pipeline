@@ -1,0 +1,877 @@
+league,league_slug,season,team_name,normalized_name
+Bundesliga,bundesliga,2017_18,Augsburg,augsburg
+Bundesliga,bundesliga,2017_18,Bayer Leverkusen,bayer leverkusen
+Bundesliga,bundesliga,2017_18,Bayern Munich,bayern munich
+Bundesliga,bundesliga,2017_18,Borussia Dortmund,borussia dortmund
+Bundesliga,bundesliga,2017_18,Borussia M.Gladbach,borussia m gladbach
+Bundesliga,bundesliga,2017_18,Eintracht Frankfurt,eintracht frankfurt
+Bundesliga,bundesliga,2017_18,FC Cologne,fc cologne
+Bundesliga,bundesliga,2017_18,Freiburg,freiburg
+Bundesliga,bundesliga,2017_18,Hamburger SV,hamburger sv
+Bundesliga,bundesliga,2017_18,Hannover 96,hannover 96
+Bundesliga,bundesliga,2017_18,Hertha Berlin,hertha berlin
+Bundesliga,bundesliga,2017_18,Hoffenheim,hoffenheim
+Bundesliga,bundesliga,2017_18,Mainz 05,mainz 05
+Bundesliga,bundesliga,2017_18,RasenBallsport Leipzig,rasenballsport leipzig
+Bundesliga,bundesliga,2017_18,Schalke 04,schalke 04
+Bundesliga,bundesliga,2017_18,VfB Stuttgart,vfb stuttgart
+Bundesliga,bundesliga,2017_18,Werder Bremen,werder bremen
+Bundesliga,bundesliga,2017_18,Wolfsburg,wolfsburg
+Bundesliga,bundesliga,2018_19,Augsburg,augsburg
+Bundesliga,bundesliga,2018_19,Bayer Leverkusen,bayer leverkusen
+Bundesliga,bundesliga,2018_19,Bayern Munich,bayern munich
+Bundesliga,bundesliga,2018_19,Borussia Dortmund,borussia dortmund
+Bundesliga,bundesliga,2018_19,Borussia M.Gladbach,borussia m gladbach
+Bundesliga,bundesliga,2018_19,Eintracht Frankfurt,eintracht frankfurt
+Bundesliga,bundesliga,2018_19,Fortuna Duesseldorf,fortuna duesseldorf
+Bundesliga,bundesliga,2018_19,Freiburg,freiburg
+Bundesliga,bundesliga,2018_19,Hannover 96,hannover 96
+Bundesliga,bundesliga,2018_19,Hertha Berlin,hertha berlin
+Bundesliga,bundesliga,2018_19,Hoffenheim,hoffenheim
+Bundesliga,bundesliga,2018_19,Mainz 05,mainz 05
+Bundesliga,bundesliga,2018_19,Nuernberg,nuernberg
+Bundesliga,bundesliga,2018_19,RasenBallsport Leipzig,rasenballsport leipzig
+Bundesliga,bundesliga,2018_19,Schalke 04,schalke 04
+Bundesliga,bundesliga,2018_19,VfB Stuttgart,vfb stuttgart
+Bundesliga,bundesliga,2018_19,Werder Bremen,werder bremen
+Bundesliga,bundesliga,2018_19,Wolfsburg,wolfsburg
+Bundesliga,bundesliga,2019_20,Augsburg,augsburg
+Bundesliga,bundesliga,2019_20,Bayer Leverkusen,bayer leverkusen
+Bundesliga,bundesliga,2019_20,Bayern Munich,bayern munich
+Bundesliga,bundesliga,2019_20,Borussia Dortmund,borussia dortmund
+Bundesliga,bundesliga,2019_20,Borussia M.Gladbach,borussia m gladbach
+Bundesliga,bundesliga,2019_20,Eintracht Frankfurt,eintracht frankfurt
+Bundesliga,bundesliga,2019_20,FC Cologne,fc cologne
+Bundesliga,bundesliga,2019_20,Fortuna Duesseldorf,fortuna duesseldorf
+Bundesliga,bundesliga,2019_20,Freiburg,freiburg
+Bundesliga,bundesliga,2019_20,Hertha Berlin,hertha berlin
+Bundesliga,bundesliga,2019_20,Hoffenheim,hoffenheim
+Bundesliga,bundesliga,2019_20,Mainz 05,mainz 05
+Bundesliga,bundesliga,2019_20,Paderborn,paderborn
+Bundesliga,bundesliga,2019_20,RasenBallsport Leipzig,rasenballsport leipzig
+Bundesliga,bundesliga,2019_20,Schalke 04,schalke 04
+Bundesliga,bundesliga,2019_20,Union Berlin,union berlin
+Bundesliga,bundesliga,2019_20,Werder Bremen,werder bremen
+Bundesliga,bundesliga,2019_20,Wolfsburg,wolfsburg
+Bundesliga,bundesliga,2020_21,Arminia Bielefeld,arminia bielefeld
+Bundesliga,bundesliga,2020_21,Augsburg,augsburg
+Bundesliga,bundesliga,2020_21,Bayer Leverkusen,bayer leverkusen
+Bundesliga,bundesliga,2020_21,Bayern Munich,bayern munich
+Bundesliga,bundesliga,2020_21,Borussia Dortmund,borussia dortmund
+Bundesliga,bundesliga,2020_21,Borussia M.Gladbach,borussia m gladbach
+Bundesliga,bundesliga,2020_21,Eintracht Frankfurt,eintracht frankfurt
+Bundesliga,bundesliga,2020_21,FC Cologne,fc cologne
+Bundesliga,bundesliga,2020_21,Freiburg,freiburg
+Bundesliga,bundesliga,2020_21,Hertha Berlin,hertha berlin
+Bundesliga,bundesliga,2020_21,Hoffenheim,hoffenheim
+Bundesliga,bundesliga,2020_21,Mainz 05,mainz 05
+Bundesliga,bundesliga,2020_21,RasenBallsport Leipzig,rasenballsport leipzig
+Bundesliga,bundesliga,2020_21,Schalke 04,schalke 04
+Bundesliga,bundesliga,2020_21,Union Berlin,union berlin
+Bundesliga,bundesliga,2020_21,VfB Stuttgart,vfb stuttgart
+Bundesliga,bundesliga,2020_21,Werder Bremen,werder bremen
+Bundesliga,bundesliga,2020_21,Wolfsburg,wolfsburg
+Bundesliga,bundesliga,2021_22,Arminia Bielefeld,arminia bielefeld
+Bundesliga,bundesliga,2021_22,Augsburg,augsburg
+Bundesliga,bundesliga,2021_22,Bayer Leverkusen,bayer leverkusen
+Bundesliga,bundesliga,2021_22,Bayern Munich,bayern munich
+Bundesliga,bundesliga,2021_22,Bochum,bochum
+Bundesliga,bundesliga,2021_22,Borussia Dortmund,borussia dortmund
+Bundesliga,bundesliga,2021_22,Borussia M.Gladbach,borussia m gladbach
+Bundesliga,bundesliga,2021_22,Eintracht Frankfurt,eintracht frankfurt
+Bundesliga,bundesliga,2021_22,FC Cologne,fc cologne
+Bundesliga,bundesliga,2021_22,Freiburg,freiburg
+Bundesliga,bundesliga,2021_22,Greuther Fuerth,greuther fuerth
+Bundesliga,bundesliga,2021_22,Hertha Berlin,hertha berlin
+Bundesliga,bundesliga,2021_22,Hoffenheim,hoffenheim
+Bundesliga,bundesliga,2021_22,Mainz 05,mainz 05
+Bundesliga,bundesliga,2021_22,RasenBallsport Leipzig,rasenballsport leipzig
+Bundesliga,bundesliga,2021_22,Union Berlin,union berlin
+Bundesliga,bundesliga,2021_22,VfB Stuttgart,vfb stuttgart
+Bundesliga,bundesliga,2021_22,Wolfsburg,wolfsburg
+Bundesliga,bundesliga,2022_23,Augsburg,augsburg
+Bundesliga,bundesliga,2022_23,Bayer Leverkusen,bayer leverkusen
+Bundesliga,bundesliga,2022_23,Bayern Munich,bayern munich
+Bundesliga,bundesliga,2022_23,Bochum,bochum
+Bundesliga,bundesliga,2022_23,Borussia Dortmund,borussia dortmund
+Bundesliga,bundesliga,2022_23,Borussia M.Gladbach,borussia m gladbach
+Bundesliga,bundesliga,2022_23,Eintracht Frankfurt,eintracht frankfurt
+Bundesliga,bundesliga,2022_23,FC Cologne,fc cologne
+Bundesliga,bundesliga,2022_23,Freiburg,freiburg
+Bundesliga,bundesliga,2022_23,Hertha Berlin,hertha berlin
+Bundesliga,bundesliga,2022_23,Hoffenheim,hoffenheim
+Bundesliga,bundesliga,2022_23,Mainz 05,mainz 05
+Bundesliga,bundesliga,2022_23,RasenBallsport Leipzig,rasenballsport leipzig
+Bundesliga,bundesliga,2022_23,Schalke 04,schalke 04
+Bundesliga,bundesliga,2022_23,Union Berlin,union berlin
+Bundesliga,bundesliga,2022_23,VfB Stuttgart,vfb stuttgart
+Bundesliga,bundesliga,2022_23,Werder Bremen,werder bremen
+Bundesliga,bundesliga,2022_23,Wolfsburg,wolfsburg
+Bundesliga,bundesliga,2023_24,Augsburg,augsburg
+Bundesliga,bundesliga,2023_24,Bayer Leverkusen,bayer leverkusen
+Bundesliga,bundesliga,2023_24,Bayern Munich,bayern munich
+Bundesliga,bundesliga,2023_24,Bochum,bochum
+Bundesliga,bundesliga,2023_24,Borussia Dortmund,borussia dortmund
+Bundesliga,bundesliga,2023_24,Borussia M.Gladbach,borussia m gladbach
+Bundesliga,bundesliga,2023_24,Darmstadt,darmstadt
+Bundesliga,bundesliga,2023_24,Eintracht Frankfurt,eintracht frankfurt
+Bundesliga,bundesliga,2023_24,FC Cologne,fc cologne
+Bundesliga,bundesliga,2023_24,FC Heidenheim,fc heidenheim
+Bundesliga,bundesliga,2023_24,Freiburg,freiburg
+Bundesliga,bundesliga,2023_24,Hoffenheim,hoffenheim
+Bundesliga,bundesliga,2023_24,Mainz 05,mainz 05
+Bundesliga,bundesliga,2023_24,RasenBallsport Leipzig,rasenballsport leipzig
+Bundesliga,bundesliga,2023_24,Union Berlin,union berlin
+Bundesliga,bundesliga,2023_24,VfB Stuttgart,vfb stuttgart
+Bundesliga,bundesliga,2023_24,Werder Bremen,werder bremen
+Bundesliga,bundesliga,2023_24,Wolfsburg,wolfsburg
+Bundesliga,bundesliga,2024_25,Augsburg,augsburg
+Bundesliga,bundesliga,2024_25,Bayer Leverkusen,bayer leverkusen
+Bundesliga,bundesliga,2024_25,Bayern Munich,bayern munich
+Bundesliga,bundesliga,2024_25,Bochum,bochum
+Bundesliga,bundesliga,2024_25,Borussia Dortmund,borussia dortmund
+Bundesliga,bundesliga,2024_25,Borussia M.Gladbach,borussia m gladbach
+Bundesliga,bundesliga,2024_25,Eintracht Frankfurt,eintracht frankfurt
+Bundesliga,bundesliga,2024_25,FC Heidenheim,fc heidenheim
+Bundesliga,bundesliga,2024_25,Freiburg,freiburg
+Bundesliga,bundesliga,2024_25,Hoffenheim,hoffenheim
+Bundesliga,bundesliga,2024_25,Holstein Kiel,holstein kiel
+Bundesliga,bundesliga,2024_25,Mainz 05,mainz 05
+Bundesliga,bundesliga,2024_25,RasenBallsport Leipzig,rasenballsport leipzig
+Bundesliga,bundesliga,2024_25,St. Pauli,st pauli
+Bundesliga,bundesliga,2024_25,Union Berlin,union berlin
+Bundesliga,bundesliga,2024_25,VfB Stuttgart,vfb stuttgart
+Bundesliga,bundesliga,2024_25,Werder Bremen,werder bremen
+Bundesliga,bundesliga,2024_25,Wolfsburg,wolfsburg
+Bundesliga,bundesliga,2025_26,Augsburg,augsburg
+Bundesliga,bundesliga,2025_26,Bayer Leverkusen,bayer leverkusen
+Bundesliga,bundesliga,2025_26,Bayern Munich,bayern munich
+Bundesliga,bundesliga,2025_26,Borussia Dortmund,borussia dortmund
+Bundesliga,bundesliga,2025_26,Borussia M.Gladbach,borussia m gladbach
+Bundesliga,bundesliga,2025_26,Eintracht Frankfurt,eintracht frankfurt
+Bundesliga,bundesliga,2025_26,FC Cologne,fc cologne
+Bundesliga,bundesliga,2025_26,FC Heidenheim,fc heidenheim
+Bundesliga,bundesliga,2025_26,Freiburg,freiburg
+Bundesliga,bundesliga,2025_26,Hamburger SV,hamburger sv
+Bundesliga,bundesliga,2025_26,Hoffenheim,hoffenheim
+Bundesliga,bundesliga,2025_26,Mainz 05,mainz 05
+Bundesliga,bundesliga,2025_26,RasenBallsport Leipzig,rasenballsport leipzig
+Bundesliga,bundesliga,2025_26,St. Pauli,st pauli
+Bundesliga,bundesliga,2025_26,Union Berlin,union berlin
+Bundesliga,bundesliga,2025_26,VfB Stuttgart,vfb stuttgart
+Bundesliga,bundesliga,2025_26,Werder Bremen,werder bremen
+Bundesliga,bundesliga,2025_26,Wolfsburg,wolfsburg
+La Liga,la-liga,2017_18,Alaves,alaves
+La Liga,la-liga,2017_18,Athletic Club,athletic club
+La Liga,la-liga,2017_18,Atletico Madrid,atletico madrid
+La Liga,la-liga,2017_18,Barcelona,barcelona
+La Liga,la-liga,2017_18,Celta Vigo,celta vigo
+La Liga,la-liga,2017_18,Deportivo La Coruna,deportivo la coruna
+La Liga,la-liga,2017_18,Eibar,eibar
+La Liga,la-liga,2017_18,Espanyol,espanyol
+La Liga,la-liga,2017_18,Getafe,getafe
+La Liga,la-liga,2017_18,Girona,girona
+La Liga,la-liga,2017_18,Las Palmas,las palmas
+La Liga,la-liga,2017_18,Leganes,leganes
+La Liga,la-liga,2017_18,Levante,levante
+La Liga,la-liga,2017_18,Malaga,malaga
+La Liga,la-liga,2017_18,Real Betis,real betis
+La Liga,la-liga,2017_18,Real Madrid,real madrid
+La Liga,la-liga,2017_18,Real Sociedad,real sociedad
+La Liga,la-liga,2017_18,Sevilla,sevilla
+La Liga,la-liga,2017_18,Valencia,valencia
+La Liga,la-liga,2017_18,Villarreal,villarreal
+La Liga,la-liga,2018_19,Alaves,alaves
+La Liga,la-liga,2018_19,Athletic Club,athletic club
+La Liga,la-liga,2018_19,Atletico Madrid,atletico madrid
+La Liga,la-liga,2018_19,Barcelona,barcelona
+La Liga,la-liga,2018_19,Celta Vigo,celta vigo
+La Liga,la-liga,2018_19,Eibar,eibar
+La Liga,la-liga,2018_19,Espanyol,espanyol
+La Liga,la-liga,2018_19,Getafe,getafe
+La Liga,la-liga,2018_19,Girona,girona
+La Liga,la-liga,2018_19,Leganes,leganes
+La Liga,la-liga,2018_19,Levante,levante
+La Liga,la-liga,2018_19,Rayo Vallecano,rayo vallecano
+La Liga,la-liga,2018_19,Real Betis,real betis
+La Liga,la-liga,2018_19,Real Madrid,real madrid
+La Liga,la-liga,2018_19,Real Sociedad,real sociedad
+La Liga,la-liga,2018_19,Real Valladolid,real valladolid
+La Liga,la-liga,2018_19,SD Huesca,sd huesca
+La Liga,la-liga,2018_19,Sevilla,sevilla
+La Liga,la-liga,2018_19,Valencia,valencia
+La Liga,la-liga,2018_19,Villarreal,villarreal
+La Liga,la-liga,2019_20,Alaves,alaves
+La Liga,la-liga,2019_20,Athletic Club,athletic club
+La Liga,la-liga,2019_20,Atletico Madrid,atletico madrid
+La Liga,la-liga,2019_20,Barcelona,barcelona
+La Liga,la-liga,2019_20,Celta Vigo,celta vigo
+La Liga,la-liga,2019_20,Eibar,eibar
+La Liga,la-liga,2019_20,Espanyol,espanyol
+La Liga,la-liga,2019_20,Getafe,getafe
+La Liga,la-liga,2019_20,Granada,granada
+La Liga,la-liga,2019_20,Leganes,leganes
+La Liga,la-liga,2019_20,Levante,levante
+La Liga,la-liga,2019_20,Mallorca,mallorca
+La Liga,la-liga,2019_20,Osasuna,osasuna
+La Liga,la-liga,2019_20,Real Betis,real betis
+La Liga,la-liga,2019_20,Real Madrid,real madrid
+La Liga,la-liga,2019_20,Real Sociedad,real sociedad
+La Liga,la-liga,2019_20,Real Valladolid,real valladolid
+La Liga,la-liga,2019_20,Sevilla,sevilla
+La Liga,la-liga,2019_20,Valencia,valencia
+La Liga,la-liga,2019_20,Villarreal,villarreal
+La Liga,la-liga,2020_21,Alaves,alaves
+La Liga,la-liga,2020_21,Athletic Club,athletic club
+La Liga,la-liga,2020_21,Atletico Madrid,atletico madrid
+La Liga,la-liga,2020_21,Barcelona,barcelona
+La Liga,la-liga,2020_21,Cadiz,cadiz
+La Liga,la-liga,2020_21,Celta Vigo,celta vigo
+La Liga,la-liga,2020_21,Eibar,eibar
+La Liga,la-liga,2020_21,Elche,elche
+La Liga,la-liga,2020_21,Getafe,getafe
+La Liga,la-liga,2020_21,Granada,granada
+La Liga,la-liga,2020_21,Levante,levante
+La Liga,la-liga,2020_21,Osasuna,osasuna
+La Liga,la-liga,2020_21,Real Betis,real betis
+La Liga,la-liga,2020_21,Real Madrid,real madrid
+La Liga,la-liga,2020_21,Real Sociedad,real sociedad
+La Liga,la-liga,2020_21,Real Valladolid,real valladolid
+La Liga,la-liga,2020_21,SD Huesca,sd huesca
+La Liga,la-liga,2020_21,Sevilla,sevilla
+La Liga,la-liga,2020_21,Valencia,valencia
+La Liga,la-liga,2020_21,Villarreal,villarreal
+La Liga,la-liga,2021_22,Alaves,alaves
+La Liga,la-liga,2021_22,Athletic Club,athletic club
+La Liga,la-liga,2021_22,Atletico Madrid,atletico madrid
+La Liga,la-liga,2021_22,Barcelona,barcelona
+La Liga,la-liga,2021_22,Cadiz,cadiz
+La Liga,la-liga,2021_22,Celta Vigo,celta vigo
+La Liga,la-liga,2021_22,Elche,elche
+La Liga,la-liga,2021_22,Espanyol,espanyol
+La Liga,la-liga,2021_22,Getafe,getafe
+La Liga,la-liga,2021_22,Granada,granada
+La Liga,la-liga,2021_22,Levante,levante
+La Liga,la-liga,2021_22,Mallorca,mallorca
+La Liga,la-liga,2021_22,Osasuna,osasuna
+La Liga,la-liga,2021_22,Rayo Vallecano,rayo vallecano
+La Liga,la-liga,2021_22,Real Betis,real betis
+La Liga,la-liga,2021_22,Real Madrid,real madrid
+La Liga,la-liga,2021_22,Real Sociedad,real sociedad
+La Liga,la-liga,2021_22,Sevilla,sevilla
+La Liga,la-liga,2021_22,Valencia,valencia
+La Liga,la-liga,2021_22,Villarreal,villarreal
+La Liga,la-liga,2022_23,Almeria,almeria
+La Liga,la-liga,2022_23,Athletic Club,athletic club
+La Liga,la-liga,2022_23,Atletico Madrid,atletico madrid
+La Liga,la-liga,2022_23,Barcelona,barcelona
+La Liga,la-liga,2022_23,Cadiz,cadiz
+La Liga,la-liga,2022_23,Celta Vigo,celta vigo
+La Liga,la-liga,2022_23,Elche,elche
+La Liga,la-liga,2022_23,Espanyol,espanyol
+La Liga,la-liga,2022_23,Getafe,getafe
+La Liga,la-liga,2022_23,Girona,girona
+La Liga,la-liga,2022_23,Mallorca,mallorca
+La Liga,la-liga,2022_23,Osasuna,osasuna
+La Liga,la-liga,2022_23,Rayo Vallecano,rayo vallecano
+La Liga,la-liga,2022_23,Real Betis,real betis
+La Liga,la-liga,2022_23,Real Madrid,real madrid
+La Liga,la-liga,2022_23,Real Sociedad,real sociedad
+La Liga,la-liga,2022_23,Real Valladolid,real valladolid
+La Liga,la-liga,2022_23,Sevilla,sevilla
+La Liga,la-liga,2022_23,Valencia,valencia
+La Liga,la-liga,2022_23,Villarreal,villarreal
+La Liga,la-liga,2023_24,Alaves,alaves
+La Liga,la-liga,2023_24,Almeria,almeria
+La Liga,la-liga,2023_24,Athletic Club,athletic club
+La Liga,la-liga,2023_24,Atletico Madrid,atletico madrid
+La Liga,la-liga,2023_24,Barcelona,barcelona
+La Liga,la-liga,2023_24,Cadiz,cadiz
+La Liga,la-liga,2023_24,Celta Vigo,celta vigo
+La Liga,la-liga,2023_24,Getafe,getafe
+La Liga,la-liga,2023_24,Girona,girona
+La Liga,la-liga,2023_24,Granada,granada
+La Liga,la-liga,2023_24,Las Palmas,las palmas
+La Liga,la-liga,2023_24,Mallorca,mallorca
+La Liga,la-liga,2023_24,Osasuna,osasuna
+La Liga,la-liga,2023_24,Rayo Vallecano,rayo vallecano
+La Liga,la-liga,2023_24,Real Betis,real betis
+La Liga,la-liga,2023_24,Real Madrid,real madrid
+La Liga,la-liga,2023_24,Real Sociedad,real sociedad
+La Liga,la-liga,2023_24,Sevilla,sevilla
+La Liga,la-liga,2023_24,Valencia,valencia
+La Liga,la-liga,2023_24,Villarreal,villarreal
+La Liga,la-liga,2024_25,Alaves,alaves
+La Liga,la-liga,2024_25,Athletic Club,athletic club
+La Liga,la-liga,2024_25,Atletico Madrid,atletico madrid
+La Liga,la-liga,2024_25,Barcelona,barcelona
+La Liga,la-liga,2024_25,Celta Vigo,celta vigo
+La Liga,la-liga,2024_25,Espanyol,espanyol
+La Liga,la-liga,2024_25,Getafe,getafe
+La Liga,la-liga,2024_25,Girona,girona
+La Liga,la-liga,2024_25,Las Palmas,las palmas
+La Liga,la-liga,2024_25,Leganes,leganes
+La Liga,la-liga,2024_25,Mallorca,mallorca
+La Liga,la-liga,2024_25,Osasuna,osasuna
+La Liga,la-liga,2024_25,Rayo Vallecano,rayo vallecano
+La Liga,la-liga,2024_25,Real Betis,real betis
+La Liga,la-liga,2024_25,Real Madrid,real madrid
+La Liga,la-liga,2024_25,Real Sociedad,real sociedad
+La Liga,la-liga,2024_25,Real Valladolid,real valladolid
+La Liga,la-liga,2024_25,Sevilla,sevilla
+La Liga,la-liga,2024_25,Valencia,valencia
+La Liga,la-liga,2024_25,Villarreal,villarreal
+La Liga,la-liga,2025_26,Alaves,alaves
+La Liga,la-liga,2025_26,Athletic Club,athletic club
+La Liga,la-liga,2025_26,Atletico Madrid,atletico madrid
+La Liga,la-liga,2025_26,Barcelona,barcelona
+La Liga,la-liga,2025_26,Celta Vigo,celta vigo
+La Liga,la-liga,2025_26,Elche,elche
+La Liga,la-liga,2025_26,Espanyol,espanyol
+La Liga,la-liga,2025_26,Getafe,getafe
+La Liga,la-liga,2025_26,Girona,girona
+La Liga,la-liga,2025_26,Levante,levante
+La Liga,la-liga,2025_26,Mallorca,mallorca
+La Liga,la-liga,2025_26,Osasuna,osasuna
+La Liga,la-liga,2025_26,Rayo Vallecano,rayo vallecano
+La Liga,la-liga,2025_26,Real Betis,real betis
+La Liga,la-liga,2025_26,Real Madrid,real madrid
+La Liga,la-liga,2025_26,Real Oviedo,real oviedo
+La Liga,la-liga,2025_26,Real Sociedad,real sociedad
+La Liga,la-liga,2025_26,Sevilla,sevilla
+La Liga,la-liga,2025_26,Valencia,valencia
+La Liga,la-liga,2025_26,Villarreal,villarreal
+Ligue 1,ligue-1,2017_18,Amiens,amiens
+Ligue 1,ligue-1,2017_18,Angers,angers
+Ligue 1,ligue-1,2017_18,Bordeaux,bordeaux
+Ligue 1,ligue-1,2017_18,Caen,caen
+Ligue 1,ligue-1,2017_18,Dijon,dijon
+Ligue 1,ligue-1,2017_18,Guingamp,guingamp
+Ligue 1,ligue-1,2017_18,Lille,lille
+Ligue 1,ligue-1,2017_18,Lyon,lyon
+Ligue 1,ligue-1,2017_18,Marseille,marseille
+Ligue 1,ligue-1,2017_18,Metz,metz
+Ligue 1,ligue-1,2017_18,Monaco,monaco
+Ligue 1,ligue-1,2017_18,Montpellier,montpellier
+Ligue 1,ligue-1,2017_18,Nantes,nantes
+Ligue 1,ligue-1,2017_18,Nice,nice
+Ligue 1,ligue-1,2017_18,Paris Saint Germain,paris saint germain
+Ligue 1,ligue-1,2017_18,Rennes,rennes
+Ligue 1,ligue-1,2017_18,Saint-Etienne,saint etienne
+Ligue 1,ligue-1,2017_18,Strasbourg,strasbourg
+Ligue 1,ligue-1,2017_18,Toulouse,toulouse
+Ligue 1,ligue-1,2017_18,Troyes,troyes
+Ligue 1,ligue-1,2018_19,Amiens,amiens
+Ligue 1,ligue-1,2018_19,Angers,angers
+Ligue 1,ligue-1,2018_19,Bordeaux,bordeaux
+Ligue 1,ligue-1,2018_19,Caen,caen
+Ligue 1,ligue-1,2018_19,Dijon,dijon
+Ligue 1,ligue-1,2018_19,Guingamp,guingamp
+Ligue 1,ligue-1,2018_19,Lille,lille
+Ligue 1,ligue-1,2018_19,Lyon,lyon
+Ligue 1,ligue-1,2018_19,Marseille,marseille
+Ligue 1,ligue-1,2018_19,Monaco,monaco
+Ligue 1,ligue-1,2018_19,Montpellier,montpellier
+Ligue 1,ligue-1,2018_19,Nantes,nantes
+Ligue 1,ligue-1,2018_19,Nice,nice
+Ligue 1,ligue-1,2018_19,Nimes,nimes
+Ligue 1,ligue-1,2018_19,Paris Saint Germain,paris saint germain
+Ligue 1,ligue-1,2018_19,Reims,reims
+Ligue 1,ligue-1,2018_19,Rennes,rennes
+Ligue 1,ligue-1,2018_19,Saint-Etienne,saint etienne
+Ligue 1,ligue-1,2018_19,Strasbourg,strasbourg
+Ligue 1,ligue-1,2018_19,Toulouse,toulouse
+Ligue 1,ligue-1,2019_20,Amiens,amiens
+Ligue 1,ligue-1,2019_20,Angers,angers
+Ligue 1,ligue-1,2019_20,Bordeaux,bordeaux
+Ligue 1,ligue-1,2019_20,Brest,brest
+Ligue 1,ligue-1,2019_20,Dijon,dijon
+Ligue 1,ligue-1,2019_20,Lille,lille
+Ligue 1,ligue-1,2019_20,Lyon,lyon
+Ligue 1,ligue-1,2019_20,Marseille,marseille
+Ligue 1,ligue-1,2019_20,Metz,metz
+Ligue 1,ligue-1,2019_20,Monaco,monaco
+Ligue 1,ligue-1,2019_20,Montpellier,montpellier
+Ligue 1,ligue-1,2019_20,Nantes,nantes
+Ligue 1,ligue-1,2019_20,Nice,nice
+Ligue 1,ligue-1,2019_20,Nimes,nimes
+Ligue 1,ligue-1,2019_20,Paris Saint Germain,paris saint germain
+Ligue 1,ligue-1,2019_20,Reims,reims
+Ligue 1,ligue-1,2019_20,Rennes,rennes
+Ligue 1,ligue-1,2019_20,Saint-Etienne,saint etienne
+Ligue 1,ligue-1,2019_20,Strasbourg,strasbourg
+Ligue 1,ligue-1,2019_20,Toulouse,toulouse
+Ligue 1,ligue-1,2020_21,Angers,angers
+Ligue 1,ligue-1,2020_21,Bordeaux,bordeaux
+Ligue 1,ligue-1,2020_21,Brest,brest
+Ligue 1,ligue-1,2020_21,Dijon,dijon
+Ligue 1,ligue-1,2020_21,Lens,lens
+Ligue 1,ligue-1,2020_21,Lille,lille
+Ligue 1,ligue-1,2020_21,Lorient,lorient
+Ligue 1,ligue-1,2020_21,Lyon,lyon
+Ligue 1,ligue-1,2020_21,Marseille,marseille
+Ligue 1,ligue-1,2020_21,Metz,metz
+Ligue 1,ligue-1,2020_21,Monaco,monaco
+Ligue 1,ligue-1,2020_21,Montpellier,montpellier
+Ligue 1,ligue-1,2020_21,Nantes,nantes
+Ligue 1,ligue-1,2020_21,Nice,nice
+Ligue 1,ligue-1,2020_21,Nimes,nimes
+Ligue 1,ligue-1,2020_21,Paris Saint Germain,paris saint germain
+Ligue 1,ligue-1,2020_21,Reims,reims
+Ligue 1,ligue-1,2020_21,Rennes,rennes
+Ligue 1,ligue-1,2020_21,Saint-Etienne,saint etienne
+Ligue 1,ligue-1,2020_21,Strasbourg,strasbourg
+Ligue 1,ligue-1,2021_22,Angers,angers
+Ligue 1,ligue-1,2021_22,Bordeaux,bordeaux
+Ligue 1,ligue-1,2021_22,Brest,brest
+Ligue 1,ligue-1,2021_22,Clermont Foot,clermont foot
+Ligue 1,ligue-1,2021_22,Lens,lens
+Ligue 1,ligue-1,2021_22,Lille,lille
+Ligue 1,ligue-1,2021_22,Lorient,lorient
+Ligue 1,ligue-1,2021_22,Lyon,lyon
+Ligue 1,ligue-1,2021_22,Marseille,marseille
+Ligue 1,ligue-1,2021_22,Metz,metz
+Ligue 1,ligue-1,2021_22,Monaco,monaco
+Ligue 1,ligue-1,2021_22,Montpellier,montpellier
+Ligue 1,ligue-1,2021_22,Nantes,nantes
+Ligue 1,ligue-1,2021_22,Nice,nice
+Ligue 1,ligue-1,2021_22,Paris Saint Germain,paris saint germain
+Ligue 1,ligue-1,2021_22,Reims,reims
+Ligue 1,ligue-1,2021_22,Rennes,rennes
+Ligue 1,ligue-1,2021_22,Saint-Etienne,saint etienne
+Ligue 1,ligue-1,2021_22,Strasbourg,strasbourg
+Ligue 1,ligue-1,2021_22,Troyes,troyes
+Ligue 1,ligue-1,2022_23,Ajaccio,ajaccio
+Ligue 1,ligue-1,2022_23,Angers,angers
+Ligue 1,ligue-1,2022_23,Auxerre,auxerre
+Ligue 1,ligue-1,2022_23,Brest,brest
+Ligue 1,ligue-1,2022_23,Clermont Foot,clermont foot
+Ligue 1,ligue-1,2022_23,Lens,lens
+Ligue 1,ligue-1,2022_23,Lille,lille
+Ligue 1,ligue-1,2022_23,Lorient,lorient
+Ligue 1,ligue-1,2022_23,Lyon,lyon
+Ligue 1,ligue-1,2022_23,Marseille,marseille
+Ligue 1,ligue-1,2022_23,Monaco,monaco
+Ligue 1,ligue-1,2022_23,Montpellier,montpellier
+Ligue 1,ligue-1,2022_23,Nantes,nantes
+Ligue 1,ligue-1,2022_23,Nice,nice
+Ligue 1,ligue-1,2022_23,Paris Saint Germain,paris saint germain
+Ligue 1,ligue-1,2022_23,Reims,reims
+Ligue 1,ligue-1,2022_23,Rennes,rennes
+Ligue 1,ligue-1,2022_23,Strasbourg,strasbourg
+Ligue 1,ligue-1,2022_23,Toulouse,toulouse
+Ligue 1,ligue-1,2022_23,Troyes,troyes
+Ligue 1,ligue-1,2023_24,Brest,brest
+Ligue 1,ligue-1,2023_24,Clermont Foot,clermont foot
+Ligue 1,ligue-1,2023_24,Le Havre,le havre
+Ligue 1,ligue-1,2023_24,Lens,lens
+Ligue 1,ligue-1,2023_24,Lille,lille
+Ligue 1,ligue-1,2023_24,Lorient,lorient
+Ligue 1,ligue-1,2023_24,Lyon,lyon
+Ligue 1,ligue-1,2023_24,Marseille,marseille
+Ligue 1,ligue-1,2023_24,Metz,metz
+Ligue 1,ligue-1,2023_24,Monaco,monaco
+Ligue 1,ligue-1,2023_24,Montpellier,montpellier
+Ligue 1,ligue-1,2023_24,Nantes,nantes
+Ligue 1,ligue-1,2023_24,Nice,nice
+Ligue 1,ligue-1,2023_24,Paris Saint Germain,paris saint germain
+Ligue 1,ligue-1,2023_24,Reims,reims
+Ligue 1,ligue-1,2023_24,Rennes,rennes
+Ligue 1,ligue-1,2023_24,Strasbourg,strasbourg
+Ligue 1,ligue-1,2023_24,Toulouse,toulouse
+Ligue 1,ligue-1,2024_25,Angers,angers
+Ligue 1,ligue-1,2024_25,Auxerre,auxerre
+Ligue 1,ligue-1,2024_25,Brest,brest
+Ligue 1,ligue-1,2024_25,Le Havre,le havre
+Ligue 1,ligue-1,2024_25,Lens,lens
+Ligue 1,ligue-1,2024_25,Lille,lille
+Ligue 1,ligue-1,2024_25,Lyon,lyon
+Ligue 1,ligue-1,2024_25,Marseille,marseille
+Ligue 1,ligue-1,2024_25,Monaco,monaco
+Ligue 1,ligue-1,2024_25,Montpellier,montpellier
+Ligue 1,ligue-1,2024_25,Nantes,nantes
+Ligue 1,ligue-1,2024_25,Nice,nice
+Ligue 1,ligue-1,2024_25,Paris Saint Germain,paris saint germain
+Ligue 1,ligue-1,2024_25,Reims,reims
+Ligue 1,ligue-1,2024_25,Rennes,rennes
+Ligue 1,ligue-1,2024_25,Saint-Etienne,saint etienne
+Ligue 1,ligue-1,2024_25,Strasbourg,strasbourg
+Ligue 1,ligue-1,2024_25,Toulouse,toulouse
+Ligue 1,ligue-1,2025_26,Angers,angers
+Ligue 1,ligue-1,2025_26,Auxerre,auxerre
+Ligue 1,ligue-1,2025_26,Brest,brest
+Ligue 1,ligue-1,2025_26,Le Havre,le havre
+Ligue 1,ligue-1,2025_26,Lens,lens
+Ligue 1,ligue-1,2025_26,Lille,lille
+Ligue 1,ligue-1,2025_26,Lorient,lorient
+Ligue 1,ligue-1,2025_26,Lyon,lyon
+Ligue 1,ligue-1,2025_26,Marseille,marseille
+Ligue 1,ligue-1,2025_26,Metz,metz
+Ligue 1,ligue-1,2025_26,Monaco,monaco
+Ligue 1,ligue-1,2025_26,Nantes,nantes
+Ligue 1,ligue-1,2025_26,Nice,nice
+Ligue 1,ligue-1,2025_26,Paris FC,paris fc
+Ligue 1,ligue-1,2025_26,Paris Saint Germain,paris saint germain
+Ligue 1,ligue-1,2025_26,Rennes,rennes
+Ligue 1,ligue-1,2025_26,Strasbourg,strasbourg
+Ligue 1,ligue-1,2025_26,Toulouse,toulouse
+Premier League,epl,2017_18,Arsenal,arsenal
+Premier League,epl,2017_18,Bournemouth,bournemouth
+Premier League,epl,2017_18,Brighton,brighton
+Premier League,epl,2017_18,Burnley,burnley
+Premier League,epl,2017_18,Chelsea,chelsea
+Premier League,epl,2017_18,Crystal Palace,crystal palace
+Premier League,epl,2017_18,Everton,everton
+Premier League,epl,2017_18,Huddersfield,huddersfield
+Premier League,epl,2017_18,Leicester,leicester
+Premier League,epl,2017_18,Liverpool,liverpool
+Premier League,epl,2017_18,Manchester City,manchester city
+Premier League,epl,2017_18,Manchester United,manchester united
+Premier League,epl,2017_18,Newcastle United,newcastle united
+Premier League,epl,2017_18,Southampton,southampton
+Premier League,epl,2017_18,Stoke,stoke
+Premier League,epl,2017_18,Swansea,swansea
+Premier League,epl,2017_18,Tottenham,tottenham
+Premier League,epl,2017_18,Watford,watford
+Premier League,epl,2017_18,West Bromwich Albion,west bromwich albion
+Premier League,epl,2017_18,West Ham,west ham
+Premier League,epl,2018_19,Arsenal,arsenal
+Premier League,epl,2018_19,Bournemouth,bournemouth
+Premier League,epl,2018_19,Brighton,brighton
+Premier League,epl,2018_19,Burnley,burnley
+Premier League,epl,2018_19,Cardiff,cardiff
+Premier League,epl,2018_19,Chelsea,chelsea
+Premier League,epl,2018_19,Crystal Palace,crystal palace
+Premier League,epl,2018_19,Everton,everton
+Premier League,epl,2018_19,Fulham,fulham
+Premier League,epl,2018_19,Huddersfield,huddersfield
+Premier League,epl,2018_19,Leicester,leicester
+Premier League,epl,2018_19,Liverpool,liverpool
+Premier League,epl,2018_19,Manchester City,manchester city
+Premier League,epl,2018_19,Manchester United,manchester united
+Premier League,epl,2018_19,Newcastle United,newcastle united
+Premier League,epl,2018_19,Southampton,southampton
+Premier League,epl,2018_19,Tottenham,tottenham
+Premier League,epl,2018_19,Watford,watford
+Premier League,epl,2018_19,West Ham,west ham
+Premier League,epl,2018_19,Wolverhampton Wanderers,wolverhampton wanderers
+Premier League,epl,2019_20,Arsenal,arsenal
+Premier League,epl,2019_20,Aston Villa,aston villa
+Premier League,epl,2019_20,Bournemouth,bournemouth
+Premier League,epl,2019_20,Brighton,brighton
+Premier League,epl,2019_20,Burnley,burnley
+Premier League,epl,2019_20,Chelsea,chelsea
+Premier League,epl,2019_20,Crystal Palace,crystal palace
+Premier League,epl,2019_20,Everton,everton
+Premier League,epl,2019_20,Leicester,leicester
+Premier League,epl,2019_20,Liverpool,liverpool
+Premier League,epl,2019_20,Manchester City,manchester city
+Premier League,epl,2019_20,Manchester United,manchester united
+Premier League,epl,2019_20,Newcastle United,newcastle united
+Premier League,epl,2019_20,Norwich,norwich
+Premier League,epl,2019_20,Sheffield United,sheffield united
+Premier League,epl,2019_20,Southampton,southampton
+Premier League,epl,2019_20,Tottenham,tottenham
+Premier League,epl,2019_20,Watford,watford
+Premier League,epl,2019_20,West Ham,west ham
+Premier League,epl,2019_20,Wolverhampton Wanderers,wolverhampton wanderers
+Premier League,epl,2020_21,Arsenal,arsenal
+Premier League,epl,2020_21,Aston Villa,aston villa
+Premier League,epl,2020_21,Brighton,brighton
+Premier League,epl,2020_21,Burnley,burnley
+Premier League,epl,2020_21,Chelsea,chelsea
+Premier League,epl,2020_21,Crystal Palace,crystal palace
+Premier League,epl,2020_21,Everton,everton
+Premier League,epl,2020_21,Fulham,fulham
+Premier League,epl,2020_21,Leeds,leeds
+Premier League,epl,2020_21,Leicester,leicester
+Premier League,epl,2020_21,Liverpool,liverpool
+Premier League,epl,2020_21,Manchester City,manchester city
+Premier League,epl,2020_21,Manchester United,manchester united
+Premier League,epl,2020_21,Newcastle United,newcastle united
+Premier League,epl,2020_21,Sheffield United,sheffield united
+Premier League,epl,2020_21,Southampton,southampton
+Premier League,epl,2020_21,Tottenham,tottenham
+Premier League,epl,2020_21,West Bromwich Albion,west bromwich albion
+Premier League,epl,2020_21,West Ham,west ham
+Premier League,epl,2020_21,Wolverhampton Wanderers,wolverhampton wanderers
+Premier League,epl,2021_22,Arsenal,arsenal
+Premier League,epl,2021_22,Aston Villa,aston villa
+Premier League,epl,2021_22,Brentford,brentford
+Premier League,epl,2021_22,Brighton,brighton
+Premier League,epl,2021_22,Burnley,burnley
+Premier League,epl,2021_22,Chelsea,chelsea
+Premier League,epl,2021_22,Crystal Palace,crystal palace
+Premier League,epl,2021_22,Everton,everton
+Premier League,epl,2021_22,Leeds,leeds
+Premier League,epl,2021_22,Leicester,leicester
+Premier League,epl,2021_22,Liverpool,liverpool
+Premier League,epl,2021_22,Manchester City,manchester city
+Premier League,epl,2021_22,Manchester United,manchester united
+Premier League,epl,2021_22,Newcastle United,newcastle united
+Premier League,epl,2021_22,Norwich,norwich
+Premier League,epl,2021_22,Southampton,southampton
+Premier League,epl,2021_22,Tottenham,tottenham
+Premier League,epl,2021_22,Watford,watford
+Premier League,epl,2021_22,West Ham,west ham
+Premier League,epl,2021_22,Wolverhampton Wanderers,wolverhampton wanderers
+Premier League,epl,2022_23,Arsenal,arsenal
+Premier League,epl,2022_23,Aston Villa,aston villa
+Premier League,epl,2022_23,Bournemouth,bournemouth
+Premier League,epl,2022_23,Brentford,brentford
+Premier League,epl,2022_23,Brighton,brighton
+Premier League,epl,2022_23,Chelsea,chelsea
+Premier League,epl,2022_23,Crystal Palace,crystal palace
+Premier League,epl,2022_23,Everton,everton
+Premier League,epl,2022_23,Fulham,fulham
+Premier League,epl,2022_23,Leeds,leeds
+Premier League,epl,2022_23,Leicester,leicester
+Premier League,epl,2022_23,Liverpool,liverpool
+Premier League,epl,2022_23,Manchester City,manchester city
+Premier League,epl,2022_23,Manchester United,manchester united
+Premier League,epl,2022_23,Newcastle United,newcastle united
+Premier League,epl,2022_23,Nottingham Forest,nottingham forest
+Premier League,epl,2022_23,Southampton,southampton
+Premier League,epl,2022_23,Tottenham,tottenham
+Premier League,epl,2022_23,West Ham,west ham
+Premier League,epl,2022_23,Wolverhampton Wanderers,wolverhampton wanderers
+Premier League,epl,2023_24,Arsenal,arsenal
+Premier League,epl,2023_24,Aston Villa,aston villa
+Premier League,epl,2023_24,Bournemouth,bournemouth
+Premier League,epl,2023_24,Brentford,brentford
+Premier League,epl,2023_24,Brighton,brighton
+Premier League,epl,2023_24,Burnley,burnley
+Premier League,epl,2023_24,Chelsea,chelsea
+Premier League,epl,2023_24,Crystal Palace,crystal palace
+Premier League,epl,2023_24,Everton,everton
+Premier League,epl,2023_24,Fulham,fulham
+Premier League,epl,2023_24,Liverpool,liverpool
+Premier League,epl,2023_24,Luton,luton
+Premier League,epl,2023_24,Manchester City,manchester city
+Premier League,epl,2023_24,Manchester United,manchester united
+Premier League,epl,2023_24,Newcastle United,newcastle united
+Premier League,epl,2023_24,Nottingham Forest,nottingham forest
+Premier League,epl,2023_24,Sheffield United,sheffield united
+Premier League,epl,2023_24,Tottenham,tottenham
+Premier League,epl,2023_24,West Ham,west ham
+Premier League,epl,2023_24,Wolverhampton Wanderers,wolverhampton wanderers
+Premier League,epl,2024_25,Arsenal,arsenal
+Premier League,epl,2024_25,Aston Villa,aston villa
+Premier League,epl,2024_25,Bournemouth,bournemouth
+Premier League,epl,2024_25,Brentford,brentford
+Premier League,epl,2024_25,Brighton,brighton
+Premier League,epl,2024_25,Chelsea,chelsea
+Premier League,epl,2024_25,Crystal Palace,crystal palace
+Premier League,epl,2024_25,Everton,everton
+Premier League,epl,2024_25,Fulham,fulham
+Premier League,epl,2024_25,Ipswich,ipswich
+Premier League,epl,2024_25,Leicester,leicester
+Premier League,epl,2024_25,Liverpool,liverpool
+Premier League,epl,2024_25,Manchester City,manchester city
+Premier League,epl,2024_25,Manchester United,manchester united
+Premier League,epl,2024_25,Newcastle United,newcastle united
+Premier League,epl,2024_25,Nottingham Forest,nottingham forest
+Premier League,epl,2024_25,Southampton,southampton
+Premier League,epl,2024_25,Tottenham,tottenham
+Premier League,epl,2024_25,West Ham,west ham
+Premier League,epl,2024_25,Wolverhampton Wanderers,wolverhampton wanderers
+Premier League,epl,2025_26,Arsenal,arsenal
+Premier League,epl,2025_26,Aston Villa,aston villa
+Premier League,epl,2025_26,Bournemouth,bournemouth
+Premier League,epl,2025_26,Brentford,brentford
+Premier League,epl,2025_26,Brighton,brighton
+Premier League,epl,2025_26,Burnley,burnley
+Premier League,epl,2025_26,Chelsea,chelsea
+Premier League,epl,2025_26,Crystal Palace,crystal palace
+Premier League,epl,2025_26,Everton,everton
+Premier League,epl,2025_26,Fulham,fulham
+Premier League,epl,2025_26,Leeds,leeds
+Premier League,epl,2025_26,Liverpool,liverpool
+Premier League,epl,2025_26,Manchester City,manchester city
+Premier League,epl,2025_26,Manchester United,manchester united
+Premier League,epl,2025_26,Newcastle United,newcastle united
+Premier League,epl,2025_26,Nottingham Forest,nottingham forest
+Premier League,epl,2025_26,Sunderland,sunderland
+Premier League,epl,2025_26,Tottenham,tottenham
+Premier League,epl,2025_26,West Ham,west ham
+Premier League,epl,2025_26,Wolverhampton Wanderers,wolverhampton wanderers
+Serie A,serie-a,2017_18,AC Milan,ac milan
+Serie A,serie-a,2017_18,Atalanta,atalanta
+Serie A,serie-a,2017_18,Benevento,benevento
+Serie A,serie-a,2017_18,Bologna,bologna
+Serie A,serie-a,2017_18,Cagliari,cagliari
+Serie A,serie-a,2017_18,Chievo,chievo
+Serie A,serie-a,2017_18,Crotone,crotone
+Serie A,serie-a,2017_18,Fiorentina,fiorentina
+Serie A,serie-a,2017_18,Genoa,genoa
+Serie A,serie-a,2017_18,Inter,inter
+Serie A,serie-a,2017_18,Juventus,juventus
+Serie A,serie-a,2017_18,Lazio,lazio
+Serie A,serie-a,2017_18,Napoli,napoli
+Serie A,serie-a,2017_18,Roma,roma
+Serie A,serie-a,2017_18,SPAL 2013,spal 2013
+Serie A,serie-a,2017_18,Sampdoria,sampdoria
+Serie A,serie-a,2017_18,Sassuolo,sassuolo
+Serie A,serie-a,2017_18,Torino,torino
+Serie A,serie-a,2017_18,Udinese,udinese
+Serie A,serie-a,2017_18,Verona,verona
+Serie A,serie-a,2018_19,AC Milan,ac milan
+Serie A,serie-a,2018_19,Atalanta,atalanta
+Serie A,serie-a,2018_19,Bologna,bologna
+Serie A,serie-a,2018_19,Cagliari,cagliari
+Serie A,serie-a,2018_19,Chievo,chievo
+Serie A,serie-a,2018_19,Empoli,empoli
+Serie A,serie-a,2018_19,Fiorentina,fiorentina
+Serie A,serie-a,2018_19,Frosinone,frosinone
+Serie A,serie-a,2018_19,Genoa,genoa
+Serie A,serie-a,2018_19,Inter,inter
+Serie A,serie-a,2018_19,Juventus,juventus
+Serie A,serie-a,2018_19,Lazio,lazio
+Serie A,serie-a,2018_19,Napoli,napoli
+Serie A,serie-a,2018_19,Parma Calcio 1913,parma calcio 1913
+Serie A,serie-a,2018_19,Roma,roma
+Serie A,serie-a,2018_19,SPAL 2013,spal 2013
+Serie A,serie-a,2018_19,Sampdoria,sampdoria
+Serie A,serie-a,2018_19,Sassuolo,sassuolo
+Serie A,serie-a,2018_19,Torino,torino
+Serie A,serie-a,2018_19,Udinese,udinese
+Serie A,serie-a,2019_20,AC Milan,ac milan
+Serie A,serie-a,2019_20,Atalanta,atalanta
+Serie A,serie-a,2019_20,Bologna,bologna
+Serie A,serie-a,2019_20,Brescia,brescia
+Serie A,serie-a,2019_20,Cagliari,cagliari
+Serie A,serie-a,2019_20,Fiorentina,fiorentina
+Serie A,serie-a,2019_20,Genoa,genoa
+Serie A,serie-a,2019_20,Inter,inter
+Serie A,serie-a,2019_20,Juventus,juventus
+Serie A,serie-a,2019_20,Lazio,lazio
+Serie A,serie-a,2019_20,Lecce,lecce
+Serie A,serie-a,2019_20,Napoli,napoli
+Serie A,serie-a,2019_20,Parma Calcio 1913,parma calcio 1913
+Serie A,serie-a,2019_20,Roma,roma
+Serie A,serie-a,2019_20,SPAL 2013,spal 2013
+Serie A,serie-a,2019_20,Sampdoria,sampdoria
+Serie A,serie-a,2019_20,Sassuolo,sassuolo
+Serie A,serie-a,2019_20,Torino,torino
+Serie A,serie-a,2019_20,Udinese,udinese
+Serie A,serie-a,2019_20,Verona,verona
+Serie A,serie-a,2020_21,AC Milan,ac milan
+Serie A,serie-a,2020_21,Atalanta,atalanta
+Serie A,serie-a,2020_21,Benevento,benevento
+Serie A,serie-a,2020_21,Bologna,bologna
+Serie A,serie-a,2020_21,Cagliari,cagliari
+Serie A,serie-a,2020_21,Crotone,crotone
+Serie A,serie-a,2020_21,Fiorentina,fiorentina
+Serie A,serie-a,2020_21,Genoa,genoa
+Serie A,serie-a,2020_21,Inter,inter
+Serie A,serie-a,2020_21,Juventus,juventus
+Serie A,serie-a,2020_21,Lazio,lazio
+Serie A,serie-a,2020_21,Napoli,napoli
+Serie A,serie-a,2020_21,Parma Calcio 1913,parma calcio 1913
+Serie A,serie-a,2020_21,Roma,roma
+Serie A,serie-a,2020_21,Sampdoria,sampdoria
+Serie A,serie-a,2020_21,Sassuolo,sassuolo
+Serie A,serie-a,2020_21,Spezia,spezia
+Serie A,serie-a,2020_21,Torino,torino
+Serie A,serie-a,2020_21,Udinese,udinese
+Serie A,serie-a,2020_21,Verona,verona
+Serie A,serie-a,2021_22,AC Milan,ac milan
+Serie A,serie-a,2021_22,Atalanta,atalanta
+Serie A,serie-a,2021_22,Bologna,bologna
+Serie A,serie-a,2021_22,Cagliari,cagliari
+Serie A,serie-a,2021_22,Empoli,empoli
+Serie A,serie-a,2021_22,Fiorentina,fiorentina
+Serie A,serie-a,2021_22,Genoa,genoa
+Serie A,serie-a,2021_22,Inter,inter
+Serie A,serie-a,2021_22,Juventus,juventus
+Serie A,serie-a,2021_22,Lazio,lazio
+Serie A,serie-a,2021_22,Napoli,napoli
+Serie A,serie-a,2021_22,Roma,roma
+Serie A,serie-a,2021_22,Salernitana,salernitana
+Serie A,serie-a,2021_22,Sampdoria,sampdoria
+Serie A,serie-a,2021_22,Sassuolo,sassuolo
+Serie A,serie-a,2021_22,Spezia,spezia
+Serie A,serie-a,2021_22,Torino,torino
+Serie A,serie-a,2021_22,Udinese,udinese
+Serie A,serie-a,2021_22,Venezia,venezia
+Serie A,serie-a,2021_22,Verona,verona
+Serie A,serie-a,2022_23,AC Milan,ac milan
+Serie A,serie-a,2022_23,Atalanta,atalanta
+Serie A,serie-a,2022_23,Bologna,bologna
+Serie A,serie-a,2022_23,Cremonese,cremonese
+Serie A,serie-a,2022_23,Empoli,empoli
+Serie A,serie-a,2022_23,Fiorentina,fiorentina
+Serie A,serie-a,2022_23,Inter,inter
+Serie A,serie-a,2022_23,Juventus,juventus
+Serie A,serie-a,2022_23,Lazio,lazio
+Serie A,serie-a,2022_23,Lecce,lecce
+Serie A,serie-a,2022_23,Monza,monza
+Serie A,serie-a,2022_23,Napoli,napoli
+Serie A,serie-a,2022_23,Roma,roma
+Serie A,serie-a,2022_23,Salernitana,salernitana
+Serie A,serie-a,2022_23,Sampdoria,sampdoria
+Serie A,serie-a,2022_23,Sassuolo,sassuolo
+Serie A,serie-a,2022_23,Spezia,spezia
+Serie A,serie-a,2022_23,Torino,torino
+Serie A,serie-a,2022_23,Udinese,udinese
+Serie A,serie-a,2022_23,Verona,verona
+Serie A,serie-a,2023_24,AC Milan,ac milan
+Serie A,serie-a,2023_24,Atalanta,atalanta
+Serie A,serie-a,2023_24,Bologna,bologna
+Serie A,serie-a,2023_24,Cagliari,cagliari
+Serie A,serie-a,2023_24,Empoli,empoli
+Serie A,serie-a,2023_24,Fiorentina,fiorentina
+Serie A,serie-a,2023_24,Frosinone,frosinone
+Serie A,serie-a,2023_24,Genoa,genoa
+Serie A,serie-a,2023_24,Inter,inter
+Serie A,serie-a,2023_24,Juventus,juventus
+Serie A,serie-a,2023_24,Lazio,lazio
+Serie A,serie-a,2023_24,Lecce,lecce
+Serie A,serie-a,2023_24,Monza,monza
+Serie A,serie-a,2023_24,Napoli,napoli
+Serie A,serie-a,2023_24,Roma,roma
+Serie A,serie-a,2023_24,Salernitana,salernitana
+Serie A,serie-a,2023_24,Sassuolo,sassuolo
+Serie A,serie-a,2023_24,Torino,torino
+Serie A,serie-a,2023_24,Udinese,udinese
+Serie A,serie-a,2023_24,Verona,verona
+Serie A,serie-a,2024_25,AC Milan,ac milan
+Serie A,serie-a,2024_25,Atalanta,atalanta
+Serie A,serie-a,2024_25,Bologna,bologna
+Serie A,serie-a,2024_25,Cagliari,cagliari
+Serie A,serie-a,2024_25,Como,como
+Serie A,serie-a,2024_25,Empoli,empoli
+Serie A,serie-a,2024_25,Fiorentina,fiorentina
+Serie A,serie-a,2024_25,Genoa,genoa
+Serie A,serie-a,2024_25,Inter,inter
+Serie A,serie-a,2024_25,Juventus,juventus
+Serie A,serie-a,2024_25,Lazio,lazio
+Serie A,serie-a,2024_25,Lecce,lecce
+Serie A,serie-a,2024_25,Monza,monza
+Serie A,serie-a,2024_25,Napoli,napoli
+Serie A,serie-a,2024_25,Parma Calcio 1913,parma calcio 1913
+Serie A,serie-a,2024_25,Roma,roma
+Serie A,serie-a,2024_25,Torino,torino
+Serie A,serie-a,2024_25,Udinese,udinese
+Serie A,serie-a,2024_25,Venezia,venezia
+Serie A,serie-a,2024_25,Verona,verona
+Serie A,serie-a,2025_26,AC Milan,ac milan
+Serie A,serie-a,2025_26,Atalanta,atalanta
+Serie A,serie-a,2025_26,Bologna,bologna
+Serie A,serie-a,2025_26,Cagliari,cagliari
+Serie A,serie-a,2025_26,Como,como
+Serie A,serie-a,2025_26,Cremonese,cremonese
+Serie A,serie-a,2025_26,Fiorentina,fiorentina
+Serie A,serie-a,2025_26,Genoa,genoa
+Serie A,serie-a,2025_26,Inter,inter
+Serie A,serie-a,2025_26,Juventus,juventus
+Serie A,serie-a,2025_26,Lazio,lazio
+Serie A,serie-a,2025_26,Lecce,lecce
+Serie A,serie-a,2025_26,Napoli,napoli
+Serie A,serie-a,2025_26,Parma Calcio 1913,parma calcio 1913
+Serie A,serie-a,2025_26,Pisa,pisa
+Serie A,serie-a,2025_26,Roma,roma
+Serie A,serie-a,2025_26,Sassuolo,sassuolo
+Serie A,serie-a,2025_26,Torino,torino
+Serie A,serie-a,2025_26,Udinese,udinese
+Serie A,serie-a,2025_26,Verona,verona

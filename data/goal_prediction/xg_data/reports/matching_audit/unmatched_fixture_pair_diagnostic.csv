@@ -1,0 +1,713 @@
+league,home_team,away_team,appearances
+epl,West Ham,Newcastle,9
+epl,West Ham,Man City,9
+epl,West Ham,Man United,9
+epl,Everton,Newcastle,9
+epl,Crystal Palace,Newcastle,9
+epl,Brighton,Man United,9
+epl,Brighton,Newcastle,9
+epl,Everton,Man United,9
+epl,Arsenal,Man City,9
+epl,Arsenal,Newcastle,9
+epl,Arsenal,Man United,9
+epl,Tottenham,Newcastle,9
+epl,Tottenham,Man City,9
+epl,Tottenham,Man United,9
+epl,Everton,Man City,9
+epl,Brighton,Man City,9
+epl,Newcastle,Liverpool,9
+epl,Man City,Everton,9
+epl,Man City,Chelsea,9
+epl,Man City,Crystal Palace,9
+epl,Man United,Chelsea,9
+epl,Man United,Brighton,9
+epl,Man United,Man City,9
+epl,Man United,Newcastle,9
+epl,Man United,Crystal Palace,9
+epl,Newcastle,Crystal Palace,9
+epl,Man United,Everton,9
+epl,Newcastle,Chelsea,9
+epl,Man City,West Ham,9
+epl,Man City,Tottenham,9
+epl,Man United,Liverpool,9
+epl,Liverpool,Man United,9
+epl,Man City,Brighton,9
+epl,Man City,Arsenal,9
+epl,Liverpool,Newcastle,9
+epl,Man City,Liverpool,9
+epl,Man City,Newcastle,9
+epl,Man City,Man United,9
+epl,Liverpool,Man City,9
+epl,Newcastle,West Ham,9
+epl,Newcastle,Tottenham,9
+epl,Crystal Palace,Man United,9
+epl,Chelsea,Newcastle,9
+epl,Crystal Palace,Man City,9
+epl,Chelsea,Man United,9
+epl,Chelsea,Man City,9
+epl,Newcastle,Everton,9
+epl,Man United,Arsenal,9
+epl,Newcastle,Man United,9
+epl,Newcastle,Brighton,9
+epl,Man United,West Ham,9
+epl,Newcastle,Arsenal,9
+epl,Man United,Tottenham,9
+epl,Newcastle,Man City,9
+epl,Wolves,Tottenham,8
+epl,Wolves,Brighton,8
+epl,Crystal Palace,Wolves,8
+epl,Wolves,Chelsea,8
+epl,Tottenham,Wolves,8
+epl,Wolves,Man City,8
+epl,Wolves,Man United,8
+epl,Wolves,West Ham,8
+epl,Arsenal,Wolves,8
+epl,Brighton,Wolves,8
+epl,Wolves,Everton,8
+epl,Chelsea,Wolves,8
+epl,Everton,Wolves,8
+epl,Liverpool,Wolves,8
+epl,Newcastle,Wolves,8
+epl,Man United,Wolves,8
+epl,Man City,Wolves,8
+epl,Wolves,Arsenal,8
+epl,Wolves,Newcastle,8
+epl,Wolves,Crystal Palace,8
+epl,West Ham,Wolves,8
+epl,Wolves,Liverpool,8
+epl,Newcastle,Leicester,7
+epl,Man United,Southampton,7
+epl,Newcastle,Aston Villa,7
+epl,Newcastle,Bournemouth,7
+epl,Newcastle,Burnley,7
+epl,Leicester,Newcastle,7
+epl,Leicester,Man City,7
+epl,Burnley,Man United,7
+epl,Burnley,Man City,7
+epl,Leicester,Man United,7
+epl,Man City,Aston Villa,7
+epl,Man City,Burnley,7
+epl,Man City,Southampton,7
+epl,Man City,Bournemouth,7
+epl,Man United,Aston Villa,7
+epl,Man United,Bournemouth,7
+epl,Man City,Leicester,7
+epl,Newcastle,Southampton,7
+epl,Man United,Burnley,7
+epl,Aston Villa,Man City,7
+epl,Wolves,Aston Villa,7
+epl,Burnley,Newcastle,7
+epl,Bournemouth,Newcastle,7
+epl,Bournemouth,Man United,7
+epl,Southampton,Man United,7
+epl,Southampton,Newcastle,7
+epl,Aston Villa,Man United,7
+epl,Aston Villa,Newcastle,7
+epl,Aston Villa,Wolves,7
+epl,Southampton,Man City,7
+epl,Bournemouth,Man City,7
+epl,Man United,Leicester,7
+epl,Wolves,Burnley,6
+epl,Wolves,Southampton,6
+epl,Wolves,Fulham,6
+epl,Leicester,Wolves,6
+epl,Fulham,Man City,6
+epl,Fulham,Wolves,6
+epl,Newcastle,Fulham,6
+epl,Man United,Fulham,6
+epl,Man City,Fulham,6
+epl,Fulham,Newcastle,6
+epl,Fulham,Man United,6
+epl,Southampton,Wolves,6
+epl,Wolves,Leicester,6
+epl,Burnley,Wolves,6
+epl,Bournemouth,Wolves,6
+epl,Wolves,Bournemouth,6
+epl,Man United,Brentford,5
+epl,Man City,Brentford,5
+epl,Wolves,Brentford,5
+epl,Brentford,Newcastle,5
+epl,Brentford,Man City,5
+epl,Newcastle,Brentford,5
+epl,Brentford,Man United,5
+epl,Brentford,Wolves,5
+epl,Chelsea,Nott'm Forest,4
+epl,Nott'm Forest,Man United,4
+epl,Nott'm Forest,Tottenham,4
+epl,Newcastle,Watford,4
+epl,Nott'm Forest,Man City,4
+epl,Nott'm Forest,Newcastle,4
+epl,Newcastle,Leeds,4
+epl,Nott'm Forest,Bournemouth,4
+epl,Nott'm Forest,Aston Villa,4
+epl,Nott'm Forest,Brighton,4
+epl,Man United,Leeds,4
+epl,Tottenham,Nott'm Forest,4
+epl,Arsenal,Nott'm Forest,4
+epl,Nott'm Forest,West Ham,4
+epl,Brentford,Nott'm Forest,4
+epl,Nott'm Forest,Wolves,4
+epl,Everton,Nott'm Forest,4
+epl,Bournemouth,Nott'm Forest,4
+epl,Nott'm Forest,Everton,4
+epl,Watford,Man United,4
+epl,Watford,Man City,4
+epl,Wolves,Nott'm Forest,4
+epl,Wolves,Leeds,4
+epl,Watford,Newcastle,4
+epl,West Ham,Nott'm Forest,4
+epl,Brighton,Nott'm Forest,4
+epl,Crystal Palace,Nott'm Forest,4
+epl,Aston Villa,Nott'm Forest,4
+epl,Nott'm Forest,Liverpool,4
+epl,Nott'm Forest,Fulham,4
+epl,Nott'm Forest,Crystal Palace,4
+epl,Nott'm Forest,Chelsea,4
+epl,Man City,Nott'm Forest,4
+epl,Leeds,Wolves,4
+epl,Leeds,Man United,4
+epl,Leeds,Newcastle,4
+epl,Leeds,Man City,4
+epl,Liverpool,Nott'm Forest,4
+epl,Fulham,Nott'm Forest,4
+epl,Nott'm Forest,Arsenal,4
+epl,Nott'm Forest,Brentford,4
+epl,Man United,Nott'm Forest,4
+epl,Man City,Leeds,4
+epl,Man United,Watford,4
+epl,Newcastle,Nott'm Forest,4
+epl,Man City,Watford,4
+epl,Wolves,Sheffield United,3
+epl,Man United,Sheffield United,3
+epl,Newcastle,Sheffield United,3
+epl,Man City,Sheffield United,3
+epl,Sheffield United,Man United,3
+epl,Sheffield United,Wolves,3
+epl,Watford,Wolves,3
+epl,Wolves,Watford,3
+epl,Sheffield United,Newcastle,3
+epl,Sheffield United,Man City,3
+epl,West Brom,Crystal Palace,2
+epl,Arsenal,West Brom,2
+epl,West Brom,West Ham,2
+epl,West Brom,Newcastle,2
+epl,Wolves,Norwich,2
+epl,West Ham,West Brom,2
+epl,West Brom,Man City,2
+epl,West Brom,Liverpool,2
+epl,West Brom,Leicester,2
+epl,West Brom,Man United,2
+epl,West Brom,Southampton,2
+epl,West Brom,Tottenham,2
+epl,Tottenham,West Brom,2
+epl,West Brom,Everton,2
+epl,West Brom,Arsenal,2
+epl,West Brom,Brighton,2
+epl,West Brom,Burnley,2
+epl,West Brom,Chelsea,2
+epl,Brighton,West Brom,2
+epl,Crystal Palace,West Brom,2
+epl,Burnley,West Brom,2
+epl,Burnley,Nott'm Forest,2
+epl,Nott'm Forest,Leicester,2
+epl,Nott'm Forest,Leeds,2
+epl,Southampton,Nott'm Forest,2
+epl,Southampton,West Brom,2
+epl,Chelsea,West Brom,2
+epl,Huddersfield,Man City,2
+epl,Newcastle,West Brom,2
+epl,Nott'm Forest,Southampton,2
+epl,Norwich,Man City,2
+epl,Leicester,West Brom,2
+epl,Leicester,Nott'm Forest,2
+epl,Huddersfield,Man United,2
+epl,Norwich,Newcastle,2
+epl,Liverpool,West Brom,2
+epl,Leeds,Nott'm Forest,2
+epl,Man City,Norwich,2
+epl,Everton,West Brom,2
+epl,Norwich,Man United,2
+epl,Huddersfield,Newcastle,2
+epl,Norwich,Wolves,2
+epl,Man United,Norwich,2
+epl,Man City,Huddersfield,2
+epl,Nott'm Forest,Burnley,2
+epl,Newcastle,Huddersfield,2
+epl,Man City,West Brom,2
+epl,Man United,Huddersfield,2
+epl,Newcastle,Norwich,2
+epl,Man United,West Brom,2
+bundesliga,Bayern Munich,Union Berlin,1
+serie_a,Venezia,Udinese,1
+bundesliga,Augsburg,Bayern Munich,1
+bundesliga,Augsburg,Freiburg,1
+bundesliga,Augsburg,Leverkusen,1
+bundesliga,Augsburg,Schalke 04,1
+bundesliga,Augsburg,Union Berlin,1
+bundesliga,Bayern Munich,Dortmund,1
+bundesliga,Bayern Munich,RB Leipzig,1
+serie_a,Torino,Lecce,1
+serie_a,Milan,Inter,1
+serie_a,Milan,Lecce,1
+serie_a,Milan,Venezia,1
+serie_a,Monza,Atalanta,1
+serie_a,Monza,Cagliari,1
+serie_a,Monza,Napoli,1
+serie_a,Monza,Sassuolo,1
+serie_a,Monza,Udinese,1
+serie_a,Napoli,Bologna,1
+serie_a,Napoli,Como,1
+serie_a,Napoli,Frosinone,1
+serie_a,Napoli,Lazio,1
+serie_a,Napoli,Roma,1
+serie_a,Parma,Bologna,1
+serie_a,Parma,Cagliari,1
+serie_a,Parma,Genoa,1
+epl,Man United,Stoke,1
+epl,Man City,Stoke,1
+epl,Man City,Sunderland,1
+epl,Man City,Swansea,1
+epl,Newcastle,Cardiff,1
+epl,Man United,Ipswich,1
+epl,Newcastle,Stoke,1
+epl,Newcastle,Sunderland,1
+epl,Man United,Sunderland,1
+epl,Man United,Swansea,1
+bundesliga,Ein Frankfurt,Freiburg,1
+bundesliga,Ein Frankfurt,Hamburg,1
+bundesliga,FC Koln,Hoffenheim,1
+bundesliga,FC Koln,Leverkusen,1
+bundesliga,FC Koln,M'gladbach,1
+bundesliga,FC Koln,Schalke 04,1
+epl,Fulham,West Brom,1
+epl,Luton,Wolves,1
+epl,Man City,Cardiff,1
+epl,Ipswich,Nott'm Forest,1
+epl,Ipswich,Wolves,1
+epl,Leeds,West Brom,1
+epl,Man City,Luton,1
+epl,Luton,Man City,1
+epl,Luton,Man United,1
+epl,Luton,Newcastle,1
+epl,Luton,Nott'm Forest,1
+epl,Newcastle,Ipswich,1
+epl,Newcastle,Luton,1
+epl,Man United,Cardiff,1
+epl,Man City,Ipswich,1
+epl,Man United,Luton,1
+epl,Stoke,Man United,1
+epl,Nott'm Forest,Ipswich,1
+epl,Cardiff,Man City,1
+epl,Cardiff,Man United,1
+epl,Cardiff,Newcastle,1
+epl,Cardiff,Wolves,1
+epl,Aston Villa,West Brom,1
+epl,Huddersfield,West Brom,1
+epl,Huddersfield,Wolves,1
+epl,Ipswich,Man City,1
+epl,Ipswich,Man United,1
+epl,Ipswich,Newcastle,1
+epl,Nott'm Forest,Luton,1
+epl,Nott'm Forest,Sheffield United,1
+epl,Nott'm Forest,Sunderland,1
+epl,Newcastle,Swansea,1
+bundesliga,RB Leipzig,M'gladbach,1
+bundesliga,RB Leipzig,SV 07 Elversberg,1
+bundesliga,SV 07 Elversberg,Augsburg,1
+bundesliga,SV 07 Elversberg,Bayern Munich,1
+bundesliga,SV 07 Elversberg,Leverkusen,1
+bundesliga,SV 07 Elversberg,Mainz,1
+epl,Bournemouth,West Brom,1
+bundesliga,Union Berlin,Dortmund,1
+bundesliga,Union Berlin,Ein Frankfurt,1
+bundesliga,Union Berlin,FC Koln,1
+bundesliga,Union Berlin,SV 07 Elversberg,1
+bundesliga,Union Berlin,Schalke 04,1
+bundesliga,Werder Bremen,Augsburg,1
+bundesliga,Werder Bremen,Hoffenheim,1
+bundesliga,Werder Bremen,Paderborn,1
+epl,Stoke,Man City,1
+epl,Stoke,Newcastle,1
+epl,Stoke,West Brom,1
+epl,Sunderland,Man City,1
+epl,Sunderland,Man United,1
+epl,Sunderland,Newcastle,1
+epl,Sunderland,Nott'm Forest,1
+epl,Sunderland,Wolves,1
+epl,Swansea,Man City,1
+epl,Swansea,Man United,1
+epl,Swansea,Newcastle,1
+epl,Swansea,West Brom,1
+epl,Sheffield United,Nott'm Forest,1
+epl,Sheffield United,West Brom,1
+bundesliga,Werder Bremen,RB Leipzig,1
+bundesliga,RB Leipzig,Ein Frankfurt,1
+bundesliga,RB Leipzig,Hamburg,1
+bundesliga,M'gladbach,Hoffenheim,1
+bundesliga,M'gladbach,Mainz,1
+bundesliga,M'gladbach,Paderborn,1
+bundesliga,M'gladbach,SV 07 Elversberg,1
+bundesliga,Mainz,Bayern Munich,1
+bundesliga,Mainz,Ein Frankfurt,1
+bundesliga,Mainz,Leverkusen,1
+epl,West Brom,Stoke,1
+epl,West Brom,Swansea,1
+epl,West Brom,Watford,1
+epl,West Brom,Wolves,1
+epl,Watford,West Brom,1
+epl,West Brom,Aston Villa,1
+epl,West Brom,Bournemouth,1
+epl,West Brom,Fulham,1
+epl,West Brom,Huddersfield,1
+bundesliga,Hamburg,M'gladbach,1
+bundesliga,Hamburg,Mainz,1
+bundesliga,Hamburg,Stuttgart,1
+epl,Wolves,Cardiff,1
+epl,Wolves,Huddersfield,1
+epl,West Brom,Leeds,1
+epl,West Brom,Sheffield United,1
+bundesliga,Schalke 04,Bayern Munich,1
+bundesliga,Schalke 04,Mainz,1
+bundesliga,Schalke 04,RB Leipzig,1
+bundesliga,Schalke 04,SV 07 Elversberg,1
+bundesliga,Stuttgart,Dortmund,1
+bundesliga,Stuttgart,FC Koln,1
+bundesliga,Stuttgart,M'gladbach,1
+bundesliga,Stuttgart,Werder Bremen,1
+bundesliga,Leverkusen,Union Berlin,1
+epl,Wolves,Luton,1
+epl,Wolves,Sunderland,1
+epl,Wolves,West Brom,1
+bundesliga,Mainz,Paderborn,1
+bundesliga,Mainz,Werder Bremen,1
+bundesliga,Paderborn,Ein Frankfurt,1
+bundesliga,Paderborn,Freiburg,1
+bundesliga,Paderborn,Hamburg,1
+bundesliga,Paderborn,Hoffenheim,1
+bundesliga,Paderborn,Stuttgart,1
+bundesliga,RB Leipzig,Augsburg,1
+bundesliga,Freiburg,M'gladbach,1
+bundesliga,Freiburg,Schalke 04,1
+bundesliga,Freiburg,Union Berlin,1
+bundesliga,Freiburg,Werder Bremen,1
+bundesliga,Hamburg,FC Koln,1
+serie_a,Parma,Torino,1
+serie_a,Parma,Udinese,1
+serie_a,Roma,Atalanta,1
+serie_a,Roma,Cagliari,1
+serie_a,Roma,Fiorentina,1
+serie_a,Roma,Genoa,1
+serie_a,Roma,Inter,1
+laliga,Ath Bilbao,Ath Madrid,1
+laliga,Ath Bilbao,Elche,1
+laliga,Ath Bilbao,Getafe,1
+laliga,Ath Bilbao,Sevilla,1
+laliga,Ath Bilbao,Sociedad,1
+laliga,Ath Madrid,Barcelona,1
+laliga,Ath Madrid,La Coruna,1
+laliga,Ath Madrid,Malaga,1
+epl,Wolves,Ipswich,1
+laliga,Alaves,Ath Madrid,1
+laliga,Alaves,Getafe,1
+laliga,Alaves,Malaga,1
+laliga,Alaves,Osasuna,1
+laliga,Alaves,Valencia,1
+laliga,Alaves,Villarreal,1
+laliga,Ath Bilbao,Alaves,1
+bundesliga,Hoffenheim,Dortmund,1
+bundesliga,Hoffenheim,Hamburg,1
+bundesliga,Hoffenheim,Leverkusen,1
+bundesliga,Hoffenheim,Schalke 04,1
+bundesliga,Hoffenheim,Stuttgart,1
+bundesliga,Leverkusen,Freiburg,1
+bundesliga,Leverkusen,RB Leipzig,1
+bundesliga,Leverkusen,Stuttgart,1
+serie_a,Parma,Monza,1
+laliga,Ath Madrid,Osasuna,1
+laliga,Ath Madrid,Real Madrid,1
+laliga,Ath Madrid,Villarreal,1
+laliga,Barcelona,Alaves,1
+laliga,Barcelona,Ath Bilbao,1
+laliga,Barcelona,Getafe,1
+laliga,Barcelona,Real Madrid,1
+laliga,Barcelona,Santander,1
+laliga,Barcelona,Vallecano,1
+laliga,Betis,Barcelona,1
+laliga,Betis,Getafe,1
+laliga,Betis,Malaga,1
+laliga,Betis,Osasuna,1
+laliga,Betis,Real Madrid,1
+laliga,Betis,Sociedad,1
+laliga,Celta,Alaves,1
+laliga,Celta,Ath Bilbao,1
+laliga,Celta,Betis,1
+laliga,Celta,Levante,1
+laliga,Celta,Malaga,1
+laliga,Celta,Osasuna,1
+laliga,Celta,Santander,1
+laliga,Elche,Barcelona,1
+laliga,Elche,Betis,1
+laliga,Elche,Celta,1
+laliga,Elche,Real Madrid,1
+laliga,Elche,Sociedad,1
+laliga,Elche,Valencia,1
+laliga,Espanol,Ath Madrid,1
+laliga,Espanol,Elche,1
+laliga,Espanol,La Coruna,1
+laliga,Espanol,Levante,1
+laliga,Espanol,Real Madrid,1
+laliga,Espanol,Sevilla,1
+laliga,Getafe,Celta,1
+laliga,Getafe,La Coruna,1
+laliga,Getafe,Malaga,1
+laliga,Getafe,Santander,1
+laliga,Getafe,Sevilla,1
+laliga,Getafe,Vallecano,1
+laliga,La Coruna,Betis,1
+laliga,La Coruna,Elche,1
+laliga,La Coruna,Levante,1
+laliga,La Coruna,Osasuna,1
+laliga,La Coruna,Sevilla,1
+laliga,La Coruna,Valencia,1
+laliga,Levante,Ath Bilbao,1
+laliga,Levante,Ath Madrid,1
+laliga,Levante,Barcelona,1
+laliga,Levante,Betis,1
+laliga,Levante,Sevilla,1
+laliga,Malaga,Espanol,1
+laliga,Malaga,La Coruna,1
+laliga,Malaga,Levante,1
+laliga,Malaga,Santander,1
+laliga,Malaga,Sociedad,1
+laliga,Malaga,Villarreal,1
+laliga,Osasuna,Ath Bilbao,1
+laliga,Osasuna,Espanol,1
+laliga,Osasuna,Getafe,1
+laliga,Osasuna,Levante,1
+laliga,Osasuna,Santander,1
+laliga,Osasuna,Vallecano,1
+laliga,Real Madrid,Malaga,1
+laliga,Real Madrid,Sevilla,1
+laliga,Real Madrid,Sociedad,1
+laliga,Real Madrid,Vallecano,1
+laliga,Real Madrid,Villarreal,1
+laliga,Santander,Alaves,1
+laliga,Santander,Elche,1
+laliga,Santander,Espanol,1
+laliga,Santander,Real Madrid,1
+laliga,Santander,Valencia,1
+laliga,Santander,Villarreal,1
+laliga,Sevilla,Alaves,1
+laliga,Sevilla,Ath Madrid,1
+laliga,Sevilla,Barcelona,1
+laliga,Sevilla,Osasuna,1
+laliga,Sevilla,Valencia,1
+laliga,Sevilla,Vallecano,1
+laliga,Sociedad,Ath Madrid,1
+laliga,Sociedad,Celta,1
+laliga,Sociedad,Espanol,1
+laliga,Sociedad,La Coruna,1
+laliga,Sociedad,Levante,1
+laliga,Sociedad,Vallecano,1
+laliga,Valencia,Ath Bilbao,1
+laliga,Valencia,Barcelona,1
+laliga,Valencia,Betis,1
+laliga,Valencia,Celta,1
+laliga,Valencia,Real Madrid,1
+laliga,Valencia,Sociedad,1
+laliga,Valencia,Villarreal,1
+laliga,Vallecano,Alaves,1
+laliga,Vallecano,Celta,1
+laliga,Vallecano,Elche,1
+laliga,Vallecano,Espanol,1
+laliga,Vallecano,Santander,1
+laliga,Villarreal,Betis,1
+laliga,Villarreal,Elche,1
+laliga,Villarreal,Espanol,1
+laliga,Villarreal,Getafe,1
+laliga,Villarreal,La Coruna,1
+laliga,Villarreal,Levante,1
+ligue_1,Angers,Lille,1
+ligue_1,Angers,Lorient,1
+ligue_1,Angers,Marseille,1
+ligue_1,Angers,Nice,1
+ligue_1,Angers,Rennes,1
+ligue_1,Angers,Troyes,1
+ligue_1,Auxerre,Angers,1
+ligue_1,Auxerre,Brest,1
+ligue_1,Auxerre,Le Mans FC,1
+ligue_1,Auxerre,Nice,1
+ligue_1,Auxerre,Paris FC,1
+ligue_1,Brest,Angers,1
+ligue_1,Brest,Lyon,1
+ligue_1,Brest,Nice,1
+ligue_1,Brest,Paris SG,1
+ligue_1,Brest,Toulouse,1
+ligue_1,Le Havre,Angers,1
+ligue_1,Le Havre,Auxerre,1
+ligue_1,Le Havre,Brest,1
+ligue_1,Le Havre,Lorient,1
+ligue_1,Le Havre,Monaco,1
+ligue_1,Le Havre,Paris SG,1
+ligue_1,Le Mans FC,Brest,1
+ligue_1,Le Mans FC,Lens,1
+ligue_1,Le Mans FC,Lorient,1
+ligue_1,Le Mans FC,Monaco,1
+ligue_1,Le Mans FC,Toulouse,1
+ligue_1,Lens,Auxerre,1
+ligue_1,Lens,Lorient,1
+ligue_1,Lens,Lyon,1
+ligue_1,Lens,Marseille,1
+ligue_1,Lens,Paris FC,1
+ligue_1,Lille,Brest,1
+ligue_1,Lille,Le Havre,1
+ligue_1,Lille,Lens,1
+ligue_1,Lille,Paris SG,1
+ligue_1,Lille,Troyes,1
+ligue_1,Lorient,Brest,1
+ligue_1,Lorient,Monaco,1
+ligue_1,Lorient,Paris FC,1
+ligue_1,Lorient,Toulouse,1
+ligue_1,Lorient,Troyes,1
+ligue_1,Lyon,Angers,1
+ligue_1,Lyon,Auxerre,1
+ligue_1,Lyon,Le Havre,1
+ligue_1,Lyon,Nice,1
+ligue_1,Lyon,Rennes,1
+ligue_1,Marseille,Le Havre,1
+ligue_1,Marseille,Paris FC,1
+ligue_1,Marseille,Paris SG,1
+ligue_1,Marseille,Strasbourg,1
+ligue_1,Marseille,Toulouse,1
+ligue_1,Monaco,Lens,1
+ligue_1,Monaco,Lille,1
+ligue_1,Monaco,Marseille,1
+ligue_1,Monaco,Toulouse,1
+ligue_1,Nice,Le Mans FC,1
+ligue_1,Nice,Lille,1
+ligue_1,Nice,Lorient,1
+ligue_1,Nice,Rennes,1
+ligue_1,Nice,Strasbourg,1
+ligue_1,Paris FC,Lyon,1
+ligue_1,Paris FC,Monaco,1
+ligue_1,Paris FC,Nice,1
+ligue_1,Paris FC,Rennes,1
+ligue_1,Paris FC,Strasbourg,1
+ligue_1,Paris SG,Le Mans FC,1
+ligue_1,Paris SG,Lyon,1
+ligue_1,Paris SG,Monaco,1
+ligue_1,Paris SG,Troyes,1
+ligue_1,Rennes,Auxerre,1
+ligue_1,Rennes,Le Mans FC,1
+ligue_1,Rennes,Lille,1
+ligue_1,Rennes,Marseille,1
+ligue_1,Rennes,Paris SG,1
+ligue_1,Rennes,Strasbourg,1
+ligue_1,Strasbourg,Auxerre,1
+ligue_1,Strasbourg,Lens,1
+ligue_1,Strasbourg,Monaco,1
+ligue_1,Strasbourg,Paris SG,1
+ligue_1,Toulouse,Le Havre,1
+ligue_1,Toulouse,Lille,1
+ligue_1,Toulouse,Lyon,1
+ligue_1,Toulouse,Strasbourg,1
+ligue_1,Toulouse,Troyes,1
+ligue_1,Troyes,Le Mans FC,1
+ligue_1,Troyes,Lens,1
+ligue_1,Troyes,Marseille,1
+ligue_1,Troyes,Paris FC,1
+ligue_1,Troyes,Strasbourg,1
+serie_a,Atalanta,Bologna,1
+serie_a,Atalanta,Cagliari,1
+serie_a,Atalanta,Frosinone,1
+serie_a,Atalanta,Parma,1
+serie_a,Atalanta,Sassuolo,1
+serie_a,Atalanta,Venezia,1
+serie_a,Bologna,Inter,1
+serie_a,Bologna,Lazio,1
+serie_a,Bologna,Monza,1
+serie_a,Bologna,Sassuolo,1
+serie_a,Bologna,Torino,1
+serie_a,Cagliari,Bologna,1
+serie_a,Cagliari,Frosinone,1
+serie_a,Cagliari,Inter,1
+serie_a,Cagliari,Juventus,1
+serie_a,Cagliari,Lecce,1
+serie_a,Como,Parma,1
+serie_a,Como,Roma,1
+serie_a,Como,Sassuolo,1
+serie_a,Como,Venezia,1
+serie_a,Fiorentina,Atalanta,1
+serie_a,Fiorentina,Como,1
+serie_a,Fiorentina,Frosinone,1
+serie_a,Fiorentina,Juventus,1
+serie_a,Fiorentina,Napoli,1
+serie_a,Fiorentina,Torino,1
+serie_a,Frosinone,Como,1
+serie_a,Frosinone,Juventus,1
+serie_a,Frosinone,Lecce,1
+serie_a,Frosinone,Sassuolo,1
+serie_a,Frosinone,Torino,1
+serie_a,Frosinone,Venezia,1
+serie_a,Genoa,Como,1
+serie_a,Genoa,Fiorentina,1
+serie_a,Genoa,Frosinone,1
+serie_a,Genoa,Juventus,1
+serie_a,Genoa,Milan,1
+serie_a,Genoa,Napoli,1
+serie_a,Genoa,Venezia,1
+serie_a,Inter,Como,1
+serie_a,Inter,Fiorentina,1
+serie_a,Inter,Monza,1
+serie_a,Inter,Napoli,1
+serie_a,Inter,Parma,1
+serie_a,Inter,Udinese,1
+serie_a,Juventus,Atalanta,1
+serie_a,Juventus,Lazio,1
+serie_a,Juventus,Milan,1
+serie_a,Juventus,Napoli,1
+serie_a,Juventus,Parma,1
+serie_a,Lazio,Cagliari,1
+serie_a,Lazio,Genoa,1
+serie_a,Lazio,Milan,1
+serie_a,Lazio,Monza,1
+serie_a,Lazio,Parma,1
+serie_a,Lecce,Bologna,1
+serie_a,Lecce,Genoa,1
+serie_a,Lecce,Juventus,1
+serie_a,Lecce,Monza,1
+serie_a,Lecce,Roma,1
+serie_a,Milan,Atalanta,1
+serie_a,Milan,Bologna,1
+serie_a,Torino,Como,1
+bundesliga,Dortmund,Ein Frankfurt,1
+bundesliga,Dortmund,Hamburg,1
+bundesliga,Dortmund,Paderborn,1
+bundesliga,Dortmund,SV 07 Elversberg,1
+bundesliga,Dortmund,Werder Bremen,1
+bundesliga,Ein Frankfurt,Augsburg,1
+bundesliga,Ein Frankfurt,FC Koln,1
+serie_a,Udinese,Milan,1
+serie_a,Udinese,Roma,1
+serie_a,Venezia,Fiorentina,1
+serie_a,Venezia,Inter,1
+serie_a,Venezia,Lazio,1
+serie_a,Venezia,Lecce,1
+serie_a,Venezia,Napoli,1
+bundesliga,Bayern Munich,Stuttgart,1
+bundesliga,FC Koln,Werder Bremen,1
+bundesliga,Freiburg,Bayern Munich,1
+serie_a,Torino,Milan,1
+serie_a,Torino,Monza,1
+serie_a,Torino,Roma,1
+serie_a,Torino,Udinese,1
+serie_a,Udinese,Cagliari,1
+serie_a,Udinese,Como,1
+serie_a,Udinese,Lazio,1
+serie_a,Udinese,Lecce,1
+serie_a,Roma,Sassuolo,1
+serie_a,Sassuolo,Fiorentina,1
+serie_a,Sassuolo,Juventus,1
+serie_a,Sassuolo,Lazio,1
+serie_a,Sassuolo,Milan,1
+serie_a,Sassuolo,Torino,1

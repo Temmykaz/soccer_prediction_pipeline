@@ -1,0 +1,19 @@
+{
+    "league": "bundesliga",
+    "variant": "team_xg",
+    "selected_model": "poisson_regression",
+    "selection_metric": "validation_combined_goals_mae",
+    "validation_combined_goals_mae": 0.988989764528745,
+    "split": "test",
+    "feature_count": 34,
+    "home_goals_mae": 1.0754627605497618,
+    "away_goals_mae": 0.9559995803421012,
+    "combined_goals_mae": 1.0157311704459313,
+    "home_goals_rmse": 1.3063070253904787,
+    "away_goals_rmse": 1.1871660572185274,
+    "combined_goals_rmse": 1.248158902543323,
+    "home_poisson_deviance": 1.1715189799873091,
+    "away_poisson_deviance": 1.1303976223427286,
+    "combined_poisson_deviance": 1.1509583011650188,
+    "matches": 656
+}

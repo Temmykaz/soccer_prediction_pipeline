@@ -1,0 +1,8 @@
+league,split,unmatched_fixtures,first_unmatched_date,last_unmatched_date,after_xg_coverage
+bundesliga,goal_test.csv,81,2026-08-28,2026-11-08,81
+epl,goal_test.csv,399,2024-02-24,2026-05-24,0
+epl,goal_train.csv,660,2017-08-12,2022-01-03,0
+epl,goal_validation.csv,351,2022-01-15,2024-02-20,0
+laliga,goal_test.csv,119,2026-08-15,2026-11-08,119
+ligue_1,goal_test.csv,90,2026-08-21,2026-11-08,90
+serie_a,goal_test.csv,110,2026-08-22,2026-11-08,110

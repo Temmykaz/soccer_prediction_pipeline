@@ -1,0 +1,20 @@
+league,historical_understat_name,current_sportmonks_name,historical_name_exists,current_name_exists,status
+La Liga,Athletic Club,Ath Bilbao,True,True,VALIDATED
+La Liga,Atletico Madrid,Ath Madrid,True,True,VALIDATED
+La Liga,Celta Vigo,Celta,True,True,VALIDATED
+La Liga,Espanyol,Espanol,True,True,VALIDATED
+La Liga,Rayo Vallecano,Vallecano,True,True,VALIDATED
+La Liga,Real Betis,Betis,True,True,VALIDATED
+La Liga,Real Sociedad,Sociedad,True,True,VALIDATED
+Serie A,AC Milan,Milan,True,True,VALIDATED
+Serie A,Parma Calcio 1913,Parma,True,True,VALIDATED
+Bundesliga,Bayer Leverkusen,Leverkusen,True,True,VALIDATED
+Bundesliga,Borussia Dortmund,Dortmund,True,True,VALIDATED
+Bundesliga,Borussia M.Gladbach,M'gladbach,True,True,VALIDATED
+Bundesliga,Eintracht Frankfurt,Ein Frankfurt,True,True,VALIDATED
+Bundesliga,FC Cologne,FC Koln,True,True,VALIDATED
+Bundesliga,Hamburger SV,Hamburg,True,True,VALIDATED
+Bundesliga,Mainz 05,Mainz,True,True,VALIDATED
+Bundesliga,RasenBallsport Leipzig,RB Leipzig,True,True,VALIDATED
+Bundesliga,VfB Stuttgart,Stuttgart,True,True,VALIDATED
+Ligue 1,Paris Saint Germain,Paris SG,True,True,VALIDATED

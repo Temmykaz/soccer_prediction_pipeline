@@ -1,0 +1,307 @@
+fixture_id,date,kickoff_utc,phase,stage_id,stage,state_id,status,home_id,home,away_id,away,home_goals,away_goals,home_xg,away_xg,home_xpts,away_xpts,home_shots,away_shots,home_shots_on_target,away_shots_on_target,home_goals_90,away_goals_90,home_penalties,away_penalties,home_played_goals,away_played_goals,awarded_winner,result_note,source,home_derived,away_derived,divergence_status,review_basis,review_cohort,team_xg_source
+19715633,2026-08-21,2026-08-21T18:45:00Z,league,77482474,League,5,full_time,44,Olympique Marseille,686,Strasbourg,4.0,0.0,2.169,0.2647,2.61,0.25,14.0,5.0,8.0,2.0,4.0,0.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19715629,2026-08-22,2026-08-22T18:45:00Z,league,77482474,League,5,full_time,7047,Troyes,4508,Paris,0.0,0.0,0.5325,1.3887,0.7,2.02,9.0,10.0,2.0,1.0,0.0,0.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19715630,2026-08-22,2026-08-22T18:45:00Z,league,77482474,League,5,full_time,289,Toulouse,79,Olympique Lyonnais,0.0,2.0,2.0026,1.1505,1.93,0.86,17.0,11.0,2.0,3.0,0.0,2.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19715632,2026-08-22,2026-08-22T18:45:00Z,league,77482474,League,5,full_time,450,Nice,9257,Lorient,0.0,0.0,1.0693,1.3296000000000001,1.17,1.55,14.0,10.0,1.0,2.0,0.0,0.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19715634,2026-08-22,2026-08-22T15:15:00Z,league,77482474,League,5,full_time,271,Lens,3682,Auxerre,5.0,2.0,3.814,1.8573,2.32,0.56,12.0,10.0,9.0,4.0,5.0,2.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19715635,2026-08-22,2026-08-22T18:45:00Z,league,77482474,League,5,full_time,7758,Le Mans,266,Brest,2.0,2.0,0.8,3.1681000000000004,0.29,2.6,8.0,26.0,5.0,7.0,2.0,2.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19715631,2026-08-23,2026-08-23T18:45:00Z,league,77482474,League,5,full_time,598,Rennes,591,Paris Saint Germain,2.0,2.0,0.8609,1.714,0.8,1.97,9.0,19.0,3.0,5.0,2.0,2.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19715636,2026-08-23,2026-08-23T15:15:00Z,league,77482474,League,5,full_time,1055,Le Havre,6789,Monaco,0.0,1.0,0.9731,1.4727,1.01,1.72,14.0,15.0,4.0,7.0,0.0,1.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19715637,2026-08-23,2026-08-23T13:00:00Z,league,77482474,League,5,full_time,776,Angers SCO,690,LOSC Lille,0.0,2.0,2.2790000000000004,0.956,2.2,0.62,20.0,11.0,2.0,8.0,0.0,2.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19715620,2026-08-28,2026-08-28T18:45:00Z,league,77482474,League,5,full_time,690,LOSC Lille,591,Paris Saint Germain,2.0,2.0,1.0591,1.5335,1.04,1.7,9.0,18.0,4.0,4.0,2.0,2.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19715621,2026-08-29,2026-08-29T15:15:00Z,league,77482474,League,5,full_time,686,Strasbourg,271,Lens,2.0,1.0,2.0188,2.7393,1.03,1.79,16.0,17.0,7.0,7.0,2.0,1.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19715625,2026-08-29,2026-08-29T18:45:00Z,league,77482474,League,5,full_time,79,Olympique Lyonnais,1055,Le Havre,1.0,1.0,1.7296,0.7366,2.07,0.7,15.0,12.0,5.0,4.0,1.0,1.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19715626,2026-08-29,2026-08-29T18:45:00Z,league,77482474,League,5,full_time,9257,Lorient,7047,Troyes,1.0,2.0,1.4085,2.0747,0.99,1.8,15.0,11.0,6.0,2.0,1.0,2.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19715627,2026-08-29,2026-08-29T18:45:00Z,league,77482474,League,5,full_time,266,Brest,289,Toulouse,2.0,2.0,3.1957,0.7184,2.65,0.25,27.0,6.0,7.0,2.0,2.0,2.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19715628,2026-08-29,2026-08-29T18:45:00Z,league,77482474,League,5,full_time,3682,Auxerre,776,Angers SCO,1.0,3.0,2.0317,1.4525000000000001,1.74,1.04,20.0,15.0,7.0,6.0,1.0,3.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19715622,2026-08-30,2026-08-30T15:15:00Z,league,77482474,League,5,full_time,598,Rennes,7758,Le Mans,3.0,2.0,2.9633,2.5116,1.64,1.19,22.0,12.0,8.0,5.0,3.0,2.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19715623,2026-08-30,2026-08-30T13:00:00Z,league,77482474,League,5,full_time,4508,Paris,450,Nice,3.0,0.0,2.4707,0.8818,2.33,0.51,15.0,15.0,4.0,4.0,3.0,0.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19715624,2026-08-30,2026-08-30T18:45:00Z,league,77482474,League,5,full_time,6789,Monaco,44,Olympique Marseille,2.0,0.0,1.1969,1.6829999999999998,1.06,1.7,11.0,13.0,5.0,2.0,2.0,0.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19715612,2026-09-03,2026-09-03T18:45:00Z,league,77482474,League,5,full_time,289,Toulouse,690,LOSC Lille,0.0,1.0,2.9555000000000002,1.3077,2.28,0.57,24.0,10.0,10.0,6.0,0.0,1.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19715613,2026-09-04,2026-09-04T19:05:00Z,league,77482474,League,5,full_time,591,Paris Saint Germain,6789,Monaco,1.0,2.0,2.148,0.5099,2.44,0.39,23.0,4.0,10.0,2.0,1.0,2.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19715616,2026-09-04,2026-09-04T17:00:00Z,league,77482474,League,5,full_time,79,Olympique Lyonnais,3682,Auxerre,3.0,1.0,2.8053999999999997,0.724,2.54,0.34,21.0,8.0,7.0,3.0,3.0,1.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19715614,2026-09-05,2026-09-05T18:45:00Z,league,77482474,League,5,full_time,450,Nice,7758,Le Mans,1.0,1.0,0.647,0.6766000000000001,1.27,1.33,8.0,8.0,2.0,3.0,1.0,1.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19715617,2026-09-05,2026-09-05T15:15:00Z,league,77482474,League,5,full_time,271,Lens,9257,Lorient,0.0,1.0,1.1759,1.2198,1.33,1.39,17.0,8.0,6.0,3.0,0.0,1.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19715618,2026-09-05,2026-09-05T18:45:00Z,league,77482474,League,5,full_time,1055,Le Havre,266,Brest,1.0,2.0,2.3924,2.5916,1.3,1.51,18.0,19.0,4.0,9.0,1.0,2.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19715611,2026-09-06,2026-09-06T13:00:00Z,league,77482474,League,5,full_time,7047,Troyes,686,Strasbourg,2.0,6.0,2.7981,2.9154,1.36,1.47,27.0,19.0,6.0,12.0,2.0,6.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19715615,2026-09-06,2026-09-06T18:45:00Z,league,77482474,League,5,full_time,44,Olympique Marseille,4508,Paris,2.0,3.0,1.7079,2.6894,0.88,1.94,14.0,18.0,5.0,7.0,2.0,3.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19715619,2026-09-06,2026-09-06T15:15:00Z,league,77482474,League,5,full_time,776,Angers SCO,598,Rennes,1.0,2.0,2.0109,1.9355,1.44,1.35,19.0,17.0,3.0,5.0,1.0,2.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19715603,2026-09-11,2026-09-11T18:45:00Z,league,77482474,League,5,full_time,598,Rennes,44,Olympique Marseille,1.0,0.0,1.889,1.0034,1.96,0.81,20.0,13.0,7.0,5.0,1.0,0.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19715602,2026-09-12,2026-09-12T15:15:00Z,league,77482474,League,5,full_time,686,Strasbourg,6789,Monaco,1.0,1.0,1.0023,1.4034,1.08,1.66,13.0,12.0,2.0,3.0,1.0,1.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19715604,2026-09-12,2026-09-12T18:45:00Z,league,77482474,League,5,full_time,4508,Paris,79,Olympique Lyonnais,0.0,0.0,0.5928,0.756,1.16,1.46,6.0,5.0,4.0,1.0,0.0,0.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19715605,2026-09-12,2026-09-12T18:45:00Z,league,77482474,League,5,full_time,9257,Lorient,289,Toulouse,2.0,2.0,1.0314,1.5745,1.0,1.75,10.0,13.0,3.0,4.0,2.0,2.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19715608,2026-09-12,2026-09-12T18:45:00Z,league,77482474,League,5,full_time,1055,Le Havre,776,Angers SCO,0.0,0.0,1.6881,0.663,2.1,0.66,15.0,9.0,6.0,1.0,0.0,0.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19715610,2026-09-12,2026-09-12T18:45:00Z,league,77482474,League,5,full_time,3682,Auxerre,450,Nice,1.0,0.0,1.2326,0.9979,1.53,1.18,11.0,12.0,7.0,4.0,1.0,0.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19715606,2026-09-13,2026-09-13T13:00:00Z,league,77482474,League,5,full_time,690,LOSC Lille,7047,Troyes,2.0,0.0,1.4261,0.46740000000000004,2.1,0.63,13.0,8.0,6.0,1.0,2.0,0.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19715607,2026-09-13,2026-09-13T15:15:00Z,league,77482474,League,5,full_time,7758,Le Mans,271,Lens,2.0,2.0,3.161,1.1803,2.42,0.45,13.0,16.0,5.0,6.0,2.0,2.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19715609,2026-09-13,2026-09-13T18:45:00Z,league,77482474,League,5,full_time,266,Brest,591,Paris Saint Germain,0.0,1.0,1.1260999999999999,0.9802,1.46,1.24,16.0,15.0,4.0,7.0,0.0,1.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19715597,2026-09-18,2026-09-18T18:45:00Z,league,77482474,League,5,full_time,6789,Monaco,271,Lens,2.0,1.0,1.3319,1.579,1.21,1.54,9.0,12.0,6.0,4.0,2.0,1.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19715594,2026-09-19,2026-09-19T18:45:00Z,league,77482474,League,5,full_time,289,Toulouse,1055,Le Havre,3.0,2.0,2.2842000000000002,2.6339,1.22,1.59,14.0,18.0,5.0,7.0,3.0,2.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19715595,2026-09-19,2026-09-19T15:15:00Z,league,77482474,League,5,full_time,4508,Paris,686,Strasbourg,2.0,1.0,1.3635,0.3654,2.15,0.57,17.0,5.0,7.0,1.0,2.0,1.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19715598,2026-09-19,2026-09-19T18:45:00Z,league,77482474,League,5,full_time,79,Olympique Lyonnais,598,Rennes,4.0,0.0,2.9838,0.9789999999999999,2.46,0.41,15.0,13.0,9.0,4.0,4.0,0.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19715599,2026-09-19,2026-09-19T18:45:00Z,league,77482474,League,5,full_time,7758,Le Mans,9257,Lorient,2.0,1.0,1.1473000000000002,0.8232,1.6,1.09,11.0,9.0,7.0,2.0,2.0,1.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19715601,2026-09-19,2026-09-19T18:45:00Z,league,77482474,League,5,full_time,776,Angers SCO,7047,Troyes,2.0,0.0,1.6434,1.4879,1.48,1.28,12.0,19.0,3.0,3.0,2.0,0.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19715593,2026-09-20,2026-09-20T18:45:00Z,league,77482474,League,5,full_time,44,Olympique Marseille,591,Paris Saint Germain,1.0,2.0,1.5545,4.5231,0.3,2.62,12.0,31.0,4.0,10.0,1.0,2.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19715596,2026-09-20,2026-09-20T15:15:00Z,league,77482474,League,5,full_time,450,Nice,690,LOSC Lille,2.0,1.0,1.2109,1.6544999999999999,1.08,1.67,10.0,21.0,4.0,8.0,2.0,1.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19715600,2026-09-20,2026-09-20T13:00:00Z,league,77482474,League,5,full_time,3682,Auxerre,266,Brest,2.0,1.0,0.9135,0.37550000000000006,1.8,0.82,11.0,8.0,4.0,2.0,2.0,1.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19715591,2026-10-09,2026-10-09T18:45:00Z,league,77482474,League,5,full_time,271,Lens,79,Olympique Lyonnais,2.0,1.0,1.4613000000000003,1.2671000000000001,1.51,1.24,15.0,13.0,7.0,5.0,2.0,1.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19715586,2026-10-10,2026-10-10T18:45:00Z,league,77482474,League,5,full_time,591,Paris Saint Germain,7758,Le Mans,3.0,1.0,3.8276,1.4429,2.5,0.39,22.0,11.0,8.0,3.0,3.0,1.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19715588,2026-10-10,2026-10-10T18:45:00Z,league,77482474,League,5,full_time,6789,Monaco,289,Toulouse,2.0,2.0,1.2757,1.4127999999999998,1.27,1.47,16.0,8.0,4.0,4.0,2.0,2.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19715589,2026-10-10,2026-10-10T18:45:00Z,league,77482474,League,5,full_time,9257,Lorient,4508,Paris,1.0,0.0,0.7278,0.9482999999999999,1.14,1.52,8.0,17.0,5.0,3.0,1.0,0.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19715590,2026-10-10,2026-10-10T15:15:00Z,league,77482474,League,5,full_time,690,LOSC Lille,1055,Le Havre,1.0,0.0,0.7686999999999999,1.5182,0.83,1.91,5.0,17.0,1.0,2.0,1.0,0.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19715592,2026-10-10,2026-10-10T18:45:00Z,league,77482474,League,5,full_time,266,Brest,776,Angers SCO,5.0,1.0,2.7903000000000002,1.2553999999999998,2.24,0.6,19.0,9.0,9.0,3.0,5.0,1.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19715584,2026-10-11,2026-10-11T18:45:00Z,league,77482474,League,5,full_time,7047,Troyes,44,Olympique Marseille,0.0,2.0,1.0713000000000001,1.1966,1.26,1.45,15.0,5.0,3.0,2.0,0.0,2.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19715585,2026-10-11,2026-10-11T15:15:00Z,league,77482474,League,5,full_time,598,Rennes,3682,Auxerre,4.0,1.0,2.3322,0.8752,2.27,0.55,21.0,12.0,10.0,5.0,4.0,1.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19715587,2026-10-11,2026-10-11T13:00:00Z,league,77482474,League,5,full_time,450,Nice,686,Strasbourg,2.0,1.0,1.1196000000000002,0.7958000000000001,1.6,1.09,11.0,11.0,6.0,3.0,2.0,1.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19715581,2026-10-16,2026-10-16T18:45:00Z,league,77482474,League,5,full_time,7758,Le Mans,289,Toulouse,0.0,3.0,1.3603,1.6750999999999998,1.17,1.58,11.0,13.0,1.0,5.0,0.0,3.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19715575,2026-10-17,2026-10-17T18:45:00Z,league,77482474,League,5,full_time,7047,Troyes,271,Lens,1.0,3.0,1.038,1.7469,0.91,1.86,12.0,13.0,5.0,3.0,1.0,3.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19715576,2026-10-17,2026-10-17T15:15:00Z,league,77482474,League,5,full_time,686,Strasbourg,591,Paris Saint Germain,1.0,3.0,1.8831,2.6496,1.0,1.82,17.0,18.0,8.0,7.0,1.0,3.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19715580,2026-10-17,2026-10-17T18:45:00Z,league,77482474,League,5,full_time,690,LOSC Lille,266,Brest,1.0,1.0,2.0833,0.5177999999999999,2.4,0.42,17.0,8.0,5.0,2.0,1.0,1.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19715577,2026-10-18,2026-10-18T15:15:00Z,league,77482474,League,5,full_time,4508,Paris,598,Rennes,4.0,3.0,3.2541,3.0507,1.52,1.32,19.0,12.0,9.0,7.0,4.0,3.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19715578,2026-10-18,2026-10-18T18:45:00Z,league,77482474,League,5,full_time,79,Olympique Lyonnais,450,Nice,2.0,1.0,1.3827,1.3258,1.41,1.33,8.0,12.0,4.0,5.0,2.0,1.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19715579,2026-10-18,2026-10-18T15:15:00Z,league,77482474,League,5,full_time,9257,Lorient,6789,Monaco,1.0,0.0,1.7098,0.7715,2.03,0.73,9.0,15.0,3.0,4.0,1.0,0.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19715582,2026-10-18,2026-10-18T15:15:00Z,league,77482474,League,5,full_time,1055,Le Havre,3682,Auxerre,1.0,3.0,1.6515999999999997,1.6818,1.37,1.41,15.0,13.0,6.0,6.0,1.0,3.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19715583,2026-10-18,2026-10-18T13:00:00Z,league,77482474,League,5,full_time,776,Angers SCO,44,Olympique Marseille,2.0,5.0,2.0039,2.8343000000000003,0.98,1.84,11.0,21.0,3.0,8.0,2.0,5.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19715572,2026-10-23,2026-10-23T18:45:00Z,league,77482474,League,5,full_time,266,Brest,450,Nice,1.0,2.0,1.7890000000000001,0.725,2.11,0.66,13.0,9.0,7.0,2.0,1.0,2.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19715571,2026-10-24,2026-10-24T18:45:00Z,league,77482474,League,5,full_time,271,Lens,4508,Paris,2.0,1.0,0.8492,0.5588,1.57,1.05,9.0,4.0,3.0,1.0,2.0,1.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19715567,2026-10-25,2026-10-25T16:15:00Z,league,77482474,League,5,full_time,289,Toulouse,7047,Troyes,0.0,0.0,0.8312999999999999,0.5549000000000001,1.56,1.06,7.0,8.0,3.0,0.0,0.0,0.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19715568,2026-10-25,2026-10-25T16:15:00Z,league,77482474,League,5,full_time,598,Rennes,686,Strasbourg,3.0,0.0,1.6975,0.8378,1.97,0.79,15.0,12.0,5.0,4.0,3.0,0.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19715569,2026-10-25,2026-10-25T14:00:00Z,league,77482474,League,5,full_time,6789,Monaco,690,LOSC Lille,1.0,1.0,2.4482,0.45189999999999997,2.58,0.29,21.0,4.0,6.0,2.0,1.0,1.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19715570,2026-10-25,2026-10-25T16:15:00Z,league,77482474,League,5,full_time,44,Olympique Marseille,1055,Le Havre,4.0,3.0,1.2376,2.9776,0.53,2.32,11.0,22.0,5.0,7.0,4.0,3.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19715573,2026-10-25,2026-10-25T16:15:00Z,league,77482474,League,5,full_time,3682,Auxerre,7758,Le Mans,1.0,1.0,0.9106,1.1939,1.14,1.57,13.0,11.0,5.0,1.0,1.0,1.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19715574,2026-10-25,2026-10-25T16:15:00Z,league,77482474,League,5,full_time,776,Angers SCO,9257,Lorient,0.0,0.0,0.4256,0.7259,1.0,1.58,8.0,9.0,5.0,1.0,0.0,0.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19715566,2026-10-26,2026-10-26T19:30:00Z,league,77482474,League,5,full_time,591,Paris Saint Germain,79,Olympique Lyonnais,2.0,0.0,1.5067,0.9029,1.8,0.94,17.0,8.0,10.0,5.0,2.0,0.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19715560,2026-10-30,2026-10-30T18:00:00Z,league,77482474,League,5,full_time,450,Nice,598,Rennes,5.0,2.0,3.2857000000000003,2.2959,1.9,0.94,17.0,18.0,8.0,9.0,5.0,2.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19715564,2026-10-30,2026-10-30T20:05:00Z,league,77482474,League,5,full_time,690,LOSC Lille,271,Lens,1.0,0.0,1.5311,0.2645,2.34,0.42,16.0,5.0,7.0,3.0,1.0,0.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19715565,2026-10-30,2026-10-30T18:00:00Z,league,77482474,League,5,full_time,1055,Le Havre,591,Paris Saint Germain,1.0,5.0,1.4328,2.1881,0.95,1.84,14.0,15.0,5.0,10.0,1.0,5.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19715557,2026-10-31,2026-10-31T19:45:00Z,league,77482474,League,5,full_time,7047,Troyes,7758,Le Mans,2.0,0.0,1.5881,0.2577,2.37,0.4,14.0,3.0,8.0,1.0,2.0,0.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19715558,2026-11-01,2026-11-01T14:00:00Z,league,77482474,League,5,full_time,686,Strasbourg,3682,Auxerre,5.0,1.0,3.1364,0.4811,2.73,0.18,19.0,6.0,6.0,2.0,5.0,1.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19715559,2026-11-01,2026-11-01T16:15:00Z,league,77482474,League,5,full_time,4508,Paris,6789,Monaco,3.0,1.0,1.9544,1.1368,1.91,0.87,19.0,9.0,10.0,2.0,3.0,1.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19715561,2026-11-01,2026-11-01T19:45:00Z,league,77482474,League,5,full_time,44,Olympique Marseille,289,Toulouse,2.0,0.0,1.145,1.9268,0.89,1.89,13.0,14.0,3.0,7.0,2.0,0.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19715562,2026-11-01,2026-11-01T16:15:00Z,league,77482474,League,5,full_time,79,Olympique Lyonnais,776,Angers SCO,2.0,0.0,2.5181,0.6154000000000001,2.51,0.35,22.0,8.0,5.0,2.0,2.0,0.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19715563,2026-11-02,2026-11-02T19:45:00Z,league,77482474,League,5,full_time,9257,Lorient,266,Brest,0.0,2.0,1.9273,1.0403,1.96,0.82,15.0,12.0,0.0,4.0,0.0,2.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19715549,2026-11-06,2026-11-06T19:45:00Z,league,77482474,League,5,full_time,289,Toulouse,686,Strasbourg,3.0,1.0,1.2188999999999999,0.7856,1.69,1.01,10.0,9.0,5.0,4.0,3.0,1.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19715551,2026-11-07,2026-11-07T20:05:00Z,league,77482474,League,5,full_time,591,Paris Saint Germain,7047,Troyes,1.0,0.0,1.7519,0.7275999999999999,2.09,0.68,15.0,8.0,7.0,3.0,1.0,0.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19715555,2026-11-07,2026-11-07T18:00:00Z,league,77482474,League,5,full_time,3682,Auxerre,4508,Paris,0.0,1.0,0.5574,0.7035,1.16,1.44,7.0,10.0,2.0,3.0,0.0,1.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19715548,2026-11-08,2026-11-08T19:45:00Z,league,77482474,League,5,full_time,271,Lens,44,Olympique Marseille,1.0,2.0,1.1859,2.0234,0.87,1.91,13.0,16.0,6.0,5.0,1.0,2.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19715550,2026-11-08,2026-11-08T14:00:00Z,league,77482474,League,5,full_time,598,Rennes,690,LOSC Lille,1.0,2.0,1.1018000000000001,0.513,1.83,0.84,15.0,8.0,2.0,3.0,1.0,2.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19715552,2026-11-08,2026-11-08T16:15:00Z,league,77482474,League,5,full_time,7758,Le Mans,6789,Monaco,1.0,1.0,1.8098,1.1283,1.83,0.94,19.0,6.0,5.0,3.0,1.0,1.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19715553,2026-11-08,2026-11-08T16:15:00Z,league,77482474,League,5,full_time,1055,Le Havre,9257,Lorient,0.0,2.0,1.1943,0.9829,1.52,1.19,21.0,7.0,5.0,3.0,0.0,2.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19715554,2026-11-08,2026-11-08T16:15:00Z,league,77482474,League,5,full_time,266,Brest,79,Olympique Lyonnais,2.0,0.0,1.6547,0.9473999999999999,1.87,0.89,13.0,10.0,6.0,2.0,2.0,0.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19715556,2026-11-08,2026-11-08T16:15:00Z,league,77482474,League,5,full_time,776,Angers SCO,450,Nice,0.0,2.0,1.038,1.8860000000000001,0.84,1.94,13.0,16.0,4.0,8.0,0.0,2.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19715539,2026-11-20,2026-11-20T19:45:00Z,league,77482474,League,1,unplayed,7047,Troyes,1055,Le Havre,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19715540,2026-11-21,2026-11-21T19:45:00Z,league,77482474,League,1,unplayed,686,Strasbourg,266,Brest,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19715542,2026-11-21,2026-11-21T16:15:00Z,league,77482474,League,1,unplayed,450,Nice,591,Paris Saint Germain,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19715543,2026-11-21,2026-11-21T19:45:00Z,league,77482474,League,1,unplayed,6789,Monaco,3682,Auxerre,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19715546,2026-11-21,2026-11-21T19:45:00Z,league,77482474,League,1,unplayed,690,LOSC Lille,79,Olympique Lyonnais,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19715547,2026-11-21,2026-11-21T19:45:00Z,league,77482474,League,1,unplayed,271,Lens,289,Toulouse,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19715541,2026-11-22,2026-11-22T14:00:00Z,league,77482474,League,1,unplayed,4508,Paris,776,Angers SCO,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19715544,2026-11-22,2026-11-22T19:45:00Z,league,77482474,League,1,unplayed,44,Olympique Marseille,7758,Le Mans,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19715545,2026-11-22,2026-11-22T16:15:00Z,league,77482474,League,1,unplayed,9257,Lorient,598,Rennes,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19715536,2026-11-27,2026-11-27T19:45:00Z,league,77482474,League,1,unplayed,266,Brest,4508,Paris,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19715531,2026-11-28,2026-11-28T19:45:00Z,league,77482474,League,1,unplayed,591,Paris Saint Germain,9257,Lorient,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19715532,2026-11-28,2026-11-28T19:45:00Z,league,77482474,League,1,unplayed,450,Nice,7047,Troyes,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19715534,2026-11-28,2026-11-28T19:45:00Z,league,77482474,League,1,unplayed,7758,Le Mans,690,LOSC Lille,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19715535,2026-11-28,2026-11-28T19:45:00Z,league,77482474,League,1,unplayed,1055,Le Havre,686,Strasbourg,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19715538,2026-11-28,2026-11-28T16:15:00Z,league,77482474,League,1,unplayed,776,Angers SCO,271,Lens,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19715530,2026-11-29,2026-11-29T16:15:00Z,league,77482474,League,1,unplayed,289,Toulouse,598,Rennes,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19715533,2026-11-29,2026-11-29T19:45:00Z,league,77482474,League,1,unplayed,79,Olympique Lyonnais,6789,Monaco,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19715537,2026-11-29,2026-11-29T14:00:00Z,league,77482474,League,1,unplayed,3682,Auxerre,44,Olympique Marseille,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19715522,2026-12-04,2026-12-04T19:45:00Z,league,77482474,League,1,unplayed,289,Toulouse,591,Paris Saint Germain,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19715523,2026-12-05,2026-12-05T19:45:00Z,league,77482474,League,1,unplayed,686,Strasbourg,9257,Lorient,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19715525,2026-12-05,2026-12-05T19:45:00Z,league,77482474,League,1,unplayed,4508,Paris,7758,Le Mans,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19715526,2026-12-05,2026-12-05T19:45:00Z,league,77482474,League,1,unplayed,6789,Monaco,776,Angers SCO,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19715528,2026-12-05,2026-12-05T16:15:00Z,league,77482474,League,1,unplayed,690,LOSC Lille,3682,Auxerre,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19715529,2026-12-05,2026-12-05T19:45:00Z,league,77482474,League,1,unplayed,271,Lens,1055,Le Havre,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19715521,2026-12-06,2026-12-06T14:00:00Z,league,77482474,League,1,unplayed,7047,Troyes,79,Olympique Lyonnais,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19715524,2026-12-06,2026-12-06T16:15:00Z,league,77482474,League,1,unplayed,598,Rennes,266,Brest,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19715527,2026-12-06,2026-12-06T19:45:00Z,league,77482474,League,1,unplayed,44,Olympique Marseille,450,Nice,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19715519,2026-12-11,2026-12-11T19:45:00Z,league,77482474,League,1,unplayed,3682,Auxerre,289,Toulouse,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19715514,2026-12-12,2026-12-12T16:15:00Z,league,77482474,League,1,unplayed,591,Paris Saint Germain,4508,Paris,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19715515,2026-12-12,2026-12-12T19:45:00Z,league,77482474,League,1,unplayed,450,Nice,271,Lens,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19715517,2026-12-12,2026-12-12T19:45:00Z,league,77482474,League,1,unplayed,1055,Le Havre,7758,Le Mans,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19715518,2026-12-12,2026-12-12T19:45:00Z,league,77482474,League,1,unplayed,266,Brest,7047,Troyes,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19715520,2026-12-12,2026-12-12T19:45:00Z,league,77482474,League,1,unplayed,776,Angers SCO,686,Strasbourg,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19715512,2026-12-13,2026-12-13T19:45:00Z,league,77482474,League,1,unplayed,79,Olympique Lyonnais,44,Olympique Marseille,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19715513,2026-12-13,2026-12-13T16:15:00Z,league,77482474,League,1,unplayed,598,Rennes,6789,Monaco,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19715516,2026-12-13,2026-12-13T14:00:00Z,league,77482474,League,1,unplayed,9257,Lorient,690,LOSC Lille,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19715504,2027-01-02,2027-01-02T20:00:00Z,league,77482474,League,1,unplayed,7047,Troyes,598,Rennes,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19715505,2027-01-02,2027-01-02T20:00:00Z,league,77482474,League,1,unplayed,289,Toulouse,776,Angers SCO,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19715506,2027-01-02,2027-01-02T20:00:00Z,league,77482474,League,1,unplayed,4508,Paris,1055,Le Havre,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19715507,2027-01-02,2027-01-02T20:00:00Z,league,77482474,League,1,unplayed,6789,Monaco,450,Nice,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19715508,2027-01-02,2027-01-02T20:00:00Z,league,77482474,League,1,unplayed,9257,Lorient,3682,Auxerre,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19715511,2027-01-02,2027-01-02T16:00:00Z,league,77482474,League,1,unplayed,266,Brest,44,Olympique Marseille,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19715503,2027-01-03,2027-01-03T19:45:00Z,league,77482474,League,1,unplayed,271,Lens,591,Paris Saint Germain,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19715509,2027-01-03,2027-01-03T16:15:00Z,league,77482474,League,1,unplayed,690,LOSC Lille,686,Strasbourg,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19715510,2027-01-03,2027-01-03T14:00:00Z,league,77482474,League,1,unplayed,7758,Le Mans,79,Olympique Lyonnais,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19715499,2027-01-15,2027-01-15T19:45:00Z,league,77482474,League,1,unplayed,44,Olympique Marseille,690,LOSC Lille,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19715494,2027-01-16,2027-01-16T19:45:00Z,league,77482474,League,1,unplayed,686,Strasbourg,7758,Le Mans,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19715495,2027-01-16,2027-01-16T19:45:00Z,league,77482474,League,1,unplayed,598,Rennes,271,Lens,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19715497,2027-01-16,2027-01-16T19:45:00Z,league,77482474,League,1,unplayed,450,Nice,1055,Le Havre,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19715501,2027-01-16,2027-01-16T19:45:00Z,league,77482474,League,1,unplayed,3682,Auxerre,7047,Troyes,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19715502,2027-01-16,2027-01-16T16:15:00Z,league,77482474,League,1,unplayed,776,Angers SCO,591,Paris Saint Germain,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19715496,2027-01-17,2027-01-17T14:00:00Z,league,77482474,League,1,unplayed,4508,Paris,289,Toulouse,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19715498,2027-01-17,2027-01-17T16:15:00Z,league,77482474,League,1,unplayed,6789,Monaco,266,Brest,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19715500,2027-01-17,2027-01-17T19:45:00Z,league,77482474,League,1,unplayed,79,Olympique Lyonnais,9257,Lorient,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19715485,2027-01-22,2027-01-22T19:45:00Z,league,77482474,League,1,unplayed,7047,Troyes,6789,Monaco,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19715486,2027-01-23,2027-01-23T19:45:00Z,league,77482474,League,1,unplayed,289,Toulouse,450,Nice,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19715488,2027-01-23,2027-01-23T19:45:00Z,league,77482474,League,1,unplayed,591,Paris Saint Germain,3682,Auxerre,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19715490,2027-01-23,2027-01-23T16:15:00Z,league,77482474,League,1,unplayed,690,LOSC Lille,4508,Paris,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19715491,2027-01-23,2027-01-23T19:45:00Z,league,77482474,League,1,unplayed,271,Lens,266,Brest,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19715492,2027-01-23,2027-01-23T19:45:00Z,league,77482474,League,1,unplayed,7758,Le Mans,776,Angers SCO,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19715487,2027-01-24,2027-01-24T19:45:00Z,league,77482474,League,1,unplayed,686,Strasbourg,79,Olympique Lyonnais,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19715489,2027-01-24,2027-01-24T16:15:00Z,league,77482474,League,1,unplayed,9257,Lorient,44,Olympique Marseille,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19715493,2027-01-24,2027-01-24T14:00:00Z,league,77482474,League,1,unplayed,1055,Le Havre,598,Rennes,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19715483,2027-01-29,2027-01-29T19:45:00Z,league,77482474,League,1,unplayed,266,Brest,686,Strasbourg,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19715476,2027-01-30,2027-01-30T19:45:00Z,league,77482474,League,1,unplayed,289,Toulouse,271,Lens,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19715478,2027-01-30,2027-01-30T19:45:00Z,league,77482474,League,1,unplayed,4508,Paris,3682,Auxerre,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19715479,2027-01-30,2027-01-30T16:15:00Z,league,77482474,League,1,unplayed,6789,Monaco,591,Paris Saint Germain,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19715482,2027-01-30,2027-01-30T19:45:00Z,league,77482474,League,1,unplayed,7758,Le Mans,450,Nice,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19715484,2027-01-30,2027-01-30T19:45:00Z,league,77482474,League,1,unplayed,776,Angers SCO,1055,Le Havre,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19715477,2027-01-31,2027-01-31T14:00:00Z,league,77482474,League,1,unplayed,598,Rennes,9257,Lorient,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19715480,2027-01-31,2027-01-31T16:15:00Z,league,77482474,League,1,unplayed,44,Olympique Marseille,7047,Troyes,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19715481,2027-01-31,2027-01-31T19:45:00Z,league,77482474,League,1,unplayed,79,Olympique Lyonnais,690,LOSC Lille,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19715468,2027-02-06,2027-02-06T00:00:00Z,league,77482474,League,1,unplayed,7047,Troyes,690,LOSC Lille,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19715469,2027-02-06,2027-02-06T00:00:00Z,league,77482474,League,1,unplayed,686,Strasbourg,4508,Paris,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19715470,2027-02-06,2027-02-06T00:00:00Z,league,77482474,League,1,unplayed,598,Rennes,79,Olympique Lyonnais,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19715471,2027-02-06,2027-02-06T00:00:00Z,league,77482474,League,1,unplayed,450,Nice,266,Brest,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19715472,2027-02-06,2027-02-06T00:00:00Z,league,77482474,League,1,unplayed,9257,Lorient,7758,Le Mans,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19715473,2027-02-06,2027-02-06T00:00:00Z,league,77482474,League,1,unplayed,271,Lens,776,Angers SCO,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19715474,2027-02-06,2027-02-06T00:00:00Z,league,77482474,League,1,unplayed,1055,Le Havre,289,Toulouse,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19715475,2027-02-06,2027-02-06T00:00:00Z,league,77482474,League,1,unplayed,3682,Auxerre,6789,Monaco,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19715467,2027-02-07,2027-02-07T19:45:00Z,league,77482474,League,1,unplayed,591,Paris Saint Germain,44,Olympique Marseille,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19715458,2027-02-13,2027-02-13T00:00:00Z,league,77482474,League,1,unplayed,289,Toulouse,6789,Monaco,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19715459,2027-02-13,2027-02-13T00:00:00Z,league,77482474,League,1,unplayed,4508,Paris,7047,Troyes,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19715460,2027-02-13,2027-02-13T00:00:00Z,league,77482474,League,1,unplayed,44,Olympique Marseille,776,Angers SCO,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19715461,2027-02-13,2027-02-13T00:00:00Z,league,77482474,League,1,unplayed,79,Olympique Lyonnais,271,Lens,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19715462,2027-02-13,2027-02-13T00:00:00Z,league,77482474,League,1,unplayed,9257,Lorient,1055,Le Havre,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19715463,2027-02-13,2027-02-13T00:00:00Z,league,77482474,League,1,unplayed,690,LOSC Lille,450,Nice,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19715464,2027-02-13,2027-02-13T00:00:00Z,league,77482474,League,1,unplayed,7758,Le Mans,591,Paris Saint Germain,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19715465,2027-02-13,2027-02-13T00:00:00Z,league,77482474,League,1,unplayed,266,Brest,598,Rennes,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19715466,2027-02-13,2027-02-13T00:00:00Z,league,77482474,League,1,unplayed,3682,Auxerre,686,Strasbourg,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19715449,2027-02-20,2027-02-20T00:00:00Z,league,77482474,League,1,unplayed,686,Strasbourg,44,Olympique Marseille,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19715450,2027-02-20,2027-02-20T00:00:00Z,league,77482474,League,1,unplayed,598,Rennes,289,Toulouse,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19715451,2027-02-20,2027-02-20T00:00:00Z,league,77482474,League,1,unplayed,591,Paris Saint Germain,266,Brest,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19715452,2027-02-20,2027-02-20T00:00:00Z,league,77482474,League,1,unplayed,450,Nice,3682,Auxerre,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19715453,2027-02-20,2027-02-20T00:00:00Z,league,77482474,League,1,unplayed,6789,Monaco,7758,Le Mans,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19715454,2027-02-20,2027-02-20T00:00:00Z,league,77482474,League,1,unplayed,690,LOSC Lille,9257,Lorient,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19715455,2027-02-20,2027-02-20T00:00:00Z,league,77482474,League,1,unplayed,271,Lens,7047,Troyes,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19715456,2027-02-20,2027-02-20T00:00:00Z,league,77482474,League,1,unplayed,1055,Le Havre,79,Olympique Lyonnais,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19715457,2027-02-20,2027-02-20T00:00:00Z,league,77482474,League,1,unplayed,776,Angers SCO,4508,Paris,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19715441,2027-02-27,2027-02-27T00:00:00Z,league,77482474,League,1,unplayed,7047,Troyes,450,Nice,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19715442,2027-02-27,2027-02-27T00:00:00Z,league,77482474,League,1,unplayed,686,Strasbourg,1055,Le Havre,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19715443,2027-02-27,2027-02-27T00:00:00Z,league,77482474,League,1,unplayed,44,Olympique Marseille,598,Rennes,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19715444,2027-02-27,2027-02-27T00:00:00Z,league,77482474,League,1,unplayed,79,Olympique Lyonnais,289,Toulouse,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19715445,2027-02-27,2027-02-27T00:00:00Z,league,77482474,League,1,unplayed,9257,Lorient,776,Angers SCO,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19715446,2027-02-27,2027-02-27T00:00:00Z,league,77482474,League,1,unplayed,7758,Le Mans,4508,Paris,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19715447,2027-02-27,2027-02-27T00:00:00Z,league,77482474,League,1,unplayed,266,Brest,6789,Monaco,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19715448,2027-02-27,2027-02-27T00:00:00Z,league,77482474,League,1,unplayed,3682,Auxerre,690,LOSC Lille,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19715440,2027-02-28,2027-02-28T19:45:00Z,league,77482474,League,1,unplayed,591,Paris Saint Germain,271,Lens,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19715431,2027-03-06,2027-03-06T00:00:00Z,league,77482474,League,1,unplayed,7047,Troyes,9257,Lorient,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19715432,2027-03-06,2027-03-06T00:00:00Z,league,77482474,League,1,unplayed,289,Toulouse,7758,Le Mans,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19715433,2027-03-06,2027-03-06T00:00:00Z,league,77482474,League,1,unplayed,591,Paris Saint Germain,598,Rennes,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19715434,2027-03-06,2027-03-06T00:00:00Z,league,77482474,League,1,unplayed,4508,Paris,266,Brest,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19715435,2027-03-06,2027-03-06T00:00:00Z,league,77482474,League,1,unplayed,6789,Monaco,79,Olympique Lyonnais,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19715436,2027-03-06,2027-03-06T00:00:00Z,league,77482474,League,1,unplayed,690,LOSC Lille,44,Olympique Marseille,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19715437,2027-03-06,2027-03-06T00:00:00Z,league,77482474,League,1,unplayed,271,Lens,686,Strasbourg,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19715438,2027-03-06,2027-03-06T00:00:00Z,league,77482474,League,1,unplayed,1055,Le Havre,450,Nice,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19715439,2027-03-06,2027-03-06T00:00:00Z,league,77482474,League,1,unplayed,776,Angers SCO,3682,Auxerre,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19715422,2027-03-13,2027-03-13T00:00:00Z,league,77482474,League,1,unplayed,686,Strasbourg,776,Angers SCO,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19715423,2027-03-13,2027-03-13T00:00:00Z,league,77482474,League,1,unplayed,4508,Paris,9257,Lorient,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19715424,2027-03-13,2027-03-13T00:00:00Z,league,77482474,League,1,unplayed,450,Nice,289,Toulouse,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19715425,2027-03-13,2027-03-13T00:00:00Z,league,77482474,League,1,unplayed,44,Olympique Marseille,6789,Monaco,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19715426,2027-03-13,2027-03-13T00:00:00Z,league,77482474,League,1,unplayed,79,Olympique Lyonnais,7047,Troyes,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19715427,2027-03-13,2027-03-13T00:00:00Z,league,77482474,League,1,unplayed,7758,Le Mans,598,Rennes,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19715428,2027-03-13,2027-03-13T00:00:00Z,league,77482474,League,1,unplayed,1055,Le Havre,271,Lens,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19715429,2027-03-13,2027-03-13T00:00:00Z,league,77482474,League,1,unplayed,266,Brest,690,LOSC Lille,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19715430,2027-03-13,2027-03-13T00:00:00Z,league,77482474,League,1,unplayed,3682,Auxerre,591,Paris Saint Germain,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19715414,2027-03-20,2027-03-20T00:00:00Z,league,77482474,League,1,unplayed,7047,Troyes,3682,Auxerre,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19715415,2027-03-20,2027-03-20T00:00:00Z,league,77482474,League,1,unplayed,289,Toulouse,266,Brest,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19715416,2027-03-20,2027-03-20T00:00:00Z,league,77482474,League,1,unplayed,598,Rennes,4508,Paris,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19715417,2027-03-20,2027-03-20T00:00:00Z,league,77482474,League,1,unplayed,591,Paris Saint Germain,686,Strasbourg,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19715418,2027-03-20,2027-03-20T00:00:00Z,league,77482474,League,1,unplayed,6789,Monaco,1055,Le Havre,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19715419,2027-03-20,2027-03-20T00:00:00Z,league,77482474,League,1,unplayed,9257,Lorient,450,Nice,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19715420,2027-03-20,2027-03-20T00:00:00Z,league,77482474,League,1,unplayed,271,Lens,690,LOSC Lille,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19715421,2027-03-20,2027-03-20T00:00:00Z,league,77482474,League,1,unplayed,776,Angers SCO,7758,Le Mans,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19715413,2027-03-21,2027-03-21T19:45:00Z,league,77482474,League,1,unplayed,44,Olympique Marseille,79,Olympique Lyonnais,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19715404,2027-04-03,2027-04-03T00:00:00Z,league,77482474,League,1,unplayed,686,Strasbourg,289,Toulouse,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19715405,2027-04-03,2027-04-03T00:00:00Z,league,77482474,League,1,unplayed,4508,Paris,591,Paris Saint Germain,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19715406,2027-04-03,2027-04-03T00:00:00Z,league,77482474,League,1,unplayed,450,Nice,79,Olympique Lyonnais,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19715407,2027-04-03,2027-04-03T00:00:00Z,league,77482474,League,1,unplayed,690,LOSC Lille,598,Rennes,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19715408,2027-04-03,2027-04-03T00:00:00Z,league,77482474,League,1,unplayed,7758,Le Mans,44,Olympique Marseille,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19715409,2027-04-03,2027-04-03T00:00:00Z,league,77482474,League,1,unplayed,1055,Le Havre,7047,Troyes,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19715410,2027-04-03,2027-04-03T00:00:00Z,league,77482474,League,1,unplayed,266,Brest,9257,Lorient,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19715411,2027-04-03,2027-04-03T00:00:00Z,league,77482474,League,1,unplayed,3682,Auxerre,271,Lens,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19715412,2027-04-03,2027-04-03T00:00:00Z,league,77482474,League,1,unplayed,776,Angers SCO,6789,Monaco,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19715395,2027-04-10,2027-04-10T00:00:00Z,league,77482474,League,1,unplayed,7047,Troyes,776,Angers SCO,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19715396,2027-04-10,2027-04-10T00:00:00Z,league,77482474,League,1,unplayed,591,Paris Saint Germain,1055,Le Havre,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19715397,2027-04-10,2027-04-10T00:00:00Z,league,77482474,League,1,unplayed,450,Nice,4508,Paris,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19715398,2027-04-10,2027-04-10T00:00:00Z,league,77482474,League,1,unplayed,6789,Monaco,598,Rennes,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19715399,2027-04-10,2027-04-10T00:00:00Z,league,77482474,League,1,unplayed,44,Olympique Marseille,266,Brest,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19715400,2027-04-10,2027-04-10T00:00:00Z,league,77482474,League,1,unplayed,79,Olympique Lyonnais,686,Strasbourg,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19715401,2027-04-10,2027-04-10T00:00:00Z,league,77482474,League,1,unplayed,9257,Lorient,271,Lens,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19715402,2027-04-10,2027-04-10T00:00:00Z,league,77482474,League,1,unplayed,690,LOSC Lille,289,Toulouse,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19715403,2027-04-10,2027-04-10T00:00:00Z,league,77482474,League,1,unplayed,7758,Le Mans,3682,Auxerre,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19715386,2027-04-17,2027-04-17T00:00:00Z,league,77482474,League,1,unplayed,289,Toulouse,4508,Paris,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19715387,2027-04-17,2027-04-17T00:00:00Z,league,77482474,League,1,unplayed,598,Rennes,7047,Troyes,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19715388,2027-04-17,2027-04-17T00:00:00Z,league,77482474,League,1,unplayed,591,Paris Saint Germain,690,LOSC Lille,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19715389,2027-04-17,2027-04-17T00:00:00Z,league,77482474,League,1,unplayed,6789,Monaco,686,Strasbourg,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19715390,2027-04-17,2027-04-17T00:00:00Z,league,77482474,League,1,unplayed,271,Lens,450,Nice,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19715391,2027-04-17,2027-04-17T00:00:00Z,league,77482474,League,1,unplayed,1055,Le Havre,44,Olympique Marseille,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19715392,2027-04-17,2027-04-17T00:00:00Z,league,77482474,League,1,unplayed,266,Brest,7758,Le Mans,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19715393,2027-04-17,2027-04-17T00:00:00Z,league,77482474,League,1,unplayed,3682,Auxerre,9257,Lorient,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19715394,2027-04-17,2027-04-17T00:00:00Z,league,77482474,League,1,unplayed,776,Angers SCO,79,Olympique Lyonnais,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19715377,2027-04-24,2027-04-24T00:00:00Z,league,77482474,League,1,unplayed,7047,Troyes,289,Toulouse,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19715378,2027-04-24,2027-04-24T00:00:00Z,league,77482474,League,1,unplayed,686,Strasbourg,598,Rennes,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19715379,2027-04-24,2027-04-24T00:00:00Z,league,77482474,League,1,unplayed,4508,Paris,271,Lens,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19715380,2027-04-24,2027-04-24T00:00:00Z,league,77482474,League,1,unplayed,450,Nice,776,Angers SCO,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19715381,2027-04-24,2027-04-24T00:00:00Z,league,77482474,League,1,unplayed,44,Olympique Marseille,3682,Auxerre,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19715382,2027-04-24,2027-04-24T00:00:00Z,league,77482474,League,1,unplayed,79,Olympique Lyonnais,266,Brest,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19715383,2027-04-24,2027-04-24T00:00:00Z,league,77482474,League,1,unplayed,9257,Lorient,591,Paris Saint Germain,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19715384,2027-04-24,2027-04-24T00:00:00Z,league,77482474,League,1,unplayed,690,LOSC Lille,6789,Monaco,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19715385,2027-04-24,2027-04-24T00:00:00Z,league,77482474,League,1,unplayed,7758,Le Mans,1055,Le Havre,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19715368,2027-05-01,2027-05-01T00:00:00Z,league,77482474,League,1,unplayed,7047,Troyes,266,Brest,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19715369,2027-05-01,2027-05-01T00:00:00Z,league,77482474,League,1,unplayed,289,Toulouse,44,Olympique Marseille,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19715370,2027-05-01,2027-05-01T00:00:00Z,league,77482474,League,1,unplayed,686,Strasbourg,690,LOSC Lille,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19715371,2027-05-01,2027-05-01T00:00:00Z,league,77482474,League,1,unplayed,598,Rennes,450,Nice,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19715372,2027-05-01,2027-05-01T00:00:00Z,league,77482474,League,1,unplayed,591,Paris Saint Germain,776,Angers SCO,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19715373,2027-05-01,2027-05-01T00:00:00Z,league,77482474,League,1,unplayed,6789,Monaco,9257,Lorient,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19715374,2027-05-01,2027-05-01T00:00:00Z,league,77482474,League,1,unplayed,271,Lens,7758,Le Mans,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19715375,2027-05-01,2027-05-01T00:00:00Z,league,77482474,League,1,unplayed,1055,Le Havre,4508,Paris,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19715376,2027-05-01,2027-05-01T00:00:00Z,league,77482474,League,1,unplayed,3682,Auxerre,79,Olympique Lyonnais,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19715360,2027-05-08,2027-05-08T00:00:00Z,league,77482474,League,1,unplayed,598,Rennes,1055,Le Havre,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19715361,2027-05-08,2027-05-08T00:00:00Z,league,77482474,League,1,unplayed,4508,Paris,690,LOSC Lille,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19715362,2027-05-08,2027-05-08T00:00:00Z,league,77482474,League,1,unplayed,450,Nice,44,Olympique Marseille,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19715363,2027-05-08,2027-05-08T00:00:00Z,league,77482474,League,1,unplayed,9257,Lorient,686,Strasbourg,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19715364,2027-05-08,2027-05-08T00:00:00Z,league,77482474,League,1,unplayed,271,Lens,6789,Monaco,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19715365,2027-05-08,2027-05-08T00:00:00Z,league,77482474,League,1,unplayed,7758,Le Mans,7047,Troyes,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19715366,2027-05-08,2027-05-08T00:00:00Z,league,77482474,League,1,unplayed,266,Brest,3682,Auxerre,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19715367,2027-05-08,2027-05-08T00:00:00Z,league,77482474,League,1,unplayed,776,Angers SCO,289,Toulouse,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19715359,2027-05-09,2027-05-09T18:45:00Z,league,77482474,League,1,unplayed,79,Olympique Lyonnais,591,Paris Saint Germain,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19715350,2027-05-16,2027-05-16T00:00:00Z,league,77482474,League,1,unplayed,289,Toulouse,9257,Lorient,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19715351,2027-05-16,2027-05-16T00:00:00Z,league,77482474,League,1,unplayed,686,Strasbourg,7047,Troyes,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19715352,2027-05-16,2027-05-16T00:00:00Z,league,77482474,League,1,unplayed,591,Paris Saint Germain,450,Nice,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19715353,2027-05-16,2027-05-16T00:00:00Z,league,77482474,League,1,unplayed,6789,Monaco,4508,Paris,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19715354,2027-05-16,2027-05-16T00:00:00Z,league,77482474,League,1,unplayed,44,Olympique Marseille,271,Lens,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19715355,2027-05-16,2027-05-16T00:00:00Z,league,77482474,League,1,unplayed,79,Olympique Lyonnais,7758,Le Mans,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19715356,2027-05-16,2027-05-16T00:00:00Z,league,77482474,League,1,unplayed,690,LOSC Lille,776,Angers SCO,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19715357,2027-05-16,2027-05-16T00:00:00Z,league,77482474,League,1,unplayed,266,Brest,1055,Le Havre,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19715358,2027-05-16,2027-05-16T00:00:00Z,league,77482474,League,1,unplayed,3682,Auxerre,598,Rennes,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19715341,2027-05-22,2027-05-22T00:00:00Z,league,77482474,League,1,unplayed,7047,Troyes,591,Paris Saint Germain,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19715342,2027-05-22,2027-05-22T00:00:00Z,league,77482474,League,1,unplayed,289,Toulouse,3682,Auxerre,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19715343,2027-05-22,2027-05-22T00:00:00Z,league,77482474,League,1,unplayed,4508,Paris,44,Olympique Marseille,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19715344,2027-05-22,2027-05-22T00:00:00Z,league,77482474,League,1,unplayed,450,Nice,6789,Monaco,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19715345,2027-05-22,2027-05-22T00:00:00Z,league,77482474,League,1,unplayed,9257,Lorient,79,Olympique Lyonnais,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19715346,2027-05-22,2027-05-22T00:00:00Z,league,77482474,League,1,unplayed,271,Lens,598,Rennes,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19715347,2027-05-22,2027-05-22T00:00:00Z,league,77482474,League,1,unplayed,7758,Le Mans,686,Strasbourg,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19715348,2027-05-22,2027-05-22T00:00:00Z,league,77482474,League,1,unplayed,1055,Le Havre,690,LOSC Lille,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19715349,2027-05-22,2027-05-22T00:00:00Z,league,77482474,League,1,unplayed,776,Angers SCO,266,Brest,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19715332,2027-05-29,2027-05-29T00:00:00Z,league,77482474,League,1,unplayed,686,Strasbourg,450,Nice,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19715333,2027-05-29,2027-05-29T00:00:00Z,league,77482474,League,1,unplayed,598,Rennes,776,Angers SCO,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19715334,2027-05-29,2027-05-29T00:00:00Z,league,77482474,League,1,unplayed,591,Paris Saint Germain,289,Toulouse,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19715335,2027-05-29,2027-05-29T00:00:00Z,league,77482474,League,1,unplayed,6789,Monaco,7047,Troyes,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19715336,2027-05-29,2027-05-29T00:00:00Z,league,77482474,League,1,unplayed,44,Olympique Marseille,9257,Lorient,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19715337,2027-05-29,2027-05-29T00:00:00Z,league,77482474,League,1,unplayed,79,Olympique Lyonnais,4508,Paris,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19715338,2027-05-29,2027-05-29T00:00:00Z,league,77482474,League,1,unplayed,690,LOSC Lille,7758,Le Mans,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19715339,2027-05-29,2027-05-29T00:00:00Z,league,77482474,League,1,unplayed,266,Brest,271,Lens,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19715340,2027-05-29,2027-05-29T00:00:00Z,league,77482474,League,1,unplayed,3682,Auxerre,1055,Le Havre,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks

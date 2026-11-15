@@ -1,0 +1,6 @@
+league,matches,valid_xg_matches,missing_xg_matches,home_team_xg_for_last5_coverage,home_team_xg_against_last5_coverage,home_team_prior_matches_coverage,home_venue_xg_for_last5_coverage,home_venue_xg_against_last5_coverage,home_venue_prior_matches_coverage,away_team_xg_for_last5_coverage,away_team_xg_against_last5_coverage,away_team_prior_matches_coverage,away_venue_xg_for_last5_coverage,away_venue_xg_against_last5_coverage,away_venue_prior_matches_coverage
+Bundesliga,2754,2753,1,2742,2742,2754,2725,2725,2754,2737,2737,2754,2725,2725,2754
+La Liga,3420,3418,2,3405,3405,3420,3390,3390,3420,3405,3405,3420,3390,3390,3420
+Ligue 1,3097,3096,1,3085,3085,3097,3067,3067,3097,3079,3079,3097,3067,3067,3097
+Premier League,3420,3420,0,3405,3405,3420,3388,3388,3420,3403,3403,3420,3388,3388,3420
+Serie A,3420,3420,0,3406,3406,3420,3388,3388,3420,3402,3402,3420,3388,3388,3420

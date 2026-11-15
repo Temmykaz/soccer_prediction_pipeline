@@ -1,0 +1,19 @@
+{
+    "league": "ligue_1",
+    "variant": "team_venue_xg",
+    "selected_model": "poisson_regression",
+    "selection_metric": "validation_combined_goals_mae",
+    "validation_combined_goals_mae": 0.9087265668310928,
+    "split": "test",
+    "feature_count": 38,
+    "home_goals_mae": 1.017792724342671,
+    "away_goals_mae": 0.9413050904071035,
+    "combined_goals_mae": 0.9795489073748872,
+    "home_goals_rmse": 1.2816095725330803,
+    "away_goals_rmse": 1.164709705719543,
+    "combined_goals_rmse": 1.224555387682756,
+    "home_poisson_deviance": 1.173568028052326,
+    "away_poisson_deviance": 1.1924432846521738,
+    "combined_poisson_deviance": 1.18300565635225,
+    "matches": 680
+}

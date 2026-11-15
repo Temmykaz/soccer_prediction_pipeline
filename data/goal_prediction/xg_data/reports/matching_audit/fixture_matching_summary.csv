@@ -1,0 +1,16 @@
+league,split,original_goal_rows,goal_rows_before_xg_start,eligible_goal_rows,matched_fixtures,unmatched_fixtures,duplicate_goal_keys,duplicate_xg_keys,match_rate_percent,matched_with_complete_xg
+epl,goal_train.csv,4371,2660,1711,1051,660,0,0,61.43,1051
+epl,goal_validation.csv,819,0,819,468,351,0,0,57.14,468
+epl,goal_test.csv,890,0,890,491,399,0,0,55.17,491
+laliga,goal_train.csv,4498,2660,1838,711,1127,0,0,38.68,710
+laliga,goal_validation.csv,870,0,870,354,516,0,0,40.69,354
+laliga,goal_test.csv,831,0,831,247,584,0,0,29.72,247
+bundesliga,goal_train.csv,3501,2142,1359,230,1129,0,0,16.92,230
+bundesliga,goal_validation.csv,738,0,738,156,582,0,0,21.14,156
+bundesliga,goal_test.csv,738,0,738,158,580,0,0,21.41,157
+serie_a,goal_train.csv,4649,2660,1989,1578,411,0,0,79.34,1578
+serie_a,goal_validation.csv,780,0,780,693,87,0,0,88.85,693
+serie_a,goal_test.csv,761,0,761,523,238,0,0,68.73,523
+ligue_1,goal_train.csv,4199,2660,1539,1228,311,0,0,79.79,1228
+ligue_1,goal_validation.csv,877,0,877,679,198,0,0,77.42,679
+ligue_1,goal_test.csv,771,0,771,566,205,0,0,73.41,565

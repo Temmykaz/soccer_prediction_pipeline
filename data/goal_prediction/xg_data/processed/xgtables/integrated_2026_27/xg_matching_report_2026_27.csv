@@ -1,0 +1,5 @@
+league,xg_fixtures,feature_fixtures,matched,unmatched,score_matches,score_mismatches,duplicate_xg_keys,duplicate_feature_keys
+La Liga,119,119,119,0,119,0,0,0
+Bundesliga,81,81,81,0,81,0,0,0
+Serie A,110,110,110,0,110,0,0,0
+Ligue 1,90,90,90,0,90,0,0,0

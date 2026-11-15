@@ -1,0 +1,381 @@
+fixture_id,date,kickoff_utc,phase,stage_id,stage,state_id,status,home_id,home,away_id,away,home_goals,away_goals,home_xg,away_xg,home_xpts,away_xpts,home_shots,away_shots,home_shots_on_target,away_shots_on_target,home_goals_90,away_goals_90,home_penalties,away_penalties,home_played_goals,away_played_goals,awarded_winner,result_note,source,home_derived,away_derived,divergence_status,review_basis,review_cohort,team_xg_source
+19732734,2026-08-15,2026-08-15T19:30:00Z,league,77482690,League,5,full_time,676,Sevilla,377,Rayo Vallecano,2.0,1.0,2.3773,1.652,1.82,0.99,13.0,6.0,4.0,3.0,2.0,1.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19732742,2026-08-15,2026-08-15T17:30:00Z,league,77482690,League,5,full_time,2975,Deportivo Alavés,106,Getafe,3.0,0.0,1.7383000000000002,0.3355,2.38,0.41,18.0,6.0,8.0,2.0,3.0,0.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19732736,2026-08-16,2026-08-16T15:00:00Z,league,77482690,League,5,full_time,9818,Racing Santander,3477,Villarreal,2.0,2.0,2.1606,1.0124,2.11,0.7,17.0,12.0,3.0,7.0,2.0,2.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19732738,2026-08-16,2026-08-16T17:00:00Z,league,77482690,League,5,full_time,528,Espanyol,3457,Levante,3.0,0.0,2.0525,0.2336,2.59,0.26,16.0,4.0,6.0,0.0,3.0,0.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19732739,2026-08-17,2026-08-17T19:00:00Z,league,77482690,League,5,full_time,429,Deportivo A Coruña,1099,Elche,1.0,1.0,0.5253,1.2548999999999997,0.76,1.93,8.0,11.0,3.0,6.0,1.0,1.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19732741,2026-08-19,2026-08-19T19:00:00Z,league,77482690,League,5,full_time,7980,Atlético de Madrid,126,Málaga,2.0,0.0,0.9735,0.3487,1.88,0.76,15.0,5.0,6.0,1.0,2.0,0.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19732724,2026-08-20,2026-08-20T19:00:00Z,league,77482690,League,5,full_time,377,Rayo Vallecano,2975,Deportivo Alavés,1.0,1.0,0.5685,1.5954000000000002,0.64,2.12,8.0,15.0,3.0,3.0,1.0,1.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19732730,2026-08-21,2026-08-21T19:00:00Z,league,77482690,League,5,full_time,485,Real Betis,594,Real Sociedad,1.0,0.0,1.4747000000000001,0.9598,1.74,1.0,18.0,9.0,7.0,3.0,1.0,0.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19732723,2026-08-22,2026-08-22T17:30:00Z,league,77482690,League,5,full_time,214,Valencia,36,Celta de Vigo,0.0,0.0,0.7704000000000001,0.4906,1.56,1.04,8.0,7.0,2.0,3.0,0.0,0.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19732728,2026-08-22,2026-08-22T19:30:00Z,league,77482690,League,5,full_time,528,Espanyol,3468,Real Madrid,1.0,2.0,0.9254,2.3587,0.57,2.26,8.0,21.0,3.0,8.0,1.0,2.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19732732,2026-08-22,2026-08-22T15:00:00Z,league,77482690,League,5,full_time,13258,Athletic Club,676,Sevilla,1.0,3.0,1.5947999999999998,0.7925,1.94,0.8,18.0,7.0,8.0,4.0,1.0,3.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19732727,2026-08-23,2026-08-23T17:30:00Z,league,77482690,League,5,full_time,106,Getafe,9818,Racing Santander,1.0,0.0,1.0485,1.2071,1.24,1.48,12.0,6.0,1.0,3.0,1.0,0.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19732729,2026-08-23,2026-08-23T19:30:00Z,league,77482690,League,5,full_time,1099,Elche,83,FC Barcelona,0.0,5.0,0.6402,3.0323,0.25,2.64,7.0,11.0,2.0,7.0,0.0,5.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19732731,2026-08-23,2026-08-23T15:00:00Z,league,77482690,League,5,full_time,7980,Atlético de Madrid,3477,Villarreal,2.0,2.0,1.1412,3.1552,0.44,2.44,19.0,13.0,4.0,6.0,2.0,2.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19732725,2026-08-24,2026-08-24T17:30:00Z,league,77482690,League,5,full_time,459,Osasuna,3457,Levante,0.0,0.0,0.6791,0.8495999999999999,1.17,1.47,12.0,11.0,7.0,1.0,0.0,0.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19732726,2026-08-24,2026-08-24T19:30:00Z,league,77482690,League,5,full_time,126,Málaga,429,Deportivo A Coruña,1.0,1.0,1.3272,1.9562,1.0,1.78,13.0,6.0,2.0,4.0,1.0,1.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19732733,2026-08-25,2026-08-25T19:00:00Z,league,77482690,League,5,full_time,214,Valencia,485,Real Betis,0.0,1.0,1.1332,0.8256,1.59,1.1,16.0,15.0,3.0,3.0,0.0,1.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19732735,2026-08-26,2026-08-26T19:00:00Z,league,77482690,League,5,full_time,3468,Real Madrid,594,Real Sociedad,4.0,1.0,2.5502000000000002,0.6252000000000001,2.51,0.35,20.0,10.0,11.0,3.0,4.0,1.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19732737,2026-08-27,2026-08-27T19:00:00Z,league,77482690,League,5,full_time,83,FC Barcelona,13258,Athletic Club,2.0,0.0,3.3619,0.3482,2.82,0.11,22.0,5.0,10.0,0.0,2.0,0.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19732740,2026-08-27,2026-08-27T18:30:00Z,league,77482690,League,5,full_time,36,Celta de Vigo,459,Osasuna,1.0,2.0,0.12129999999999999,2.3698,0.14,2.74,4.0,13.0,2.0,5.0,1.0,2.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19732716,2026-08-28,2026-08-28T17:00:00Z,league,77482690,League,5,full_time,9818,Racing Santander,1099,Elche,3.0,2.0,1.6040999999999999,1.2956,1.58,1.17,13.0,18.0,6.0,7.0,3.0,2.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19732722,2026-08-28,2026-08-28T19:30:00Z,league,77482690,League,5,full_time,2975,Deportivo Alavés,3477,Villarreal,1.0,0.0,0.7037,1.9790999999999999,0.57,2.22,9.0,19.0,2.0,6.0,1.0,0.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19732713,2026-08-29,2026-08-29T19:30:00Z,league,77482690,League,5,full_time,676,Sevilla,7980,Atlético de Madrid,1.0,3.0,1.4617000000000002,1.1998,1.55,1.19,20.0,12.0,5.0,5.0,1.0,3.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19732714,2026-08-29,2026-08-29T17:00:00Z,league,77482690,League,5,full_time,594,Real Sociedad,528,Espanyol,2.0,1.0,2.1399,0.96,2.13,0.67,18.0,11.0,10.0,3.0,2.0,1.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19732718,2026-08-29,2026-08-29T15:00:00Z,league,77482690,League,5,full_time,3457,Levante,485,Real Betis,5.0,2.0,2.4426,1.6962000000000002,1.82,0.99,19.0,20.0,10.0,6.0,5.0,2.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19732715,2026-08-30,2026-08-30T15:00:00Z,league,77482690,League,5,full_time,3468,Real Madrid,126,Málaga,4.0,0.0,2.8632,0.8340000000000001,2.5,0.37,19.0,14.0,8.0,1.0,4.0,0.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19732720,2026-08-30,2026-08-30T17:30:00Z,league,77482690,League,5,full_time,429,Deportivo A Coruña,214,Valencia,3.0,1.0,1.4565000000000001,1.2570999999999999,1.51,1.23,11.0,12.0,4.0,4.0,3.0,1.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19732721,2026-08-30,2026-08-30T19:30:00Z,league,77482690,League,5,full_time,36,Celta de Vigo,13258,Athletic Club,0.0,2.0,0.8190999999999999,2.2544,0.54,2.28,8.0,17.0,2.0,7.0,0.0,2.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19732717,2026-08-31,2026-08-31T17:30:00Z,league,77482690,League,5,full_time,459,Osasuna,106,Getafe,1.0,0.0,1.5163,1.2416999999999998,1.56,1.18,10.0,11.0,2.0,1.0,1.0,0.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19732719,2026-08-31,2026-08-31T19:30:00Z,league,77482690,League,5,full_time,83,FC Barcelona,377,Rayo Vallecano,5.0,2.0,2.8082000000000003,1.1985,2.28,0.57,26.0,11.0,9.0,5.0,5.0,2.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19732683,2026-09-03,2026-09-03T19:00:00Z,league,77482690,League,5,full_time,594,Real Sociedad,36,Celta de Vigo,0.0,0.0,1.0025,0.622,1.65,1.01,16.0,7.0,5.0,2.0,0.0,0.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19732710,2026-09-04,2026-09-04T19:00:00Z,league,77482690,League,5,full_time,485,Real Betis,3468,Real Madrid,1.0,0.0,0.7708999999999999,2.9096,0.33,2.54,10.0,20.0,5.0,8.0,1.0,0.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19732703,2026-09-05,2026-09-05T19:00:00Z,league,77482690,League,5,full_time,3477,Villarreal,429,Deportivo A Coruña,2.0,3.0,1.6899000000000002,0.9106,1.92,0.85,17.0,8.0,5.0,3.0,2.0,3.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19732705,2026-09-05,2026-09-05T16:30:00Z,league,77482690,League,5,full_time,377,Rayo Vallecano,9818,Racing Santander,3.0,2.0,1.2853,0.5556,1.93,0.78,16.0,9.0,10.0,4.0,3.0,2.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19732711,2026-09-05,2026-09-05T14:15:00Z,league,77482690,League,5,full_time,13258,Athletic Club,7980,Atlético de Madrid,3.0,0.0,1.2422,0.9307,1.59,1.12,11.0,15.0,4.0,5.0,3.0,0.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19732704,2026-09-06,2026-09-06T14:15:00Z,league,77482690,League,5,full_time,214,Valencia,83,FC Barcelona,0.0,5.0,0.3961,3.8794000000000004,0.08,2.87,3.0,25.0,2.0,10.0,0.0,5.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19732706,2026-09-06,2026-09-06T16:30:00Z,league,77482690,League,5,full_time,126,Málaga,3457,Levante,0.0,0.0,1.5513,0.8865,1.84,0.9,10.0,11.0,3.0,3.0,0.0,0.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19732708,2026-09-06,2026-09-06T19:00:00Z,league,77482690,League,5,full_time,528,Espanyol,676,Sevilla,1.0,1.0,1.5119000000000002,0.4345,2.18,0.57,12.0,6.0,3.0,3.0,1.0,1.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19732712,2026-09-06,2026-09-06T16:30:00Z,league,77482690,League,5,full_time,2975,Deportivo Alavés,459,Osasuna,5.0,2.0,0.9637,1.6270000000000002,0.92,1.83,12.0,7.0,7.0,5.0,5.0,2.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19732707,2026-09-07,2026-09-07T17:00:00Z,league,77482690,League,5,full_time,106,Getafe,36,Celta de Vigo,1.0,1.0,1.1,1.3578999999999999,1.18,1.55,10.0,16.0,2.0,3.0,1.0,1.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19732709,2026-09-07,2026-09-07T19:30:00Z,league,77482690,League,5,full_time,1099,Elche,594,Real Sociedad,2.0,3.0,2.5366,0.6863,2.47,0.38,20.0,13.0,10.0,6.0,2.0,3.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19732694,2026-09-11,2026-09-11T19:00:00Z,league,77482690,League,5,full_time,676,Sevilla,214,Valencia,1.0,0.0,0.9849999999999999,0.0938,2.15,0.48,13.0,3.0,4.0,0.0,1.0,0.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19732696,2026-09-12,2026-09-12T19:00:00Z,league,77482690,League,5,full_time,3468,Real Madrid,377,Rayo Vallecano,4.0,1.0,2.9649,1.3465,2.26,0.59,24.0,18.0,11.0,7.0,4.0,1.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19732697,2026-09-12,2026-09-12T12:00:00Z,league,77482690,League,5,full_time,9818,Racing Santander,2975,Deportivo Alavés,2.0,1.0,1.4435000000000002,1.9156,1.1,1.68,11.0,16.0,4.0,8.0,2.0,1.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19732698,2026-09-12,2026-09-12T14:15:00Z,league,77482690,League,5,full_time,459,Osasuna,528,Espanyol,0.0,2.0,0.8615,1.3788,0.98,1.75,11.0,6.0,4.0,3.0,0.0,2.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19732702,2026-09-12,2026-09-12T16:30:00Z,league,77482690,League,5,full_time,13258,Athletic Club,1099,Elche,1.0,1.0,2.0471,1.79,1.54,1.24,19.0,3.0,3.0,1.0,1.0,1.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19732695,2026-09-13,2026-09-13T19:00:00Z,league,77482690,League,5,full_time,594,Real Sociedad,7980,Atlético de Madrid,0.0,3.0,0.40900000000000003,1.9821000000000002,0.38,2.44,8.0,13.0,3.0,5.0,0.0,3.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19732699,2026-09-13,2026-09-13T14:15:00Z,league,77482690,League,5,full_time,3457,Levante,83,FC Barcelona,2.0,4.0,1.9663,2.2987,1.21,1.59,13.0,12.0,7.0,6.0,2.0,4.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19732700,2026-09-13,2026-09-13T16:30:00Z,league,77482690,League,5,full_time,106,Getafe,429,Deportivo A Coruña,1.0,1.0,1.1452,0.7923,1.62,1.07,15.0,10.0,4.0,3.0,1.0,1.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19732701,2026-09-13,2026-09-13T12:00:00Z,league,77482690,League,5,full_time,36,Celta de Vigo,126,Málaga,1.0,1.0,1.3998,0.5281,2.03,0.7,17.0,12.0,5.0,2.0,1.0,1.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19732693,2026-09-14,2026-09-14T19:00:00Z,league,77482690,League,5,full_time,3477,Villarreal,485,Real Betis,1.0,2.0,1.6766,3.0941,0.71,2.14,14.0,26.0,8.0,12.0,1.0,2.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19732684,2026-09-15,2026-09-15T17:00:00Z,league,77482690,League,5,full_time,377,Rayo Vallecano,528,Espanyol,2.0,1.0,1.6396,2.0824,1.13,1.66,16.0,19.0,2.0,5.0,2.0,1.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19732688,2026-09-15,2026-09-15T19:30:00Z,league,77482690,League,5,full_time,1099,Elche,3468,Real Madrid,2.0,3.0,1.49,2.8992,0.68,2.16,11.0,20.0,3.0,4.0,2.0,3.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19732692,2026-09-15,2026-09-15T18:00:00Z,league,77482690,League,5,full_time,2975,Deportivo Alavés,214,Valencia,0.0,1.0,0.9878999999999999,0.7067,1.57,1.1,15.0,10.0,3.0,3.0,0.0,1.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19732687,2026-09-16,2026-09-16T19:30:00Z,league,77482690,League,5,full_time,83,FC Barcelona,9818,Racing Santander,7.0,2.0,6.665,1.7509,2.86,0.1,30.0,5.0,9.0,3.0,7.0,2.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19732689,2026-09-16,2026-09-16T17:00:00Z,league,77482690,League,5,full_time,429,Deportivo A Coruña,676,Sevilla,0.0,1.0,0.31379999999999997,0.7096,0.88,1.67,4.0,11.0,3.0,6.0,0.0,1.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19732691,2026-09-16,2026-09-16T17:00:00Z,league,77482690,League,5,full_time,7980,Atlético de Madrid,459,Osasuna,4.0,0.0,3.3844,0.4213,2.8,0.13,26.0,3.0,11.0,1.0,4.0,0.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19732685,2026-09-17,2026-09-17T19:30:00Z,league,77482690,League,5,full_time,126,Málaga,3477,Villarreal,1.0,3.0,0.6396999999999999,3.5686,0.17,2.75,5.0,16.0,1.0,7.0,1.0,3.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19732690,2026-09-17,2026-09-17T17:00:00Z,league,77482690,League,5,full_time,485,Real Betis,106,Getafe,1.0,0.0,2.1773,0.47309999999999997,2.47,0.36,22.0,8.0,8.0,2.0,1.0,0.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19732678,2026-09-18,2026-09-18T19:00:00Z,league,77482690,League,5,full_time,528,Espanyol,1099,Elche,1.0,3.0,1.1341999999999999,0.7074,1.69,1.0,23.0,9.0,4.0,6.0,1.0,3.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19732675,2026-09-19,2026-09-19T19:00:00Z,league,77482690,League,5,full_time,676,Sevilla,83,FC Barcelona,1.0,3.0,0.6153000000000001,3.6657,0.15,2.78,7.0,24.0,3.0,7.0,1.0,3.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19732676,2026-09-19,2026-09-19T12:00:00Z,league,77482690,League,5,full_time,459,Osasuna,377,Rayo Vallecano,1.0,1.0,0.9233,1.5147,0.95,1.79,10.0,19.0,3.0,2.0,1.0,1.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19732680,2026-09-19,2026-09-19T16:30:00Z,league,77482690,League,5,full_time,36,Celta de Vigo,9818,Racing Santander,5.0,0.0,2.1953,0.7293999999999999,2.31,0.51,13.0,11.0,9.0,5.0,5.0,0.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19732682,2026-09-19,2026-09-19T14:15:00Z,league,77482690,League,5,full_time,13258,Athletic Club,2975,Deportivo Alavés,0.0,0.0,1.9213000000000002,0.0612,2.66,0.18,24.0,2.0,6.0,0.0,0.0,0.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19732673,2026-09-20,2026-09-20T16:30:00Z,league,77482690,League,5,full_time,3477,Villarreal,3457,Levante,3.0,1.0,3.2613,0.7267,2.66,0.25,21.0,6.0,7.0,1.0,3.0,1.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19732674,2026-09-20,2026-09-20T19:00:00Z,league,77482690,League,5,full_time,214,Valencia,594,Real Sociedad,2.0,3.0,1.9301000000000001,2.5395000000000003,1.08,1.74,22.0,21.0,5.0,6.0,2.0,3.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19732677,2026-09-20,2026-09-20T12:00:00Z,league,77482690,League,5,full_time,106,Getafe,126,Málaga,1.0,0.0,1.2552999999999996,0.8202,1.69,1.02,20.0,11.0,7.0,4.0,1.0,0.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19732679,2026-09-20,2026-09-20T16:30:00Z,league,77482690,League,5,full_time,429,Deportivo A Coruña,485,Real Betis,1.0,1.0,1.9042999999999999,1.1812,1.85,0.93,24.0,11.0,7.0,4.0,1.0,1.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19732681,2026-09-20,2026-09-20T14:15:00Z,league,77482690,League,5,full_time,7980,Atlético de Madrid,3468,Real Madrid,2.0,1.0,2.4141000000000004,0.3257,2.64,0.23,18.0,8.0,9.0,3.0,2.0,1.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19732667,2026-10-09,2026-10-09T19:00:00Z,league,77482690,League,5,full_time,126,Málaga,528,Espanyol,1.0,1.0,0.9666,1.3072,1.11,1.61,15.0,9.0,7.0,4.0,1.0,1.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19732664,2026-10-10,2026-10-10T19:00:00Z,league,77482690,League,5,full_time,3468,Real Madrid,3477,Villarreal,1.0,0.0,1.0865,0.7876000000000001,1.58,1.1,11.0,15.0,4.0,4.0,1.0,0.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19732669,2026-10-10,2026-10-10T16:30:00Z,league,77482690,League,5,full_time,83,FC Barcelona,106,Getafe,3.0,0.0,2.2342,0.1702,2.68,0.19,23.0,4.0,8.0,1.0,3.0,0.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19732672,2026-10-10,2026-10-10T14:15:00Z,league,77482690,League,5,full_time,2975,Deportivo Alavés,7980,Atlético de Madrid,1.0,2.0,1.1590999999999998,2.0463,0.84,1.94,8.0,22.0,3.0,7.0,1.0,2.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19732663,2026-10-11,2026-10-11T14:15:00Z,league,77482690,League,5,full_time,594,Real Sociedad,429,Deportivo A Coruña,3.0,2.0,1.0057,2.3118000000000003,0.63,2.18,12.0,21.0,4.0,7.0,3.0,2.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19732666,2026-10-11,2026-10-11T19:00:00Z,league,77482690,League,5,full_time,9818,Racing Santander,214,Valencia,2.0,2.0,1.1465999999999998,1.5831000000000002,1.08,1.67,20.0,10.0,11.0,2.0,2.0,2.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19732670,2026-10-11,2026-10-11T12:00:00Z,league,77482690,League,5,full_time,1099,Elche,36,Celta de Vigo,0.0,0.0,0.8815000000000001,0.3005,1.85,0.76,13.0,7.0,2.0,0.0,0.0,0.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19732671,2026-10-11,2026-10-11T16:30:00Z,league,77482690,League,5,full_time,485,Real Betis,459,Osasuna,5.0,2.0,2.7793,1.3539999999999999,2.18,0.65,20.0,11.0,7.0,5.0,5.0,2.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19732668,2026-10-12,2026-10-12T19:00:00Z,league,77482690,League,5,full_time,3457,Levante,676,Sevilla,3.0,3.0,2.0069,2.9398999999999997,0.94,1.89,20.0,18.0,8.0,5.0,3.0,3.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19732660,2026-10-16,2026-10-16T19:00:00Z,league,77482690,League,5,full_time,429,Deportivo A Coruña,3457,Levante,1.0,1.0,1.4614,0.719,1.91,0.82,13.0,11.0,5.0,4.0,1.0,1.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19732653,2026-10-17,2026-10-17T14:15:00Z,league,77482690,League,5,full_time,3477,Villarreal,1099,Elche,0.0,0.0,1.8321999999999998,0.3706,2.4,0.4,20.0,7.0,7.0,1.0,0.0,0.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19732654,2026-10-17,2026-10-17T19:00:00Z,league,77482690,League,5,full_time,214,Valencia,13258,Athletic Club,0.0,0.0,1.1288,0.7539,1.64,1.04,16.0,9.0,3.0,2.0,0.0,0.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19732659,2026-10-17,2026-10-17T12:00:00Z,league,77482690,League,5,full_time,528,Espanyol,7980,Atlético de Madrid,0.0,1.0,0.5672,1.4212,0.72,2.01,10.0,19.0,2.0,6.0,0.0,1.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19732662,2026-10-17,2026-10-17T16:30:00Z,league,77482690,League,5,full_time,485,Real Betis,83,FC Barcelona,2.0,5.0,0.8747,2.3261,0.55,2.27,6.0,18.0,5.0,10.0,2.0,5.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19732655,2026-10-18,2026-10-18T19:00:00Z,league,77482690,League,5,full_time,3468,Real Madrid,676,Sevilla,4.0,1.0,1.7343,1.3862999999999999,1.61,1.16,15.0,11.0,8.0,5.0,4.0,1.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19732656,2026-10-18,2026-10-18T12:00:00Z,league,77482690,League,5,full_time,459,Osasuna,9818,Racing Santander,2.0,0.0,4.0745000000000005,0.3655,2.9,0.07,20.0,9.0,7.0,1.0,2.0,0.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19732657,2026-10-18,2026-10-18T16:30:00Z,league,77482690,League,5,full_time,126,Málaga,594,Real Sociedad,2.0,5.0,1.6988,2.078,1.17,1.62,17.0,21.0,6.0,9.0,2.0,5.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19732661,2026-10-18,2026-10-18T14:15:00Z,league,77482690,League,5,full_time,36,Celta de Vigo,2975,Deportivo Alavés,2.0,1.0,0.8629,1.421,0.96,1.77,6.0,20.0,3.0,9.0,2.0,1.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19732658,2026-10-19,2026-10-19T19:00:00Z,league,77482690,League,5,full_time,106,Getafe,377,Rayo Vallecano,1.0,1.0,0.9762,1.8176,0.83,1.94,12.0,21.0,4.0,5.0,1.0,1.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19732686,2026-10-21,2026-10-21T18:00:00Z,league,77482690,League,5,full_time,3457,Levante,13258,Athletic Club,3.0,1.0,1.7148,2.4398999999999997,1.0,1.81,12.0,21.0,7.0,4.0,3.0,1.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19732652,2026-10-23,2026-10-23T19:00:00Z,league,77482690,League,5,full_time,2975,Deportivo Alavés,126,Málaga,1.0,1.0,1.8628999999999998,1.0044,1.95,0.83,18.0,7.0,4.0,3.0,1.0,1.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19732643,2026-10-24,2026-10-24T16:30:00Z,league,77482690,League,5,full_time,214,Valencia,3477,Villarreal,1.0,2.0,1.2663,1.4632999999999998,1.24,1.51,9.0,19.0,5.0,3.0,1.0,2.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19732646,2026-10-24,2026-10-24T12:00:00Z,league,77482690,League,5,full_time,377,Rayo Vallecano,1099,Elche,0.0,3.0,1.4564000000000001,2.5437000000000003,0.8,2.02,18.0,16.0,5.0,9.0,0.0,3.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19732647,2026-10-24,2026-10-24T14:15:00Z,league,77482690,League,5,full_time,9818,Racing Santander,528,Espanyol,2.0,1.0,2.6029999999999998,0.6866,2.49,0.37,23.0,11.0,9.0,1.0,2.0,1.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19732650,2026-10-24,2026-10-24T19:00:00Z,league,77482690,League,5,full_time,7980,Atlético de Madrid,429,Deportivo A Coruña,1.0,0.0,1.7095000000000002,1.8699,1.29,1.49,20.0,15.0,4.0,5.0,1.0,0.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19732645,2026-10-25,2026-10-25T17:30:00Z,league,77482690,League,5,full_time,594,Real Sociedad,3457,Levante,2.0,1.0,1.9928,0.6515,2.27,0.53,17.0,6.0,3.0,2.0,2.0,1.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19732648,2026-10-25,2026-10-25T20:00:00Z,league,77482690,League,5,full_time,83,FC Barcelona,3468,Real Madrid,1.0,2.0,1.4718999999999998,1.5452000000000001,1.33,1.43,18.0,10.0,6.0,5.0,1.0,2.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19732649,2026-10-25,2026-10-25T15:15:00Z,league,77482690,League,5,full_time,36,Celta de Vigo,485,Real Betis,0.0,0.0,0.7484999999999999,1.4013,0.88,1.85,12.0,15.0,4.0,2.0,0.0,0.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19732651,2026-10-25,2026-10-25T13:00:00Z,league,77482690,League,5,full_time,13258,Athletic Club,106,Getafe,4.0,0.0,0.6445,0.5151999999999999,1.41,1.16,11.0,7.0,4.0,1.0,4.0,0.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19732644,2026-10-26,2026-10-26T20:00:00Z,league,77482690,League,5,full_time,676,Sevilla,459,Osasuna,2.0,0.0,1.0466,0.701,1.62,1.05,17.0,10.0,7.0,2.0,2.0,0.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19732633,2026-10-30,2026-10-30T20:00:00Z,league,77482690,League,5,full_time,3477,Villarreal,528,Espanyol,0.0,1.0,1.0595999999999999,0.365,1.93,0.72,14.0,5.0,4.0,3.0,0.0,1.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19732634,2026-10-31,2026-10-31T15:15:00Z,league,77482690,League,5,full_time,377,Rayo Vallecano,36,Celta de Vigo,3.0,0.0,1.1216,1.3529,1.2,1.53,14.0,11.0,8.0,0.0,3.0,0.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19732636,2026-10-31,2026-10-31T13:00:00Z,league,77482690,League,5,full_time,3457,Levante,7980,Atlético de Madrid,0.0,2.0,1.8860000000000001,0.7957,2.11,0.67,20.0,11.0,4.0,5.0,0.0,2.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19732638,2026-10-31,2026-10-31T20:00:00Z,league,77482690,League,5,full_time,83,FC Barcelona,2975,Deportivo Alavés,6.0,1.0,2.3596,0.9474,2.24,0.58,13.0,7.0,7.0,3.0,6.0,1.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19732641,2026-10-31,2026-10-31T17:30:00Z,league,77482690,League,5,full_time,485,Real Betis,126,Málaga,2.0,1.0,1.7781999999999998,1.1481000000000001,1.8,0.97,24.0,10.0,6.0,5.0,2.0,1.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19732635,2026-11-01,2026-11-01T15:15:00Z,league,77482690,League,5,full_time,9818,Racing Santander,3468,Real Madrid,0.0,3.0,1.4325999999999999,2.6075,0.76,2.06,10.0,22.0,1.0,7.0,0.0,3.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19732637,2026-11-01,2026-11-01T13:00:00Z,league,77482690,League,5,full_time,106,Getafe,676,Sevilla,3.0,1.0,1.5844,0.949,1.82,0.93,11.0,12.0,5.0,4.0,3.0,1.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19732639,2026-11-01,2026-11-01T17:30:00Z,league,77482690,League,5,full_time,1099,Elche,214,Valencia,0.0,1.0,1.3269000000000002,1.0234999999999999,1.58,1.14,16.0,5.0,3.0,3.0,0.0,1.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19732642,2026-11-01,2026-11-01T20:00:00Z,league,77482690,League,5,full_time,13258,Athletic Club,594,Real Sociedad,2.0,1.0,2.9952,1.5683000000000002,2.15,0.69,13.0,14.0,3.0,5.0,2.0,1.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19732640,2026-11-02,2026-11-02T20:00:00Z,league,77482690,League,5,full_time,429,Deportivo A Coruña,459,Osasuna,2.0,1.0,2.2248,1.0135,2.14,0.67,18.0,11.0,7.0,2.0,2.0,1.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19732625,2026-11-06,2026-11-06T20:00:00Z,league,77482690,League,5,full_time,676,Sevilla,2975,Deportivo Alavés,0.0,0.0,2.0138000000000003,0.4114,2.45,0.37,13.0,9.0,3.0,2.0,0.0,0.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19732624,2026-11-07,2026-11-07T20:00:00Z,league,77482690,League,5,full_time,214,Valencia,3468,Real Madrid,0.0,3.0,0.2928,2.3131,0.24,2.63,4.0,19.0,2.0,11.0,0.0,3.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19732627,2026-11-07,2026-11-07T17:30:00Z,league,77482690,League,5,full_time,459,Osasuna,13258,Athletic Club,1.0,1.0,0.8633,2.7083000000000004,0.43,2.43,17.0,16.0,5.0,4.0,1.0,1.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19732628,2026-11-07,2026-11-07T13:00:00Z,league,77482690,League,5,full_time,126,Málaga,9818,Racing Santander,1.0,2.0,1.8159999999999998,1.6078999999999999,1.52,1.26,16.0,21.0,8.0,7.0,1.0,2.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19732629,2026-11-07,2026-11-07T15:15:00Z,league,77482690,League,5,full_time,528,Espanyol,429,Deportivo A Coruña,0.0,0.0,1.2488000000000001,0.3417,2.1,0.6,11.0,5.0,4.0,1.0,0.0,0.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19732623,2026-11-08,2026-11-08T17:30:00Z,league,77482690,League,5,full_time,3477,Villarreal,106,Getafe,2.0,0.0,2.0843,0.9522000000000002,2.11,0.69,22.0,9.0,7.0,1.0,2.0,0.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19732626,2026-11-08,2026-11-08T15:15:00Z,league,77482690,League,5,full_time,594,Real Sociedad,377,Rayo Vallecano,1.0,0.0,1.2368999999999999,1.0338,1.51,1.21,17.0,11.0,3.0,3.0,1.0,0.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19732630,2026-11-08,2026-11-08T13:00:00Z,league,77482690,League,5,full_time,1099,Elche,485,Real Betis,0.0,2.0,1.0544,1.8335,0.88,1.9,13.0,18.0,1.0,9.0,0.0,2.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19732631,2026-11-08,2026-11-08T17:30:00Z,league,77482690,League,5,full_time,36,Celta de Vigo,3457,Levante,0.0,0.0,2.4575,0.3886,2.62,0.25,23.0,6.0,8.0,0.0,0.0,0.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19732632,2026-11-08,2026-11-08T20:00:00Z,league,77482690,League,5,full_time,7980,Atlético de Madrid,83,FC Barcelona,1.0,2.0,1.2187999999999999,1.4909000000000001,1.18,1.56,9.0,19.0,4.0,4.0,1.0,2.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19732621,2026-11-20,2026-11-20T20:00:00Z,league,77482690,League,1,unplayed,13258,Athletic Club,528,Espanyol,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19732613,2026-11-21,2026-11-21T17:30:00Z,league,77482690,League,1,unplayed,676,Sevilla,485,Real Betis,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19732614,2026-11-21,2026-11-21T20:00:00Z,league,77482690,League,1,unplayed,3468,Real Madrid,36,Celta de Vigo,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19732615,2026-11-21,2026-11-21T15:15:00Z,league,77482690,League,1,unplayed,377,Rayo Vallecano,214,Valencia,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19732622,2026-11-21,2026-11-21T13:00:00Z,league,77482690,League,1,unplayed,2975,Deportivo Alavés,429,Deportivo A Coruña,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19732616,2026-11-22,2026-11-22T15:15:00Z,league,77482690,League,1,unplayed,9818,Racing Santander,594,Real Sociedad,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19732617,2026-11-22,2026-11-22T17:30:00Z,league,77482690,League,1,unplayed,459,Osasuna,126,Málaga,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19732619,2026-11-22,2026-11-22T20:00:00Z,league,77482690,League,1,unplayed,106,Getafe,7980,Atlético de Madrid,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19732620,2026-11-22,2026-11-22T13:00:00Z,league,77482690,League,1,unplayed,83,FC Barcelona,3477,Villarreal,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19732618,2026-11-23,2026-11-23T20:00:00Z,league,77482690,League,1,unplayed,3457,Levante,1099,Elche,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19732607,2026-11-27,2026-11-27T20:00:00Z,league,77482690,League,1,unplayed,3457,Levante,9818,Racing Santander,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19732605,2026-11-28,2026-11-28T20:00:00Z,league,77482690,League,1,unplayed,3468,Real Madrid,2975,Deportivo Alavés,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19732606,2026-11-28,2026-11-28T15:15:00Z,league,77482690,League,1,unplayed,126,Málaga,13258,Athletic Club,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19732609,2026-11-28,2026-11-28T17:30:00Z,league,77482690,League,1,unplayed,1099,Elche,7980,Atlético de Madrid,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19732612,2026-11-28,2026-11-28T13:00:00Z,league,77482690,League,1,unplayed,485,Real Betis,377,Rayo Vallecano,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19732603,2026-11-29,2026-11-29T13:00:00Z,league,77482690,League,1,unplayed,214,Valencia,459,Osasuna,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19732604,2026-11-29,2026-11-29T20:00:00Z,league,77482690,League,1,unplayed,594,Real Sociedad,676,Sevilla,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19732610,2026-11-29,2026-11-29T15:15:00Z,league,77482690,League,1,unplayed,429,Deportivo A Coruña,83,FC Barcelona,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19732611,2026-11-29,2026-11-29T17:30:00Z,league,77482690,League,1,unplayed,36,Celta de Vigo,3477,Villarreal,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19732608,2026-11-30,2026-11-30T20:00:00Z,league,77482690,League,1,unplayed,528,Espanyol,106,Getafe,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19732514,2026-12-02,2026-12-02T18:00:00Z,league,77482690,League,1,unplayed,594,Real Sociedad,3468,Real Madrid,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19732516,2026-12-02,2026-12-02T20:30:00Z,league,77482690,League,1,unplayed,83,FC Barcelona,7980,Atlético de Madrid,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19732593,2026-12-06,2026-12-06T00:00:00Z,league,77482690,League,1,unplayed,3477,Villarreal,594,Real Sociedad,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19732594,2026-12-06,2026-12-06T00:00:00Z,league,77482690,League,1,unplayed,676,Sevilla,126,Málaga,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19732595,2026-12-06,2026-12-06T00:00:00Z,league,77482690,League,1,unplayed,377,Rayo Vallecano,3457,Levante,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19732596,2026-12-06,2026-12-06T00:00:00Z,league,77482690,League,1,unplayed,9818,Racing Santander,429,Deportivo A Coruña,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19732597,2026-12-06,2026-12-06T00:00:00Z,league,77482690,League,1,unplayed,459,Osasuna,1099,Elche,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19732598,2026-12-06,2026-12-06T00:00:00Z,league,77482690,League,1,unplayed,106,Getafe,214,Valencia,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19732599,2026-12-06,2026-12-06T00:00:00Z,league,77482690,League,1,unplayed,83,FC Barcelona,36,Celta de Vigo,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19732600,2026-12-06,2026-12-06T00:00:00Z,league,77482690,League,1,unplayed,7980,Atlético de Madrid,485,Real Betis,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19732601,2026-12-06,2026-12-06T00:00:00Z,league,77482690,League,1,unplayed,13258,Athletic Club,3468,Real Madrid,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19732602,2026-12-06,2026-12-06T00:00:00Z,league,77482690,League,1,unplayed,2975,Deportivo Alavés,528,Espanyol,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19732665,2026-12-09,2026-12-09T19:00:00Z,league,77482690,League,15,unplayed,377,Rayo Vallecano,13258,Athletic Club,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19732583,2026-12-13,2026-12-13T00:00:00Z,league,77482690,League,1,unplayed,3477,Villarreal,377,Rayo Vallecano,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19732584,2026-12-13,2026-12-13T00:00:00Z,league,77482690,League,1,unplayed,594,Real Sociedad,106,Getafe,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19732585,2026-12-13,2026-12-13T00:00:00Z,league,77482690,League,1,unplayed,3468,Real Madrid,459,Osasuna,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19732586,2026-12-13,2026-12-13T00:00:00Z,league,77482690,League,1,unplayed,126,Málaga,83,FC Barcelona,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19732587,2026-12-13,2026-12-13T00:00:00Z,league,77482690,League,1,unplayed,3457,Levante,2975,Deportivo Alavés,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19732588,2026-12-13,2026-12-13T00:00:00Z,league,77482690,League,1,unplayed,528,Espanyol,36,Celta de Vigo,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19732589,2026-12-13,2026-12-13T00:00:00Z,league,77482690,League,1,unplayed,1099,Elche,676,Sevilla,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19732590,2026-12-13,2026-12-13T00:00:00Z,league,77482690,League,1,unplayed,429,Deportivo A Coruña,13258,Athletic Club,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19732591,2026-12-13,2026-12-13T00:00:00Z,league,77482690,League,1,unplayed,485,Real Betis,9818,Racing Santander,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19732592,2026-12-13,2026-12-13T00:00:00Z,league,77482690,League,1,unplayed,7980,Atlético de Madrid,214,Valencia,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19732573,2026-12-20,2026-12-20T00:00:00Z,league,77482690,League,1,unplayed,214,Valencia,528,Espanyol,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19732574,2026-12-20,2026-12-20T00:00:00Z,league,77482690,League,1,unplayed,676,Sevilla,9818,Racing Santander,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19732575,2026-12-20,2026-12-20T00:00:00Z,league,77482690,League,1,unplayed,377,Rayo Vallecano,126,Málaga,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19732576,2026-12-20,2026-12-20T00:00:00Z,league,77482690,League,1,unplayed,459,Osasuna,3477,Villarreal,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19732577,2026-12-20,2026-12-20T00:00:00Z,league,77482690,League,1,unplayed,106,Getafe,3457,Levante,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19732578,2026-12-20,2026-12-20T00:00:00Z,league,77482690,League,1,unplayed,83,FC Barcelona,594,Real Sociedad,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19732579,2026-12-20,2026-12-20T00:00:00Z,league,77482690,League,1,unplayed,429,Deportivo A Coruña,3468,Real Madrid,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19732580,2026-12-20,2026-12-20T00:00:00Z,league,77482690,League,1,unplayed,36,Celta de Vigo,7980,Atlético de Madrid,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19732581,2026-12-20,2026-12-20T00:00:00Z,league,77482690,League,1,unplayed,13258,Athletic Club,485,Real Betis,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19732582,2026-12-20,2026-12-20T00:00:00Z,league,77482690,League,1,unplayed,2975,Deportivo Alavés,1099,Elche,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19732563,2027-01-03,2027-01-03T00:00:00Z,league,77482690,League,1,unplayed,3477,Villarreal,676,Sevilla,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19732564,2027-01-03,2027-01-03T00:00:00Z,league,77482690,League,1,unplayed,594,Real Sociedad,459,Osasuna,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19732565,2027-01-03,2027-01-03T00:00:00Z,league,77482690,League,1,unplayed,3468,Real Madrid,106,Getafe,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19732566,2027-01-03,2027-01-03T00:00:00Z,league,77482690,League,1,unplayed,377,Rayo Vallecano,7980,Atlético de Madrid,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19732567,2027-01-03,2027-01-03T00:00:00Z,league,77482690,League,1,unplayed,9818,Racing Santander,13258,Athletic Club,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19732568,2027-01-03,2027-01-03T00:00:00Z,league,77482690,League,1,unplayed,126,Málaga,1099,Elche,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19732569,2027-01-03,2027-01-03T00:00:00Z,league,77482690,League,1,unplayed,3457,Levante,214,Valencia,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19732570,2027-01-03,2027-01-03T00:00:00Z,league,77482690,League,1,unplayed,528,Espanyol,83,FC Barcelona,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19732571,2027-01-03,2027-01-03T00:00:00Z,league,77482690,League,1,unplayed,36,Celta de Vigo,429,Deportivo A Coruña,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19732572,2027-01-03,2027-01-03T00:00:00Z,league,77482690,League,1,unplayed,485,Real Betis,2975,Deportivo Alavés,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19732553,2027-01-10,2027-01-10T00:00:00Z,league,77482690,League,1,unplayed,214,Valencia,126,Málaga,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19732554,2027-01-10,2027-01-10T00:00:00Z,league,77482690,League,1,unplayed,676,Sevilla,36,Celta de Vigo,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19732555,2027-01-10,2027-01-10T00:00:00Z,league,77482690,League,1,unplayed,3468,Real Madrid,3457,Levante,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19732556,2027-01-10,2027-01-10T00:00:00Z,league,77482690,League,1,unplayed,459,Osasuna,83,FC Barcelona,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19732557,2027-01-10,2027-01-10T00:00:00Z,league,77482690,League,1,unplayed,528,Espanyol,485,Real Betis,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19732558,2027-01-10,2027-01-10T00:00:00Z,league,77482690,League,1,unplayed,1099,Elche,106,Getafe,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19732559,2027-01-10,2027-01-10T00:00:00Z,league,77482690,League,1,unplayed,429,Deportivo A Coruña,377,Rayo Vallecano,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19732560,2027-01-10,2027-01-10T00:00:00Z,league,77482690,League,1,unplayed,7980,Atlético de Madrid,9818,Racing Santander,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19732561,2027-01-10,2027-01-10T00:00:00Z,league,77482690,League,1,unplayed,13258,Athletic Club,3477,Villarreal,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19732562,2027-01-10,2027-01-10T00:00:00Z,league,77482690,League,1,unplayed,2975,Deportivo Alavés,594,Real Sociedad,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19732543,2027-01-17,2027-01-17T00:00:00Z,league,77482690,League,1,unplayed,3477,Villarreal,2975,Deportivo Alavés,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19732544,2027-01-17,2027-01-17T00:00:00Z,league,77482690,League,1,unplayed,377,Rayo Vallecano,676,Sevilla,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19732545,2027-01-17,2027-01-17T00:00:00Z,league,77482690,League,1,unplayed,9818,Racing Santander,459,Osasuna,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19732546,2027-01-17,2027-01-17T00:00:00Z,league,77482690,League,1,unplayed,126,Málaga,3468,Real Madrid,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19732547,2027-01-17,2027-01-17T00:00:00Z,league,77482690,League,1,unplayed,3457,Levante,528,Espanyol,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19732548,2027-01-17,2027-01-17T00:00:00Z,league,77482690,League,1,unplayed,106,Getafe,13258,Athletic Club,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19732549,2027-01-17,2027-01-17T00:00:00Z,league,77482690,League,1,unplayed,83,FC Barcelona,1099,Elche,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19732550,2027-01-17,2027-01-17T00:00:00Z,league,77482690,League,1,unplayed,36,Celta de Vigo,214,Valencia,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19732551,2027-01-17,2027-01-17T00:00:00Z,league,77482690,League,1,unplayed,485,Real Betis,429,Deportivo A Coruña,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19732552,2027-01-17,2027-01-17T00:00:00Z,league,77482690,League,1,unplayed,7980,Atlético de Madrid,594,Real Sociedad,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19732533,2027-01-24,2027-01-24T00:00:00Z,league,77482690,League,1,unplayed,214,Valencia,676,Sevilla,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19732534,2027-01-24,2027-01-24T00:00:00Z,league,77482690,League,1,unplayed,594,Real Sociedad,126,Málaga,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19732535,2027-01-24,2027-01-24T00:00:00Z,league,77482690,League,1,unplayed,3468,Real Madrid,485,Real Betis,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19732536,2027-01-24,2027-01-24T00:00:00Z,league,77482690,League,1,unplayed,9818,Racing Santander,36,Celta de Vigo,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19732537,2027-01-24,2027-01-24T00:00:00Z,league,77482690,League,1,unplayed,106,Getafe,459,Osasuna,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19732538,2027-01-24,2027-01-24T00:00:00Z,league,77482690,League,1,unplayed,528,Espanyol,3477,Villarreal,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19732539,2027-01-24,2027-01-24T00:00:00Z,league,77482690,League,1,unplayed,1099,Elche,377,Rayo Vallecano,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19732540,2027-01-24,2027-01-24T00:00:00Z,league,77482690,League,1,unplayed,429,Deportivo A Coruña,7980,Atlético de Madrid,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19732541,2027-01-24,2027-01-24T00:00:00Z,league,77482690,League,1,unplayed,13258,Athletic Club,3457,Levante,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19732542,2027-01-24,2027-01-24T00:00:00Z,league,77482690,League,1,unplayed,2975,Deportivo Alavés,83,FC Barcelona,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19732523,2027-01-31,2027-01-31T00:00:00Z,league,77482690,League,1,unplayed,3477,Villarreal,9818,Racing Santander,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19732524,2027-01-31,2027-01-31T00:00:00Z,league,77482690,League,1,unplayed,676,Sevilla,13258,Athletic Club,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19732525,2027-01-31,2027-01-31T00:00:00Z,league,77482690,League,1,unplayed,377,Rayo Vallecano,3468,Real Madrid,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19732526,2027-01-31,2027-01-31T00:00:00Z,league,77482690,League,1,unplayed,459,Osasuna,429,Deportivo A Coruña,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19732527,2027-01-31,2027-01-31T00:00:00Z,league,77482690,League,1,unplayed,126,Málaga,2975,Deportivo Alavés,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19732528,2027-01-31,2027-01-31T00:00:00Z,league,77482690,League,1,unplayed,3457,Levante,594,Real Sociedad,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19732529,2027-01-31,2027-01-31T00:00:00Z,league,77482690,League,1,unplayed,83,FC Barcelona,214,Valencia,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19732530,2027-01-31,2027-01-31T00:00:00Z,league,77482690,League,1,unplayed,36,Celta de Vigo,106,Getafe,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19732531,2027-01-31,2027-01-31T00:00:00Z,league,77482690,League,1,unplayed,485,Real Betis,1099,Elche,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19732532,2027-01-31,2027-01-31T00:00:00Z,league,77482690,League,1,unplayed,7980,Atlético de Madrid,528,Espanyol,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19732513,2027-02-07,2027-02-07T00:00:00Z,league,77482690,League,1,unplayed,214,Valencia,9818,Racing Santander,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19732515,2027-02-07,2027-02-07T00:00:00Z,league,77482690,League,1,unplayed,106,Getafe,3477,Villarreal,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19732517,2027-02-07,2027-02-07T00:00:00Z,league,77482690,League,1,unplayed,528,Espanyol,377,Rayo Vallecano,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19732518,2027-02-07,2027-02-07T00:00:00Z,league,77482690,League,1,unplayed,1099,Elche,3457,Levante,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19732519,2027-02-07,2027-02-07T00:00:00Z,league,77482690,League,1,unplayed,429,Deportivo A Coruña,126,Málaga,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19732520,2027-02-07,2027-02-07T00:00:00Z,league,77482690,League,1,unplayed,485,Real Betis,676,Sevilla,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19732521,2027-02-07,2027-02-07T00:00:00Z,league,77482690,League,1,unplayed,13258,Athletic Club,459,Osasuna,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19732522,2027-02-07,2027-02-07T00:00:00Z,league,77482690,League,1,unplayed,2975,Deportivo Alavés,36,Celta de Vigo,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19732503,2027-02-14,2027-02-14T00:00:00Z,league,77482690,League,1,unplayed,3477,Villarreal,83,FC Barcelona,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19732504,2027-02-14,2027-02-14T00:00:00Z,league,77482690,League,1,unplayed,214,Valencia,2975,Deportivo Alavés,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19732505,2027-02-14,2027-02-14T00:00:00Z,league,77482690,League,1,unplayed,676,Sevilla,528,Espanyol,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19732506,2027-02-14,2027-02-14T00:00:00Z,league,77482690,League,1,unplayed,594,Real Sociedad,485,Real Betis,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19732507,2027-02-14,2027-02-14T00:00:00Z,league,77482690,League,1,unplayed,3468,Real Madrid,13258,Athletic Club,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19732508,2027-02-14,2027-02-14T00:00:00Z,league,77482690,League,1,unplayed,9818,Racing Santander,106,Getafe,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19732509,2027-02-14,2027-02-14T00:00:00Z,league,77482690,League,1,unplayed,459,Osasuna,7980,Atlético de Madrid,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19732510,2027-02-14,2027-02-14T00:00:00Z,league,77482690,League,1,unplayed,3457,Levante,126,Málaga,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19732511,2027-02-14,2027-02-14T00:00:00Z,league,77482690,League,1,unplayed,1099,Elche,429,Deportivo A Coruña,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19732512,2027-02-14,2027-02-14T00:00:00Z,league,77482690,League,1,unplayed,36,Celta de Vigo,377,Rayo Vallecano,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19732493,2027-02-21,2027-02-21T00:00:00Z,league,77482690,League,1,unplayed,3477,Villarreal,214,Valencia,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19732494,2027-02-21,2027-02-21T00:00:00Z,league,77482690,League,1,unplayed,676,Sevilla,3468,Real Madrid,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19732495,2027-02-21,2027-02-21T00:00:00Z,league,77482690,League,1,unplayed,377,Rayo Vallecano,106,Getafe,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19732496,2027-02-21,2027-02-21T00:00:00Z,league,77482690,League,1,unplayed,126,Málaga,485,Real Betis,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19732497,2027-02-21,2027-02-21T00:00:00Z,league,77482690,League,1,unplayed,83,FC Barcelona,3457,Levante,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19732498,2027-02-21,2027-02-21T00:00:00Z,league,77482690,League,1,unplayed,528,Espanyol,459,Osasuna,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19732499,2027-02-21,2027-02-21T00:00:00Z,league,77482690,League,1,unplayed,429,Deportivo A Coruña,594,Real Sociedad,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19732500,2027-02-21,2027-02-21T00:00:00Z,league,77482690,League,1,unplayed,7980,Atlético de Madrid,1099,Elche,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19732501,2027-02-21,2027-02-21T00:00:00Z,league,77482690,League,1,unplayed,13258,Athletic Club,36,Celta de Vigo,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19732502,2027-02-21,2027-02-21T00:00:00Z,league,77482690,League,1,unplayed,2975,Deportivo Alavés,9818,Racing Santander,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19732483,2027-02-28,2027-02-28T00:00:00Z,league,77482690,League,1,unplayed,594,Real Sociedad,1099,Elche,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19732484,2027-02-28,2027-02-28T00:00:00Z,league,77482690,League,1,unplayed,3468,Real Madrid,214,Valencia,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19732485,2027-02-28,2027-02-28T00:00:00Z,league,77482690,League,1,unplayed,9818,Racing Santander,377,Rayo Vallecano,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19732486,2027-02-28,2027-02-28T00:00:00Z,league,77482690,League,1,unplayed,459,Osasuna,676,Sevilla,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19732487,2027-02-28,2027-02-28T00:00:00Z,league,77482690,League,1,unplayed,126,Málaga,7980,Atlético de Madrid,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19732488,2027-02-28,2027-02-28T00:00:00Z,league,77482690,League,1,unplayed,3457,Levante,429,Deportivo A Coruña,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19732489,2027-02-28,2027-02-28T00:00:00Z,league,77482690,League,1,unplayed,106,Getafe,2975,Deportivo Alavés,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19732490,2027-02-28,2027-02-28T00:00:00Z,league,77482690,League,1,unplayed,36,Celta de Vigo,528,Espanyol,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19732491,2027-02-28,2027-02-28T00:00:00Z,league,77482690,League,1,unplayed,485,Real Betis,3477,Villarreal,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19732492,2027-02-28,2027-02-28T00:00:00Z,league,77482690,League,1,unplayed,13258,Athletic Club,83,FC Barcelona,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19732473,2027-03-07,2027-03-07T00:00:00Z,league,77482690,League,1,unplayed,3477,Villarreal,3468,Real Madrid,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19732474,2027-03-07,2027-03-07T00:00:00Z,league,77482690,League,1,unplayed,214,Valencia,3457,Levante,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19732475,2027-03-07,2027-03-07T00:00:00Z,league,77482690,League,1,unplayed,676,Sevilla,594,Real Sociedad,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19732476,2027-03-07,2027-03-07T00:00:00Z,league,77482690,League,1,unplayed,377,Rayo Vallecano,459,Osasuna,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19732477,2027-03-07,2027-03-07T00:00:00Z,league,77482690,League,1,unplayed,83,FC Barcelona,485,Real Betis,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19732478,2027-03-07,2027-03-07T00:00:00Z,league,77482690,League,1,unplayed,528,Espanyol,9818,Racing Santander,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19732479,2027-03-07,2027-03-07T00:00:00Z,league,77482690,League,1,unplayed,1099,Elche,126,Málaga,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19732480,2027-03-07,2027-03-07T00:00:00Z,league,77482690,League,1,unplayed,429,Deportivo A Coruña,106,Getafe,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19732481,2027-03-07,2027-03-07T00:00:00Z,league,77482690,League,1,unplayed,7980,Atlético de Madrid,36,Celta de Vigo,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19732482,2027-03-07,2027-03-07T00:00:00Z,league,77482690,League,1,unplayed,2975,Deportivo Alavés,13258,Athletic Club,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19732463,2027-03-14,2027-03-14T00:00:00Z,league,77482690,League,1,unplayed,3468,Real Madrid,528,Espanyol,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19732464,2027-03-14,2027-03-14T00:00:00Z,league,77482690,League,1,unplayed,9818,Racing Santander,7980,Atlético de Madrid,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19732465,2027-03-14,2027-03-14T00:00:00Z,league,77482690,League,1,unplayed,459,Osasuna,36,Celta de Vigo,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19732466,2027-03-14,2027-03-14T00:00:00Z,league,77482690,League,1,unplayed,126,Málaga,377,Rayo Vallecano,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19732467,2027-03-14,2027-03-14T00:00:00Z,league,77482690,League,1,unplayed,106,Getafe,594,Real Sociedad,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19732468,2027-03-14,2027-03-14T00:00:00Z,league,77482690,League,1,unplayed,83,FC Barcelona,429,Deportivo A Coruña,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19732469,2027-03-14,2027-03-14T00:00:00Z,league,77482690,League,1,unplayed,1099,Elche,3477,Villarreal,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19732470,2027-03-14,2027-03-14T00:00:00Z,league,77482690,League,1,unplayed,485,Real Betis,3457,Levante,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19732471,2027-03-14,2027-03-14T00:00:00Z,league,77482690,League,1,unplayed,13258,Athletic Club,214,Valencia,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19732472,2027-03-14,2027-03-14T00:00:00Z,league,77482690,League,1,unplayed,2975,Deportivo Alavés,676,Sevilla,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19732453,2027-03-21,2027-03-21T00:00:00Z,league,77482690,League,1,unplayed,3477,Villarreal,126,Málaga,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19732454,2027-03-21,2027-03-21T00:00:00Z,league,77482690,League,1,unplayed,214,Valencia,429,Deportivo A Coruña,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19732455,2027-03-21,2027-03-21T00:00:00Z,league,77482690,League,1,unplayed,676,Sevilla,1099,Elche,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19732456,2027-03-21,2027-03-21T00:00:00Z,league,77482690,League,1,unplayed,594,Real Sociedad,2975,Deportivo Alavés,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19732457,2027-03-21,2027-03-21T00:00:00Z,league,77482690,League,1,unplayed,377,Rayo Vallecano,83,FC Barcelona,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19732458,2027-03-21,2027-03-21T00:00:00Z,league,77482690,League,1,unplayed,9818,Racing Santander,485,Real Betis,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19732459,2027-03-21,2027-03-21T00:00:00Z,league,77482690,League,1,unplayed,3457,Levante,459,Osasuna,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19732460,2027-03-21,2027-03-21T00:00:00Z,league,77482690,League,1,unplayed,528,Espanyol,13258,Athletic Club,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19732461,2027-03-21,2027-03-21T00:00:00Z,league,77482690,League,1,unplayed,36,Celta de Vigo,3468,Real Madrid,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19732462,2027-03-21,2027-03-21T00:00:00Z,league,77482690,League,1,unplayed,7980,Atlético de Madrid,106,Getafe,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19732443,2027-04-04,2027-04-04T00:00:00Z,league,77482690,League,1,unplayed,594,Real Sociedad,214,Valencia,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19732444,2027-04-04,2027-04-04T00:00:00Z,league,77482690,League,1,unplayed,3468,Real Madrid,7980,Atlético de Madrid,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19732445,2027-04-04,2027-04-04T00:00:00Z,league,77482690,League,1,unplayed,126,Málaga,459,Osasuna,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19732446,2027-04-04,2027-04-04T00:00:00Z,league,77482690,League,1,unplayed,3457,Levante,377,Rayo Vallecano,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19732447,2027-04-04,2027-04-04T00:00:00Z,league,77482690,League,1,unplayed,106,Getafe,528,Espanyol,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19732448,2027-04-04,2027-04-04T00:00:00Z,league,77482690,League,1,unplayed,83,FC Barcelona,676,Sevilla,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19732449,2027-04-04,2027-04-04T00:00:00Z,league,77482690,League,1,unplayed,1099,Elche,2975,Deportivo Alavés,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19732450,2027-04-04,2027-04-04T00:00:00Z,league,77482690,League,1,unplayed,429,Deportivo A Coruña,3477,Villarreal,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19732451,2027-04-04,2027-04-04T00:00:00Z,league,77482690,League,1,unplayed,485,Real Betis,36,Celta de Vigo,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19732452,2027-04-04,2027-04-04T00:00:00Z,league,77482690,League,1,unplayed,13258,Athletic Club,9818,Racing Santander,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19732433,2027-04-11,2027-04-11T00:00:00Z,league,77482690,League,1,unplayed,3477,Villarreal,13258,Athletic Club,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19732434,2027-04-11,2027-04-11T00:00:00Z,league,77482690,League,1,unplayed,214,Valencia,106,Getafe,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19732435,2027-04-11,2027-04-11T00:00:00Z,league,77482690,League,1,unplayed,676,Sevilla,429,Deportivo A Coruña,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19732436,2027-04-11,2027-04-11T00:00:00Z,league,77482690,League,1,unplayed,377,Rayo Vallecano,594,Real Sociedad,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19732437,2027-04-11,2027-04-11T00:00:00Z,league,77482690,League,1,unplayed,9818,Racing Santander,83,FC Barcelona,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19732438,2027-04-11,2027-04-11T00:00:00Z,league,77482690,League,1,unplayed,459,Osasuna,3468,Real Madrid,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19732439,2027-04-11,2027-04-11T00:00:00Z,league,77482690,League,1,unplayed,528,Espanyol,126,Málaga,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19732440,2027-04-11,2027-04-11T00:00:00Z,league,77482690,League,1,unplayed,36,Celta de Vigo,1099,Elche,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19732441,2027-04-11,2027-04-11T00:00:00Z,league,77482690,League,1,unplayed,7980,Atlético de Madrid,3457,Levante,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19732442,2027-04-11,2027-04-11T00:00:00Z,league,77482690,League,1,unplayed,2975,Deportivo Alavés,485,Real Betis,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19732423,2027-04-18,2027-04-18T00:00:00Z,league,77482690,League,1,unplayed,594,Real Sociedad,9818,Racing Santander,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19732424,2027-04-18,2027-04-18T00:00:00Z,league,77482690,League,1,unplayed,126,Málaga,214,Valencia,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19732425,2027-04-18,2027-04-18T00:00:00Z,league,77482690,League,1,unplayed,3457,Levante,3477,Villarreal,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19732426,2027-04-18,2027-04-18T00:00:00Z,league,77482690,League,1,unplayed,106,Getafe,3468,Real Madrid,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19732427,2027-04-18,2027-04-18T00:00:00Z,league,77482690,League,1,unplayed,83,FC Barcelona,528,Espanyol,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19732428,2027-04-18,2027-04-18T00:00:00Z,league,77482690,League,1,unplayed,1099,Elche,459,Osasuna,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19732429,2027-04-18,2027-04-18T00:00:00Z,league,77482690,League,1,unplayed,429,Deportivo A Coruña,36,Celta de Vigo,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19732430,2027-04-18,2027-04-18T00:00:00Z,league,77482690,League,1,unplayed,485,Real Betis,13258,Athletic Club,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19732431,2027-04-18,2027-04-18T00:00:00Z,league,77482690,League,1,unplayed,7980,Atlético de Madrid,676,Sevilla,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19732432,2027-04-18,2027-04-18T00:00:00Z,league,77482690,League,1,unplayed,2975,Deportivo Alavés,377,Rayo Vallecano,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19732413,2027-04-21,2027-04-21T00:00:00Z,league,77482690,League,1,unplayed,3477,Villarreal,7980,Atlético de Madrid,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19732414,2027-04-21,2027-04-21T00:00:00Z,league,77482690,League,1,unplayed,214,Valencia,377,Rayo Vallecano,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19732415,2027-04-21,2027-04-21T00:00:00Z,league,77482690,League,1,unplayed,676,Sevilla,3457,Levante,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19732416,2027-04-21,2027-04-21T00:00:00Z,league,77482690,League,1,unplayed,3468,Real Madrid,1099,Elche,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19732417,2027-04-21,2027-04-21T00:00:00Z,league,77482690,League,1,unplayed,9818,Racing Santander,126,Málaga,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19732418,2027-04-21,2027-04-21T00:00:00Z,league,77482690,League,1,unplayed,459,Osasuna,2975,Deportivo Alavés,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19732419,2027-04-21,2027-04-21T00:00:00Z,league,77482690,League,1,unplayed,106,Getafe,485,Real Betis,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19732420,2027-04-21,2027-04-21T00:00:00Z,league,77482690,League,1,unplayed,528,Espanyol,594,Real Sociedad,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19732421,2027-04-21,2027-04-21T00:00:00Z,league,77482690,League,1,unplayed,36,Celta de Vigo,83,FC Barcelona,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19732422,2027-04-21,2027-04-21T00:00:00Z,league,77482690,League,1,unplayed,13258,Athletic Club,429,Deportivo A Coruña,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19732403,2027-05-02,2027-05-02T00:00:00Z,league,77482690,League,1,unplayed,594,Real Sociedad,13258,Athletic Club,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19732404,2027-05-02,2027-05-02T00:00:00Z,league,77482690,League,1,unplayed,377,Rayo Vallecano,3477,Villarreal,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19732405,2027-05-02,2027-05-02T00:00:00Z,league,77482690,League,1,unplayed,126,Málaga,106,Getafe,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19732406,2027-05-02,2027-05-02T00:00:00Z,league,77482690,League,1,unplayed,3457,Levante,3468,Real Madrid,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19732407,2027-05-02,2027-05-02T00:00:00Z,league,77482690,League,1,unplayed,83,FC Barcelona,459,Osasuna,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19732408,2027-05-02,2027-05-02T00:00:00Z,league,77482690,League,1,unplayed,1099,Elche,528,Espanyol,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19732409,2027-05-02,2027-05-02T00:00:00Z,league,77482690,League,1,unplayed,429,Deportivo A Coruña,9818,Racing Santander,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19732410,2027-05-02,2027-05-02T00:00:00Z,league,77482690,League,1,unplayed,36,Celta de Vigo,676,Sevilla,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19732411,2027-05-02,2027-05-02T00:00:00Z,league,77482690,League,1,unplayed,485,Real Betis,214,Valencia,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19732412,2027-05-02,2027-05-02T00:00:00Z,league,77482690,League,1,unplayed,7980,Atlético de Madrid,2975,Deportivo Alavés,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19732393,2027-05-09,2027-05-09T00:00:00Z,league,77482690,League,1,unplayed,3477,Villarreal,36,Celta de Vigo,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19732394,2027-05-09,2027-05-09T00:00:00Z,league,77482690,League,1,unplayed,214,Valencia,7980,Atlético de Madrid,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19732395,2027-05-09,2027-05-09T00:00:00Z,league,77482690,League,1,unplayed,3468,Real Madrid,83,FC Barcelona,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19732396,2027-05-09,2027-05-09T00:00:00Z,league,77482690,League,1,unplayed,377,Rayo Vallecano,429,Deportivo A Coruña,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19732397,2027-05-09,2027-05-09T00:00:00Z,league,77482690,League,1,unplayed,9818,Racing Santander,676,Sevilla,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19732398,2027-05-09,2027-05-09T00:00:00Z,league,77482690,League,1,unplayed,459,Osasuna,594,Real Sociedad,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19732399,2027-05-09,2027-05-09T00:00:00Z,league,77482690,League,1,unplayed,106,Getafe,1099,Elche,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19732400,2027-05-09,2027-05-09T00:00:00Z,league,77482690,League,1,unplayed,485,Real Betis,528,Espanyol,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19732401,2027-05-09,2027-05-09T00:00:00Z,league,77482690,League,1,unplayed,13258,Athletic Club,126,Málaga,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19732402,2027-05-09,2027-05-09T00:00:00Z,league,77482690,League,1,unplayed,2975,Deportivo Alavés,3457,Levante,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19732383,2027-05-16,2027-05-16T00:00:00Z,league,77482690,League,1,unplayed,676,Sevilla,3477,Villarreal,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19732384,2027-05-16,2027-05-16T00:00:00Z,league,77482690,League,1,unplayed,594,Real Sociedad,83,FC Barcelona,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19732385,2027-05-16,2027-05-16T00:00:00Z,league,77482690,League,1,unplayed,3468,Real Madrid,9818,Racing Santander,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19732386,2027-05-16,2027-05-16T00:00:00Z,league,77482690,League,1,unplayed,459,Osasuna,485,Real Betis,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19732387,2027-05-16,2027-05-16T00:00:00Z,league,77482690,League,1,unplayed,126,Málaga,36,Celta de Vigo,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19732388,2027-05-16,2027-05-16T00:00:00Z,league,77482690,League,1,unplayed,3457,Levante,106,Getafe,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19732389,2027-05-16,2027-05-16T00:00:00Z,league,77482690,League,1,unplayed,528,Espanyol,214,Valencia,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19732390,2027-05-16,2027-05-16T00:00:00Z,league,77482690,League,1,unplayed,1099,Elche,13258,Athletic Club,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19732391,2027-05-16,2027-05-16T00:00:00Z,league,77482690,League,1,unplayed,429,Deportivo A Coruña,2975,Deportivo Alavés,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19732392,2027-05-16,2027-05-16T00:00:00Z,league,77482690,League,1,unplayed,7980,Atlético de Madrid,377,Rayo Vallecano,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19732373,2027-05-23,2027-05-23T00:00:00Z,league,77482690,League,1,unplayed,3477,Villarreal,459,Osasuna,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19732374,2027-05-23,2027-05-23T00:00:00Z,league,77482690,League,1,unplayed,214,Valencia,1099,Elche,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19732375,2027-05-23,2027-05-23T00:00:00Z,league,77482690,League,1,unplayed,676,Sevilla,106,Getafe,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19732376,2027-05-23,2027-05-23T00:00:00Z,league,77482690,League,1,unplayed,377,Rayo Vallecano,485,Real Betis,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19732377,2027-05-23,2027-05-23T00:00:00Z,league,77482690,League,1,unplayed,9818,Racing Santander,3457,Levante,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19732378,2027-05-23,2027-05-23T00:00:00Z,league,77482690,League,1,unplayed,83,FC Barcelona,126,Málaga,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19732379,2027-05-23,2027-05-23T00:00:00Z,league,77482690,League,1,unplayed,429,Deportivo A Coruña,528,Espanyol,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19732380,2027-05-23,2027-05-23T00:00:00Z,league,77482690,League,1,unplayed,36,Celta de Vigo,594,Real Sociedad,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19732381,2027-05-23,2027-05-23T00:00:00Z,league,77482690,League,1,unplayed,7980,Atlético de Madrid,13258,Athletic Club,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19732382,2027-05-23,2027-05-23T00:00:00Z,league,77482690,League,1,unplayed,2975,Deportivo Alavés,3468,Real Madrid,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19732363,2027-05-30,2027-05-30T00:00:00Z,league,77482690,League,1,unplayed,594,Real Sociedad,3477,Villarreal,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19732364,2027-05-30,2027-05-30T00:00:00Z,league,77482690,League,1,unplayed,3468,Real Madrid,429,Deportivo A Coruña,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19732365,2027-05-30,2027-05-30T00:00:00Z,league,77482690,League,1,unplayed,459,Osasuna,214,Valencia,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19732366,2027-05-30,2027-05-30T00:00:00Z,league,77482690,League,1,unplayed,126,Málaga,676,Sevilla,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19732367,2027-05-30,2027-05-30T00:00:00Z,league,77482690,League,1,unplayed,3457,Levante,36,Celta de Vigo,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19732368,2027-05-30,2027-05-30T00:00:00Z,league,77482690,League,1,unplayed,106,Getafe,83,FC Barcelona,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19732369,2027-05-30,2027-05-30T00:00:00Z,league,77482690,League,1,unplayed,528,Espanyol,2975,Deportivo Alavés,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19732370,2027-05-30,2027-05-30T00:00:00Z,league,77482690,League,1,unplayed,1099,Elche,9818,Racing Santander,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19732371,2027-05-30,2027-05-30T00:00:00Z,league,77482690,League,1,unplayed,485,Real Betis,7980,Atlético de Madrid,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19732372,2027-05-30,2027-05-30T00:00:00Z,league,77482690,League,1,unplayed,13258,Athletic Club,377,Rayo Vallecano,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks

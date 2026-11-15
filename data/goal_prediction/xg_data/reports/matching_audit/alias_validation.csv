@@ -1,0 +1,40 @@
+league,source_name,target_name,status
+epl,Man City,Manchester City,TARGET_VERIFIED
+epl,Man United,Manchester United,TARGET_VERIFIED
+epl,Newcastle,Newcastle United,TARGET_VERIFIED
+epl,Nott'm Forest,Nottingham Forest,TARGET_VERIFIED
+epl,West Brom,West Bromwich Albion,TARGET_VERIFIED
+epl,Wolves,Wolverhampton Wanderers,TARGET_VERIFIED
+laliga,Celta,Celta Vigo,TARGET_VERIFIED
+laliga,Sociedad,Real Sociedad,TARGET_VERIFIED
+laliga,Betis,Real Betis,TARGET_VERIFIED
+laliga,Ath Madrid,Atletico Madrid,TARGET_VERIFIED
+laliga,Ath Bilbao,Athletic Club,TARGET_VERIFIED
+laliga,Espanol,Espanyol,TARGET_VERIFIED
+laliga,Vallecano,Rayo Vallecano,TARGET_VERIFIED
+laliga,Valladolid,Real Valladolid,TARGET_VERIFIED
+laliga,Huesca,SD Huesca,TARGET_VERIFIED
+laliga,La Coruna,Deportivo La Coruna,TARGET_VERIFIED
+laliga,Oviedo,Real Oviedo,TARGET_VERIFIED
+bundesliga,Mainz,Mainz 05,TARGET_VERIFIED
+bundesliga,M'gladbach,Borussia M.Gladbach,TARGET_VERIFIED
+bundesliga,Dortmund,Borussia Dortmund,TARGET_VERIFIED
+bundesliga,Ein Frankfurt,Eintracht Frankfurt,TARGET_VERIFIED
+bundesliga,Leverkusen,Bayer Leverkusen,TARGET_VERIFIED
+bundesliga,RB Leipzig,RasenBallsport Leipzig,TARGET_VERIFIED
+bundesliga,Stuttgart,VfB Stuttgart,TARGET_VERIFIED
+bundesliga,FC Koln,FC Cologne,TARGET_VERIFIED
+bundesliga,Hertha,Hertha Berlin,TARGET_VERIFIED
+bundesliga,Heidenheim,FC Heidenheim,TARGET_VERIFIED
+bundesliga,Hamburg,Hamburger SV,TARGET_VERIFIED
+bundesliga,Hannover,Hannover 96,TARGET_VERIFIED
+bundesliga,Fortuna Dusseldorf,Fortuna Duesseldorf,TARGET_VERIFIED
+bundesliga,Bielefeld,Arminia Bielefeld,TARGET_VERIFIED
+bundesliga,Nurnberg,Nuernberg,TARGET_VERIFIED
+bundesliga,Greuther Furth,Greuther Fuerth,TARGET_VERIFIED
+serie_a,Milan,AC Milan,TARGET_VERIFIED
+serie_a,Parma,Parma Calcio 1913,TARGET_VERIFIED
+serie_a,Spal,SPAL 2013,TARGET_VERIFIED
+ligue_1,Paris SG,Paris Saint Germain,TARGET_VERIFIED
+ligue_1,St Etienne,Saint-Etienne,TARGET_VERIFIED
+ligue_1,Clermont,Clermont Foot,TARGET_VERIFIED

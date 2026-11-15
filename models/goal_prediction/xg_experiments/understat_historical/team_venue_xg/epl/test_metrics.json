@@ -1,0 +1,19 @@
+{
+    "league": "epl",
+    "variant": "team_venue_xg",
+    "selected_model": "poisson_regression",
+    "selection_metric": "validation_combined_goals_mae",
+    "validation_combined_goals_mae": 0.9505839466818015,
+    "split": "test",
+    "feature_count": 47,
+    "home_goals_mae": 0.9668205892079871,
+    "away_goals_mae": 0.8635274238682444,
+    "combined_goals_mae": 0.9151740065381158,
+    "home_goals_rmse": 1.1901108369146094,
+    "away_goals_rmse": 1.096914719716606,
+    "combined_goals_rmse": 1.144461818164449,
+    "home_poisson_deviance": 1.0811386853407527,
+    "away_poisson_deviance": 1.0441580542341327,
+    "combined_poisson_deviance": 1.0626483697874427,
+    "matches": 890
+}

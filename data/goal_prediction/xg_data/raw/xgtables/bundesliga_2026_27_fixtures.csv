@@ -1,0 +1,307 @@
+fixture_id,date,kickoff_utc,phase,stage_id,stage,state_id,status,home_id,home,away_id,away,home_goals,away_goals,home_xg,away_xg,home_xpts,away_xpts,home_shots,away_shots,home_shots_on_target,away_shots_on_target,home_goals_90,away_goals_90,home_penalties,away_penalties,home_played_goals,away_played_goals,awarded_winner,result_note,source,home_derived,away_derived,divergence_status,review_basis,review_cohort,team_xg_source
+19735197,2026-08-28,2026-08-28T18:30:00Z,league,77482714,League,5,full_time,503,FC Bayern München,3319,VfB Stuttgart,5.0,1.0,2.6906,1.0681,2.31,0.54,21.0,11.0,9.0,4.0,5.0,1.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19735189,2026-08-29,2026-08-29T13:30:00Z,league,77482714,League,5,full_time,3588,Elversberg,3321,Bayer 04 Leverkusen,3.0,2.0,1.2471999999999999,1.9067,0.97,1.81,11.0,21.0,6.0,4.0,3.0,2.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19735190,2026-08-29,2026-08-29T13:30:00Z,league,77482714,League,5,full_time,3320,FC Köln,2726,TSG Hoffenheim,3.0,2.0,1.9522,1.8079,1.48,1.31,18.0,15.0,6.0,4.0,3.0,2.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19735191,2026-08-29,2026-08-29T13:30:00Z,league,77482714,League,5,full_time,1079,FC Union Berlin,366,Eintracht Frankfurt,3.0,3.0,2.1093,1.197,1.96,0.84,19.0,12.0,10.0,3.0,3.0,3.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19735192,2026-08-29,2026-08-29T13:30:00Z,league,77482714,League,5,full_time,794,FSV Mainz 05,2642,Paderborn,0.0,0.0,1.3301,0.9471,1.64,1.08,21.0,10.0,4.0,0.0,0.0,0.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19735195,2026-08-29,2026-08-29T13:30:00Z,league,77482714,League,5,full_time,277,RB Leipzig,683,Borussia Mönchengladbach,3.0,0.0,3.8484999999999996,1.0971,2.64,0.27,25.0,15.0,11.0,4.0,3.0,0.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19735196,2026-08-29,2026-08-29T16:30:00Z,league,77482714,League,5,full_time,68,Borussia Dortmund,2708,Hamburger SV,2.0,0.0,1.6527,0.8383999999999999,1.94,0.81,20.0,8.0,7.0,3.0,2.0,0.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19735193,2026-08-30,2026-08-30T15:30:00Z,league,77482714,League,5,full_time,90,FC Augsburg,67,Schalke 04,3.0,0.0,3.7788000000000004,1.5900999999999998,2.42,0.46,24.0,11.0,13.0,5.0,3.0,0.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19735194,2026-08-30,2026-08-30T13:30:00Z,league,77482714,League,5,full_time,3543,SC Freiburg,82,Werder Bremen,4.0,1.0,1.9476000000000002,0.7066,2.21,0.59,19.0,9.0,5.0,3.0,4.0,1.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19735188,2026-09-04,2026-09-04T18:30:00Z,league,77482714,League,5,full_time,3319,VfB Stuttgart,3320,FC Köln,4.0,1.0,3.8304000000000005,2.0845000000000002,2.22,0.65,22.0,17.0,8.0,3.0,4.0,1.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19735180,2026-09-05,2026-09-05T13:30:00Z,league,77482714,League,5,full_time,2642,Paderborn,3543,SC Freiburg,0.0,1.0,0.8079,1.2913000000000001,0.99,1.72,14.0,16.0,3.0,5.0,0.0,1.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19735181,2026-09-05,2026-09-05T16:30:00Z,league,77482714,League,5,full_time,67,Schalke 04,503,FC Bayern München,0.0,0.0,0.392,1.9242000000000001,0.39,2.42,4.0,15.0,1.0,5.0,0.0,0.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19735182,2026-09-05,2026-09-05T13:30:00Z,league,77482714,League,5,full_time,82,Werder Bremen,277,RB Leipzig,3.0,1.0,0.7072,1.515,0.78,1.96,12.0,19.0,7.0,5.0,3.0,1.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19735184,2026-09-05,2026-09-05T13:30:00Z,league,77482714,League,5,full_time,683,Borussia Mönchengladbach,3588,Elversberg,3.0,4.0,2.7445,2.7008,1.44,1.39,25.0,14.0,6.0,10.0,3.0,4.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19735186,2026-09-05,2026-09-05T13:30:00Z,league,77482714,League,5,full_time,3321,Bayer 04 Leverkusen,1079,FC Union Berlin,4.0,0.0,3.3779,0.4387,2.79,0.14,21.0,5.0,10.0,0.0,4.0,0.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19735187,2026-09-05,2026-09-05T13:30:00Z,league,77482714,League,5,full_time,2726,TSG Hoffenheim,68,Borussia Dortmund,2.0,3.0,1.5275,1.9495,1.13,1.65,18.0,11.0,6.0,4.0,2.0,3.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19735183,2026-09-06,2026-09-06T13:30:00Z,league,77482714,League,5,full_time,2708,Hamburger SV,794,FSV Mainz 05,0.0,5.0,0.2654,2.5172999999999996,0.19,2.7,8.0,17.0,1.0,8.0,0.0,5.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19735185,2026-09-06,2026-09-06T15:30:00Z,league,77482714,League,5,full_time,366,Eintracht Frankfurt,90,FC Augsburg,1.0,4.0,2.3743,1.7321000000000002,1.76,1.04,22.0,17.0,8.0,7.0,1.0,4.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19735173,2026-09-11,2026-09-11T18:30:00Z,league,77482714,League,5,full_time,1079,FC Union Berlin,67,Schalke 04,1.0,3.0,2.2077999999999998,2.4249,1.29,1.52,20.0,19.0,8.0,10.0,1.0,3.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19735172,2026-09-12,2026-09-12T16:30:00Z,league,77482714,League,5,full_time,3320,FC Köln,82,Werder Bremen,1.0,1.0,2.0459,1.3321,1.83,0.95,15.0,14.0,6.0,5.0,1.0,1.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19735174,2026-09-12,2026-09-12T13:30:00Z,league,77482714,League,5,full_time,794,FSV Mainz 05,366,Eintracht Frankfurt,1.0,3.0,2.5353000000000003,1.9118,1.74,1.07,18.0,11.0,5.0,5.0,1.0,3.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19735175,2026-09-12,2026-09-12T13:30:00Z,league,77482714,League,5,full_time,90,FC Augsburg,3321,Bayer 04 Leverkusen,2.0,2.0,0.9554,2.8965,0.42,2.45,8.0,30.0,5.0,5.0,2.0,2.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19735176,2026-09-12,2026-09-12T13:30:00Z,league,77482714,League,5,full_time,3543,SC Freiburg,683,Borussia Mönchengladbach,5.0,0.0,3.0993000000000004,0.31279999999999997,2.8,0.13,19.0,5.0,9.0,0.0,5.0,0.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19735177,2026-09-12,2026-09-12T13:30:00Z,league,77482714,League,5,full_time,2726,TSG Hoffenheim,3319,VfB Stuttgart,2.0,1.0,2.2690000000000006,1.6415,1.76,1.04,20.0,16.0,8.0,5.0,2.0,1.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19735179,2026-09-12,2026-09-12T13:30:00Z,league,77482714,League,5,full_time,68,Borussia Dortmund,2642,Paderborn,3.0,0.0,1.7224,0.4603,2.28,0.5,14.0,10.0,8.0,0.0,3.0,0.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19735171,2026-09-13,2026-09-13T15:30:00Z,league,77482714,League,5,full_time,3588,Elversberg,503,FC Bayern München,1.0,2.0,1.0336,2.4565,0.6,2.23,5.0,28.0,1.0,6.0,1.0,2.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19735178,2026-09-13,2026-09-13T13:30:00Z,league,77482714,League,5,full_time,277,RB Leipzig,2708,Hamburger SV,5.0,0.0,2.0850999999999997,0.8168,2.2,0.6,19.0,10.0,6.0,4.0,5.0,0.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19735170,2026-09-18,2026-09-18T18:30:00Z,league,77482714,League,5,full_time,503,FC Bayern München,1079,FC Union Berlin,7.0,0.0,2.9164,0.2655,2.79,0.13,23.0,3.0,15.0,2.0,7.0,0.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19735164,2026-09-19,2026-09-19T13:30:00Z,league,77482714,League,5,full_time,82,Werder Bremen,90,FC Augsburg,3.0,2.0,2.3894,0.8432999999999999,2.32,0.51,20.0,7.0,11.0,4.0,3.0,2.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19735165,2026-09-19,2026-09-19T13:30:00Z,league,77482714,League,5,full_time,2708,Hamburger SV,3320,FC Köln,2.0,1.0,1.4439,1.6607,1.24,1.52,12.0,18.0,7.0,5.0,2.0,1.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19735166,2026-09-19,2026-09-19T13:30:00Z,league,77482714,League,5,full_time,683,Borussia Mönchengladbach,794,FSV Mainz 05,3.0,4.0,3.1310000000000002,2.8124999999999996,1.57,1.26,21.0,17.0,7.0,8.0,3.0,4.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19735167,2026-09-19,2026-09-19T13:30:00Z,league,77482714,League,5,full_time,366,Eintracht Frankfurt,3543,SC Freiburg,2.0,2.0,2.1436,2.7782999999999998,1.08,1.74,10.0,22.0,3.0,7.0,2.0,2.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19735169,2026-09-19,2026-09-19T16:30:00Z,league,77482714,League,5,full_time,3319,VfB Stuttgart,68,Borussia Dortmund,0.0,1.0,1.0130000000000001,1.5735999999999999,0.98,1.76,12.0,13.0,5.0,2.0,0.0,1.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19735162,2026-09-20,2026-09-20T17:30:00Z,league,77482714,League,5,full_time,2642,Paderborn,2726,TSG Hoffenheim,3.0,1.0,1.0928,1.8083999999999998,0.92,1.85,13.0,23.0,5.0,2.0,3.0,1.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19735163,2026-09-20,2026-09-20T15:30:00Z,league,77482714,League,5,full_time,67,Schalke 04,3588,Elversberg,0.0,0.0,1.2545,1.2358,1.38,1.35,13.0,11.0,1.0,1.0,0.0,0.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19735168,2026-09-20,2026-09-20T13:30:00Z,league,77482714,League,5,full_time,3321,Bayer 04 Leverkusen,277,RB Leipzig,2.0,0.0,1.8228,0.9021,2.0,0.78,18.0,12.0,6.0,3.0,2.0,0.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19735161,2026-10-09,2026-10-09T18:30:00Z,league,77482714,League,5,full_time,68,Borussia Dortmund,82,Werder Bremen,2.0,2.0,2.0361000000000002,0.7663,2.21,0.59,21.0,11.0,10.0,4.0,2.0,2.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19735153,2026-10-10,2026-10-10T13:30:00Z,league,77482714,League,5,full_time,2642,Paderborn,3319,VfB Stuttgart,0.0,2.0,1.7841,2.1628000000000003,1.18,1.62,24.0,18.0,6.0,8.0,0.0,2.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19735155,2026-10-10,2026-10-10T13:30:00Z,league,77482714,League,5,full_time,1079,FC Union Berlin,3588,Elversberg,1.0,0.0,1.5941999999999998,0.247,2.39,0.39,19.0,7.0,6.0,2.0,1.0,0.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19735156,2026-10-10,2026-10-10T13:30:00Z,league,77482714,League,5,full_time,794,FSV Mainz 05,3321,Bayer 04 Leverkusen,3.0,4.0,2.7267,2.0235,1.78,1.04,23.0,16.0,5.0,7.0,3.0,4.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19735157,2026-10-10,2026-10-10T13:30:00Z,league,77482714,League,5,full_time,90,FC Augsburg,503,FC Bayern München,2.0,2.0,1.3986,5.0856,0.18,2.77,12.0,30.0,5.0,10.0,2.0,2.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19735159,2026-10-10,2026-10-10T13:30:00Z,league,77482714,League,5,full_time,2726,TSG Hoffenheim,2708,Hamburger SV,2.0,3.0,1.7748,1.4145,1.61,1.16,17.0,15.0,4.0,4.0,2.0,3.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19735160,2026-10-10,2026-10-10T16:30:00Z,league,77482714,League,5,full_time,277,RB Leipzig,366,Eintracht Frankfurt,6.0,0.0,3.8434,1.371,2.53,0.36,20.0,18.0,10.0,9.0,6.0,0.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19735154,2026-10-11,2026-10-11T13:30:00Z,league,77482714,League,5,full_time,3320,FC Köln,683,Borussia Mönchengladbach,2.0,1.0,1.7066999999999999,1.2974,1.65,1.11,19.0,16.0,7.0,7.0,2.0,1.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19735158,2026-10-11,2026-10-11T15:30:00Z,league,77482714,League,5,full_time,3543,SC Freiburg,67,Schalke 04,2.0,1.0,1.2629,0.4707,1.99,0.71,10.0,5.0,4.0,1.0,2.0,1.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19735150,2026-10-16,2026-10-16T18:30:00Z,league,77482714,League,5,full_time,366,Eintracht Frankfurt,3320,FC Köln,1.0,0.0,1.6106,0.8846999999999999,1.88,0.87,15.0,9.0,7.0,3.0,1.0,0.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19735144,2026-10-17,2026-10-17T13:30:00Z,league,77482714,League,5,full_time,3588,Elversberg,90,FC Augsburg,4.0,3.0,4.5521,4.234,1.56,1.31,19.0,29.0,8.0,8.0,4.0,3.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19735145,2026-10-17,2026-10-17T13:30:00Z,league,77482714,League,5,full_time,67,Schalke 04,794,FSV Mainz 05,0.0,1.0,0.4385,1.1104,0.76,1.9,9.0,10.0,3.0,6.0,0.0,1.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19735146,2026-10-17,2026-10-17T13:30:00Z,league,77482714,League,5,full_time,82,Werder Bremen,2642,Paderborn,2.0,2.0,2.5704000000000002,1.2451,2.15,0.67,18.0,11.0,11.0,4.0,2.0,2.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19735147,2026-10-17,2026-10-17T13:30:00Z,league,77482714,League,5,full_time,2708,Hamburger SV,3319,VfB Stuttgart,1.0,0.0,0.9921000000000001,2.2864,0.64,2.18,14.0,24.0,3.0,5.0,1.0,0.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19735149,2026-10-17,2026-10-17T13:30:00Z,league,77482714,League,5,full_time,1079,FC Union Berlin,68,Borussia Dortmund,0.0,0.0,0.9045000000000001,1.0684999999999998,1.22,1.47,11.0,10.0,0.0,2.0,0.0,0.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19735152,2026-10-17,2026-10-17T16:30:00Z,league,77482714,League,5,full_time,503,FC Bayern München,277,RB Leipzig,6.0,1.0,4.1338,0.8983,2.76,0.17,29.0,12.0,17.0,4.0,6.0,1.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19735148,2026-10-18,2026-10-18T15:30:00Z,league,77482714,League,5,full_time,683,Borussia Mönchengladbach,2726,TSG Hoffenheim,1.0,2.0,0.8641,1.8434,0.74,2.04,9.0,14.0,3.0,8.0,1.0,2.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19735151,2026-10-18,2026-10-18T13:30:00Z,league,77482714,League,5,full_time,3321,Bayer 04 Leverkusen,3543,SC Freiburg,2.0,1.0,1.5173999999999999,1.1185999999999998,1.65,1.1,12.0,11.0,5.0,2.0,2.0,1.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19735141,2026-10-23,2026-10-23T18:30:00Z,league,77482714,League,5,full_time,3319,VfB Stuttgart,683,Borussia Mönchengladbach,2.0,3.0,2.1548,2.6893,1.13,1.69,15.0,16.0,5.0,6.0,2.0,3.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19735135,2026-10-24,2026-10-24T13:30:00Z,league,77482714,League,5,full_time,2642,Paderborn,2708,Hamburger SV,1.0,0.0,1.7242000000000002,0.4796,2.26,0.51,16.0,8.0,6.0,1.0,1.0,0.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19735136,2026-10-24,2026-10-24T13:30:00Z,league,77482714,League,5,full_time,3320,FC Köln,67,Schalke 04,0.0,0.0,1.0038,0.7307,1.56,1.11,14.0,9.0,5.0,1.0,0.0,0.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19735137,2026-10-24,2026-10-24T13:30:00Z,league,77482714,League,5,full_time,794,FSV Mainz 05,82,Werder Bremen,2.0,3.0,1.5937999999999999,2.9949999999999997,0.7,2.14,18.0,17.0,8.0,8.0,2.0,3.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19735138,2026-10-24,2026-10-24T13:30:00Z,league,77482714,League,5,full_time,90,FC Augsburg,1079,FC Union Berlin,1.0,1.0,2.5000999999999998,1.2713,2.11,0.72,27.0,6.0,5.0,1.0,1.0,1.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19735142,2026-10-24,2026-10-24T13:30:00Z,league,77482714,League,5,full_time,277,RB Leipzig,3588,Elversberg,4.0,0.0,2.488,0.6372,2.48,0.37,13.0,5.0,6.0,1.0,4.0,0.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19735143,2026-10-24,2026-10-24T16:30:00Z,league,77482714,League,5,full_time,68,Borussia Dortmund,366,Eintracht Frankfurt,1.0,0.0,1.5531,0.8398,1.88,0.86,18.0,8.0,5.0,3.0,1.0,0.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19735139,2026-10-25,2026-10-25T16:30:00Z,league,77482714,League,5,full_time,3543,SC Freiburg,503,FC Bayern München,1.0,3.0,1.4076,1.8925,1.08,1.69,16.0,17.0,4.0,9.0,1.0,3.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19735140,2026-10-25,2026-10-25T14:30:00Z,league,77482714,League,5,full_time,2726,TSG Hoffenheim,3321,Bayer 04 Leverkusen,3.0,0.0,3.2888999999999995,0.7038,2.67,0.23,20.0,9.0,6.0,1.0,3.0,0.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19735126,2026-10-30,2026-10-30T19:30:00Z,league,77482714,League,5,full_time,3588,Elversberg,794,FSV Mainz 05,4.0,1.0,1.2271,1.712,1.06,1.7,13.0,10.0,6.0,2.0,4.0,1.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19735127,2026-10-31,2026-10-31T14:30:00Z,league,77482714,League,5,full_time,67,Schalke 04,277,RB Leipzig,0.0,2.0,0.3371,3.0502000000000002,0.14,2.78,6.0,18.0,1.0,10.0,0.0,2.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19735128,2026-10-31,2026-10-31T14:30:00Z,league,77482714,League,5,full_time,82,Werder Bremen,2726,TSG Hoffenheim,2.0,0.0,1.6646,1.4431,1.53,1.24,17.0,16.0,4.0,2.0,2.0,0.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19735129,2026-10-31,2026-10-31T14:30:00Z,league,77482714,League,5,full_time,683,Borussia Mönchengladbach,2642,Paderborn,0.0,0.0,1.0014,1.0386,1.32,1.38,12.0,13.0,4.0,4.0,0.0,0.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19735131,2026-10-31,2026-10-31T14:30:00Z,league,77482714,League,5,full_time,90,FC Augsburg,3543,SC Freiburg,1.0,2.0,1.1817,1.4263,1.2,1.54,15.0,10.0,5.0,2.0,1.0,2.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19735133,2026-10-31,2026-10-31T14:30:00Z,league,77482714,League,5,full_time,3321,Bayer 04 Leverkusen,3319,VfB Stuttgart,2.0,4.0,2.2920000000000003,2.4388,1.33,1.49,24.0,15.0,8.0,7.0,2.0,4.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19735134,2026-10-31,2026-10-31T17:30:00Z,league,77482714,League,5,full_time,503,FC Bayern München,68,Borussia Dortmund,2.0,2.0,3.326,0.7487,2.66,0.24,23.0,12.0,5.0,6.0,2.0,2.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19735130,2026-11-01,2026-11-01T14:30:00Z,league,77482714,League,5,full_time,1079,FC Union Berlin,3320,FC Köln,1.0,1.0,0.7438,1.1236000000000002,1.04,1.65,5.0,14.0,2.0,2.0,1.0,1.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19735132,2026-11-01,2026-11-01T16:30:00Z,league,77482714,League,5,full_time,366,Eintracht Frankfurt,2708,Hamburger SV,3.0,1.0,2.0326000000000004,1.4404000000000001,1.75,1.03,15.0,12.0,10.0,3.0,3.0,1.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19735119,2026-11-06,2026-11-06T19:30:00Z,league,77482714,League,5,full_time,2708,Hamburger SV,683,Borussia Mönchengladbach,3.0,1.0,1.8618000000000001,1.7445000000000002,1.46,1.32,18.0,19.0,9.0,6.0,3.0,1.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19735117,2026-11-07,2026-11-07T14:30:00Z,league,77482714,League,5,full_time,2642,Paderborn,366,Eintracht Frankfurt,2.0,2.0,2.2062999999999997,1.5581,1.78,1.02,11.0,16.0,3.0,3.0,2.0,2.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19735120,2026-11-07,2026-11-07T14:30:00Z,league,77482714,League,5,full_time,794,FSV Mainz 05,503,FC Bayern München,1.0,2.0,0.6744,2.8217000000000003,0.31,2.57,10.0,26.0,1.0,9.0,1.0,2.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19735123,2026-11-07,2026-11-07T17:30:00Z,league,77482714,League,5,full_time,3319,VfB Stuttgart,82,Werder Bremen,1.0,0.0,0.7900999999999999,1.5469999999999997,0.83,1.91,13.0,23.0,5.0,5.0,1.0,0.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19735124,2026-11-07,2026-11-07T14:30:00Z,league,77482714,League,5,full_time,277,RB Leipzig,90,FC Augsburg,5.0,2.0,2.7053,1.4308,2.11,0.72,17.0,13.0,7.0,8.0,5.0,2.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19735125,2026-11-07,2026-11-07T14:30:00Z,league,77482714,League,5,full_time,68,Borussia Dortmund,3588,Elversberg,2.0,1.0,1.6446,1.4293,1.52,1.24,19.0,16.0,6.0,7.0,2.0,1.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19735118,2026-11-08,2026-11-08T14:30:00Z,league,77482714,League,5,full_time,3320,FC Köln,3321,Bayer 04 Leverkusen,1.0,2.0,1.4039000000000001,1.4489999999999998,1.34,1.4,12.0,14.0,6.0,8.0,1.0,2.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19735121,2026-11-08,2026-11-08T16:30:00Z,league,77482714,League,5,full_time,3543,SC Freiburg,1079,FC Union Berlin,2.0,0.0,2.5323,0.5532,2.54,0.32,20.0,4.0,9.0,0.0,2.0,0.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19735122,2026-11-08,2026-11-08T18:30:00Z,league,77482714,League,5,full_time,2726,TSG Hoffenheim,67,Schalke 04,2.0,1.0,1.6253000000000002,2.4171,0.96,1.85,15.0,23.0,7.0,6.0,2.0,1.0,,,,,,,Sportmonks,,,,,,Sportmonks
+19735116,2026-11-20,2026-11-20T19:30:00Z,league,77482714,League,1,unplayed,503,FC Bayern München,3320,FC Köln,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19735108,2026-11-21,2026-11-21T14:30:00Z,league,77482714,League,1,unplayed,3588,Elversberg,3543,SC Freiburg,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19735109,2026-11-21,2026-11-21T17:30:00Z,league,77482714,League,1,unplayed,67,Schalke 04,3319,VfB Stuttgart,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19735111,2026-11-21,2026-11-21T14:30:00Z,league,77482714,League,1,unplayed,683,Borussia Mönchengladbach,68,Borussia Dortmund,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19735112,2026-11-21,2026-11-21T14:30:00Z,league,77482714,League,1,unplayed,1079,FC Union Berlin,277,RB Leipzig,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19735114,2026-11-21,2026-11-21T14:30:00Z,league,77482714,League,1,unplayed,366,Eintracht Frankfurt,2726,TSG Hoffenheim,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19735115,2026-11-21,2026-11-21T14:30:00Z,league,77482714,League,1,unplayed,3321,Bayer 04 Leverkusen,2642,Paderborn,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19735110,2026-11-22,2026-11-22T16:30:00Z,league,77482714,League,1,unplayed,82,Werder Bremen,2708,Hamburger SV,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19735113,2026-11-22,2026-11-22T14:30:00Z,league,77482714,League,1,unplayed,90,FC Augsburg,794,FSV Mainz 05,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19735100,2026-11-27,2026-11-27T19:30:00Z,league,77482714,League,1,unplayed,82,Werder Bremen,683,Borussia Mönchengladbach,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19735099,2026-11-28,2026-11-28T14:30:00Z,league,77482714,League,1,unplayed,2642,Paderborn,67,Schalke 04,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19735101,2026-11-28,2026-11-28T14:30:00Z,league,77482714,League,1,unplayed,3320,FC Köln,3588,Elversberg,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19735102,2026-11-28,2026-11-28T14:30:00Z,league,77482714,League,1,unplayed,2708,Hamburger SV,503,FC Bayern München,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19735103,2026-11-28,2026-11-28T14:30:00Z,league,77482714,League,1,unplayed,794,FSV Mainz 05,1079,FC Union Berlin,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19735106,2026-11-28,2026-11-28T17:30:00Z,league,77482714,League,1,unplayed,3319,VfB Stuttgart,366,Eintracht Frankfurt,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19735104,2026-11-29,2026-11-29T14:30:00Z,league,77482714,League,1,unplayed,3543,SC Freiburg,277,RB Leipzig,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19735105,2026-11-29,2026-11-29T16:30:00Z,league,77482714,League,1,unplayed,2726,TSG Hoffenheim,90,FC Augsburg,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19735107,2026-11-29,2026-11-29T18:30:00Z,league,77482714,League,1,unplayed,68,Borussia Dortmund,3321,Bayer 04 Leverkusen,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19735098,2026-12-04,2026-12-04T19:30:00Z,league,77482714,League,1,unplayed,503,FC Bayern München,2642,Paderborn,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19735092,2026-12-05,2026-12-05T14:30:00Z,league,77482714,League,1,unplayed,1079,FC Union Berlin,2708,Hamburger SV,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19735093,2026-12-05,2026-12-05T14:30:00Z,league,77482714,League,1,unplayed,90,FC Augsburg,3320,FC Köln,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19735094,2026-12-05,2026-12-05T17:30:00Z,league,77482714,League,1,unplayed,366,Eintracht Frankfurt,82,Werder Bremen,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19735095,2026-12-05,2026-12-05T14:30:00Z,league,77482714,League,1,unplayed,3543,SC Freiburg,2726,TSG Hoffenheim,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19735096,2026-12-05,2026-12-05T14:30:00Z,league,77482714,League,1,unplayed,3321,Bayer 04 Leverkusen,683,Borussia Mönchengladbach,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19735097,2026-12-05,2026-12-05T14:30:00Z,league,77482714,League,1,unplayed,277,RB Leipzig,794,FSV Mainz 05,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19735090,2026-12-06,2026-12-06T16:30:00Z,league,77482714,League,1,unplayed,3588,Elversberg,3319,VfB Stuttgart,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19735091,2026-12-06,2026-12-06T14:30:00Z,league,77482714,League,1,unplayed,67,Schalke 04,68,Borussia Dortmund,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19735084,2026-12-11,2026-12-11T19:30:00Z,league,77482714,League,1,unplayed,2708,Hamburger SV,67,Schalke 04,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19735081,2026-12-12,2026-12-12T14:30:00Z,league,77482714,League,1,unplayed,2642,Paderborn,3588,Elversberg,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19735083,2026-12-12,2026-12-12T14:30:00Z,league,77482714,League,1,unplayed,3320,FC Köln,277,RB Leipzig,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19735085,2026-12-12,2026-12-12T17:30:00Z,league,77482714,League,1,unplayed,683,Borussia Mönchengladbach,366,Eintracht Frankfurt,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19735088,2026-12-12,2026-12-12T14:30:00Z,league,77482714,League,1,unplayed,3319,VfB Stuttgart,1079,FC Union Berlin,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19735089,2026-12-12,2026-12-12T14:30:00Z,league,77482714,League,1,unplayed,68,Borussia Dortmund,90,FC Augsburg,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19735082,2026-12-13,2026-12-13T18:30:00Z,league,77482714,League,1,unplayed,82,Werder Bremen,3321,Bayer 04 Leverkusen,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19735086,2026-12-13,2026-12-13T14:30:00Z,league,77482714,League,1,unplayed,794,FSV Mainz 05,3543,SC Freiburg,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19735087,2026-12-13,2026-12-13T16:30:00Z,league,77482714,League,1,unplayed,2726,TSG Hoffenheim,503,FC Bayern München,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19735080,2026-12-18,2026-12-18T19:30:00Z,league,77482714,League,1,unplayed,503,FC Bayern München,82,Werder Bremen,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19735072,2026-12-19,2026-12-19T14:30:00Z,league,77482714,League,1,unplayed,3588,Elversberg,2708,Hamburger SV,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19735075,2026-12-19,2026-12-19T14:30:00Z,league,77482714,League,1,unplayed,794,FSV Mainz 05,3320,FC Köln,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19735076,2026-12-19,2026-12-19T14:30:00Z,league,77482714,League,1,unplayed,90,FC Augsburg,2642,Paderborn,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19735078,2026-12-19,2026-12-19T14:30:00Z,league,77482714,League,1,unplayed,3321,Bayer 04 Leverkusen,366,Eintracht Frankfurt,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19735079,2026-12-19,2026-12-19T17:30:00Z,league,77482714,League,1,unplayed,277,RB Leipzig,68,Borussia Dortmund,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19735073,2026-12-20,2026-12-20T18:30:00Z,league,77482714,League,1,unplayed,67,Schalke 04,683,Borussia Mönchengladbach,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19735074,2026-12-20,2026-12-20T16:30:00Z,league,77482714,League,1,unplayed,1079,FC Union Berlin,2726,TSG Hoffenheim,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19735077,2026-12-20,2026-12-20T14:30:00Z,league,77482714,League,1,unplayed,3543,SC Freiburg,3319,VfB Stuttgart,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19735071,2027-01-08,2027-01-08T19:30:00Z,league,77482714,League,1,unplayed,68,Borussia Dortmund,794,FSV Mainz 05,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19735063,2027-01-09,2027-01-09T14:30:00Z,league,77482714,League,1,unplayed,2642,Paderborn,277,RB Leipzig,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19735065,2027-01-09,2027-01-09T14:30:00Z,league,77482714,League,1,unplayed,3320,FC Köln,3543,SC Freiburg,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19735067,2027-01-09,2027-01-09T17:30:00Z,league,77482714,League,1,unplayed,683,Borussia Mönchengladbach,503,FC Bayern München,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19735068,2027-01-09,2027-01-09T14:30:00Z,league,77482714,League,1,unplayed,366,Eintracht Frankfurt,67,Schalke 04,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19735069,2027-01-09,2027-01-09T14:30:00Z,league,77482714,League,1,unplayed,2726,TSG Hoffenheim,3588,Elversberg,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19735070,2027-01-09,2027-01-09T14:30:00Z,league,77482714,League,1,unplayed,3319,VfB Stuttgart,90,FC Augsburg,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19735064,2027-01-10,2027-01-10T14:30:00Z,league,77482714,League,1,unplayed,82,Werder Bremen,1079,FC Union Berlin,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19735066,2027-01-10,2027-01-10T16:30:00Z,league,77482714,League,1,unplayed,2708,Hamburger SV,3321,Bayer 04 Leverkusen,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19735056,2027-01-12,2027-01-12T19:30:00Z,league,77482714,League,1,unplayed,3320,FC Köln,68,Borussia Dortmund,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19735058,2027-01-12,2027-01-12T19:30:00Z,league,77482714,League,1,unplayed,794,FSV Mainz 05,2726,TSG Hoffenheim,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19735059,2027-01-12,2027-01-12T19:30:00Z,league,77482714,League,1,unplayed,90,FC Augsburg,683,Borussia Mönchengladbach,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19735061,2027-01-12,2027-01-12T17:30:00Z,league,77482714,League,1,unplayed,277,RB Leipzig,3319,VfB Stuttgart,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19735054,2027-01-13,2027-01-13T17:30:00Z,league,77482714,League,1,unplayed,3588,Elversberg,366,Eintracht Frankfurt,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19735057,2027-01-13,2027-01-13T19:30:00Z,league,77482714,League,1,unplayed,1079,FC Union Berlin,2642,Paderborn,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19735060,2027-01-13,2027-01-13T19:30:00Z,league,77482714,League,1,unplayed,3543,SC Freiburg,2708,Hamburger SV,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19735062,2027-01-13,2027-01-13T19:30:00Z,league,77482714,League,1,unplayed,503,FC Bayern München,3321,Bayer 04 Leverkusen,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19735055,2027-01-14,2027-01-14T19:30:00Z,league,77482714,League,1,unplayed,67,Schalke 04,82,Werder Bremen,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19735052,2027-01-15,2027-01-15T19:30:00Z,league,77482714,League,1,unplayed,3319,VfB Stuttgart,794,FSV Mainz 05,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19735045,2027-01-16,2027-01-16T14:30:00Z,league,77482714,League,1,unplayed,2642,Paderborn,3320,FC Köln,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19735047,2027-01-16,2027-01-16T14:30:00Z,league,77482714,League,1,unplayed,2708,Hamburger SV,90,FC Augsburg,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19735048,2027-01-16,2027-01-16T14:30:00Z,league,77482714,League,1,unplayed,683,Borussia Mönchengladbach,1079,FC Union Berlin,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19735049,2027-01-16,2027-01-16T17:30:00Z,league,77482714,League,1,unplayed,366,Eintracht Frankfurt,503,FC Bayern München,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19735051,2027-01-16,2027-01-16T14:30:00Z,league,77482714,League,1,unplayed,2726,TSG Hoffenheim,277,RB Leipzig,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19735053,2027-01-16,2027-01-16T14:30:00Z,league,77482714,League,1,unplayed,68,Borussia Dortmund,3543,SC Freiburg,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19735046,2027-01-17,2027-01-17T14:30:00Z,league,77482714,League,1,unplayed,82,Werder Bremen,3588,Elversberg,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19735050,2027-01-17,2027-01-17T16:30:00Z,league,77482714,League,1,unplayed,3321,Bayer 04 Leverkusen,67,Schalke 04,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19735038,2027-01-22,2027-01-22T19:30:00Z,league,77482714,League,1,unplayed,82,Werder Bremen,3543,SC Freiburg,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19735036,2027-01-23,2027-01-23T14:30:00Z,league,77482714,League,1,unplayed,2642,Paderborn,794,FSV Mainz 05,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19735037,2027-01-23,2027-01-23T14:30:00Z,league,77482714,League,1,unplayed,67,Schalke 04,90,FC Augsburg,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19735039,2027-01-23,2027-01-23T17:30:00Z,league,77482714,League,1,unplayed,2708,Hamburger SV,68,Borussia Dortmund,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19735040,2027-01-23,2027-01-23T14:30:00Z,league,77482714,League,1,unplayed,683,Borussia Mönchengladbach,277,RB Leipzig,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19735044,2027-01-23,2027-01-23T14:30:00Z,league,77482714,League,1,unplayed,3319,VfB Stuttgart,503,FC Bayern München,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19735041,2027-01-24,2027-01-24T14:30:00Z,league,77482714,League,1,unplayed,366,Eintracht Frankfurt,1079,FC Union Berlin,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19735042,2027-01-24,2027-01-24T16:30:00Z,league,77482714,League,1,unplayed,3321,Bayer 04 Leverkusen,3588,Elversberg,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19735043,2027-01-24,2027-01-24T18:30:00Z,league,77482714,League,1,unplayed,2726,TSG Hoffenheim,3320,FC Köln,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19735027,2027-01-30,2027-01-30T00:00:00Z,league,77482714,League,1,unplayed,3588,Elversberg,683,Borussia Mönchengladbach,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19735028,2027-01-30,2027-01-30T00:00:00Z,league,77482714,League,1,unplayed,3320,FC Köln,3319,VfB Stuttgart,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19735029,2027-01-30,2027-01-30T00:00:00Z,league,77482714,League,1,unplayed,1079,FC Union Berlin,3321,Bayer 04 Leverkusen,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19735030,2027-01-30,2027-01-30T00:00:00Z,league,77482714,League,1,unplayed,794,FSV Mainz 05,2708,Hamburger SV,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19735031,2027-01-30,2027-01-30T00:00:00Z,league,77482714,League,1,unplayed,90,FC Augsburg,366,Eintracht Frankfurt,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19735032,2027-01-30,2027-01-30T00:00:00Z,league,77482714,League,1,unplayed,3543,SC Freiburg,2642,Paderborn,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19735033,2027-01-30,2027-01-30T00:00:00Z,league,77482714,League,1,unplayed,277,RB Leipzig,82,Werder Bremen,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19735034,2027-01-30,2027-01-30T00:00:00Z,league,77482714,League,1,unplayed,68,Borussia Dortmund,2726,TSG Hoffenheim,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19735035,2027-01-30,2027-01-30T00:00:00Z,league,77482714,League,1,unplayed,503,FC Bayern München,67,Schalke 04,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19735018,2027-02-06,2027-02-06T00:00:00Z,league,77482714,League,1,unplayed,2642,Paderborn,68,Borussia Dortmund,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19735019,2027-02-06,2027-02-06T00:00:00Z,league,77482714,League,1,unplayed,67,Schalke 04,1079,FC Union Berlin,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19735020,2027-02-06,2027-02-06T00:00:00Z,league,77482714,League,1,unplayed,82,Werder Bremen,3320,FC Köln,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19735021,2027-02-06,2027-02-06T00:00:00Z,league,77482714,League,1,unplayed,2708,Hamburger SV,277,RB Leipzig,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19735022,2027-02-06,2027-02-06T00:00:00Z,league,77482714,League,1,unplayed,683,Borussia Mönchengladbach,3543,SC Freiburg,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19735023,2027-02-06,2027-02-06T00:00:00Z,league,77482714,League,1,unplayed,366,Eintracht Frankfurt,794,FSV Mainz 05,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19735024,2027-02-06,2027-02-06T00:00:00Z,league,77482714,League,1,unplayed,3321,Bayer 04 Leverkusen,90,FC Augsburg,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19735025,2027-02-06,2027-02-06T00:00:00Z,league,77482714,League,1,unplayed,3319,VfB Stuttgart,2726,TSG Hoffenheim,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19735026,2027-02-06,2027-02-06T00:00:00Z,league,77482714,League,1,unplayed,503,FC Bayern München,3588,Elversberg,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19735009,2027-02-13,2027-02-13T00:00:00Z,league,77482714,League,1,unplayed,3588,Elversberg,67,Schalke 04,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19735010,2027-02-13,2027-02-13T00:00:00Z,league,77482714,League,1,unplayed,3320,FC Köln,2708,Hamburger SV,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19735011,2027-02-13,2027-02-13T00:00:00Z,league,77482714,League,1,unplayed,1079,FC Union Berlin,503,FC Bayern München,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19735012,2027-02-13,2027-02-13T00:00:00Z,league,77482714,League,1,unplayed,794,FSV Mainz 05,683,Borussia Mönchengladbach,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19735013,2027-02-13,2027-02-13T00:00:00Z,league,77482714,League,1,unplayed,90,FC Augsburg,82,Werder Bremen,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19735014,2027-02-13,2027-02-13T00:00:00Z,league,77482714,League,1,unplayed,3543,SC Freiburg,366,Eintracht Frankfurt,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19735015,2027-02-13,2027-02-13T00:00:00Z,league,77482714,League,1,unplayed,2726,TSG Hoffenheim,2642,Paderborn,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19735016,2027-02-13,2027-02-13T00:00:00Z,league,77482714,League,1,unplayed,277,RB Leipzig,3321,Bayer 04 Leverkusen,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19735017,2027-02-13,2027-02-13T00:00:00Z,league,77482714,League,1,unplayed,68,Borussia Dortmund,3319,VfB Stuttgart,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19735000,2027-02-20,2027-02-20T00:00:00Z,league,77482714,League,1,unplayed,3588,Elversberg,1079,FC Union Berlin,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19735001,2027-02-20,2027-02-20T00:00:00Z,league,77482714,League,1,unplayed,67,Schalke 04,3543,SC Freiburg,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19735002,2027-02-20,2027-02-20T00:00:00Z,league,77482714,League,1,unplayed,82,Werder Bremen,68,Borussia Dortmund,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19735003,2027-02-20,2027-02-20T00:00:00Z,league,77482714,League,1,unplayed,2708,Hamburger SV,2726,TSG Hoffenheim,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19735004,2027-02-20,2027-02-20T00:00:00Z,league,77482714,League,1,unplayed,683,Borussia Mönchengladbach,3320,FC Köln,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19735005,2027-02-20,2027-02-20T00:00:00Z,league,77482714,League,1,unplayed,366,Eintracht Frankfurt,277,RB Leipzig,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19735006,2027-02-20,2027-02-20T00:00:00Z,league,77482714,League,1,unplayed,3321,Bayer 04 Leverkusen,794,FSV Mainz 05,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19735007,2027-02-20,2027-02-20T00:00:00Z,league,77482714,League,1,unplayed,3319,VfB Stuttgart,2642,Paderborn,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19735008,2027-02-20,2027-02-20T00:00:00Z,league,77482714,League,1,unplayed,503,FC Bayern München,90,FC Augsburg,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19734991,2027-02-27,2027-02-27T00:00:00Z,league,77482714,League,1,unplayed,2642,Paderborn,82,Werder Bremen,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19734992,2027-02-27,2027-02-27T00:00:00Z,league,77482714,League,1,unplayed,3320,FC Köln,366,Eintracht Frankfurt,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19734993,2027-02-27,2027-02-27T00:00:00Z,league,77482714,League,1,unplayed,794,FSV Mainz 05,67,Schalke 04,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19734994,2027-02-27,2027-02-27T00:00:00Z,league,77482714,League,1,unplayed,90,FC Augsburg,3588,Elversberg,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19734995,2027-02-27,2027-02-27T00:00:00Z,league,77482714,League,1,unplayed,3543,SC Freiburg,3321,Bayer 04 Leverkusen,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19734996,2027-02-27,2027-02-27T00:00:00Z,league,77482714,League,1,unplayed,2726,TSG Hoffenheim,683,Borussia Mönchengladbach,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19734997,2027-02-27,2027-02-27T00:00:00Z,league,77482714,League,1,unplayed,3319,VfB Stuttgart,2708,Hamburger SV,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19734998,2027-02-27,2027-02-27T00:00:00Z,league,77482714,League,1,unplayed,277,RB Leipzig,503,FC Bayern München,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19734999,2027-02-27,2027-02-27T00:00:00Z,league,77482714,League,1,unplayed,68,Borussia Dortmund,1079,FC Union Berlin,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19734982,2027-03-03,2027-03-03T00:00:00Z,league,77482714,League,1,unplayed,3588,Elversberg,277,RB Leipzig,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19734983,2027-03-03,2027-03-03T00:00:00Z,league,77482714,League,1,unplayed,67,Schalke 04,3320,FC Köln,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19734984,2027-03-03,2027-03-03T00:00:00Z,league,77482714,League,1,unplayed,82,Werder Bremen,794,FSV Mainz 05,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19734985,2027-03-03,2027-03-03T00:00:00Z,league,77482714,League,1,unplayed,2708,Hamburger SV,2642,Paderborn,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19734986,2027-03-03,2027-03-03T00:00:00Z,league,77482714,League,1,unplayed,683,Borussia Mönchengladbach,3319,VfB Stuttgart,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19734987,2027-03-03,2027-03-03T00:00:00Z,league,77482714,League,1,unplayed,1079,FC Union Berlin,90,FC Augsburg,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19734988,2027-03-03,2027-03-03T00:00:00Z,league,77482714,League,1,unplayed,366,Eintracht Frankfurt,68,Borussia Dortmund,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19734989,2027-03-03,2027-03-03T00:00:00Z,league,77482714,League,1,unplayed,3321,Bayer 04 Leverkusen,2726,TSG Hoffenheim,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19734990,2027-03-03,2027-03-03T00:00:00Z,league,77482714,League,1,unplayed,503,FC Bayern München,3543,SC Freiburg,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19734973,2027-03-06,2027-03-06T00:00:00Z,league,77482714,League,1,unplayed,2642,Paderborn,683,Borussia Mönchengladbach,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19734974,2027-03-06,2027-03-06T00:00:00Z,league,77482714,League,1,unplayed,3320,FC Köln,1079,FC Union Berlin,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19734975,2027-03-06,2027-03-06T00:00:00Z,league,77482714,League,1,unplayed,2708,Hamburger SV,366,Eintracht Frankfurt,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19734976,2027-03-06,2027-03-06T00:00:00Z,league,77482714,League,1,unplayed,794,FSV Mainz 05,3588,Elversberg,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19734977,2027-03-06,2027-03-06T00:00:00Z,league,77482714,League,1,unplayed,3543,SC Freiburg,90,FC Augsburg,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19734978,2027-03-06,2027-03-06T00:00:00Z,league,77482714,League,1,unplayed,2726,TSG Hoffenheim,82,Werder Bremen,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19734979,2027-03-06,2027-03-06T00:00:00Z,league,77482714,League,1,unplayed,3319,VfB Stuttgart,3321,Bayer 04 Leverkusen,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19734980,2027-03-06,2027-03-06T00:00:00Z,league,77482714,League,1,unplayed,277,RB Leipzig,67,Schalke 04,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19734981,2027-03-06,2027-03-06T00:00:00Z,league,77482714,League,1,unplayed,68,Borussia Dortmund,503,FC Bayern München,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19734964,2027-03-13,2027-03-13T00:00:00Z,league,77482714,League,1,unplayed,3588,Elversberg,68,Borussia Dortmund,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19734965,2027-03-13,2027-03-13T00:00:00Z,league,77482714,League,1,unplayed,67,Schalke 04,2726,TSG Hoffenheim,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19734966,2027-03-13,2027-03-13T00:00:00Z,league,77482714,League,1,unplayed,82,Werder Bremen,3319,VfB Stuttgart,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19734967,2027-03-13,2027-03-13T00:00:00Z,league,77482714,League,1,unplayed,683,Borussia Mönchengladbach,2708,Hamburger SV,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19734968,2027-03-13,2027-03-13T00:00:00Z,league,77482714,League,1,unplayed,1079,FC Union Berlin,3543,SC Freiburg,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19734969,2027-03-13,2027-03-13T00:00:00Z,league,77482714,League,1,unplayed,90,FC Augsburg,277,RB Leipzig,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19734970,2027-03-13,2027-03-13T00:00:00Z,league,77482714,League,1,unplayed,366,Eintracht Frankfurt,2642,Paderborn,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19734971,2027-03-13,2027-03-13T00:00:00Z,league,77482714,League,1,unplayed,3321,Bayer 04 Leverkusen,3320,FC Köln,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19734972,2027-03-13,2027-03-13T00:00:00Z,league,77482714,League,1,unplayed,503,FC Bayern München,794,FSV Mainz 05,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19734955,2027-03-20,2027-03-20T00:00:00Z,league,77482714,League,1,unplayed,2642,Paderborn,3321,Bayer 04 Leverkusen,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19734956,2027-03-20,2027-03-20T00:00:00Z,league,77482714,League,1,unplayed,3320,FC Köln,503,FC Bayern München,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19734957,2027-03-20,2027-03-20T00:00:00Z,league,77482714,League,1,unplayed,2708,Hamburger SV,82,Werder Bremen,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19734958,2027-03-20,2027-03-20T00:00:00Z,league,77482714,League,1,unplayed,794,FSV Mainz 05,90,FC Augsburg,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19734959,2027-03-20,2027-03-20T00:00:00Z,league,77482714,League,1,unplayed,3543,SC Freiburg,3588,Elversberg,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19734960,2027-03-20,2027-03-20T00:00:00Z,league,77482714,League,1,unplayed,2726,TSG Hoffenheim,366,Eintracht Frankfurt,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19734961,2027-03-20,2027-03-20T00:00:00Z,league,77482714,League,1,unplayed,3319,VfB Stuttgart,67,Schalke 04,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19734962,2027-03-20,2027-03-20T00:00:00Z,league,77482714,League,1,unplayed,277,RB Leipzig,1079,FC Union Berlin,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19734963,2027-03-20,2027-03-20T00:00:00Z,league,77482714,League,1,unplayed,68,Borussia Dortmund,683,Borussia Mönchengladbach,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19734946,2027-04-03,2027-04-03T00:00:00Z,league,77482714,League,1,unplayed,3588,Elversberg,3320,FC Köln,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19734947,2027-04-03,2027-04-03T00:00:00Z,league,77482714,League,1,unplayed,67,Schalke 04,2642,Paderborn,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19734948,2027-04-03,2027-04-03T00:00:00Z,league,77482714,League,1,unplayed,683,Borussia Mönchengladbach,82,Werder Bremen,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19734949,2027-04-03,2027-04-03T00:00:00Z,league,77482714,League,1,unplayed,1079,FC Union Berlin,794,FSV Mainz 05,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19734950,2027-04-03,2027-04-03T00:00:00Z,league,77482714,League,1,unplayed,90,FC Augsburg,2726,TSG Hoffenheim,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19734951,2027-04-03,2027-04-03T00:00:00Z,league,77482714,League,1,unplayed,366,Eintracht Frankfurt,3319,VfB Stuttgart,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19734952,2027-04-03,2027-04-03T00:00:00Z,league,77482714,League,1,unplayed,3321,Bayer 04 Leverkusen,68,Borussia Dortmund,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19734953,2027-04-03,2027-04-03T00:00:00Z,league,77482714,League,1,unplayed,277,RB Leipzig,3543,SC Freiburg,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19734954,2027-04-03,2027-04-03T00:00:00Z,league,77482714,League,1,unplayed,503,FC Bayern München,2708,Hamburger SV,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19734937,2027-04-10,2027-04-10T00:00:00Z,league,77482714,League,1,unplayed,2642,Paderborn,503,FC Bayern München,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19734938,2027-04-10,2027-04-10T00:00:00Z,league,77482714,League,1,unplayed,82,Werder Bremen,366,Eintracht Frankfurt,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19734939,2027-04-10,2027-04-10T00:00:00Z,league,77482714,League,1,unplayed,3320,FC Köln,90,FC Augsburg,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19734940,2027-04-10,2027-04-10T00:00:00Z,league,77482714,League,1,unplayed,2708,Hamburger SV,1079,FC Union Berlin,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19734941,2027-04-10,2027-04-10T00:00:00Z,league,77482714,League,1,unplayed,683,Borussia Mönchengladbach,3321,Bayer 04 Leverkusen,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19734942,2027-04-10,2027-04-10T00:00:00Z,league,77482714,League,1,unplayed,794,FSV Mainz 05,277,RB Leipzig,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19734943,2027-04-10,2027-04-10T00:00:00Z,league,77482714,League,1,unplayed,2726,TSG Hoffenheim,3543,SC Freiburg,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19734944,2027-04-10,2027-04-10T00:00:00Z,league,77482714,League,1,unplayed,3319,VfB Stuttgart,3588,Elversberg,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19734945,2027-04-10,2027-04-10T00:00:00Z,league,77482714,League,1,unplayed,68,Borussia Dortmund,67,Schalke 04,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19734928,2027-04-17,2027-04-17T00:00:00Z,league,77482714,League,1,unplayed,3588,Elversberg,2642,Paderborn,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19734929,2027-04-17,2027-04-17T00:00:00Z,league,77482714,League,1,unplayed,67,Schalke 04,2708,Hamburger SV,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19734930,2027-04-17,2027-04-17T00:00:00Z,league,77482714,League,1,unplayed,1079,FC Union Berlin,3319,VfB Stuttgart,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19734931,2027-04-17,2027-04-17T00:00:00Z,league,77482714,League,1,unplayed,90,FC Augsburg,68,Borussia Dortmund,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19734932,2027-04-17,2027-04-17T00:00:00Z,league,77482714,League,1,unplayed,366,Eintracht Frankfurt,683,Borussia Mönchengladbach,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19734933,2027-04-17,2027-04-17T00:00:00Z,league,77482714,League,1,unplayed,3543,SC Freiburg,794,FSV Mainz 05,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19734934,2027-04-17,2027-04-17T00:00:00Z,league,77482714,League,1,unplayed,3321,Bayer 04 Leverkusen,82,Werder Bremen,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19734935,2027-04-17,2027-04-17T00:00:00Z,league,77482714,League,1,unplayed,277,RB Leipzig,3320,FC Köln,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19734936,2027-04-17,2027-04-17T00:00:00Z,league,77482714,League,1,unplayed,503,FC Bayern München,2726,TSG Hoffenheim,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19734919,2027-04-24,2027-04-24T00:00:00Z,league,77482714,League,1,unplayed,2642,Paderborn,90,FC Augsburg,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19734920,2027-04-24,2027-04-24T00:00:00Z,league,77482714,League,1,unplayed,82,Werder Bremen,503,FC Bayern München,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19734921,2027-04-24,2027-04-24T00:00:00Z,league,77482714,League,1,unplayed,3320,FC Köln,794,FSV Mainz 05,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19734922,2027-04-24,2027-04-24T00:00:00Z,league,77482714,League,1,unplayed,2708,Hamburger SV,3588,Elversberg,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19734923,2027-04-24,2027-04-24T00:00:00Z,league,77482714,League,1,unplayed,683,Borussia Mönchengladbach,67,Schalke 04,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19734924,2027-04-24,2027-04-24T00:00:00Z,league,77482714,League,1,unplayed,366,Eintracht Frankfurt,3321,Bayer 04 Leverkusen,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19734925,2027-04-24,2027-04-24T00:00:00Z,league,77482714,League,1,unplayed,2726,TSG Hoffenheim,1079,FC Union Berlin,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19734926,2027-04-24,2027-04-24T00:00:00Z,league,77482714,League,1,unplayed,3319,VfB Stuttgart,3543,SC Freiburg,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19734927,2027-04-24,2027-04-24T00:00:00Z,league,77482714,League,1,unplayed,68,Borussia Dortmund,277,RB Leipzig,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19734910,2027-05-08,2027-05-08T00:00:00Z,league,77482714,League,1,unplayed,3588,Elversberg,2726,TSG Hoffenheim,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19734911,2027-05-08,2027-05-08T00:00:00Z,league,77482714,League,1,unplayed,67,Schalke 04,366,Eintracht Frankfurt,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19734912,2027-05-08,2027-05-08T00:00:00Z,league,77482714,League,1,unplayed,1079,FC Union Berlin,82,Werder Bremen,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19734913,2027-05-08,2027-05-08T00:00:00Z,league,77482714,League,1,unplayed,794,FSV Mainz 05,68,Borussia Dortmund,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19734914,2027-05-08,2027-05-08T00:00:00Z,league,77482714,League,1,unplayed,90,FC Augsburg,3319,VfB Stuttgart,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19734915,2027-05-08,2027-05-08T00:00:00Z,league,77482714,League,1,unplayed,3543,SC Freiburg,3320,FC Köln,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19734916,2027-05-08,2027-05-08T00:00:00Z,league,77482714,League,1,unplayed,3321,Bayer 04 Leverkusen,2708,Hamburger SV,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19734917,2027-05-08,2027-05-08T00:00:00Z,league,77482714,League,1,unplayed,277,RB Leipzig,2642,Paderborn,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19734918,2027-05-08,2027-05-08T00:00:00Z,league,77482714,League,1,unplayed,503,FC Bayern München,683,Borussia Mönchengladbach,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19734901,2027-05-15,2027-05-15T00:00:00Z,league,77482714,League,1,unplayed,2642,Paderborn,1079,FC Union Berlin,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19734902,2027-05-15,2027-05-15T00:00:00Z,league,77482714,League,1,unplayed,82,Werder Bremen,67,Schalke 04,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19734903,2027-05-15,2027-05-15T00:00:00Z,league,77482714,League,1,unplayed,2708,Hamburger SV,3543,SC Freiburg,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19734904,2027-05-15,2027-05-15T00:00:00Z,league,77482714,League,1,unplayed,683,Borussia Mönchengladbach,90,FC Augsburg,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19734905,2027-05-15,2027-05-15T00:00:00Z,league,77482714,League,1,unplayed,366,Eintracht Frankfurt,3588,Elversberg,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19734906,2027-05-15,2027-05-15T00:00:00Z,league,77482714,League,1,unplayed,3321,Bayer 04 Leverkusen,503,FC Bayern München,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19734907,2027-05-15,2027-05-15T00:00:00Z,league,77482714,League,1,unplayed,2726,TSG Hoffenheim,794,FSV Mainz 05,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19734908,2027-05-15,2027-05-15T00:00:00Z,league,77482714,League,1,unplayed,3319,VfB Stuttgart,277,RB Leipzig,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19734909,2027-05-15,2027-05-15T00:00:00Z,league,77482714,League,1,unplayed,68,Borussia Dortmund,3320,FC Köln,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19734892,2027-05-22,2027-05-22T13:30:00Z,league,77482714,League,1,unplayed,3588,Elversberg,82,Werder Bremen,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19734893,2027-05-22,2027-05-22T13:30:00Z,league,77482714,League,1,unplayed,67,Schalke 04,3321,Bayer 04 Leverkusen,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19734894,2027-05-22,2027-05-22T13:30:00Z,league,77482714,League,1,unplayed,3320,FC Köln,2642,Paderborn,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19734895,2027-05-22,2027-05-22T13:30:00Z,league,77482714,League,1,unplayed,1079,FC Union Berlin,683,Borussia Mönchengladbach,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19734896,2027-05-22,2027-05-22T13:30:00Z,league,77482714,League,1,unplayed,794,FSV Mainz 05,3319,VfB Stuttgart,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19734897,2027-05-22,2027-05-22T13:30:00Z,league,77482714,League,1,unplayed,90,FC Augsburg,2708,Hamburger SV,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19734898,2027-05-22,2027-05-22T13:30:00Z,league,77482714,League,1,unplayed,3543,SC Freiburg,68,Borussia Dortmund,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19734899,2027-05-22,2027-05-22T13:30:00Z,league,77482714,League,1,unplayed,277,RB Leipzig,2726,TSG Hoffenheim,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks
+19734900,2027-05-22,2027-05-22T13:30:00Z,league,77482714,League,1,unplayed,503,FC Bayern München,366,Eintracht Frankfurt,,,,,,,,,,,,,,,,,,,Sportmonks,,,,,,Sportmonks

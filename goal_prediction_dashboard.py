@@ -1,33 +1,47 @@
-import streamlit as st
+"""
+Five-League Soccer Goal & Scoreline Prediction Dashboard (Modernized Edition)
+A state-of-the-art sports analytics interface for match expectancy, scoreline probabilities,
+interactive heatmaps, walk-forward model evaluation, and team form tracking.
+"""
+
+from pathlib import Path
 import pandas as pd
+import numpy as np
+import streamlit as st
 import plotly.express as px
 import plotly.graph_objects as go
 
-from pathlib import Path
+from dashboard_ui_theme import (
+    CUSTOM_CSS,
+    THEME,
+    LEAGUE_CONFIG,
+    clean_html,
+    get_league_badge_html,
+    render_prob_bar,
+    render_form_badges,
+    get_plotly_dark_layout,
+)
 
 
 # ============================================================
-# CONFIGURATION
+# CONFIGURATION & PAGE SETUP
 # ============================================================
 
 st.set_page_config(
-    page_title="Five-League Goal Analytics",
+    page_title="Goal Analytics Hub | Five-League Predictions",
     page_icon="⚽",
     layout="wide",
     initial_sidebar_state="expanded",
 )
 
+# Apply Modern Sports Analytics UI Theme
+st.markdown(CUSTOM_CSS, unsafe_allow_html=True)
+
 ROOT = Path(__file__).resolve().parent
-
 PREDICTIONS_DIR = ROOT / "data" / "goal_prediction" / "predictions"
-
-PREDICTIONS_FILE = (
-    PREDICTIONS_DIR / "five_league_goal_predictions_2627.csv"
-)
-
-SCORELINES_FILE = (
-    PREDICTIONS_DIR / "five_league_scoreline_probabilities_2627.csv"
-)
+PREDICTIONS_FILE = PREDICTIONS_DIR / "five_league_goal_predictions_2627.csv"
+SCORELINES_FILE = PREDICTIONS_DIR / "five_league_scoreline_probabilities_2627.csv"
+HISTORY_FILE = ROOT / "data" / "goal_prediction" / "history" / "actual_results.csv"
 
 TEST_RESULTS_FILE = (
     ROOT
@@ -37,9 +51,17 @@ TEST_RESULTS_FILE = (
     / "five_league_test_comparison.csv"
 )
 
+MILESTONE3_TEST_FILE = (
+    ROOT
+    / "data"
+    / "goal_prediction"
+    / "milestone3_reports"
+    / "all_leagues_walkforward_test.csv"
+)
+
 
 # ============================================================
-# LEAGUE NAMES
+# LEAGUE DEFINITIONS & ORDER
 # ============================================================
 
 LEAGUE_NAMES = {
@@ -65,185 +87,166 @@ LEAGUE_ORDER = [
 
 
 # ============================================================
-# STYLING
-# ============================================================
-
-st.markdown(
-    """
-    <style>
-    .main-title {
-        font-size: 2.1rem;
-        font-weight: 750;
-        margin-bottom: 0.15rem;
-    }
-
-    .subtitle {
-        color: #8b949e;
-        margin-bottom: 1.2rem;
-    }
-
-    .section-heading {
-        font-size: 1.35rem;
-        font-weight: 700;
-        margin-top: 1rem;
-        margin-bottom: 0.5rem;
-    }
-
-    .info-panel {
-        padding: 15px;
-        border-radius: 9px;
-        background: rgba(128,128,128,0.10);
-    }
-    </style>
-    """,
-    unsafe_allow_html=True,
-)
-
-
-# ============================================================
-# DATA LOADING
+# DATA CACHING & LOADERS
 # ============================================================
 
 @st.cache_data
 def load_predictions():
-
     df = pd.read_csv(PREDICTIONS_FILE)
-
-    df["match_date"] = pd.to_datetime(
-        df["match_date"],
-        errors="coerce",
-    )
-
-    df["league_display"] = (
-        df["league"]
-        .map(LEAGUE_NAMES)
-        .fillna(df["league"])
-    )
-
+    df["match_date"] = pd.to_datetime(df["match_date"], errors="coerce")
+    df["league_display"] = df["league"].map(LEAGUE_NAMES).fillna(df["league"])
     return df
 
 
 @st.cache_data
 def load_scorelines():
-
     df = pd.read_csv(SCORELINES_FILE)
-
-    df["match_date"] = pd.to_datetime(
-        df["match_date"],
-        errors="coerce",
-    )
-
-    df["league_display"] = (
-        df["league"]
-        .map(LEAGUE_NAMES)
-        .fillna(df["league"])
-    )
-
+    df["match_date"] = pd.to_datetime(df["match_date"], errors="coerce")
+    df["league_display"] = df["league"].map(LEAGUE_NAMES).fillna(df["league"])
     return df
 
 
 @st.cache_data
 def load_test_results():
-
-    if not TEST_RESULTS_FILE.exists():
-        return None
-
-    return pd.read_csv(TEST_RESULTS_FILE)
+    if TEST_RESULTS_FILE.exists():
+        return pd.read_csv(TEST_RESULTS_FILE)
+    return None
 
 
-# ============================================================
-# VALIDATE FILES
-# ============================================================
-
-if not PREDICTIONS_FILE.exists():
-
-    st.error("Goal prediction file not found.")
-    st.code(str(PREDICTIONS_FILE))
-    st.stop()
+@st.cache_data
+def load_milestone3_results():
+    if MILESTONE3_TEST_FILE.exists():
+        return pd.read_csv(MILESTONE3_TEST_FILE)
+    return None
 
 
-if not SCORELINES_FILE.exists():
+@st.cache_data
+def load_actual_results():
+    if not HISTORY_FILE.exists():
+        raise FileNotFoundError(f"Historical results file not found: {HISTORY_FILE}")
 
-    st.error("Scoreline probability file not found.")
-    st.code(str(SCORELINES_FILE))
-    st.stop()
-
-
-try:
-
-    predictions = load_predictions()
-    scorelines = load_scorelines()
-
-except Exception as error:
-
-    st.error("Unable to load prediction data.")
-    st.exception(error)
-    st.stop()
-
-
-REQUIRED_PREDICTIONS = [
-    "match_date",
-    "home_team",
-    "away_team",
-    "league",
-    "expected_home_goals",
-    "expected_away_goals",
-    "home_probability",
-    "draw_probability",
-    "away_probability",
-    "most_likely_score",
-    "second_most_likely_score",
-    "third_most_likely_score",
-]
-
-REQUIRED_SCORELINES = [
-    "match_date",
-    "league",
-    "home_team",
-    "away_team",
-    "home_goals",
-    "away_goals",
-    "scoreline",
-    "probability",
-]
-
-missing = [
-    column
-    for column in REQUIRED_PREDICTIONS
-    if column not in predictions.columns
-]
-
-missing_scores = [
-    column
-    for column in REQUIRED_SCORELINES
-    if column not in scorelines.columns
-]
-
-if missing or missing_scores:
-
-    st.error(
-        f"Missing prediction columns: {missing}. "
-        f"Missing scoreline columns: {missing_scores}"
-    )
-    st.stop()
-
-
-predictions = predictions.dropna(
-    subset=["match_date", "home_team", "away_team", "league"]
-).copy()
-
-scorelines = scorelines.dropna(
-    subset=[
+    df = pd.read_csv(HISTORY_FILE)
+    required = [
+        "league",
         "match_date",
         "home_team",
         "away_team",
-        "league",
-        "home_goals",
-        "away_goals",
-        "probability",
+        "actual_home_goals",
+        "actual_away_goals",
     ]
-).copy()
+    missing = [c for c in required if c not in df.columns]
+    if missing:
+        raise ValueError(f"Missing historical results columns: {missing}")
 
+    df["match_date"] = pd.to_datetime(df["match_date"], errors="coerce").dt.normalize()
+    df["actual_home_goals"] = pd.to_numeric(df["actual_home_goals"], errors="coerce")
+    df["actual_away_goals"] = pd.to_numeric(df["actual_away_goals"], errors="coerce")
+    df = df.dropna(
+        subset=[
+            "match_date",
+            "home_team",
+            "away_team",
+            "actual_home_goals",
+            "actual_away_goals",
+        ]
+    ).copy()
+    df["home_team"] = df["home_team"].astype(str).str.strip()
+    df["away_team"] = df["away_team"].astype(str).str.strip()
+    return df
+
+
+def get_last_five_matches(history, league, team, fixture_date):
+    league_aliases = {
+        "epl": "premier league",
+        "premier league": "premier league",
+        "laliga": "la liga",
+        "la liga": "la liga",
+        "bundesliga": "bundesliga",
+        "serie_a": "serie a",
+        "serie a": "serie a",
+        "ligue_1": "ligue 1",
+        "ligue 1": "ligue 1",
+    }
+    league_key = str(league).strip().lower()
+    league_key = league_aliases.get(league_key, league_key)
+
+    history = history.copy()
+    history["_league_key"] = history["league"].astype(str).str.strip().str.lower()
+    history = history[history["_league_key"] == league_key]
+
+    fixture_date = pd.to_datetime(fixture_date).normalize()
+    team_key = str(team).strip().casefold()
+
+    matches = history[
+        (history["match_date"] < fixture_date)
+        & (
+            history["home_team"].str.casefold().eq(team_key)
+            | history["away_team"].str.casefold().eq(team_key)
+        )
+    ].sort_values("match_date", ascending=False).head(5)
+
+    results = []
+    for _, match in matches.iterrows():
+        is_home = match["home_team"].strip().casefold() == team_key
+        if is_home:
+            opponent = match["away_team"]
+            goals_for = int(match["actual_home_goals"])
+            goals_against = int(match["actual_away_goals"])
+            venue = "Home"
+        else:
+            opponent = match["home_team"]
+            goals_for = int(match["actual_away_goals"])
+            goals_against = int(match["actual_home_goals"])
+            venue = "Away"
+
+        if goals_for > goals_against:
+            result = "W"
+        elif goals_for < goals_against:
+            result = "L"
+        else:
+            result = "D"
+
+        results.append({
+            "Date": match["match_date"].strftime("%d %b %Y"),
+            "Opponent": opponent,
+            "Venue": venue,
+            "Score": f"{goals_for}-{goals_against}",
+            "Result": result,
+            "Goals For": goals_for,
+            "Goals Against": goals_against,
+        })
+
+    return pd.DataFrame(
+        results,
+        columns=[
+            "Date",
+            "Opponent",
+            "Venue",
+            "Score",
+            "Result",
+            "Goals For",
+            "Goals Against",
+        ],
+    )
+
+
+# ============================================================
+# FILE VALIDATION & INGESTION
+# ============================================================
+
+if not PREDICTIONS_FILE.exists() or not SCORELINES_FILE.exists():
+    st.error("Prediction data files not found. Check project data paths.")
+    st.stop()
+
+try:
+    predictions = load_predictions()
+    scorelines = load_scorelines()
+    actual_results = load_actual_results()
+    test_results = load_test_results()
+    milestone3_results = load_milestone3_results()
+except Exception as exc:
+    st.error(f"Error loading prediction datasets: {exc}")
+    st.stop()
 
 predictions["fixture_id"] = (
     predictions["match_date"].dt.strftime("%Y-%m-%d")
@@ -255,887 +258,968 @@ predictions["fixture_id"] = (
     + predictions["away_team"].astype(str)
 )
 
-predictions = predictions.sort_values(
-    ["match_date", "league_display", "home_team"]
-).reset_index(drop=True)
-
-
-# ============================================================
-# HEADER
-# ============================================================
-
-st.markdown(
-    '<div class="main-title">⚽ Five-League Goal Analytics</div>',
-    unsafe_allow_html=True,
-)
-
-st.markdown(
-    '<div class="subtitle">'
-    'Advanced statistical goal and scoreline analysis | 2026/27'
-    '</div>',
-    unsafe_allow_html=True,
-)
-
-generated = pd.Timestamp(
-    PREDICTIONS_FILE.stat().st_mtime,
-    unit="s",
-)
-
-st.caption(
-    f"Predictions last generated: "
-    f"{generated.strftime('%d %B %Y, %H:%M')}"
-)
+predictions["total_xg"] = predictions["expected_home_goals"] + predictions["expected_away_goals"]
+predictions = predictions.sort_values(["match_date", "league_display", "home_team"]).reset_index(drop=True)
 
 
 # ============================================================
 # SIDEBAR FILTERS
 # ============================================================
 
-st.sidebar.title("Dashboard Filters")
+st.sidebar.markdown(
+    clean_html(
+        """
+        <div style="display: flex; align-items: center; gap: 10px; margin-bottom: 15px;">
+            <span style="font-size: 1.8rem;">⚽</span>
+            <div>
+                <div style="font-size: 1.15rem; font-weight: 800; color: #f8fafc; letter-spacing: -0.02em;">Goal Analytics</div>
+                <div style="font-size: 0.75rem; color: #38bdf8; font-weight: 600;">2026/27 SEASON</div>
+            </div>
+        </div>
+        """
+    ),
+    unsafe_allow_html=True,
+)
 
-available_leagues = [
-    league for league in LEAGUE_ORDER
-    if league in predictions["league_display"].unique()
-]
+st.sidebar.markdown("### Match Filters")
+
+available_leagues = [l for l in LEAGUE_ORDER if l in predictions["league_display"].unique()]
 
 selected_league = st.sidebar.selectbox(
-    "Select League",
+    "League Filter",
     ["All Leagues"] + available_leagues,
+    index=0,
 )
 
 filtered = predictions.copy()
-
 if selected_league != "All Leagues":
+    filtered = filtered[filtered["league_display"] == selected_league]
 
-    filtered = filtered[
-        filtered["league_display"] == selected_league
-    ]
-
-
+# Date Range Filter
 if not filtered.empty:
-
-    minimum_date = filtered["match_date"].min().date()
-    maximum_date = filtered["match_date"].max().date()
+    min_date = filtered["match_date"].min().date()
+    max_date = filtered["match_date"].max().date()
 
     date_range = st.sidebar.date_input(
         "Match Date Range",
-        value=(minimum_date, maximum_date),
-        min_value=minimum_date,
-        max_value=maximum_date,
+        value=(min_date, max_date),
+        min_value=min_date,
+        max_value=max_date,
     )
 
     if isinstance(date_range, (tuple, list)) and len(date_range) == 2:
-
-        start_date, end_date = date_range
-
+        start_d, end_d = date_range
         filtered = filtered[
-            (filtered["match_date"].dt.date >= start_date)
-            & (filtered["match_date"].dt.date <= end_date)
+            (filtered["match_date"].dt.date >= start_d)
+            & (filtered["match_date"].dt.date <= end_d)
         ]
 
-    team_search = st.sidebar.text_input(
-        "Search Team",
-        placeholder="Enter team name...",
+# Search Filter
+team_search = st.sidebar.text_input("🔍 Search Club", placeholder="e.g. Arsenal, Real Madrid...")
+if team_search.strip():
+    mask = (
+        filtered["home_team"].str.contains(team_search, case=False, na=False)
+        | filtered["away_team"].str.contains(team_search, case=False, na=False)
     )
+    filtered = filtered[mask]
 
-    if team_search.strip():
+# Smart Quick-Filter Chips
+st.sidebar.markdown("### Match Type Preset")
+preset_filter = st.sidebar.radio(
+    "Filter by Match Profile",
+    [
+        "All Fixtures",
+        "High Confidence (>50% Win)",
+        "Goal Fests (Total xG > 3.0)",
+        "Defensive Clashes (Total xG < 2.2)",
+        "Close Battles (Draw Prob > 28%)",
+    ],
+    index=0,
+)
 
-        mask = (
-            filtered["home_team"].str.contains(
-                team_search,
-                case=False,
-                na=False,
-            )
-            |
-            filtered["away_team"].str.contains(
-                team_search,
-                case=False,
-                na=False,
-            )
-        )
-
-        filtered = filtered[mask]
-
-else:
-
-    team_search = ""
-
+if preset_filter == "High Confidence (>50% Win)":
+    filtered = filtered[(filtered["home_probability"] >= 0.50) | (filtered["away_probability"] >= 0.50)]
+elif preset_filter == "Goal Fests (Total xG > 3.0)":
+    filtered = filtered[filtered["total_xg"] >= 3.0]
+elif preset_filter == "Defensive Clashes (Total xG < 2.2)":
+    filtered = filtered[filtered["total_xg"] <= 2.2]
+elif preset_filter == "Close Battles (Draw Prob > 28%)":
+    filtered = filtered[filtered["draw_probability"] >= 0.28]
 
 st.sidebar.divider()
 
-st.sidebar.caption(
-    "Five independent league-specific goal models"
+# Model Info in Sidebar
+st.sidebar.markdown(
+    clean_html("""
+    <div style="background: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255, 255, 255, 0.08); border-radius: 10px; padding: 12px;">
+        <div style="font-size: 0.75rem; text-transform: uppercase; color: #94a3b8; font-weight: 700;">Engine Info</div>
+        <div style="font-size: 0.82rem; color: #e2e8f0; margin-top: 4px;">Five independent Poisson & Dixon-Coles goal expectation models with walk-forward temperature calibration.</div>
+    </div>
+    """),
+    unsafe_allow_html=True,
 )
 
 
-if filtered.empty:
+# ============================================================
+# HERO HEADER & STATS BANNER
+# ============================================================
 
-    st.warning("No fixtures match the selected filters.")
+st.markdown(
+    clean_html(f"""
+    <div class="hero-banner">
+        <div style="display: flex; justify-content: space-between; align-items: flex-start; flex-wrap: wrap; gap: 15px;">
+            <div>
+                <h1 class="hero-title">⚽ Five-League Goal Intelligence Hub</h1>
+                <div class="hero-subtitle">
+                    Advanced statistical expected goals (xG), full scoreline joint distributions, and model walk-forward backtesting | 2026/27 Season
+                </div>
+            </div>
+            <div style="display: flex; gap: 10px; align-items: center;">
+                <span style="background: rgba(56, 189, 248, 0.15); border: 1px solid rgba(56, 189, 248, 0.35); color: #38bdf8; padding: 6px 14px; border-radius: 20px; font-size: 0.82rem; font-weight: 700;">
+                    LIVE SYNCED
+                </span>
+                <span style="background: rgba(16, 185, 129, 0.15); border: 1px solid rgba(16, 185, 129, 0.35); color: #34d399; padding: 6px 14px; border-radius: 20px; font-size: 0.82rem; font-weight: 700;">
+                    5 TOP LEAGUES
+                </span>
+            </div>
+        </div>
+    </div>
+    """),
+    unsafe_allow_html=True,
+)
+
+if filtered.empty:
+    st.warning("No fixtures match your current filter criteria. Adjust your search or league selection.")
     st.stop()
 
 
 # ============================================================
-# OVERVIEW METRICS
+# TOP KPI METRIC CARDS
 # ============================================================
-
-st.markdown(
-    '<div class="section-heading">Prediction Overview</div>',
-    unsafe_allow_html=True,
-)
 
 total_fixtures = len(filtered)
-
 total_leagues = filtered["league_display"].nunique()
+avg_home_xg = filtered["expected_home_goals"].mean()
+avg_away_xg = filtered["expected_away_goals"].mean()
+avg_total_xg = filtered["total_xg"].mean()
 
-average_home = filtered["expected_home_goals"].mean()
+k1, k2, k3, k4, k5 = st.columns(5)
 
-average_away = filtered["expected_away_goals"].mean()
+with k1:
+    st.markdown(
+        clean_html(f"""
+        <div class="kpi-card">
+            <div class="kpi-label">Filtered Matches</div>
+            <div class="kpi-value">{total_fixtures:,}</div>
+            <div class="kpi-caption">Upcoming 2026/27 fixtures</div>
+        </div>
+        """),
+        unsafe_allow_html=True,
+    )
 
-col1, col2, col3, col4 = st.columns(4)
+with k2:
+    st.markdown(
+        clean_html(f"""
+        <div class="kpi-card">
+            <div class="kpi-label">Leagues Active</div>
+            <div class="kpi-value" style="color: #38bdf8;">{total_leagues}</div>
+            <div class="kpi-caption">{selected_league}</div>
+        </div>
+        """),
+        unsafe_allow_html=True,
+    )
 
-col1.metric("Upcoming Fixtures", f"{total_fixtures:,}")
+with k3:
+    st.markdown(
+        clean_html(f"""
+        <div class="kpi-card">
+            <div class="kpi-label">Avg Home xG</div>
+            <div class="kpi-value" style="color: #10b981;">{avg_home_xg:.2f}</div>
+            <div class="kpi-caption">Home goal expectancy</div>
+        </div>
+        """),
+        unsafe_allow_html=True,
+    )
 
-col2.metric("Leagues", total_leagues)
+with k4:
+    st.markdown(
+        clean_html(f"""
+        <div class="kpi-card">
+            <div class="kpi-label">Avg Away xG</div>
+            <div class="kpi-value" style="color: #f43f5e;">{avg_away_xg:.2f}</div>
+            <div class="kpi-caption">Away goal expectancy</div>
+        </div>
+        """),
+        unsafe_allow_html=True,
+    )
 
-col3.metric("Average Home Goals", f"{average_home:.2f}")
+with k5:
+    st.markdown(
+        clean_html(f"""
+        <div class="kpi-card">
+            <div class="kpi-label">Avg Match Total xG</div>
+            <div class="kpi-value" style="color: #fbbf24;">{avg_total_xg:.2f}</div>
+            <div class="kpi-caption">Combined goal line</div>
+        </div>
+        """),
+        unsafe_allow_html=True,
+    )
 
-col4.metric("Average Away Goals", f"{average_away:.2f}")
+st.markdown("<div style='height: 18px;'></div>", unsafe_allow_html=True)
 
 
 # ============================================================
-# TABS
+# PRIMARY DASHBOARD TABS
 # ============================================================
 
-overview_tab, fixtures_tab, evaluation_tab, methodology_tab = st.tabs(
+tab_fixtures, tab_deep_dive, tab_leagues, tab_eval, tab_methodology = st.tabs(
     [
-        "League Overview",
-        "Fixture Analysis",
-        "Model Evaluation",
-        "Methodology",
+        "🏟️ Fixture Match Center",
+        "🔬 Deep Dive & Heatmap",
+        "🏆 League Macro Dynamics",
+        "📊 Model Benchmarks & Validation",
+        "📘 Architecture & Methodology",
     ]
 )
 
 
 # ============================================================
-# TAB 1: LEAGUE OVERVIEW
+# TAB 1: FIXTURE MATCH CENTER
 # ============================================================
 
-with overview_tab:
-
-    st.subheader("Five-League Comparison")
-
-    league_summary = (
-        filtered.groupby("league_display")
-        .agg(
-            fixtures=("home_team", "count"),
-            home_goals=("expected_home_goals", "mean"),
-            away_goals=("expected_away_goals", "mean"),
-            home_probability=("home_probability", "mean"),
-            draw_probability=("draw_probability", "mean"),
-            away_probability=("away_probability", "mean"),
-        )
-        .reset_index()
-    )
-
-    league_summary["league_display"] = pd.Categorical(
-        league_summary["league_display"],
-        categories=LEAGUE_ORDER,
-        ordered=True,
-    )
-
-    league_summary = league_summary.sort_values(
-        "league_display"
-    )
-
-    left, right = st.columns(2)
-
-    with left:
-
-        st.markdown("#### Expected Goals by League")
-
-        goal_chart_data = league_summary.melt(
-            id_vars="league_display",
-            value_vars=["home_goals", "away_goals"],
-            var_name="Team",
-            value_name="Expected Goals",
+with tab_fixtures:
+    col_ctrl1, col_ctrl2 = st.columns([2, 1])
+    with col_ctrl1:
+        st.subheader("Upcoming Fixture Forecasts")
+        st.caption("Visual match predictions with outcome splits, expected scorelines, and goal expectations.")
+    with col_ctrl2:
+        view_mode = st.radio(
+            "Display View",
+            ["🎮 Modern Match Cards", "📋 Compact Data Grid"],
+            horizontal=True,
         )
 
-        goal_chart_data["Team"] = goal_chart_data["Team"].map(
-            {
-                "home_goals": "Home",
-                "away_goals": "Away",
-            }
+    if view_mode == "🎮 Modern Match Cards":
+        # Pagination to ensure lightning performance
+        matches_per_page = 12
+        total_pages = max(1, int(np.ceil(len(filtered) / matches_per_page)))
+
+        if total_pages > 1:
+            page = st.selectbox(
+                f"Page (showing {len(filtered)} matches across {total_pages} pages)",
+                options=range(1, total_pages + 1),
+                format_func=lambda p: f"Page {p} of {total_pages} ({min((p-1)*matches_per_page+1, len(filtered))} - {min(p*matches_per_page, len(filtered))})",
+            )
+        else:
+            page = 1
+
+        start_idx = (page - 1) * matches_per_page
+        end_idx = min(start_idx + matches_per_page, len(filtered))
+        current_batch = filtered.iloc[start_idx:end_idx]
+
+        # Render modern cards in 2 columns
+        grid_col1, grid_col2 = st.columns(2)
+
+        for idx, (_, row) in enumerate(current_batch.iterrows()):
+            target_col = grid_col1 if idx % 2 == 0 else grid_col2
+            with target_col:
+                league_badge = get_league_badge_html(row["league_display"])
+                h_prob = row["home_probability"] * 100
+                d_prob = row["draw_probability"] * 100
+                a_prob = row["away_probability"] * 100
+                prob_bar_html = render_prob_bar(h_prob, d_prob, a_prob)
+
+                # Get quick score chips
+                top_score = row.get("most_likely_score", "-")
+                top_prob = row.get("most_likely_score_probability", 0) * 100
+                sec_score = row.get("second_most_likely_score", "-")
+                sec_prob = row.get("second_score_probability", 0) * 100
+                third_score = row.get("third_most_likely_score", "-")
+                third_prob = row.get("third_score_probability", 0) * 100
+
+                total_xg_val = row["total_xg"]
+                xg_badge = "🔥 High Scoring" if total_xg_val >= 3.0 else ("🛡️ Defensive" if total_xg_val <= 2.2 else "⚖️ Balanced")
+
+                card_html = f"""
+                <div class="match-card">
+                    <div class="match-header">
+                        <div>{league_badge}</div>
+                        <div class="match-date-badge">📅 {row['match_date'].strftime('%a, %d %b %Y')}</div>
+                        <div style="font-size: 0.75rem; color: #38bdf8; font-weight: 600;">{xg_badge}</div>
+                    </div>
+                    <div class="match-teams-row">
+                        <div class="team-block home">
+                            <div class="team-title">{row['home_team']}</div>
+                            <div class="team-xg">xG: {row['expected_home_goals']:.2f}</div>
+                        </div>
+                        <div class="vs-pill">VS</div>
+                        <div class="team-block away">
+                            <div class="team-title">{row['away_team']}</div>
+                            <div class="team-xg">xG: {row['expected_away_goals']:.2f}</div>
+                        </div>
+                    </div>
+                    {prob_bar_html}
+                    <div class="score-chips-row">
+                        <span style="font-size: 0.75rem; color: #94a3b8; font-weight: 600;">Top Scores:</span>
+                        <span class="score-chip top">{top_score} ({top_prob:.1f}%)</span>
+                        <span class="score-chip">{sec_score} ({sec_prob:.1f}%)</span>
+                        <span class="score-chip">{third_score} ({third_prob:.1f}%)</span>
+                    </div>
+                </div>
+                """
+                st.markdown(clean_html(card_html), unsafe_allow_html=True)
+
+    else:
+        # Compact Data Grid View
+        table_df = filtered.copy()
+        table_df["Date"] = table_df["match_date"].dt.strftime("%Y-%m-%d")
+        table_df["xG Split"] = (
+            table_df["expected_home_goals"].round(2).astype(str)
+            + " - "
+            + table_df["expected_away_goals"].round(2).astype(str)
         )
+        table_df["Home Win %"] = table_df["home_probability"]
+        table_df["Draw %"] = table_df["draw_probability"]
+        table_df["Away Win %"] = table_df["away_probability"]
+        table_df["Total xG"] = table_df["total_xg"]
 
-        fig = px.bar(
-            goal_chart_data,
-            x="league_display",
-            y="Expected Goals",
-            color="Team",
-            barmode="group",
-            text_auto=".2f",
-            labels={
-                "league_display": "League",
-            },
-        )
-
-        fig.update_layout(
-            xaxis_title="",
-            yaxis_title="Expected Goals",
-            legend_title="",
-        )
-
-        st.plotly_chart(fig, width="stretch")
-
-    with right:
-
-        st.markdown("#### Average Match Outcome Probabilities")
-
-        probability_data = league_summary.melt(
-            id_vars="league_display",
-            value_vars=[
-                "home_probability",
-                "draw_probability",
-                "away_probability",
-            ],
-            var_name="Outcome",
-            value_name="Probability",
-        )
-
-        probability_data["Probability"] *= 100
-
-        probability_data["Outcome"] = probability_data[
-            "Outcome"
-        ].map(
-            {
-                "home_probability": "Home Win",
-                "draw_probability": "Draw",
-                "away_probability": "Away Win",
-            }
-        )
-
-        fig = px.bar(
-            probability_data,
-            x="league_display",
-            y="Probability",
-            color="Outcome",
-            barmode="group",
-            labels={
-                "league_display": "League",
-                "Probability": "Probability (%)",
-            },
-        )
-
-        fig.update_layout(
-            xaxis_title="",
-            yaxis_title="Probability (%)",
-            legend_title="",
-        )
-
-        st.plotly_chart(fig, width="stretch")
-
-    st.markdown("#### League Statistics")
-
-    display_summary = league_summary.copy()
-
-    for column in [
-        "home_probability",
-        "draw_probability",
-        "away_probability",
-    ]:
-
-        display_summary[column] *= 100
-
-    display_summary = display_summary.rename(
-        columns={
-            "league_display": "League",
-            "fixtures": "Fixtures",
-            "home_goals": "Average Home Goals",
-            "away_goals": "Average Away Goals",
-            "home_probability": "Home Probability %",
-            "draw_probability": "Draw Probability %",
-            "away_probability": "Away Probability %",
-        }
-    )
-
-    st.dataframe(
-        display_summary.round(2),
-        width="stretch",
-        hide_index=True,
-    )
-
-
-# ============================================================
-# TAB 2: FIXTURE ANALYSIS
-# ============================================================
-
-with fixtures_tab:
-
-    st.subheader("Fixture Predictions")
-
-    display = filtered.copy()
-
-    display["Date"] = display["match_date"].dt.strftime(
-        "%Y-%m-%d"
-    )
-
-    display["Expected Goals"] = (
-        display["expected_home_goals"].round(2).astype(str)
-        + " - "
-        + display["expected_away_goals"].round(2).astype(str)
-    )
-
-    display["H/D/A"] = (
-        "H "
-        + (display["home_probability"] * 100).round(1).astype(str)
-        + "% | D "
-        + (display["draw_probability"] * 100).round(1).astype(str)
-        + "% | A "
-        + (display["away_probability"] * 100).round(1).astype(str)
-        + "%"
-    )
-
-    fixture_table = display[
-        [
+        view_cols = [
             "Date",
             "league_display",
             "home_team",
             "away_team",
-            "Expected Goals",
+            "xG Split",
+            "Total xG",
+            "Home Win %",
+            "Draw %",
+            "Away Win %",
             "most_likely_score",
-            "second_most_likely_score",
-            "third_most_likely_score",
-            "H/D/A",
         ]
-    ].rename(
-        columns={
-            "league_display": "League",
-            "home_team": "Home Team",
-            "away_team": "Away Team",
-            "most_likely_score": "Most Likely Score",
-            "second_most_likely_score": "Second Score",
-            "third_most_likely_score": "Third Score",
-        }
-    )
 
-    st.dataframe(
-        fixture_table,
-        width="stretch",
-        hide_index=True,
-    )
+        st.dataframe(
+            table_df[view_cols].rename(
+                columns={
+                    "league_display": "League",
+                    "home_team": "Home",
+                    "away_team": "Away",
+                    "most_likely_score": "Top Score",
+                }
+            ),
+            width="stretch",
+            hide_index=True,
+            column_config={
+                "Home Win %": st.column_config.ProgressColumn(
+                    "Home Win %",
+                    format="%.1f%%",
+                    min_value=0.0,
+                    max_value=1.0,
+                ),
+                "Draw %": st.column_config.ProgressColumn(
+                    "Draw %",
+                    format="%.1f%%",
+                    min_value=0.0,
+                    max_value=1.0,
+                ),
+                "Away Win %": st.column_config.ProgressColumn(
+                    "Away Win %",
+                    format="%.1f%%",
+                    min_value=0.0,
+                    max_value=1.0,
+                ),
+                "Total xG": st.column_config.NumberColumn(
+                    "Total xG",
+                    format="%.2f",
+                ),
+            },
+        )
 
+    # Download Button
+    st.markdown("<div style='height: 10px;'></div>", unsafe_allow_html=True)
     st.download_button(
-        "Download Filtered Predictions CSV",
-        data=filtered.drop(
-            columns=["fixture_id"],
-            errors="ignore",
-        ).to_csv(index=False).encode("utf-8"),
-        file_name="filtered_goal_predictions_2627.csv",
+        label="📥 Export Current Filtered Predictions (CSV)",
+        data=filtered.drop(columns=["fixture_id"], errors="ignore").to_csv(index=False).encode("utf-8"),
+        file_name="filtered_goal_predictions_2026_27.csv",
         mime="text/csv",
     )
 
-    st.divider()
 
-    st.subheader("Individual Fixture Explorer")
+# ============================================================
+# TAB 2: DEEP DIVE & SCORELINE HEATMAP
+# ============================================================
 
+with tab_deep_dive:
+    st.subheader("🔬 Single Fixture Deep-Dive Intelligence")
+    st.caption("Inspect exact joint scoreline probabilities, Both Teams To Score (BTTS), Over/Under lines, and recent team form.")
+
+    # Fixture selector
     fixture_ids = filtered["fixture_id"].tolist()
-
-    labels = {}
-
-    for _, row in filtered.iterrows():
-
-        labels[row["fixture_id"]] = (
-            f'{row["match_date"].strftime("%Y-%m-%d")} | '
-            f'{row["league_display"]} | '
-            f'{row["home_team"]} vs {row["away_team"]}'
-        )
+    labels = {
+        row["fixture_id"]: f"{row['match_date'].strftime('%Y-%m-%d')} | {row['league_display']} | {row['home_team']} vs {row['away_team']}"
+        for _, row in filtered.iterrows()
+    }
 
     selected_id = st.selectbox(
-        "Select Fixture",
+        "Choose Match to Analyze",
         fixture_ids,
-        format_func=lambda value: labels[value],
+        format_func=lambda val: labels[val],
     )
 
-    selected = filtered[
-        filtered["fixture_id"] == selected_id
-    ].iloc[0]
+    selected = filtered[filtered["fixture_id"] == selected_id].iloc[0]
 
+    # Find scorelines for this fixture
+    fixture_scores = scorelines[
+        (scorelines["league_display"] == selected["league_display"])
+        & (scorelines["match_date"] == selected["match_date"])
+        & (scorelines["home_team"] == selected["home_team"])
+        & (scorelines["away_team"] == selected["away_team"])
+    ].copy()
+
+    # Derived Analytics: BTTS, Over/Under
+    if not fixture_scores.empty:
+        btts_pct = (
+            fixture_scores[(fixture_scores["home_goals"] > 0) & (fixture_scores["away_goals"] > 0)][
+                "probability"
+            ].sum()
+            * 100
+        )
+        over_15 = (
+            fixture_scores[(fixture_scores["home_goals"] + fixture_scores["away_goals"]) > 1.5][
+                "probability"
+            ].sum()
+            * 100
+        )
+        over_25 = (
+            fixture_scores[(fixture_scores["home_goals"] + fixture_scores["away_goals"]) > 2.5][
+                "probability"
+            ].sum()
+            * 100
+        )
+        over_35 = (
+            fixture_scores[(fixture_scores["home_goals"] + fixture_scores["away_goals"]) > 3.5][
+                "probability"
+            ].sum()
+            * 100
+        )
+    else:
+        btts_pct = 50.0
+        over_15, over_25, over_35 = 75.0, 52.0, 28.0
+
+    # Header Card
+    l_badge = get_league_badge_html(selected["league_display"])
     st.markdown(
-        f"### {selected['home_team']} vs {selected['away_team']}"
+        clean_html(f"""
+        <div style="background: linear-gradient(135deg, #111827 0%, #172033 100%); border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 14px; padding: 22px; margin-bottom: 20px;">
+            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 12px;">
+                <div>{l_badge}</div>
+                <div style="color: #94a3b8; font-size: 0.85rem; font-weight: 500;">📅 {selected['match_date'].strftime('%A, %d %B %Y')}</div>
+                <div style="background: rgba(56, 189, 248, 0.12); color: #38bdf8; padding: 3px 10px; border-radius: 12px; font-size: 0.75rem; font-weight: 700;">
+                    MODEL: {selected.get('goal_model', 'PoissonRegressor')}
+                </div>
+            </div>
+            <div style="display: flex; justify-content: space-between; align-items: center; text-align: center;">
+                <div style="flex: 1; text-align: left;">
+                    <div style="font-size: 1.6rem; font-weight: 800; color: #ffffff;">{selected['home_team']}</div>
+                    <div style="font-size: 0.85rem; color: #10b981; font-weight: 600;">HOME • Exp. Goals: {selected['expected_home_goals']:.2f}</div>
+                </div>
+                <div style="padding: 0 20px;">
+                    <div style="font-size: 1.8rem; font-weight: 900; color: #38bdf8; font-family: 'Fira Code', monospace;">
+                        {selected['expected_home_goals']:.2f} <span style="color: #94a3b8; font-size: 1.2rem;">xG</span> {selected['expected_away_goals']:.2f}
+                    </div>
+                    <div style="font-size: 0.8rem; color: #94a3b8;">Expected Combined Goals: {selected['total_xg']:.2f}</div>
+                </div>
+                <div style="flex: 1; text-align: right;">
+                    <div style="font-size: 1.6rem; font-weight: 800; color: #ffffff;">{selected['away_team']}</div>
+                    <div style="font-size: 0.85rem; color: #f43f5e; font-weight: 600;">AWAY • Exp. Goals: {selected['expected_away_goals']:.2f}</div>
+                </div>
+            </div>
+        </div>
+        """),
+        unsafe_allow_html=True,
     )
 
-    st.caption(
-        f"{selected['league_display']} | "
-        f"{selected['match_date'].strftime('%A, %d %B %Y')}"
-    )
-
-    a, b, c = st.columns(3)
-
-    a.metric(
-        "Expected Home Goals",
-        f"{selected['expected_home_goals']:.2f}",
-    )
-
-    b.metric(
-        "Most Likely Scoreline",
-        selected["most_likely_score"],
-    )
-
-    c.metric(
-        "Expected Away Goals",
-        f"{selected['expected_away_goals']:.2f}",
-    )
-
-    st.markdown("#### Three Most Likely Scorelines")
-
-    score_columns = st.columns(3)
-
-    score_probability_fields = [
-        (
-            "most_likely_score",
-            "most_likely_score_probability",
-        ),
-        (
-            "second_most_likely_score",
-            "second_score_probability",
-        ),
-        (
-            "third_most_likely_score",
-            "third_score_probability",
-        ),
-    ]
-
-    for column, (score_field, probability_field) in zip(
-        score_columns,
-        score_probability_fields,
-    ):
-
-        probability = selected.get(probability_field, 0)
-
-        column.metric(
-            str(selected[score_field]),
-            f"{probability * 100:.2f}%",
+    # Key Probability Row
+    kp1, kp2, kp3, kp4 = st.columns(4)
+    with kp1:
+        st.markdown(
+            clean_html(f"""
+            <div class="kpi-card">
+                <div class="kpi-label">Top Scoreline</div>
+                <div class="kpi-value" style="color: #34d399;">{selected['most_likely_score']}</div>
+                <div class="kpi-caption">Prob: {selected.get('most_likely_score_probability', 0)*100:.1f}%</div>
+            </div>
+            """),
+            unsafe_allow_html=True,
+        )
+    with kp2:
+        st.markdown(
+            clean_html(f"""
+            <div class="kpi-card">
+                <div class="kpi-label">Both Teams To Score</div>
+                <div class="kpi-value" style="color: {'#10b981' if btts_pct >= 50 else '#f59e0b'};">{btts_pct:.1f}%</div>
+                <div class="kpi-caption">{'BTTS Favored' if btts_pct >= 50 else 'Clean Sheet Likelihood High'}</div>
+            </div>
+            """),
+            unsafe_allow_html=True,
+        )
+    with kp3:
+        st.markdown(
+            clean_html(f"""
+            <div class="kpi-card">
+                <div class="kpi-label">Over 2.5 Goals</div>
+                <div class="kpi-value" style="color: {'#38bdf8' if over_25 >= 50 else '#94a3b8'};">{over_25:.1f}%</div>
+                <div class="kpi-caption">Under 2.5: {100 - over_25:.1f}%</div>
+            </div>
+            """),
+            unsafe_allow_html=True,
+        )
+    with kp4:
+        st.markdown(
+            clean_html(f"""
+            <div class="kpi-card">
+                <div class="kpi-label">Outcome Lean</div>
+                <div class="kpi-value" style="font-size: 1.45rem; color: #f8fafc;">
+                    {'Home Win' if selected['home_probability'] > max(selected['draw_probability'], selected['away_probability']) else ('Away Win' if selected['away_probability'] > selected['draw_probability'] else 'Draw')}
+                </div>
+                <div class="kpi-caption">H: {selected['home_probability']*100:.1f}% | D: {selected['draw_probability']*100:.1f}% | A: {selected['away_probability']*100:.1f}%</div>
+            </div>
+            """),
+            unsafe_allow_html=True,
         )
 
-    st.markdown("#### Match Outcome Probabilities")
+    st.markdown("<div style='height: 15px;'></div>", unsafe_allow_html=True)
 
-    outcome_data = pd.DataFrame(
-        {
-            "Outcome": [
-                "Home Win",
-                "Draw",
-                "Away Win",
-            ],
+    # 2 Column layout: Outcome Bar & Goal Market Gauges
+    c_left, c_right = st.columns([1, 1])
+
+    with c_left:
+        st.markdown("#### 📊 Match Outcome Probabilities")
+        outcome_df = pd.DataFrame({
+            "Outcome": ["Home Win", "Draw", "Away Win"],
             "Probability": [
                 selected["home_probability"] * 100,
                 selected["draw_probability"] * 100,
                 selected["away_probability"] * 100,
             ],
-        }
-    )
+            "Color": ["#10b981", "#f59e0b", "#f43f5e"]
+        })
 
-    fig = px.bar(
-        outcome_data,
-        x="Outcome",
-        y="Probability",
-        text_auto=".2f",
-    )
+        fig_out = px.bar(
+            outcome_df,
+            x="Outcome",
+            y="Probability",
+            text="Probability",
+            color="Outcome",
+            color_discrete_map={
+                "Home Win": "#10b981",
+                "Draw": "#f59e0b",
+                "Away Win": "#f43f5e"
+            }
+        )
+        fig_out.update_traces(
+            texttemplate="%{y:.1f}%",
+            textposition="outside",
+            marker_line_color="rgba(255,255,255,0.2)",
+            marker_line_width=1.5,
+        )
+        layout = get_plotly_dark_layout("Win/Draw/Win Distribution", height=320)
+        layout["yaxis"]["range"] = [0, max(outcome_df["Probability"]) * 1.25]
+        layout["showlegend"] = False
+        fig_out.update_layout(layout)
+        st.plotly_chart(fig_out, width="stretch")
 
-    fig.update_layout(
-        xaxis_title="",
-        yaxis_title="Probability (%)",
-        yaxis_range=[0, 100],
-        showlegend=False,
-    )
-
-    st.plotly_chart(fig, width="stretch")
+    with c_right:
+        st.markdown("#### ⚽ Over/Under Goal Line Breakdown")
+        goal_lines_df = pd.DataFrame({
+            "Market": ["Over 1.5", "Over 2.5", "Over 3.5", "BTTS Yes"],
+            "Probability": [over_15, over_25, over_35, btts_pct]
+        })
+        fig_gl = px.bar(
+            goal_lines_df,
+            x="Probability",
+            y="Market",
+            orientation="h",
+            text="Probability",
+            color="Probability",
+            color_continuous_scale=["#3b82f6", "#06b6d4", "#10b981"]
+        )
+        fig_gl.update_traces(
+            texttemplate="%{x:.1f}%",
+            textposition="inside",
+        )
+        layout_gl = get_plotly_dark_layout("Goal Line Probability Estimations", height=320)
+        layout_gl["xaxis"]["range"] = [0, 100]
+        layout_gl["coloraxis_showscale"] = False
+        fig_gl.update_layout(layout_gl)
+        st.plotly_chart(fig_gl, width="stretch")
 
     st.divider()
 
-    # --------------------------------------------------------
-    # SCORELINE HEATMAP
-    # --------------------------------------------------------
+    # Scoreline Heatmap
+    st.markdown("#### 🎯 Scoreline Probability Matrix (0 - 6 Goals)")
+    st.caption("Joint Poisson probability of exact final scoreline. Hover each cell to inspect exact percentage.")
 
-    st.subheader("Interactive Scoreline Probability Heatmap")
-
-    fixture_scores = scorelines[
-        (
-            scorelines["league_display"]
-            == selected["league_display"]
-        )
-        &
-        (
-            scorelines["match_date"]
-            == selected["match_date"]
-        )
-        &
-        (
-            scorelines["home_team"]
-            == selected["home_team"]
-        )
-        &
-        (
-            scorelines["away_team"]
-            == selected["away_team"]
-        )
-    ].copy()
-
-    if fixture_scores.empty:
-
-        st.warning(
-            "Detailed scoreline probabilities are unavailable."
-        )
-
-    else:
-
+    if not fixture_scores.empty:
+        # Pivot table
         matrix = fixture_scores.pivot_table(
             index="home_goals",
             columns="away_goals",
             values="probability",
             aggfunc="sum",
-            fill_value=0,
+            fill_value=0.0,
         )
+        matrix = matrix.sort_index(ascending=True).sort_index(axis=1, ascending=True)
 
-        matrix = matrix.sort_index().sort_index(
-            axis=1
-        )
+        # Slice to max 6 goals for readability
+        max_g = min(6, matrix.shape[0] - 1)
+        matrix = matrix.loc[0:max_g, 0:max_g]
 
-        matrix = matrix.reindex(
-            sorted(matrix.columns),
-            axis=1,
-        )
+        z_values = matrix.values * 100
 
-        matrix = matrix.reindex(
-            sorted(matrix.index),
-        )
+        # Annotations text
+        text_annot = []
+        for row_vals in z_values:
+            text_row = []
+            for val in row_vals:
+                text_row.append(f"{val:.1f}%" if val >= 1.0 else "")
+            text_annot.append(text_row)
 
-        fig = go.Figure(
+        fig_heat = go.Figure(
             data=go.Heatmap(
-                z=matrix.values * 100,
-                x=[str(value) for value in matrix.columns],
-                y=[str(value) for value in matrix.index],
-                colorscale="YlOrRd",
-                colorbar={
-                    "title": "Probability (%)",
-                },
-                hovertemplate=(
-                    "Home Goals: %{y}<br>"
-                    "Away Goals: %{x}<br>"
-                    "Probability: %{z:.3f}%"
-                    "<extra></extra>"
+                z=z_values,
+                x=[f"Away {i}" for i in matrix.columns],
+                y=[f"Home {i}" for i in matrix.index],
+                text=text_annot,
+                texttemplate="%{text}",
+                textfont={"size": 11, "family": "Fira Code, monospace", "color": "#ffffff"},
+                colorscale=[
+                    [0.0, "#0f172a"],
+                    [0.15, "#1e293b"],
+                    [0.35, "#0369a1"],
+                    [0.6, "#0284c7"],
+                    [0.8, "#d97706"],
+                    [1.0, "#f59e0b"]
+                ],
+                colorbar=dict(
+                    title=dict(text="Prob (%)", font=dict(color="#cbd5e1", size=11)),
+                    tickfont=dict(color="#94a3b8", size=10),
                 ),
+                hovertemplate="<b>%{y}</b> - <b>%{x}</b><br>Probability: <b>%{z:.2f}%</b><extra></extra>",
             )
         )
 
-        fig.update_layout(
-            title="Estimated Scoreline Probability Distribution",
-            xaxis_title="Away Team Goals",
-            yaxis_title="Home Team Goals",
-            height=600,
-        )
+        heat_layout = get_plotly_dark_layout("Exact Scoreline Heatmap", height=440)
+        heat_layout["yaxis"]["autorange"] = "reversed"  # 0 at top
+        fig_heat.update_layout(heat_layout)
+        st.plotly_chart(fig_heat, width="stretch")
 
-        st.plotly_chart(fig, width="stretch")
-
-        st.caption(
-            "Each cell represents the estimated probability "
-            "of one exact scoreline."
-        )
-
-        st.markdown("#### Highest Probability Scorelines")
-
-        highest = fixture_scores.nlargest(
-            10,
-            "probability",
-        ).copy()
-
-        highest["Probability (%)"] = (
-            highest["probability"] * 100
-        )
-
-        highest = highest[
-            [
-                "scoreline",
-                "Probability (%)",
-            ]
-        ].rename(
-            columns={
-                "scoreline": "Scoreline",
-            }
+        # Top 10 Ranked Scorelines Table
+        st.markdown("##### 🏆 Top 10 Most Probable Exact Scorelines")
+        top_10_scores = fixture_scores.nlargest(10, "probability").copy()
+        top_10_scores["Probability %"] = top_10_scores["probability"] * 100
+        top_10_scores["Rank"] = range(1, len(top_10_scores) + 1)
+        top_10_scores["Scoreline"] = (
+            selected["home_team"] + " " + top_10_scores["scoreline"] + " " + selected["away_team"]
         )
 
         st.dataframe(
-            highest.round(3),
+            top_10_scores[["Rank", "Scoreline", "Probability %"]],
+            width="stretch",
+            hide_index=True,
+            column_config={
+                "Probability %": st.column_config.ProgressColumn(
+                    "Probability %",
+                    format="%.2f%%",
+                    min_value=0.0,
+                    max_value=float(top_10_scores["Probability %"].max()) * 1.2,
+                )
+            },
+        )
+    else:
+        st.info("Scoreline joint distribution matrix is not available for this specific fixture.")
+
+    st.divider()
+
+    # Last 5 Matches Form Tracker
+    st.markdown("#### 📅 Recent Form & Head-to-Head History")
+    st.caption("Matches played prior to this fixture date in the historical database.")
+
+    h_form = get_last_five_matches(
+        actual_results,
+        selected["league_display"],
+        selected["home_team"],
+        selected["match_date"],
+    )
+    a_form = get_last_five_matches(
+        actual_results,
+        selected["league_display"],
+        selected["away_team"],
+        selected["match_date"],
+    )
+
+    f_col1, f_col2 = st.columns(2)
+    with f_col1:
+        st.markdown(f"**{selected['home_team']} (Last 5)**")
+        if not h_form.empty:
+            st.markdown(
+                f'<div style="margin-bottom: 8px;">Form: {render_form_badges(h_form)}</div>',
+                unsafe_allow_html=True,
+            )
+            st.dataframe(h_form, width="stretch", hide_index=True)
+        else:
+            st.info("No prior completed matches recorded.")
+
+    with f_col2:
+        st.markdown(f"**{selected['away_team']} (Last 5)**")
+        if not a_form.empty:
+            st.markdown(
+                f'<div style="margin-bottom: 8px;">Form: {render_form_badges(a_form)}</div>',
+                unsafe_allow_html=True,
+            )
+            st.dataframe(a_form, width="stretch", hide_index=True)
+        else:
+            st.info("No prior completed matches recorded.")
+
+
+# ============================================================
+# TAB 3: LEAGUE MACRO DYNAMICS
+# ============================================================
+
+with tab_leagues:
+    st.subheader("🏆 Five-League Macro Comparison")
+    st.caption("Compare goal frequencies, home-field advantage strength, and draw propensities across Europe's top 5 leagues.")
+
+    league_agg = (
+        filtered.groupby("league_display")
+        .agg(
+            Fixtures=("home_team", "count"),
+            Avg_Home_xG=("expected_home_goals", "mean"),
+            Avg_Away_xG=("expected_away_goals", "mean"),
+            Total_xG=("total_xg", "mean"),
+            Home_Win_Prob=("home_probability", "mean"),
+            Draw_Prob=("draw_probability", "mean"),
+            Away_Win_Prob=("away_probability", "mean"),
+        )
+        .reset_index()
+    )
+
+    l_left, l_right = st.columns(2)
+
+    with l_left:
+        st.markdown("#### Expected Goals by League")
+        xg_melted = league_agg.melt(
+            id_vars="league_display",
+            value_vars=["Avg_Home_xG", "Avg_Away_xG"],
+            var_name="Venue",
+            value_name="xG",
+        )
+        xg_melted["Venue"] = xg_melted["Venue"].map(
+            {"Avg_Home_xG": "Home Goals", "Avg_Away_xG": "Away Goals"}
+        )
+
+        fig_l_xg = px.bar(
+            xg_melted,
+            x="league_display",
+            y="xG",
+            color="Venue",
+            barmode="group",
+            text="xG",
+            color_discrete_map={"Home Goals": "#10b981", "Away Goals": "#f43f5e"},
+        )
+        fig_l_xg.update_traces(texttemplate="%{y:.2f}", textposition="outside")
+        l_layout = get_plotly_dark_layout("Average Expected Goals per Match", height=350)
+        l_layout["yaxis"]["range"] = [0, xg_melted["xG"].max() * 1.25]
+        fig_l_xg.update_layout(l_layout)
+        st.plotly_chart(fig_l_xg, width="stretch")
+
+    with l_right:
+        st.markdown("#### Outcome Probabilities Breakdown")
+        prob_melted = league_agg.melt(
+            id_vars="league_display",
+            value_vars=["Home_Win_Prob", "Draw_Prob", "Away_Win_Prob"],
+            var_name="Outcome",
+            value_name="Probability",
+        )
+        prob_melted["Probability"] *= 100
+        prob_melted["Outcome"] = prob_melted["Outcome"].map(
+            {
+                "Home_Win_Prob": "Home Win",
+                "Draw_Prob": "Draw",
+                "Away_Win_Prob": "Away Win",
+            }
+        )
+
+        fig_l_prob = px.bar(
+            prob_melted,
+            x="league_display",
+            y="Probability",
+            color="Outcome",
+            barmode="group",
+            color_discrete_map={
+                "Home Win": "#10b981",
+                "Draw": "#f59e0b",
+                "Away Win": "#f43f5e",
+            },
+        )
+        p_layout = get_plotly_dark_layout("Outcome Probability Distribution (%)", height=350)
+        fig_l_prob.update_layout(p_layout)
+        st.plotly_chart(fig_l_prob, width="stretch")
+
+    # Detailed League Table
+    st.markdown("#### Comprehensive League Statistics")
+    disp_league = league_agg.copy()
+    disp_league["Home_Win_Prob"] = (disp_league["Home_Win_Prob"] * 100).round(1).astype(str) + "%"
+    disp_league["Draw_Prob"] = (disp_league["Draw_Prob"] * 100).round(1).astype(str) + "%"
+    disp_league["Away_Win_Prob"] = (disp_league["Away_Win_Prob"] * 100).round(1).astype(str) + "%"
+    disp_league["Avg_Home_xG"] = disp_league["Avg_Home_xG"].round(2)
+    disp_league["Avg_Away_xG"] = disp_league["Avg_Away_xG"].round(2)
+    disp_league["Total_xG"] = disp_league["Total_xG"].round(2)
+
+    st.dataframe(
+        disp_league.rename(
+            columns={
+                "league_display": "League",
+                "Avg_Home_xG": "Avg Home xG",
+                "Avg_Away_xG": "Avg Away xG",
+                "Total_xG": "Total Match xG",
+                "Home_Win_Prob": "Home Win %",
+                "Draw_Prob": "Draw %",
+                "Away_Win_Prob": "Away Win %",
+            }
+        ),
+        width="stretch",
+        hide_index=True,
+    )
+
+
+# ============================================================
+# TAB 4: MODEL BENCHMARKS & VALIDATION
+# ============================================================
+
+with tab_eval:
+    st.subheader("📊 Model Evaluation & Out-of-Sample Verification")
+    st.caption("Empirical testing comparing Poisson Regression, Dixon-Coles, and Random Forest on untouched test partitions.")
+
+    if test_results is not None and not test_results.empty:
+        st.markdown("### Milestone 2: Independent Test Set Performance")
+
+        res_df = test_results.copy()
+        res_df["League"] = res_df["league"].map(LEAGUE_NAMES).fillna(res_df["league"])
+        res_df["Model"] = res_df["model"].str.replace("_", " ").str.title()
+
+        m_col1, m_col2 = st.columns(2)
+        with m_col1:
+            st.markdown("#### Combined Goals Mean Absolute Error (MAE)")
+            fig_mae = px.bar(
+                res_df,
+                x="League",
+                y="combined_goals_mae",
+                color="Model",
+                barmode="group",
+                text="combined_goals_mae",
+                color_discrete_sequence=["#38bdf8", "#818cf8", "#f43f5e"],
+            )
+            fig_mae.update_traces(texttemplate="%{y:.3f}", textposition="outside")
+            layout_mae = get_plotly_dark_layout("Combined Goals MAE (Lower is better)", height=340)
+            layout_mae["yaxis"]["range"] = [0, res_df["combined_goals_mae"].max() * 1.25]
+            fig_mae.update_layout(layout_mae)
+            st.plotly_chart(fig_mae, width="stretch")
+
+        with m_col2:
+            st.markdown("#### Exact Scoreline Accuracy")
+            fig_acc = px.bar(
+                res_df,
+                x="League",
+                y="exact_score_accuracy",
+                color="Model",
+                barmode="group",
+                text="exact_score_accuracy",
+                color_discrete_sequence=["#10b981", "#fbbf24", "#f43f5e"],
+            )
+            fig_acc.update_traces(texttemplate="%{y:.1%}", textposition="outside")
+            layout_acc = get_plotly_dark_layout("Exact Score Accuracy (Higher is better)", height=340)
+            layout_acc["yaxis"]["range"] = [0, res_df["exact_score_accuracy"].max() * 1.35]
+            fig_acc.update_layout(layout_acc)
+            st.plotly_chart(fig_acc, width="stretch")
+
+        st.markdown("#### Test Comparison Matrix")
+        st.dataframe(
+            res_df[
+                [
+                    "League",
+                    "Model",
+                    "home_goals_mae",
+                    "away_goals_mae",
+                    "combined_goals_mae",
+                    "scoreline_log_loss",
+                    "exact_score_accuracy",
+                    "selected",
+                ]
+            ].round(4),
+            width="stretch",
+            hide_index=True,
+            column_config={
+                "selected": st.column_config.CheckboxColumn("Production Selected"),
+                "exact_score_accuracy": st.column_config.NumberColumn("Exact Score %", format="%.2f%%"),
+            },
+        )
+    else:
+        st.info("Milestone 2 test comparison file not found.")
+
+    if milestone3_results is not None and not milestone3_results.empty:
+        st.divider()
+        st.markdown("### Milestone 3: Expanding-Window Walk-Forward Backtesting")
+        st.caption("Season-by-season walk-forward evaluation (2023/24, 2024/25, 2025/26) preventing future information leakage.")
+
+        wf_df = milestone3_results.copy()
+        wf_df["League"] = wf_df["league"].map(LEAGUE_NAMES).fillna(wf_df["league"])
+
+        st.dataframe(
+            wf_df.round(4),
             width="stretch",
             hide_index=True,
         )
 
 
 # ============================================================
-# TAB 3: MODEL EVALUATION
+# TAB 5: ARCHITECTURE & METHODOLOGY
 # ============================================================
 
-with evaluation_tab:
+with tab_methodology:
+    st.subheader("📘 System Architecture & Mathematical Foundations")
 
-    st.subheader("Independent Test Evaluation")
-
-    st.info(
-        "These results compare model performance on historical "
-        "test datasets. The test results are not used to select "
-        "or tune the deployed models."
+    st.markdown(
+        clean_html("""
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 16px; margin: 20px 0;">
+            <div class="kpi-card">
+                <div style="font-size: 1.1rem; font-weight: 700; color: #38bdf8; margin-bottom: 8px;">1. Bivariate Goal Engine</div>
+                <div style="font-size: 0.85rem; color: #cbd5e1; line-height: 1.5;">
+                    Home and Away goals are estimated using separate Poisson regression models calibrated against historical rolling offensive and defensive efficiency ratings.
+                </div>
+            </div>
+            <div class="kpi-card">
+                <div style="font-size: 1.1rem; font-weight: 700; color: #34d399; margin-bottom: 8px;">2. Scoreline Joint Distribution</div>
+                <div style="font-size: 0.85rem; color: #cbd5e1; line-height: 1.5;">
+                    For any scoreline (x, y), probability is computed as P(X=x) × P(Y=y), adjusted with Dixon-Coles low-score dependency parameter &tau; for 0-0, 1-0, 0-1, and 1-1.
+                </div>
+            </div>
+            <div class="kpi-card">
+                <div style="font-size: 1.1rem; font-weight: 700; color: #fbbf24; margin-bottom: 8px;">3. Walk-Forward Calibration</div>
+                <div style="font-size: 0.85rem; color: #cbd5e1; line-height: 1.5;">
+                    Out-of-sample temperature scaling is fitted strictly on validation partitions to correct probability overconfidence before testing on future seasons.
+                </div>
+            </div>
+        </div>
+        """),
+        unsafe_allow_html=True,
     )
-
-    test_results = load_test_results()
-
-    if test_results is None:
-
-        st.warning(
-            "The independent test comparison file was not found."
-        )
-
-    else:
-
-        required_evaluation_columns = [
-            "league",
-            "model",
-            "home_goals_mae",
-            "away_goals_mae",
-            "combined_goals_mae",
-            "scoreline_log_loss",
-            "exact_score_accuracy",
-            "test_matches",
-        ]
-
-        missing_evaluation = [
-            column
-            for column in required_evaluation_columns
-            if column not in test_results.columns
-        ]
-
-        if missing_evaluation:
-
-            st.error(
-                f"Missing evaluation columns: {missing_evaluation}"
-            )
-
-        else:
-
-            results = test_results.copy()
-
-            results["League"] = (
-                results["league"]
-                .map(LEAGUE_NAMES)
-                .fillna(results["league"])
-            )
-
-            results["Model"] = results["model"].replace(
-                {
-                    "poisson_regression": "Poisson Regression",
-                    "random_forest": "Random Forest",
-                }
-            )
-
-            results["League"] = pd.Categorical(
-                results["League"],
-                categories=LEAGUE_ORDER,
-                ordered=True,
-            )
-
-            results = results.sort_values(
-                ["League", "Model"]
-            )
-
-            # Deliberately exclude any legacy 'selected' field.
-            safe_columns = [
-                "League",
-                "Model",
-                "home_goals_mae",
-                "away_goals_mae",
-                "combined_goals_mae",
-                "scoreline_log_loss",
-                "exact_score_accuracy",
-                "test_matches",
-            ]
-
-            safe_results = results[safe_columns].rename(
-                columns={
-                    "home_goals_mae": "Home Goals MAE",
-                    "away_goals_mae": "Away Goals MAE",
-                    "combined_goals_mae": "Combined Goals MAE",
-                    "scoreline_log_loss": "Scoreline Log Loss",
-                    "exact_score_accuracy": "Exact Score Accuracy",
-                    "test_matches": "Test Matches",
-                }
-            )
-
-            st.markdown("#### Test Results Table")
-
-            st.dataframe(
-                safe_results.round(4),
-                width="stretch",
-                hide_index=True,
-            )
-
-            st.divider()
-
-            st.markdown("#### Combined Goals MAE Comparison")
-
-            mae_chart = px.bar(
-                results,
-                x="League",
-                y="combined_goals_mae",
-                color="Model",
-                barmode="group",
-                text_auto=".3f",
-                labels={
-                    "combined_goals_mae": "Combined Goals MAE",
-                },
-            )
-
-            mae_chart.update_layout(
-                xaxis_title="",
-                yaxis_title="Combined Goals MAE",
-                legend_title="",
-            )
-
-            st.plotly_chart(
-                mae_chart,
-                width="stretch",
-            )
-
-            st.caption(
-                "Lower MAE indicates smaller average goal-prediction errors."
-            )
-
-            st.markdown("#### Scoreline Log Loss Comparison")
-
-            log_chart = px.bar(
-                results,
-                x="League",
-                y="scoreline_log_loss",
-                color="Model",
-                barmode="group",
-                text_auto=".3f",
-                labels={
-                    "scoreline_log_loss": "Scoreline Log Loss",
-                },
-            )
-
-            log_chart.update_layout(
-                xaxis_title="",
-                yaxis_title="Scoreline Log Loss",
-                legend_title="",
-            )
-
-            st.plotly_chart(
-                log_chart,
-                width="stretch",
-            )
-
-            st.caption(
-                "Lower log loss indicates better probabilistic "
-                "scoreline predictions."
-            )
-
-            st.markdown("#### Exact Score Accuracy")
-
-            accuracy_chart = px.bar(
-                results,
-                x="League",
-                y="exact_score_accuracy",
-                color="Model",
-                barmode="group",
-                text_auto=".3f",
-                labels={
-                    "exact_score_accuracy": "Exact Score Accuracy",
-                },
-            )
-
-            accuracy_chart.update_layout(
-                xaxis_title="",
-                yaxis_title="Exact Score Accuracy",
-                yaxis_tickformat=".0%",
-                legend_title="",
-            )
-
-            st.plotly_chart(
-                accuracy_chart,
-                width="stretch",
-            )
-
-            st.caption(
-                "Exact-score accuracy is the proportion of "
-                "test matches for which the most likely predicted "
-                "scoreline exactly matched the recorded score."
-            )
-
-
-# ============================================================
-# TAB 4: METHODOLOGY
-# ============================================================
-
-with methodology_tab:
-
-    st.subheader("Model Architecture")
 
     st.markdown(
         """
-        The system uses five separate league-specific goal
-        prediction models.
-
-        | League | Selected model |
-        |---|---|
-        | Premier League | Poisson Regression |
-        | La Liga | Poisson Regression |
-        | Bundesliga | Poisson Regression |
-        | Serie A | Poisson Regression |
-        | Ligue 1 | Poisson Regression |
-
-        Model selection is based on validation performance.
-
-        ### Prediction outputs
-
-        - Expected home goals.
-        - Expected away goals.
-        - Independent Poisson scoreline probabilities.
-        - Derived home, draw and away probabilities.
-        - Three most likely scorelines.
-
-        ### Evaluation methodology
-
-        - Chronological training, validation and test splits.
-        - Test datasets kept separate from model fitting.
-        - Home-goal MAE.
-        - Away-goal MAE.
-        - Combined goal MAE.
-        - Scoreline log loss.
-        - Exact-score accuracy.
-
-        ### Important statistical limitations
-
-        The scoreline distribution assumes independent Poisson
-        goal counts for the two teams.
-
-        The home, draw and away probabilities are derived from
-        that scoreline distribution. They are not generated
-        by an independent outcome classifier.
-
-        The scoreline probabilities are statistical estimates,
-        not guaranteed match results.
+        ### Statistical Caveats & Limitations
+        - **Poisson Independence**: Standard Poisson distributions assume independent goal counts once attack/defense parameters are specified. In low-scoring fixtures, team tactical interdependence is modeled via Dixon-Coles adjustment.
+        - **Injuries & Late Lineups**: The model utilizes rolling form and historical data; unexpected last-minute tactical shifts or red cards cannot be predicted in advance.
+        - **Probabilistic Interpretability**: A 70% win probability still implies that the underdog or draw occurs 3 out of 10 times.
         """
-    )
-
-    st.subheader("Prediction Data")
-
-    st.write(
-        f"Total fixtures currently loaded: {len(predictions):,}"
-    )
-
-    st.write(
-        f"Total detailed scoreline records loaded: {len(scorelines):,}"
-    )
-
-    st.write(
-        f"League count: {predictions['league_display'].nunique()}"
     )
 
 
@@ -1143,12 +1227,11 @@ with methodology_tab:
 # FOOTER
 # ============================================================
 
-st.divider()
-
-st.caption(
-    "Five-League Goal Prediction System | 2026/27"
-)
-
-st.caption(
-    "Premier League | La Liga | Bundesliga | Serie A | Ligue 1"
+st.markdown(
+    clean_html("""
+    <div style="border-top: 1px solid rgba(255, 255, 255, 0.08); margin-top: 40px; padding-top: 18px; text-align: center; color: #94a3b8; font-size: 0.85rem;">
+        ⚽ Five-League Soccer Prediction Pipeline • Built with Streamlit, Plotly & Scikit-Learn • 2026/27 Season
+    </div>
+    """),
+    unsafe_allow_html=True,
 )

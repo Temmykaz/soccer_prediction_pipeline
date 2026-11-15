@@ -1,0 +1,27 @@
+league,comparison,team_name
+La Liga,historical_only,Girona
+La Liga,historical_only,Mallorca
+La Liga,historical_only,Real Oviedo
+La Liga,current_only,La Coruna
+La Liga,current_only,Malaga
+La Liga,current_only,Santander
+La Liga,summary,historical=20; current=20; matched=17; aliases=7
+Serie A,historical_only,Cremonese
+Serie A,historical_only,Pisa
+Serie A,historical_only,Verona
+Serie A,current_only,Frosinone
+Serie A,current_only,Monza
+Serie A,current_only,Venezia
+Serie A,summary,historical=20; current=20; matched=17; aliases=2
+Bundesliga,historical_only,FC Heidenheim
+Bundesliga,historical_only,St. Pauli
+Bundesliga,historical_only,Wolfsburg
+Bundesliga,current_only,Paderborn
+Bundesliga,current_only,SV 07 Elversberg
+Bundesliga,current_only,Schalke 04
+Bundesliga,summary,historical=18; current=18; matched=15; aliases=9
+Ligue 1,historical_only,Metz
+Ligue 1,historical_only,Nantes
+Ligue 1,current_only,Le Mans FC
+Ligue 1,current_only,Troyes
+Ligue 1,summary,historical=18; current=18; matched=16; aliases=1

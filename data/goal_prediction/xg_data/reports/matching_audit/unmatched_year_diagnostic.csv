@@ -1,0 +1,17 @@
+league,split,year,unmatched_fixtures
+bundesliga,goal_test.csv,2026,81
+epl,goal_test.csv,2024,144
+epl,goal_test.csv,2025,168
+epl,goal_test.csv,2026,87
+epl,goal_train.csv,2017,78
+epl,goal_train.csv,2018,136
+epl,goal_train.csv,2019,138
+epl,goal_train.csv,2020,135
+epl,goal_train.csv,2021,171
+epl,goal_train.csv,2022,2
+epl,goal_validation.csv,2022,142
+epl,goal_validation.csv,2023,185
+epl,goal_validation.csv,2024,24
+laliga,goal_test.csv,2026,119
+ligue_1,goal_test.csv,2026,90
+serie_a,goal_test.csv,2026,110

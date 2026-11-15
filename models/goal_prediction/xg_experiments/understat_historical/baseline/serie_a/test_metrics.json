@@ -1,0 +1,19 @@
+{
+    "league": "serie_a",
+    "variant": "baseline",
+    "selected_model": "poisson_regression",
+    "selection_metric": "validation_combined_goals_mae",
+    "validation_combined_goals_mae": 0.8741088744175368,
+    "split": "test",
+    "feature_count": 30,
+    "home_goals_mae": 0.8658938222404561,
+    "away_goals_mae": 0.8298875630809764,
+    "combined_goals_mae": 0.8478906926607163,
+    "home_goals_rmse": 1.0789659968405978,
+    "away_goals_rmse": 1.0282043726655303,
+    "combined_goals_rmse": 1.0538908516318806,
+    "home_poisson_deviance": 1.0730557322477092,
+    "away_poisson_deviance": 1.0726622282127862,
+    "combined_poisson_deviance": 1.0728589802302477,
+    "matches": 651
+}

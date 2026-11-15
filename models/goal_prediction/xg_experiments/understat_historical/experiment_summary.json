@@ -1,0 +1,24 @@
+{
+    "experiment": "historical_understat_xg",
+    "leagues": [
+        "epl",
+        "laliga",
+        "bundesliga",
+        "serie_a",
+        "ligue_1"
+    ],
+    "variants": [
+        "baseline",
+        "team_xg",
+        "team_venue_xg"
+    ],
+    "models": [
+        "poisson_regression",
+        "random_forest"
+    ],
+    "validation_model_selection": "minimum combined goals MAE",
+    "test_used_for_model_selection": false,
+    "validation_runs": 30,
+    "final_test_runs": 15,
+    "results_directory": "C:\\Users\\HP\\Desktop\\soccer_prediction_pipeline_milestone1\\soccer_prediction_pipeline\\models\\goal_prediction\\xg_experiments\\understat_historical"
+}

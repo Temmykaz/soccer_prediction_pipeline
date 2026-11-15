@@ -1,0 +1,816 @@
+{
+  "provider": "Understat",
+  "series": "understat-locations-through-2025-26",
+  "seasons": [
+    {
+      "league": "epl",
+      "season": 2017,
+      "page": "epl/2017/index.html",
+      "locations": "epl/2017/locations.json",
+      "downloads": {
+        "fixtures.csv": "epl/2017/fixtures.csv",
+        "shots.csv": "epl/2017/shots.csv",
+        "appearances.csv": "epl/2017/appearances.csv",
+        "standings.csv": "epl/2017/standings.csv",
+        "players.csv": "epl/2017/players.csv",
+        "details.zip": "epl/2017/details.zip"
+      },
+      "fixtures": 380,
+      "maps": 380,
+      "shots": 9287,
+      "players": 515
+    },
+    {
+      "league": "epl",
+      "season": 2018,
+      "page": "epl/2018/index.html",
+      "locations": "epl/2018/locations.json",
+      "downloads": {
+        "fixtures.csv": "epl/2018/fixtures.csv",
+        "shots.csv": "epl/2018/shots.csv",
+        "appearances.csv": "epl/2018/appearances.csv",
+        "standings.csv": "epl/2018/standings.csv",
+        "players.csv": "epl/2018/players.csv",
+        "details.zip": "epl/2018/details.zip"
+      },
+      "fixtures": 380,
+      "maps": 380,
+      "shots": 9661,
+      "players": 505
+    },
+    {
+      "league": "epl",
+      "season": 2019,
+      "page": "epl/2019/index.html",
+      "locations": "epl/2019/locations.json",
+      "downloads": {
+        "fixtures.csv": "epl/2019/fixtures.csv",
+        "shots.csv": "epl/2019/shots.csv",
+        "appearances.csv": "epl/2019/appearances.csv",
+        "standings.csv": "epl/2019/standings.csv",
+        "players.csv": "epl/2019/players.csv",
+        "details.zip": "epl/2019/details.zip"
+      },
+      "fixtures": 380,
+      "maps": 380,
+      "shots": 9427,
+      "players": 515
+    },
+    {
+      "league": "epl",
+      "season": 2020,
+      "page": "epl/2020/index.html",
+      "locations": "epl/2020/locations.json",
+      "downloads": {
+        "fixtures.csv": "epl/2020/fixtures.csv",
+        "shots.csv": "epl/2020/shots.csv",
+        "appearances.csv": "epl/2020/appearances.csv",
+        "standings.csv": "epl/2020/standings.csv",
+        "players.csv": "epl/2020/players.csv",
+        "details.zip": "epl/2020/details.zip"
+      },
+      "fixtures": 380,
+      "maps": 380,
+      "shots": 9235,
+      "players": 524
+    },
+    {
+      "league": "epl",
+      "season": 2021,
+      "page": "epl/2021/index.html",
+      "locations": "epl/2021/locations.json",
+      "downloads": {
+        "fixtures.csv": "epl/2021/fixtures.csv",
+        "shots.csv": "epl/2021/shots.csv",
+        "appearances.csv": "epl/2021/appearances.csv",
+        "standings.csv": "epl/2021/standings.csv",
+        "players.csv": "epl/2021/players.csv",
+        "details.zip": "epl/2021/details.zip"
+      },
+      "fixtures": 380,
+      "maps": 380,
+      "shots": 9775,
+      "players": 537
+    },
+    {
+      "league": "epl",
+      "season": 2022,
+      "page": "epl/2022/index.html",
+      "locations": "epl/2022/locations.json",
+      "downloads": {
+        "fixtures.csv": "epl/2022/fixtures.csv",
+        "shots.csv": "epl/2022/shots.csv",
+        "appearances.csv": "epl/2022/appearances.csv",
+        "standings.csv": "epl/2022/standings.csv",
+        "players.csv": "epl/2022/players.csv",
+        "details.zip": "epl/2022/details.zip"
+      },
+      "fixtures": 380,
+      "maps": 380,
+      "shots": 9644,
+      "players": 554
+    },
+    {
+      "league": "epl",
+      "season": 2023,
+      "page": "epl/2023/index.html",
+      "locations": "epl/2023/locations.json",
+      "downloads": {
+        "fixtures.csv": "epl/2023/fixtures.csv",
+        "shots.csv": "epl/2023/shots.csv",
+        "appearances.csv": "epl/2023/appearances.csv",
+        "standings.csv": "epl/2023/standings.csv",
+        "players.csv": "epl/2023/players.csv",
+        "details.zip": "epl/2023/details.zip"
+      },
+      "fixtures": 380,
+      "maps": 380,
+      "shots": 10524,
+      "players": 570
+    },
+    {
+      "league": "epl",
+      "season": 2024,
+      "page": "epl/2024/index.html",
+      "locations": "epl/2024/locations.json",
+      "downloads": {
+        "fixtures.csv": "epl/2024/fixtures.csv",
+        "shots.csv": "epl/2024/shots.csv",
+        "appearances.csv": "epl/2024/appearances.csv",
+        "standings.csv": "epl/2024/standings.csv",
+        "players.csv": "epl/2024/players.csv",
+        "details.zip": "epl/2024/details.zip"
+      },
+      "fixtures": 380,
+      "maps": 380,
+      "shots": 9878,
+      "players": 562
+    },
+    {
+      "league": "epl",
+      "season": 2025,
+      "page": "epl/2025/index.html",
+      "locations": "epl/2025/locations.json",
+      "downloads": {
+        "fixtures.csv": "epl/2025/fixtures.csv",
+        "shots.csv": "epl/2025/shots.csv",
+        "appearances.csv": "epl/2025/appearances.csv",
+        "standings.csv": "epl/2025/standings.csv",
+        "players.csv": "epl/2025/players.csv",
+        "details.zip": "epl/2025/details.zip"
+      },
+      "fixtures": 380,
+      "maps": 380,
+      "shots": 9524,
+      "players": 537
+    },
+    {
+      "league": "la-liga",
+      "season": 2017,
+      "page": "la-liga/2017/index.html",
+      "locations": "la-liga/2017/locations.json",
+      "downloads": {
+        "fixtures.csv": "la-liga/2017/fixtures.csv",
+        "shots.csv": "la-liga/2017/shots.csv",
+        "appearances.csv": "la-liga/2017/appearances.csv",
+        "standings.csv": "la-liga/2017/standings.csv",
+        "players.csv": "la-liga/2017/players.csv",
+        "details.zip": "la-liga/2017/details.zip"
+      },
+      "fixtures": 380,
+      "maps": 380,
+      "shots": 9174,
+      "players": 557
+    },
+    {
+      "league": "la-liga",
+      "season": 2018,
+      "page": "la-liga/2018/index.html",
+      "locations": "la-liga/2018/locations.json",
+      "downloads": {
+        "fixtures.csv": "la-liga/2018/fixtures.csv",
+        "shots.csv": "la-liga/2018/shots.csv",
+        "appearances.csv": "la-liga/2018/appearances.csv",
+        "standings.csv": "la-liga/2018/standings.csv",
+        "players.csv": "la-liga/2018/players.csv",
+        "details.zip": "la-liga/2018/details.zip"
+      },
+      "fixtures": 380,
+      "maps": 380,
+      "shots": 9273,
+      "players": 531
+    },
+    {
+      "league": "la-liga",
+      "season": 2019,
+      "page": "la-liga/2019/index.html",
+      "locations": "la-liga/2019/locations.json",
+      "downloads": {
+        "fixtures.csv": "la-liga/2019/fixtures.csv",
+        "shots.csv": "la-liga/2019/shots.csv",
+        "appearances.csv": "la-liga/2019/appearances.csv",
+        "standings.csv": "la-liga/2019/standings.csv",
+        "players.csv": "la-liga/2019/players.csv",
+        "details.zip": "la-liga/2019/details.zip"
+      },
+      "fixtures": 380,
+      "maps": 380,
+      "shots": 8604,
+      "players": 556
+    },
+    {
+      "league": "la-liga",
+      "season": 2020,
+      "page": "la-liga/2020/index.html",
+      "locations": "la-liga/2020/locations.json",
+      "downloads": {
+        "fixtures.csv": "la-liga/2020/fixtures.csv",
+        "shots.csv": "la-liga/2020/shots.csv",
+        "appearances.csv": "la-liga/2020/appearances.csv",
+        "standings.csv": "la-liga/2020/standings.csv",
+        "players.csv": "la-liga/2020/players.csv",
+        "details.zip": "la-liga/2020/details.zip"
+      },
+      "fixtures": 380,
+      "maps": 380,
+      "shots": 8132,
+      "players": 570
+    },
+    {
+      "league": "la-liga",
+      "season": 2021,
+      "page": "la-liga/2021/index.html",
+      "locations": "la-liga/2021/locations.json",
+      "downloads": {
+        "fixtures.csv": "la-liga/2021/fixtures.csv",
+        "shots.csv": "la-liga/2021/shots.csv",
+        "appearances.csv": "la-liga/2021/appearances.csv",
+        "standings.csv": "la-liga/2021/standings.csv",
+        "players.csv": "la-liga/2021/players.csv",
+        "details.zip": "la-liga/2021/details.zip"
+      },
+      "fixtures": 380,
+      "maps": 380,
+      "shots": 8977,
+      "players": 603
+    },
+    {
+      "league": "la-liga",
+      "season": 2022,
+      "page": "la-liga/2022/index.html",
+      "locations": "la-liga/2022/locations.json",
+      "downloads": {
+        "fixtures.csv": "la-liga/2022/fixtures.csv",
+        "shots.csv": "la-liga/2022/shots.csv",
+        "appearances.csv": "la-liga/2022/appearances.csv",
+        "standings.csv": "la-liga/2022/standings.csv",
+        "players.csv": "la-liga/2022/players.csv",
+        "details.zip": "la-liga/2022/details.zip"
+      },
+      "fixtures": 380,
+      "maps": 380,
+      "shots": 9374,
+      "players": 584
+    },
+    {
+      "league": "la-liga",
+      "season": 2023,
+      "page": "la-liga/2023/index.html",
+      "locations": "la-liga/2023/locations.json",
+      "downloads": {
+        "fixtures.csv": "la-liga/2023/fixtures.csv",
+        "shots.csv": "la-liga/2023/shots.csv",
+        "appearances.csv": "la-liga/2023/appearances.csv",
+        "standings.csv": "la-liga/2023/standings.csv",
+        "players.csv": "la-liga/2023/players.csv",
+        "details.zip": "la-liga/2023/details.zip"
+      },
+      "fixtures": 380,
+      "maps": 380,
+      "shots": 9311,
+      "players": 598
+    },
+    {
+      "league": "la-liga",
+      "season": 2024,
+      "page": "la-liga/2024/index.html",
+      "locations": "la-liga/2024/locations.json",
+      "downloads": {
+        "fixtures.csv": "la-liga/2024/fixtures.csv",
+        "shots.csv": "la-liga/2024/shots.csv",
+        "appearances.csv": "la-liga/2024/appearances.csv",
+        "standings.csv": "la-liga/2024/standings.csv",
+        "players.csv": "la-liga/2024/players.csv",
+        "details.zip": "la-liga/2024/details.zip"
+      },
+      "fixtures": 380,
+      "maps": 380,
+      "shots": 9056,
+      "players": 590
+    },
+    {
+      "league": "la-liga",
+      "season": 2025,
+      "page": "la-liga/2025/index.html",
+      "locations": "la-liga/2025/locations.json",
+      "downloads": {
+        "fixtures.csv": "la-liga/2025/fixtures.csv",
+        "shots.csv": "la-liga/2025/shots.csv",
+        "appearances.csv": "la-liga/2025/appearances.csv",
+        "standings.csv": "la-liga/2025/standings.csv",
+        "players.csv": "la-liga/2025/players.csv",
+        "details.zip": "la-liga/2025/details.zip"
+      },
+      "fixtures": 380,
+      "maps": 380,
+      "shots": 9500,
+      "players": 600
+    },
+    {
+      "league": "bundesliga",
+      "season": 2017,
+      "page": "bundesliga/2017/index.html",
+      "locations": "bundesliga/2017/locations.json",
+      "downloads": {
+        "fixtures.csv": "bundesliga/2017/fixtures.csv",
+        "shots.csv": "bundesliga/2017/shots.csv",
+        "appearances.csv": "bundesliga/2017/appearances.csv",
+        "standings.csv": "bundesliga/2017/standings.csv",
+        "players.csv": "bundesliga/2017/players.csv",
+        "details.zip": "bundesliga/2017/details.zip"
+      },
+      "fixtures": 306,
+      "maps": 306,
+      "shots": 7737,
+      "players": 472
+    },
+    {
+      "league": "bundesliga",
+      "season": 2018,
+      "page": "bundesliga/2018/index.html",
+      "locations": "bundesliga/2018/locations.json",
+      "downloads": {
+        "fixtures.csv": "bundesliga/2018/fixtures.csv",
+        "shots.csv": "bundesliga/2018/shots.csv",
+        "appearances.csv": "bundesliga/2018/appearances.csv",
+        "standings.csv": "bundesliga/2018/standings.csv",
+        "players.csv": "bundesliga/2018/players.csv",
+        "details.zip": "bundesliga/2018/details.zip"
+      },
+      "fixtures": 306,
+      "maps": 306,
+      "shots": 8264,
+      "players": 468
+    },
+    {
+      "league": "bundesliga",
+      "season": 2019,
+      "page": "bundesliga/2019/index.html",
+      "locations": "bundesliga/2019/locations.json",
+      "downloads": {
+        "fixtures.csv": "bundesliga/2019/fixtures.csv",
+        "shots.csv": "bundesliga/2019/shots.csv",
+        "appearances.csv": "bundesliga/2019/appearances.csv",
+        "standings.csv": "bundesliga/2019/standings.csv",
+        "players.csv": "bundesliga/2019/players.csv",
+        "details.zip": "bundesliga/2019/details.zip"
+      },
+      "fixtures": 306,
+      "maps": 306,
+      "shots": 8148,
+      "players": 487
+    },
+    {
+      "league": "bundesliga",
+      "season": 2020,
+      "page": "bundesliga/2020/index.html",
+      "locations": "bundesliga/2020/locations.json",
+      "downloads": {
+        "fixtures.csv": "bundesliga/2020/fixtures.csv",
+        "shots.csv": "bundesliga/2020/shots.csv",
+        "appearances.csv": "bundesliga/2020/appearances.csv",
+        "standings.csv": "bundesliga/2020/standings.csv",
+        "players.csv": "bundesliga/2020/players.csv",
+        "details.zip": "bundesliga/2020/details.zip"
+      },
+      "fixtures": 306,
+      "maps": 306,
+      "shots": 7590,
+      "players": 496
+    },
+    {
+      "league": "bundesliga",
+      "season": 2021,
+      "page": "bundesliga/2021/index.html",
+      "locations": "bundesliga/2021/locations.json",
+      "downloads": {
+        "fixtures.csv": "bundesliga/2021/fixtures.csv",
+        "shots.csv": "bundesliga/2021/shots.csv",
+        "appearances.csv": "bundesliga/2021/appearances.csv",
+        "standings.csv": "bundesliga/2021/standings.csv",
+        "players.csv": "bundesliga/2021/players.csv",
+        "details.zip": "bundesliga/2021/details.zip"
+      },
+      "fixtures": 306,
+      "maps": 306,
+      "shots": 7949,
+      "players": 511
+    },
+    {
+      "league": "bundesliga",
+      "season": 2022,
+      "page": "bundesliga/2022/index.html",
+      "locations": "bundesliga/2022/locations.json",
+      "downloads": {
+        "fixtures.csv": "bundesliga/2022/fixtures.csv",
+        "shots.csv": "bundesliga/2022/shots.csv",
+        "appearances.csv": "bundesliga/2022/appearances.csv",
+        "standings.csv": "bundesliga/2022/standings.csv",
+        "players.csv": "bundesliga/2022/players.csv",
+        "details.zip": "bundesliga/2022/details.zip"
+      },
+      "fixtures": 306,
+      "maps": 306,
+      "shots": 7815,
+      "players": 506
+    },
+    {
+      "league": "bundesliga",
+      "season": 2023,
+      "page": "bundesliga/2023/index.html",
+      "locations": "bundesliga/2023/locations.json",
+      "downloads": {
+        "fixtures.csv": "bundesliga/2023/fixtures.csv",
+        "shots.csv": "bundesliga/2023/shots.csv",
+        "appearances.csv": "bundesliga/2023/appearances.csv",
+        "standings.csv": "bundesliga/2023/standings.csv",
+        "players.csv": "bundesliga/2023/players.csv",
+        "details.zip": "bundesliga/2023/details.zip"
+      },
+      "fixtures": 306,
+      "maps": 306,
+      "shots": 8506,
+      "players": 494
+    },
+    {
+      "league": "bundesliga",
+      "season": 2024,
+      "page": "bundesliga/2024/index.html",
+      "locations": "bundesliga/2024/locations.json",
+      "downloads": {
+        "fixtures.csv": "bundesliga/2024/fixtures.csv",
+        "shots.csv": "bundesliga/2024/shots.csv",
+        "appearances.csv": "bundesliga/2024/appearances.csv",
+        "standings.csv": "bundesliga/2024/standings.csv",
+        "players.csv": "bundesliga/2024/players.csv",
+        "details.zip": "bundesliga/2024/details.zip"
+      },
+      "fixtures": 306,
+      "maps": 305,
+      "shots": 7944,
+      "players": 481
+    },
+    {
+      "league": "bundesliga",
+      "season": 2025,
+      "page": "bundesliga/2025/index.html",
+      "locations": "bundesliga/2025/locations.json",
+      "downloads": {
+        "fixtures.csv": "bundesliga/2025/fixtures.csv",
+        "shots.csv": "bundesliga/2025/shots.csv",
+        "appearances.csv": "bundesliga/2025/appearances.csv",
+        "standings.csv": "bundesliga/2025/standings.csv",
+        "players.csv": "bundesliga/2025/players.csv",
+        "details.zip": "bundesliga/2025/details.zip"
+      },
+      "fixtures": 306,
+      "maps": 306,
+      "shots": 8124,
+      "players": 499
+    },
+    {
+      "league": "serie-a",
+      "season": 2017,
+      "page": "serie-a/2017/index.html",
+      "locations": "serie-a/2017/locations.json",
+      "downloads": {
+        "fixtures.csv": "serie-a/2017/fixtures.csv",
+        "shots.csv": "serie-a/2017/shots.csv",
+        "appearances.csv": "serie-a/2017/appearances.csv",
+        "standings.csv": "serie-a/2017/standings.csv",
+        "players.csv": "serie-a/2017/players.csv",
+        "details.zip": "serie-a/2017/details.zip"
+      },
+      "fixtures": 380,
+      "maps": 380,
+      "shots": 9794,
+      "players": 533
+    },
+    {
+      "league": "serie-a",
+      "season": 2018,
+      "page": "serie-a/2018/index.html",
+      "locations": "serie-a/2018/locations.json",
+      "downloads": {
+        "fixtures.csv": "serie-a/2018/fixtures.csv",
+        "shots.csv": "serie-a/2018/shots.csv",
+        "appearances.csv": "serie-a/2018/appearances.csv",
+        "standings.csv": "serie-a/2018/standings.csv",
+        "players.csv": "serie-a/2018/players.csv",
+        "details.zip": "serie-a/2018/details.zip"
+      },
+      "fixtures": 380,
+      "maps": 380,
+      "shots": 10587,
+      "players": 543
+    },
+    {
+      "league": "serie-a",
+      "season": 2019,
+      "page": "serie-a/2019/index.html",
+      "locations": "serie-a/2019/locations.json",
+      "downloads": {
+        "fixtures.csv": "serie-a/2019/fixtures.csv",
+        "shots.csv": "serie-a/2019/shots.csv",
+        "appearances.csv": "serie-a/2019/appearances.csv",
+        "standings.csv": "serie-a/2019/standings.csv",
+        "players.csv": "serie-a/2019/players.csv",
+        "details.zip": "serie-a/2019/details.zip"
+      },
+      "fixtures": 380,
+      "maps": 380,
+      "shots": 10898,
+      "players": 572
+    },
+    {
+      "league": "serie-a",
+      "season": 2020,
+      "page": "serie-a/2020/index.html",
+      "locations": "serie-a/2020/locations.json",
+      "downloads": {
+        "fixtures.csv": "serie-a/2020/fixtures.csv",
+        "shots.csv": "serie-a/2020/shots.csv",
+        "appearances.csv": "serie-a/2020/appearances.csv",
+        "standings.csv": "serie-a/2020/standings.csv",
+        "players.csv": "serie-a/2020/players.csv",
+        "details.zip": "serie-a/2020/details.zip"
+      },
+      "fixtures": 380,
+      "maps": 380,
+      "shots": 9517,
+      "players": 594
+    },
+    {
+      "league": "serie-a",
+      "season": 2021,
+      "page": "serie-a/2021/index.html",
+      "locations": "serie-a/2021/locations.json",
+      "downloads": {
+        "fixtures.csv": "serie-a/2021/fixtures.csv",
+        "shots.csv": "serie-a/2021/shots.csv",
+        "appearances.csv": "serie-a/2021/appearances.csv",
+        "standings.csv": "serie-a/2021/standings.csv",
+        "players.csv": "serie-a/2021/players.csv",
+        "details.zip": "serie-a/2021/details.zip"
+      },
+      "fixtures": 380,
+      "maps": 380,
+      "shots": 9932,
+      "players": 608
+    },
+    {
+      "league": "serie-a",
+      "season": 2022,
+      "page": "serie-a/2022/index.html",
+      "locations": "serie-a/2022/locations.json",
+      "downloads": {
+        "fixtures.csv": "serie-a/2022/fixtures.csv",
+        "shots.csv": "serie-a/2022/shots.csv",
+        "appearances.csv": "serie-a/2022/appearances.csv",
+        "standings.csv": "serie-a/2022/standings.csv",
+        "players.csv": "serie-a/2022/players.csv",
+        "details.zip": "serie-a/2022/details.zip"
+      },
+      "fixtures": 380,
+      "maps": 380,
+      "shots": 9675,
+      "players": 577
+    },
+    {
+      "league": "serie-a",
+      "season": 2023,
+      "page": "serie-a/2023/index.html",
+      "locations": "serie-a/2023/locations.json",
+      "downloads": {
+        "fixtures.csv": "serie-a/2023/fixtures.csv",
+        "shots.csv": "serie-a/2023/shots.csv",
+        "appearances.csv": "serie-a/2023/appearances.csv",
+        "standings.csv": "serie-a/2023/standings.csv",
+        "players.csv": "serie-a/2023/players.csv",
+        "details.zip": "serie-a/2023/details.zip"
+      },
+      "fixtures": 380,
+      "maps": 380,
+      "shots": 9728,
+      "players": 590
+    },
+    {
+      "league": "serie-a",
+      "season": 2024,
+      "page": "serie-a/2024/index.html",
+      "locations": "serie-a/2024/locations.json",
+      "downloads": {
+        "fixtures.csv": "serie-a/2024/fixtures.csv",
+        "shots.csv": "serie-a/2024/shots.csv",
+        "appearances.csv": "serie-a/2024/appearances.csv",
+        "standings.csv": "serie-a/2024/standings.csv",
+        "players.csv": "serie-a/2024/players.csv",
+        "details.zip": "serie-a/2024/details.zip"
+      },
+      "fixtures": 380,
+      "maps": 380,
+      "shots": 9242,
+      "players": 599
+    },
+    {
+      "league": "serie-a",
+      "season": 2025,
+      "page": "serie-a/2025/index.html",
+      "locations": "serie-a/2025/locations.json",
+      "downloads": {
+        "fixtures.csv": "serie-a/2025/fixtures.csv",
+        "shots.csv": "serie-a/2025/shots.csv",
+        "appearances.csv": "serie-a/2025/appearances.csv",
+        "standings.csv": "serie-a/2025/standings.csv",
+        "players.csv": "serie-a/2025/players.csv",
+        "details.zip": "serie-a/2025/details.zip"
+      },
+      "fixtures": 380,
+      "maps": 380,
+      "shots": 9373,
+      "players": 586
+    },
+    {
+      "league": "ligue-1",
+      "season": 2017,
+      "page": "ligue-1/2017/index.html",
+      "locations": "ligue-1/2017/locations.json",
+      "downloads": {
+        "fixtures.csv": "ligue-1/2017/fixtures.csv",
+        "shots.csv": "ligue-1/2017/shots.csv",
+        "appearances.csv": "ligue-1/2017/appearances.csv",
+        "standings.csv": "ligue-1/2017/standings.csv",
+        "players.csv": "ligue-1/2017/players.csv",
+        "details.zip": "ligue-1/2017/details.zip"
+      },
+      "fixtures": 380,
+      "maps": 380,
+      "shots": 9467,
+      "players": 540
+    },
+    {
+      "league": "ligue-1",
+      "season": 2018,
+      "page": "ligue-1/2018/index.html",
+      "locations": "ligue-1/2018/locations.json",
+      "downloads": {
+        "fixtures.csv": "ligue-1/2018/fixtures.csv",
+        "shots.csv": "ligue-1/2018/shots.csv",
+        "appearances.csv": "ligue-1/2018/appearances.csv",
+        "standings.csv": "ligue-1/2018/standings.csv",
+        "players.csv": "ligue-1/2018/players.csv",
+        "details.zip": "ligue-1/2018/details.zip"
+      },
+      "fixtures": 380,
+      "maps": 380,
+      "shots": 9416,
+      "players": 548
+    },
+    {
+      "league": "ligue-1",
+      "season": 2019,
+      "page": "ligue-1/2019/index.html",
+      "locations": "ligue-1/2019/locations.json",
+      "downloads": {
+        "fixtures.csv": "ligue-1/2019/fixtures.csv",
+        "shots.csv": "ligue-1/2019/shots.csv",
+        "appearances.csv": "ligue-1/2019/appearances.csv",
+        "standings.csv": "ligue-1/2019/standings.csv",
+        "players.csv": "ligue-1/2019/players.csv",
+        "details.zip": "ligue-1/2019/details.zip"
+      },
+      "fixtures": 279,
+      "maps": 279,
+      "shots": 6812,
+      "players": 531
+    },
+    {
+      "league": "ligue-1",
+      "season": 2020,
+      "page": "ligue-1/2020/index.html",
+      "locations": "ligue-1/2020/locations.json",
+      "downloads": {
+        "fixtures.csv": "ligue-1/2020/fixtures.csv",
+        "shots.csv": "ligue-1/2020/shots.csv",
+        "appearances.csv": "ligue-1/2020/appearances.csv",
+        "standings.csv": "ligue-1/2020/standings.csv",
+        "players.csv": "ligue-1/2020/players.csv",
+        "details.zip": "ligue-1/2020/details.zip"
+      },
+      "fixtures": 380,
+      "maps": 380,
+      "shots": 8921,
+      "players": 575
+    },
+    {
+      "league": "ligue-1",
+      "season": 2021,
+      "page": "ligue-1/2021/index.html",
+      "locations": "ligue-1/2021/locations.json",
+      "downloads": {
+        "fixtures.csv": "ligue-1/2021/fixtures.csv",
+        "shots.csv": "ligue-1/2021/shots.csv",
+        "appearances.csv": "ligue-1/2021/appearances.csv",
+        "standings.csv": "ligue-1/2021/standings.csv",
+        "players.csv": "ligue-1/2021/players.csv",
+        "details.zip": "ligue-1/2021/details.zip"
+      },
+      "fixtures": 380,
+      "maps": 380,
+      "shots": 9132,
+      "players": 589
+    },
+    {
+      "league": "ligue-1",
+      "season": 2022,
+      "page": "ligue-1/2022/index.html",
+      "locations": "ligue-1/2022/locations.json",
+      "downloads": {
+        "fixtures.csv": "ligue-1/2022/fixtures.csv",
+        "shots.csv": "ligue-1/2022/shots.csv",
+        "appearances.csv": "ligue-1/2022/appearances.csv",
+        "standings.csv": "ligue-1/2022/standings.csv",
+        "players.csv": "ligue-1/2022/players.csv",
+        "details.zip": "ligue-1/2022/details.zip"
+      },
+      "fixtures": 380,
+      "maps": 380,
+      "shots": 9345,
+      "players": 585
+    },
+    {
+      "league": "ligue-1",
+      "season": 2023,
+      "page": "ligue-1/2023/index.html",
+      "locations": "ligue-1/2023/locations.json",
+      "downloads": {
+        "fixtures.csv": "ligue-1/2023/fixtures.csv",
+        "shots.csv": "ligue-1/2023/shots.csv",
+        "appearances.csv": "ligue-1/2023/appearances.csv",
+        "standings.csv": "ligue-1/2023/standings.csv",
+        "players.csv": "ligue-1/2023/players.csv",
+        "details.zip": "ligue-1/2023/details.zip"
+      },
+      "fixtures": 306,
+      "maps": 306,
+      "shots": 7827,
+      "players": 525
+    },
+    {
+      "league": "ligue-1",
+      "season": 2024,
+      "page": "ligue-1/2024/index.html",
+      "locations": "ligue-1/2024/locations.json",
+      "downloads": {
+        "fixtures.csv": "ligue-1/2024/fixtures.csv",
+        "shots.csv": "ligue-1/2024/shots.csv",
+        "appearances.csv": "ligue-1/2024/appearances.csv",
+        "standings.csv": "ligue-1/2024/standings.csv",
+        "players.csv": "ligue-1/2024/players.csv",
+        "details.zip": "ligue-1/2024/details.zip"
+      },
+      "fixtures": 306,
+      "maps": 306,
+      "shots": 7647,
+      "players": 542
+    },
+    {
+      "league": "ligue-1",
+      "season": 2025,
+      "page": "ligue-1/2025/index.html",
+      "locations": "ligue-1/2025/locations.json",
+      "downloads": {
+        "fixtures.csv": "ligue-1/2025/fixtures.csv",
+        "shots.csv": "ligue-1/2025/shots.csv",
+        "appearances.csv": "ligue-1/2025/appearances.csv",
+        "standings.csv": "ligue-1/2025/standings.csv",
+        "players.csv": "ligue-1/2025/players.csv",
+        "details.zip": "ligue-1/2025/details.zip"
+      },
+      "fixtures": 306,
+      "maps": 306,
+      "shots": 7617,
+      "players": 553
+    }
+  ]
+}

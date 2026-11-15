@@ -1,3 +1,8 @@
+"""
+EPL Prediction Dashboard (Modernized Edition)
+Walk-forward evaluation, residual modeling, and match-level prediction explorer for the Premier League.
+"""
+
 from pathlib import Path
 import re
 import pandas as pd
@@ -5,17 +10,25 @@ import streamlit as st
 import plotly.express as px
 import plotly.graph_objects as go
 
-# ---------------------------------------------------------------------
-# EPL Prediction Dashboard
-# Reads the walk-forward CSV files produced by the project scripts.
-# ---------------------------------------------------------------------
+from dashboard_ui_theme import (
+    CUSTOM_CSS,
+    clean_html,
+    get_league_badge_html,
+    get_plotly_dark_layout,
+)
+
+
+# ============================================================
+# PAGE CONFIGURATION
+# ============================================================
 
 st.set_page_config(
-    page_title="EPL Prediction Dashboard",
+    page_title="EPL Residual Backtest | Premier League",
     page_icon="⚽",
     layout="wide",
     initial_sidebar_state="expanded",
 )
+st.markdown(CUSTOM_CSS, unsafe_allow_html=True)
 
 ROOT = Path(__file__).resolve().parent
 EVAL_DIR = ROOT / "models" / "evaluation"
@@ -25,6 +38,10 @@ SEASON_FILE = EVAL_DIR / "walk_forward_residual_season_metrics.csv"
 OVERALL_FILE = EVAL_DIR / "walk_forward_residual_overall_metrics.csv"
 FOLD_FILE = EVAL_DIR / "walk_forward_residual_fold_summary.csv"
 
+
+# ============================================================
+# UTILITIES & DATA PARSING
+# ============================================================
 
 def load_csv(path):
     try:
@@ -46,7 +63,6 @@ def find_col(df, aliases):
     for alias in aliases:
         if norm(alias) in lookup:
             return lookup[norm(alias)]
-    # Allow a source column with a slightly longer name.
     for alias in aliases:
         key = norm(alias)
         for col_key, original in lookup.items():
@@ -83,14 +99,12 @@ def prepare_predictions(raw):
     date_col = find_col(df, ["match_date", "date", "fixture_date", "kickoff"])
     home_col = find_col(df, ["home_team", "home", "hometeam"])
     away_col = find_col(df, ["away_team", "away", "awayteam"])
-    actual_col = find_col(
-        df, ["actual_result", "result", "full_time_result", "target"])
+    actual_col = find_col(df, ["actual_result", "result", "full_time_result", "target"])
     model_pred_col = find_col(df, [
         "residual_predicted_result", "model_predicted_result",
         "predicted_result", "prediction", "residual_prediction",
     ])
-    market_pred_col = find_col(
-        df, ["market_predicted_result", "bet365_predicted_result"])
+    market_pred_col = find_col(df, ["market_predicted_result", "bet365_predicted_result"])
 
     if date_col:
         df["_date"] = pd.to_datetime(df[date_col], errors="coerce")
@@ -106,12 +120,9 @@ def prepare_predictions(raw):
         df["_market_prediction"] = df[market_pred_col].map(pretty_result)
 
     probability_aliases = {
-        "Home": ["residual_home_probability", "model_home_probability",
-                 "pred_home_probability", "home_probability", "p_home"],
-        "Draw": ["residual_draw_probability", "model_draw_probability",
-                 "pred_draw_probability", "draw_probability", "p_draw"],
-        "Away": ["residual_away_probability", "model_away_probability",
-                 "pred_away_probability", "away_probability", "p_away"],
+        "Home": ["residual_home_probability", "model_home_probability", "pred_home_probability", "home_probability", "p_home"],
+        "Draw": ["residual_draw_probability", "model_draw_probability", "pred_draw_probability", "draw_probability", "p_draw"],
+        "Away": ["residual_away_probability", "model_away_probability", "pred_away_probability", "away_probability", "p_away"],
     }
     market_aliases = {
         "Home": ["market_home_probability", "bet365_home_probability", "market_p_home"],
@@ -139,160 +150,166 @@ def metric_value(df, metric_aliases, model_name=None):
     if model_name:
         model_col = find_col(df, ["model", "model_name"])
         if model_col:
-            match = df[model_col].astype(str).str.contains(
-                model_name, case=False, na=False)
+            match = df[model_col].astype(str).str.contains(model_name, case=False, na=False)
             subset = df.loc[match]
             if not subset.empty:
                 return pd.to_numeric(subset.iloc[0][metric_col], errors="coerce")
     return pd.to_numeric(df.iloc[0][metric_col], errors="coerce")
 
 
-def metric_card(label, value, help_text=None, as_percent=False):
-    if value is None or pd.isna(value):
-        st.metric(label, "—", help=help_text)
-    else:
-        st.metric(label, format_pct(value)
-                  if as_percent else f"{value:.4f}", help=help_text)
-
-
-st.title("⚽ EPL Prediction Dashboard")
-st.caption("Walk-forward evaluation and match-level prediction explorer")
+# ============================================================
+# SIDEBAR
+# ============================================================
 
 with st.sidebar:
-    st.header("Data")
-    st.write("The dashboard reads the evaluation files generated by your pipeline.")
-    st.caption(f"Default folder: `{EVAL_DIR.relative_to(ROOT)}`")
-    uploaded_predictions = st.file_uploader(
-        "Optional: upload a prediction CSV", type=["csv"], key="pred_upload"
+    st.markdown(
+        clean_html(
+            """
+            <div style="display: flex; align-items: center; gap: 10px; margin-bottom: 15px;">
+                <span style="font-size: 1.8rem;">🦁</span>
+                <div>
+                    <div style="font-size: 1.15rem; font-weight: 800; color: #f8fafc;">EPL Backtest</div>
+                    <div style="font-size: 0.75rem; color: #38bdf8; font-weight: 600;">RESIDUAL WALK-FORWARD</div>
+                </div>
+            </div>
+            """
+        ),
+        unsafe_allow_html=True,
     )
-    uploaded_seasons = st.file_uploader(
-        "Optional: upload season metrics CSV", type=["csv"], key="season_upload"
-    )
+    st.markdown("### Data Source")
+    st.caption(f"Folder: `{EVAL_DIR.relative_to(ROOT)}`")
+    uploaded_predictions = st.file_uploader("Upload prediction CSV", type=["csv"], key="pred_upload")
+    uploaded_seasons = st.file_uploader("Upload season metrics CSV", type=["csv"], key="season_upload")
     st.divider()
-    st.caption("This first version displays historical walk-forward predictions. Upcoming fixtures can be added when the pipeline exports a future-fixtures prediction CSV.")
+    st.caption("Displays expanding-window walk-forward residual model evaluations anchored to market odds.")
 
-pred_raw = (
-    pd.read_csv(uploaded_predictions)
-    if uploaded_predictions is not None
-    else load_csv(PREDICTION_FILE)
-)
-season_df = (
-    pd.read_csv(uploaded_seasons)
-    if uploaded_seasons is not None
-    else load_csv(SEASON_FILE)
-)
+
+# ============================================================
+# LOAD DATA
+# ============================================================
+
+pred_raw = pd.read_csv(uploaded_predictions) if uploaded_predictions is not None else load_csv(PREDICTION_FILE)
+season_df = pd.read_csv(uploaded_seasons) if uploaded_seasons is not None else load_csv(SEASON_FILE)
 overall_df = load_csv(OVERALL_FILE)
 fold_df = load_csv(FOLD_FILE)
 pred = prepare_predictions(pred_raw)
 
 if pred.empty:
     st.error("Prediction data was not found.")
-    st.markdown(
-        f"Expected file: `{PREDICTION_FILE}`. "
-        "Run the walk-forward residual backtest first, or upload its predictions CSV in the sidebar."
-    )
+    st.markdown(f"Expected file: `{PREDICTION_FILE}`. Run the walk-forward residual backtest first.")
     st.stop()
 
-# Identify useful columns without assuming every export has the same schema.
-model_name_col = find_col(pred, ["model"])
 date_available = "_date" in pred.columns and pred["_date"].notna().any()
 home_available = "_home" in pred.columns
 away_available = "_away" in pred.columns
 
-# Top-level overview
-st.subheader("Backtest overview")
-c1, c2, c3, c4 = st.columns(4)
-c1.metric("Matches loaded", f"{len(pred):,}")
-if date_available:
-    c2.metric("Date range",
-              f"{pred['_date'].min():%Y} – {pred['_date'].max():%Y}")
-else:
-    c2.metric(
-        "Seasons", f"{season_df.shape[0]:,}" if not season_df.empty else "—")
+
+# ============================================================
+# HERO HEADER
+# ============================================================
+
+st.markdown(
+    clean_html(
+        f"""
+        <div class="hero-banner">
+            <div style="display: flex; justify-content: space-between; align-items: flex-start; flex-wrap: wrap; gap: 15px;">
+                <div>
+                    <h1 class="hero-title">🦁 Premier League Residual Backtest Explorer</h1>
+                    <div class="hero-subtitle">
+                        Expanding-window walk-forward backtest evaluating market-anchored residual learning on historical EPL seasons.
+                    </div>
+                </div>
+                <div>
+                    {get_league_badge_html('Premier League')}
+                </div>
+            </div>
+        </div>
+        """
+    ),
+    unsafe_allow_html=True,
+)
+
+
+# ============================================================
+# TOP KPI ROW
+# ============================================================
 
 acc = metric_value(overall_df, ["accuracy"], "Market_Anchored_Residual")
 if acc is None:
     acc = metric_value(season_df, ["accuracy"], "Market_Anchored_Residual")
-c3.metric("Residual model accuracy", format_pct(acc)
-          if acc is not None and pd.notna(acc) else "—")
-ll = metric_value(
-    overall_df, ["log_loss", "logloss"], "Market_Anchored_Residual")
+
+ll = metric_value(overall_df, ["log_loss", "logloss"], "Market_Anchored_Residual")
 if ll is None:
-    ll = metric_value(
-        season_df, ["log_loss", "logloss"], "Market_Anchored_Residual")
-c4.metric("Residual model log loss",
-          f"{ll:.4f}" if ll is not None and pd.notna(ll) else "—")
+    ll = metric_value(season_df, ["log_loss", "logloss"], "Market_Anchored_Residual")
+
+c1, c2, c3, c4 = st.columns(4)
+with c1:
+    st.markdown(clean_html(f'<div class="kpi-card"><div class="kpi-label">Matches Evaluated</div><div class="kpi-value">{len(pred):,}</div><div class="kpi-caption">Test set matches</div></div>'), unsafe_allow_html=True)
+with c2:
+    date_str = f"{pred['_date'].min():%Y} — {pred['_date'].max():%Y}" if date_available else (f"{season_df.shape[0]} Seasons" if not season_df.empty else "Historical")
+    st.markdown(clean_html(f'<div class="kpi-card"><div class="kpi-label">Date Horizon</div><div class="kpi-value" style="font-size:1.4rem; color:#38bdf8; margin-top:5px;">{date_str}</div><div class="kpi-caption">Walk-forward scope</div></div>'), unsafe_allow_html=True)
+with c3:
+    acc_str = format_pct(acc) if acc is not None and pd.notna(acc) else "—"
+    st.markdown(clean_html(f'<div class="kpi-card"><div class="kpi-label">Residual Accuracy</div><div class="kpi-value" style="color:#10b981;">{acc_str}</div><div class="kpi-caption">Out-of-sample</div></div>'), unsafe_allow_html=True)
+with c4:
+    ll_str = f"{ll:.4f}" if ll is not None and pd.notna(ll) else "—"
+    st.markdown(clean_html(f'<div class="kpi-card"><div class="kpi-label">Residual Log Loss</div><div class="kpi-value" style="color:#fbbf24;">{ll_str}</div><div class="kpi-caption">Probabilistic error</div></div>'), unsafe_allow_html=True)
+
+st.markdown("<div style='height: 15px;'></div>", unsafe_allow_html=True)
+
+
+# ============================================================
+# PRIMARY TABS
+# ============================================================
 
 tab_overview, tab_matches, tab_performance, tab_data = st.tabs(
-    ["Overview", "Match predictions", "Model performance", "Data"]
+    ["📊 Model Comparison", "🏟️ Match Predictions", "📈 Season Trends", "💾 Raw Data"]
 )
 
 with tab_overview:
-    st.subheader("Model comparison")
+    st.subheader("Model Benchmark Comparison")
     if not overall_df.empty:
-        st.dataframe(overall_df, use_container_width=True, hide_index=True)
+        st.dataframe(overall_df, width="stretch", hide_index=True)
     else:
-        st.info(
-            "Overall metrics CSV was not found. Season metrics are shown in the Model performance tab.")
+        st.info("Overall metrics CSV not found.")
 
-    # If a result and probabilities exist, show distribution of model confidence.
-    prob_cols = [c for c in ["_p_home", "_p_draw",
-                             "_p_away"] if c in pred.columns]
+    prob_cols = [c for c in ["_p_home", "_p_draw", "_p_away"] if c in pred.columns]
     if prob_cols:
+        st.markdown("#### Probability Distribution by Outcome")
         prob_long = pred[prob_cols].rename(columns={
             "_p_home": "Home win", "_p_draw": "Draw", "_p_away": "Away win"
         }).melt(var_name="Outcome", value_name="Probability").dropna()
-        fig = px.histogram(
-            prob_long, x="Probability", color="Outcome", nbins=20,
-            barmode="overlay", opacity=0.65,
-            title="Distribution of residual-model probabilities",
-        )
-        st.plotly_chart(fig, use_container_width=True, key="probability_chart")
-    else:
-        st.info("Probability columns were not detected in this CSV. The raw prediction table remains available in the Data tab.")
 
-    if not season_df.empty:
-        season_col = find_col(season_df, ["season", "test_season"])
-        model_col = find_col(season_df, ["model", "model_name"])
-        accuracy_col = find_col(season_df, ["accuracy"])
-        if season_col and accuracy_col:
-            chart_df = season_df.copy()
-            chart_df[accuracy_col] = pd.to_numeric(
-                chart_df[accuracy_col], errors="coerce")
-            fig = px.line(
-                chart_df, x=season_col, y=accuracy_col,
-                color=model_col if model_col else None,
-                markers=True, title="Accuracy by season",
-            )
-            st.plotly_chart(fig, use_container_width=True,
-                            key="accuracy_by_season_chart")
+        fig = px.histogram(
+            prob_long, x="Probability", color="Outcome", nbins=25,
+            barmode="overlay", opacity=0.7,
+            color_discrete_map={"Home win": "#10b981", "Draw": "#f59e0b", "Away win": "#f43f5e"},
+        )
+        l_hist = get_plotly_dark_layout("Distribution of Residual Model Probabilities", height=380)
+        fig.update_layout(l_hist)
+        st.plotly_chart(fig, width="stretch", key="probability_chart")
 
 with tab_matches:
-    st.subheader("Explore match predictions")
+    st.subheader("Explore Historical Match Forecasts")
     filtered = pred.copy()
 
-    filter_cols = st.columns(3)
+    f_col1, f_col2, f_col3 = st.columns(3)
     if date_available:
         min_date = pred["_date"].min().date()
         max_date = pred["_date"].max().date()
-        with filter_cols[0]:
-            date_range = st.date_input(
-                "Match date range", value=(min_date, max_date),
-                min_value=min_date, max_value=max_date,
-            )
+        with f_col1:
+            date_range = st.date_input("Date Range", value=(min_date, max_date), min_value=min_date, max_value=max_date)
         if isinstance(date_range, tuple) and len(date_range) == 2:
-            filtered = filtered[
-                filtered["_date"].dt.date.between(date_range[0], date_range[1])
-            ]
+            filtered = filtered[filtered["_date"].dt.date.between(date_range[0], date_range[1])]
 
     if home_available or away_available:
         teams = sorted(set(
             (pred["_home"].dropna().tolist() if home_available else []) +
             (pred["_away"].dropna().tolist() if away_available else [])
         ))
-        with filter_cols[1]:
-            selected_team = st.selectbox("Team", ["All teams"] + teams)
-        if selected_team != "All teams":
+        with f_col2:
+            selected_team = st.selectbox("Club Filter", ["All Clubs"] + teams)
+        if selected_team != "All Clubs":
             mask = pd.Series(False, index=filtered.index)
             if home_available:
                 mask |= filtered["_home"].eq(selected_team)
@@ -301,10 +318,9 @@ with tab_matches:
             filtered = filtered[mask]
 
     if "_actual" in filtered.columns:
-        outcomes = ["All outcomes"] + \
-            sorted(filtered["_actual"].dropna().unique().tolist())
-        with filter_cols[2]:
-            selected_outcome = st.selectbox("Actual result", outcomes)
+        outcomes = ["All outcomes"] + sorted(filtered["_actual"].dropna().unique().tolist())
+        with f_col3:
+            selected_outcome = st.selectbox("Actual Outcome", outcomes)
         if selected_outcome != "All outcomes":
             filtered = filtered[filtered["_actual"] == selected_outcome]
 
@@ -317,73 +333,38 @@ with tab_matches:
     if "_fixture" in filtered:
         display["Fixture"] = filtered["_fixture"]
     if "_actual" in filtered:
-        display["Actual result"] = filtered["_actual"]
+        display["Actual Result"] = filtered["_actual"]
     if "_model_prediction" in filtered:
-        display["Residual prediction"] = filtered["_model_prediction"]
+        display["Residual Prediction"] = filtered["_model_prediction"]
     if "_market_prediction" in filtered:
-        display["Market prediction"] = filtered["_market_prediction"]
-    for label, col in [
-        ("Home probability", "_p_home"), ("Draw probability", "_p_draw"),
-        ("Away probability", "_p_away"),
-    ]:
+        display["Market Prediction"] = filtered["_market_prediction"]
+    for label, col in [("Home Prob", "_p_home"), ("Draw Prob", "_p_draw"), ("Away Prob", "_p_away")]:
         if col in filtered:
-            display[label] = filtered[col].map(format_pct)
-
-    # Add season / model columns if present and not already represented.
-    for aliases, label in [
-        (["season", "test_season"], "Season"),
-        (["model"], "Model"),
-    ]:
-        col = find_col(filtered, aliases)
-        if col and label not in display:
             display[label] = filtered[col]
 
-    st.caption(f"Showing {len(filtered):,} of {len(pred):,} matches")
+    st.caption(f"Showing {len(filtered):,} of {len(pred):,} evaluated fixtures")
     if not display.empty:
-        st.dataframe(display, use_container_width=True, hide_index=True)
+        st.dataframe(
+            display,
+            width="stretch",
+            hide_index=True,
+            column_config={
+                "Home Prob": st.column_config.ProgressColumn(format="%.1f%%", min_value=0.0, max_value=1.0),
+                "Draw Prob": st.column_config.ProgressColumn(format="%.1f%%", min_value=0.0, max_value=1.0),
+                "Away Prob": st.column_config.ProgressColumn(format="%.1f%%", min_value=0.0, max_value=1.0),
+            }
+        )
         st.download_button(
-            "Download filtered matches",
+            "📥 Download Filtered Match Data",
             data=display.to_csv(index=False).encode("utf-8"),
-            file_name="filtered_epl_predictions.csv",
+            file_name="epl_filtered_backtest_predictions.csv",
             mime="text/csv",
         )
-    else:
-        st.dataframe(filtered, use_container_width=True, hide_index=True)
-
-    # Individual match probability view
-    if len(filtered) and all(c in filtered.columns for c in ["_p_home", "_p_draw", "_p_away"]):
-        st.markdown("#### Match probability breakdown")
-        options = filtered.index.tolist()
-        labels = {}
-        for idx in options:
-            if "_fixture" in filtered:
-                labels[idx] = str(filtered.loc[idx, "_fixture"])
-            else:
-                labels[idx] = f"Match row {idx}"
-        chosen_idx = st.selectbox(
-            "Choose a match", options, format_func=lambda x: labels[x],
-            key="single_match",
-        )
-        row = filtered.loc[chosen_idx]
-        pvals = pd.DataFrame({
-            "Outcome": ["Home win", "Draw", "Away win"],
-            "Probability": [
-                row["_p_home"], row["_p_draw"], row["_p_away"]
-            ],
-        })
-        fig = px.bar(
-            pvals, x="Outcome", y="Probability", text=pvals["Probability"].map(format_pct),
-            title=f"Predicted probabilities — {labels[chosen_idx]}",
-            range_y=[0, 1],
-        )
-        fig.update_traces(textposition="outside")
-        st.plotly_chart(fig, use_container_width=True,
-                        key="match_predictions_chart")
 
 with tab_performance:
-    st.subheader("Walk-forward performance")
+    st.subheader("Season-by-Season Performance Trends")
     if not season_df.empty:
-        st.dataframe(season_df, use_container_width=True, hide_index=True)
+        st.dataframe(season_df, width="stretch", hide_index=True)
         season_col = find_col(season_df, ["season", "test_season"])
         model_col = find_col(season_df, ["model", "model_name"])
         metric_options = [
@@ -393,47 +374,39 @@ with tab_performance:
             ("Log loss", ["log_loss", "logloss"]),
             ("Multiclass Brier", ["multiclass_brier", "brier_score"]),
         ]
-        available_metrics = [
-            (label, find_col(season_df, aliases))
-            for label, aliases in metric_options
-            if find_col(season_df, aliases)
-        ]
+        available_metrics = [(label, find_col(season_df, aliases)) for label, aliases in metric_options if find_col(season_df, aliases)]
         if season_col and available_metrics:
-            selected_metric = st.selectbox(
-                "Metric to chart", [x[0] for x in available_metrics]
-            )
+            selected_metric = st.selectbox("Metric to Chart", [x[0] for x in available_metrics])
             metric_col = dict(available_metrics)[selected_metric]
-            chart = season_df.copy()
-            chart[metric_col] = pd.to_numeric(
-                chart[metric_col], errors="coerce")
+            chart_df = season_df.copy()
+            chart_df[metric_col] = pd.to_numeric(chart_df[metric_col], errors="coerce")
             fig = px.line(
-                chart, x=season_col, y=metric_col,
+                chart_df, x=season_col, y=metric_col,
                 color=model_col if model_col else None,
-                markers=True, title=f"{selected_metric} by season",
+                markers=True, title=f"{selected_metric} by Season",
             )
-            st.plotly_chart(fig, use_container_width=True,
-                            key="performance_metric_chart")
-    else:
-        st.warning("Season metrics file not found.")
+            l_line = get_plotly_dark_layout(f"{selected_metric} by Season", height=380)
+            fig.update_layout(l_line)
+            st.plotly_chart(fig, width="stretch", key="performance_metric_chart")
 
     if not fold_df.empty:
-        with st.expander("Fold summary"):
-            st.dataframe(fold_df, use_container_width=True, hide_index=True)
+        with st.expander("Fold Details"):
+            st.dataframe(fold_df, width="stretch", hide_index=True)
 
 with tab_data:
-    st.subheader("Source data")
-    st.write("Prediction CSV columns detected:")
+    st.subheader("Source Datasets")
+    st.write("Prediction Columns:")
     st.code(", ".join(map(str, pred_raw.columns)))
-    with st.expander("View raw prediction records"):
-        st.dataframe(pred_raw, use_container_width=True, hide_index=True)
-    with st.expander("View raw season metrics"):
-        if not season_df.empty:
-            st.dataframe(season_df, use_container_width=True, hide_index=True)
-        else:
-            st.info("No season metrics file loaded.")
+    with st.expander("Raw Prediction Records"):
+        st.dataframe(pred_raw, width="stretch", hide_index=True)
 
-st.divider()
-st.caption(
-    "Note: these are historical walk-forward test predictions, not live upcoming-fixture tips. "
-    "Use probability estimates as model outputs, not guarantees."
+st.markdown(
+    clean_html(
+        """
+        <div style="border-top: 1px solid rgba(255, 255, 255, 0.08); margin-top: 40px; padding-top: 18px; text-align: center; color: #94a3b8; font-size: 0.82rem;">
+            🦁 Premier League Residual Walk-Forward Model • Enterprise Sports Analytics
+        </div>
+        """
+    ),
+    unsafe_allow_html=True,
 )

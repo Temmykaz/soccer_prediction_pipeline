@@ -1,0 +1,19 @@
+{
+    "league": "laliga",
+    "variant": "team_xg",
+    "selected_model": "poisson_regression",
+    "selection_metric": "validation_combined_goals_mae",
+    "validation_combined_goals_mae": 0.8752453625478809,
+    "split": "test",
+    "feature_count": 34,
+    "home_goals_mae": 0.8626166122228254,
+    "away_goals_mae": 0.7716542612001054,
+    "combined_goals_mae": 0.8171354367114654,
+    "home_goals_rmse": 1.097392719484867,
+    "away_goals_rmse": 0.9900496834989688,
+    "combined_goals_rmse": 1.045100271881794,
+    "home_poisson_deviance": 0.9187889105135766,
+    "away_poisson_deviance": 1.0123737472846377,
+    "combined_poisson_deviance": 0.9655813288991071,
+    "matches": 711
+}

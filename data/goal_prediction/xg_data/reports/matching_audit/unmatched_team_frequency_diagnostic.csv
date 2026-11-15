@@ -1,0 +1,109 @@
+league,team_name,unmatched_appearances
+bundesliga,Augsburg,9
+bundesliga,Bayern Munich,9
+bundesliga,Dortmund,9
+bundesliga,Ein Frankfurt,9
+bundesliga,FC Koln,9
+bundesliga,Freiburg,9
+bundesliga,Hamburg,9
+bundesliga,Hoffenheim,9
+bundesliga,Leverkusen,9
+bundesliga,M'gladbach,9
+bundesliga,Mainz,9
+bundesliga,Paderborn,9
+bundesliga,RB Leipzig,9
+bundesliga,SV 07 Elversberg,9
+bundesliga,Schalke 04,9
+bundesliga,Stuttgart,9
+bundesliga,Union Berlin,9
+bundesliga,Werder Bremen,9
+epl,Man United,342
+epl,Newcastle,342
+epl,Man City,342
+epl,Wolves,304
+epl,Nott'm Forest,152
+epl,Arsenal,82
+epl,Chelsea,82
+epl,Brighton,82
+epl,Everton,82
+epl,West Ham,82
+epl,Tottenham,82
+epl,Crystal Palace,82
+epl,Liverpool,82
+epl,West Brom,76
+epl,Aston Villa,66
+epl,Bournemouth,64
+epl,Southampton,62
+epl,Burnley,62
+epl,Leicester,62
+epl,Fulham,58
+epl,Brentford,48
+epl,Leeds,38
+epl,Watford,32
+epl,Sheffield United,28
+epl,Huddersfield,16
+epl,Norwich,16
+epl,Luton,10
+epl,Ipswich,10
+epl,Sunderland,10
+epl,Cardiff,8
+epl,Swansea,8
+epl,Stoke,8
+laliga,Alaves,12
+laliga,Ath Madrid,12
+laliga,Barcelona,12
+laliga,Betis,12
+laliga,Osasuna,12
+laliga,Celta,12
+laliga,Elche,12
+laliga,Espanol,12
+laliga,Getafe,12
+laliga,La Coruna,12
+laliga,Levante,12
+laliga,Malaga,12
+laliga,Sociedad,12
+laliga,Real Madrid,12
+laliga,Santander,12
+laliga,Sevilla,12
+laliga,Villarreal,12
+laliga,Valencia,12
+laliga,Ath Bilbao,11
+laliga,Vallecano,11
+ligue_1,Angers,10
+ligue_1,Auxerre,10
+ligue_1,Brest,10
+ligue_1,Le Havre,10
+ligue_1,Le Mans FC,10
+ligue_1,Lens,10
+ligue_1,Lille,10
+ligue_1,Lorient,10
+ligue_1,Lyon,10
+ligue_1,Marseille,10
+ligue_1,Monaco,10
+ligue_1,Nice,10
+ligue_1,Paris FC,10
+ligue_1,Paris SG,10
+ligue_1,Rennes,10
+ligue_1,Strasbourg,10
+ligue_1,Toulouse,10
+ligue_1,Troyes,10
+serie_a,Atalanta,11
+serie_a,Bologna,11
+serie_a,Cagliari,11
+serie_a,Como,11
+serie_a,Fiorentina,11
+serie_a,Frosinone,11
+serie_a,Genoa,11
+serie_a,Inter,11
+serie_a,Juventus,11
+serie_a,Lazio,11
+serie_a,Lecce,11
+serie_a,Milan,11
+serie_a,Monza,11
+serie_a,Napoli,11
+serie_a,Parma,11
+serie_a,Roma,11
+serie_a,Sassuolo,11
+serie_a,Torino,11
+serie_a,Udinese,11
+serie_a,Venezia,11

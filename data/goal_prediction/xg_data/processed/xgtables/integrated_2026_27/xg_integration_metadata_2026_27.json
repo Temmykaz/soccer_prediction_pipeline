@@ -1,0 +1,38 @@
+{
+    "dataset": "Five-league 2026/27 xG integration",
+    "season": "2026/27",
+    "included_leagues": [
+        "La Liga",
+        "Bundesliga",
+        "Serie A",
+        "Ligue 1"
+    ],
+    "excluded_leagues": {
+        "EPL": "No 2026/27 feature records available in the current EPL feature file."
+    },
+    "source": "Sportmonks via xGTables",
+    "source_file": "data\\goal_prediction\\xg_data\\processed\\xgtables\\five_league_completed_xg_2026_27.csv",
+    "matched_fixtures": 400,
+    "unmatched_fixtures": 0,
+    "goal_score_mismatches": 0,
+    "lag_window_matches": 5,
+    "lag_calculation": "Previous completed matches only; current fixture excluded using shift(1).",
+    "lagged_features": [
+        "home_team_xg_for_last5",
+        "home_team_xg_against_last5",
+        "home_venue_xg_for_last5",
+        "home_venue_xg_against_last5",
+        "away_team_xg_for_last5",
+        "away_team_xg_against_last5",
+        "away_venue_xg_for_last5",
+        "away_venue_xg_against_last5"
+    ],
+    "production_models_modified": false,
+    "original_feature_files_modified": false,
+    "created_files": [
+        "five_league_xg_matched_2026_27.csv",
+        "xg_matching_report_2026_27.csv",
+        "xg_unmatched_report_2026_27.csv",
+        "team_match_xg_observations_2026_27.csv"
+    ]
+}

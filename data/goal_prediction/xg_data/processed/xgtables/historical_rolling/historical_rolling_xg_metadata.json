@@ -1,0 +1,40 @@
+{
+    "dataset": "Historical five-league rolling xG features",
+    "provider": "Understat via xGTables",
+    "source_file": "data\\goal_prediction\\xg_data\\processed\\xgtables\\historical_understat\\five_league_historical_xg_2017_2025.csv",
+    "output_file": "data\\goal_prediction\\xg_data\\processed\\xgtables\\historical_rolling\\five_league_historical_xg_rolling_2017_2025.csv",
+    "rolling_window": 5,
+    "rolling_method": "Mean of previous valid-xG matches",
+    "team_history_scope": "Within league and team",
+    "venue_history_scope": "Within league, team and venue",
+    "season_boundary_policy": "History carries across seasons within the same league.",
+    "same_day_policy": "All fixtures on a calendar date receive features before that date's matches update history.",
+    "missing_xg_policy": "Rows with missing or invalid xG are retained but are excluded from future rolling histories.",
+    "future_leakage_protection": "Features are calculated before the current date's matches are added to history.",
+    "total_rows": 16111,
+    "valid_xg_matches": 16107,
+    "invalid_or_missing_xg_matches": 4,
+    "feature_columns": [
+        "home_team_xg_for_last5",
+        "home_team_xg_against_last5",
+        "home_team_prior_matches",
+        "home_venue_xg_for_last5",
+        "home_venue_xg_against_last5",
+        "home_venue_prior_matches",
+        "away_team_xg_for_last5",
+        "away_team_xg_against_last5",
+        "away_team_prior_matches",
+        "away_venue_xg_for_last5",
+        "away_venue_xg_against_last5",
+        "away_venue_prior_matches"
+    ],
+    "count_columns": [
+        "home_team_prior_matches",
+        "home_venue_prior_matches",
+        "away_team_prior_matches",
+        "away_venue_prior_matches"
+    ],
+    "date_min": "2017-08-04",
+    "date_max": "2026-05-24",
+    "historical_and_current_provider_blending": false
+}
