@@ -23,6 +23,12 @@ from dashboard_ui_theme import (
     render_prob_bar,
     render_form_badges,
     get_plotly_dark_layout,
+    merge_actual_results,
+    render_actual_result_badge,
+    load_test_predictions_all_leagues,
+    sync_live_actual_results,
+    auto_sync_actual_results_if_stale,
+    render_sync_sidebar_widget,
 )
 
 
@@ -40,6 +46,13 @@ st.set_page_config(
 st.markdown(CUSTOM_CSS, unsafe_allow_html=True)
 
 ROOT = Path(__file__).resolve().parent
+
+# Automatically sync latest completed match results when stale (> 30 min)
+if "auto_synced_once" not in st.session_state:
+    _sync_info = auto_sync_actual_results_if_stale(ROOT, max_age_minutes=30)
+    if _sync_info and _sync_info.get("added_rows", 0) > 0:
+        st.cache_data.clear()
+    st.session_state["auto_synced_once"] = True
 
 # Goal Analytics Paths
 GOAL_PRED_FILE = ROOT / "data" / "goal_prediction" / "predictions" / "five_league_goal_predictions_2627.csv"
@@ -197,6 +210,7 @@ nav_section = st.sidebar.radio(
         "🎯 Goal & Scoreline Analytics",
         "🏆 1X2 Match Outcomes",
         "🔬 Heatmap & Match Simulation",
+        "✅ Actual vs. Predicted Results",
         "📈 Walk-Forward Model Verification",
         "⚙️ Pipeline Management",
     ],
@@ -204,6 +218,8 @@ nav_section = st.sidebar.radio(
 )
 
 st.sidebar.divider()
+
+render_sync_sidebar_widget(ROOT)
 
 
 # ============================================================
@@ -218,6 +234,8 @@ if nav_section == "🎯 Goal & Scoreline Analytics":
     if goal_df.empty:
         st.error("Goal predictions file not found.")
         st.stop()
+
+    goal_df = merge_actual_results(goal_df, actual_df)
 
     # Sidebar Filter
     st.sidebar.markdown("### Match Filters")
@@ -300,18 +318,21 @@ if nav_section == "🎯 Goal & Scoreline Analytics":
                             <span class="score-chip">{row.get('second_most_likely_score', '')} ({row.get('second_score_probability', 0)*100:.1f}%)</span>
                             <span class="score-chip">{row.get('third_most_likely_score', '')} ({row.get('third_score_probability', 0)*100:.1f}%)</span>
                         </div>
+                        {render_actual_result_badge(row)}
                     </div>
                     """),
                     unsafe_allow_html=True,
                 )
     else:
-        disp_df = view_df[["match_date", "league_display", "home_team", "away_team", "expected_home_goals", "expected_away_goals", "total_xg", "home_probability", "draw_probability", "away_probability", "most_likely_score"]].copy()
+        disp_df = view_df[["match_date", "league_display", "home_team", "away_team", "expected_home_goals", "expected_away_goals", "total_xg", "home_probability", "draw_probability", "away_probability", "predicted_outcome", "most_likely_score"]].copy()
         disp_df["match_date"] = disp_df["match_date"].dt.strftime("%Y-%m-%d")
+        disp_df["Actual FT"] = view_df["actual_score_str"].fillna("Pending").values
+        disp_df["1X2 Status"] = view_df["is_correct"].map({True: "✓ 1X2 Hit", False: "✗ 1X2 Miss"}).fillna("Pending").values
         st.dataframe(
             disp_df.rename(columns={
                 "match_date": "Date", "league_display": "League", "home_team": "Home", "away_team": "Away",
                 "expected_home_goals": "Home xG", "expected_away_goals": "Away xG", "total_xg": "Total xG",
-                "most_likely_score": "Top Score"
+                "predicted_outcome": "1X2 Pick", "most_likely_score": "Top Score"
             }),
             width="stretch",
             hide_index=True,
@@ -415,6 +436,35 @@ elif nav_section == "🔬 Heatmap & Match Simulation":
         & (score_df["away_team"] == match["away_team"])
     ].copy()
 
+    # Match Inspector Header
+    st.markdown(
+        clean_html(f"""
+        <div class="match-inspector-card">
+            <div class="match-inspector-header">
+                <div>{get_league_badge_html(match['league_display'])}</div>
+                <div style="color: #94a3b8; font-size: 0.85rem;">📅 {match['match_date'].strftime('%A, %d %B %Y')}</div>
+            </div>
+            <div class="inspector-teams-row">
+                <div class="inspector-team-home">
+                    <div class="inspector-team-title">{match['home_team']}</div>
+                    <div style="font-size: 0.85rem; color: #10b981; font-weight: 600;">Exp. Goals: {match['expected_home_goals']:.2f}</div>
+                </div>
+                <div class="inspector-vs-block">
+                    <div class="inspector-xg-score">
+                        {match['expected_home_goals']:.2f} <span style="color: #94a3b8; font-size: 1.1rem;">xG</span> {match['expected_away_goals']:.2f}
+                    </div>
+                    <div style="font-size: 0.8rem; color: #94a3b8;">Total xG: {match['total_xg']:.2f}</div>
+                </div>
+                <div class="inspector-team-away">
+                    <div class="inspector-team-title">{match['away_team']}</div>
+                    <div style="font-size: 0.85rem; color: #f43f5e; font-weight: 600;">Exp. Goals: {match['expected_away_goals']:.2f}</div>
+                </div>
+            </div>
+        </div>
+        """),
+        unsafe_allow_html=True,
+    )
+
     if not f_scores.empty:
         btts = f_scores[(f_scores["home_goals"] > 0) & (f_scores["away_goals"] > 0)]["probability"].sum() * 100
         o25 = f_scores[(f_scores["home_goals"] + f_scores["away_goals"]) > 2.5]["probability"].sum() * 100
@@ -440,9 +490,103 @@ elif nav_section == "🔬 Heatmap & Match Simulation":
         st.plotly_chart(fig, width="stretch")
 
         s1, s2, s3 = st.columns(3)
-        s1.metric("Top Predicted Score", match["most_likely_score"], f"{match.get('most_likely_score_probability', 0)*100:.1f}%")
-        s2.metric("Over 2.5 Goals", f"{o25:.1f}%")
-        s3.metric("Both Teams To Score", f"{btts:.1f}%")
+        s1.markdown(clean_html(f'<div class="kpi-card"><div class="kpi-label">Top Scoreline</div><div class="kpi-value" style="color:#34d399;">{match["most_likely_score"]}</div><div class="kpi-caption">Prob: {match.get("most_likely_score_probability", 0)*100:.1f}%</div></div>'), unsafe_allow_html=True)
+        s2.markdown(clean_html(f'<div class="kpi-card"><div class="kpi-label">Over 2.5 Goals</div><div class="kpi-value" style="color:#38bdf8;">{o25:.1f}%</div><div class="kpi-caption">Under: {100-o25:.1f}%</div></div>'), unsafe_allow_html=True)
+        s3.markdown(clean_html(f'<div class="kpi-card"><div class="kpi-label">Both Teams To Score</div><div class="kpi-value" style="color:#fbbf24;">{btts:.1f}%</div><div class="kpi-caption">{"BTTS Favored" if btts >= 50 else "Under Favored"}</div></div>'), unsafe_allow_html=True)
+
+
+# ============================================================
+# MODULE: ACTUAL VS. PREDICTED RESULTS AUDIT
+# ============================================================
+
+elif nav_section == "✅ Actual vs. Predicted Results":
+    st.markdown(
+        clean_html("""
+        <div class="hero-banner">
+            <h1 class="hero-title">✅ Actual vs. Predicted Match Results</h1>
+            <div class="hero-subtitle">
+                Side-by-side audit of predicted xG & outcome lean against actual full-time match results.
+            </div>
+        </div>
+        """),
+        unsafe_allow_html=True,
+    )
+
+    goal_df = merge_actual_results(load_goal_predictions(), load_actual_results())
+    played_upcoming = goal_df[goal_df["actual_score_str"].notna()].copy()
+    if not played_upcoming.empty:
+        hit_rate_up = played_upcoming["is_correct"].mean() * 100
+        st.success(f"Matched {len(played_upcoming)} completed 2026/27 fixtures with actual results! (Live 1X2 Hit Rate: {hit_rate_up:.1f}% — {int(played_upcoming['is_correct'].sum())}/{len(played_upcoming)})")
+        live_disp = played_upcoming.copy()
+        live_disp["Date"] = live_disp["match_date"].dt.strftime("%Y-%m-%d")
+        live_disp["Pred xG"] = live_disp["expected_home_goals"].round(2).astype(str) + " - " + live_disp["expected_away_goals"].round(2).astype(str)
+        live_disp["Hit/Miss"] = live_disp["is_correct"].map({True: "✓ Hit", False: "✗ Miss"})
+        st.dataframe(
+            live_disp[["Date", "league_display", "home_team", "away_team", "Pred xG", "most_likely_score", "actual_score_str", "predicted_outcome", "actual_result", "Hit/Miss"]].rename(
+                columns={"league_display": "League", "home_team": "Home", "away_team": "Away", "most_likely_score": "Top Score", "actual_score_str": "Actual FT", "predicted_outcome": "Pred", "actual_result": "Actual"}
+            ),
+            width="stretch",
+            hide_index=True,
+        )
+        st.divider()
+    else:
+        st.info("No 2026/27 fixtures have been played/recorded in `actual_results.csv` yet. Click '🔄 Sync Live Match Results' in the sidebar.")
+
+    test_preds_df = load_test_predictions_all_leagues(ROOT)
+    if test_preds_df.empty:
+        st.warning("No out-of-sample test prediction files found.")
+    else:
+        af1, af2, af3 = st.columns([1.2, 1.2, 1.0])
+        with af1:
+            a_leagues = ["All Leagues"] + sorted(test_preds_df["league_display"].unique().tolist())
+            sel_a_league = st.selectbox("Audit League", a_leagues, key="u_audit_league")
+        with af2:
+            sel_a_team = st.text_input("Filter Club", placeholder="e.g. Arsenal, Real Madrid...", key="u_audit_team")
+        with af3:
+            sel_a_status = st.selectbox("Outcome Status", ["All", "✓ Hits Only", "✗ Misses Only"], key="u_audit_status")
+
+        audit_view = test_preds_df.copy()
+        if sel_a_league != "All Leagues":
+            audit_view = audit_view[audit_view["league_display"] == sel_a_league]
+        if sel_a_team.strip():
+            qt = sel_a_team.strip()
+            audit_view = audit_view[
+                audit_view["home_team"].str.contains(qt, case=False, na=False)
+                | audit_view["away_team"].str.contains(qt, case=False, na=False)
+            ]
+        if sel_a_status == "✓ Hits Only":
+            audit_view = audit_view[audit_view["is_correct"] == True]
+        elif sel_a_status == "✗ Misses Only":
+            audit_view = audit_view[audit_view["is_correct"] == False]
+
+        ak1, ak2, ak3, ak4 = st.columns(4)
+        total_eval = len(audit_view)
+        hit_pct = (audit_view["is_correct"].mean() * 100) if total_eval > 0 else 0.0
+        mae_tot = audit_view["total_goal_error"].mean() if total_eval > 0 else 0.0
+        avg_pred_xg = (audit_view["pred_home_xg"] + audit_view["pred_away_xg"]).mean() if total_eval > 0 else 0.0
+        avg_act_g = (audit_view["actual_home_goals"] + audit_view["actual_away_goals"]).mean() if total_eval > 0 else 0.0
+
+        ak1.markdown(clean_html(f'<div class="kpi-card"><div class="kpi-label">Evaluated Matches</div><div class="kpi-value">{total_eval:,}</div><div class="kpi-caption">Test set matches</div></div>'), unsafe_allow_html=True)
+        ak2.markdown(clean_html(f'<div class="kpi-card"><div class="kpi-label">Outcome Hit Rate</div><div class="kpi-value" style="color:#10b981;">{hit_pct:.1f}%</div><div class="kpi-caption">1X2 lean accuracy</div></div>'), unsafe_allow_html=True)
+        ak3.markdown(clean_html(f'<div class="kpi-card"><div class="kpi-label">Total Goals MAE</div><div class="kpi-value" style="color:#38bdf8;">{mae_tot:.2f}</div><div class="kpi-caption">Avg goal diff</div></div>'), unsafe_allow_html=True)
+        ak4.markdown(clean_html(f'<div class="kpi-card"><div class="kpi-label">Pred xG vs Actual</div><div class="kpi-value" style="color:#fbbf24; font-size:1.35rem;">{avg_pred_xg:.2f} / {avg_act_g:.2f}</div><div class="kpi-caption">Avg goals/match</div></div>'), unsafe_allow_html=True)
+
+        st.markdown("<div style='height: 15px;'></div>", unsafe_allow_html=True)
+
+        disp_audit = audit_view.copy()
+        disp_audit["Date"] = disp_audit["match_date"].dt.strftime("%Y-%m-%d")
+        disp_audit["Predicted xG"] = disp_audit["pred_home_xg"].round(2).astype(str) + " - " + disp_audit["pred_away_xg"].round(2).astype(str)
+        disp_audit["Actual FT"] = disp_audit["actual_home_goals"].astype(int).astype(str) + " - " + disp_audit["actual_away_goals"].astype(int).astype(str)
+        disp_audit["Hit/Miss"] = disp_audit["is_correct"].map({True: "✓ Hit", False: "✗ Miss"})
+
+        st.dataframe(
+            disp_audit[["Date", "league_display", "home_team", "away_team", "Predicted xG", "Actual FT", "predicted_lean", "actual_result", "Hit/Miss"]].rename(
+                columns={"league_display": "League", "home_team": "Home", "away_team": "Away", "predicted_lean": "Pred Lean", "actual_result": "Actual"}
+            ),
+            width="stretch",
+            hide_index=True,
+            height=520,
+        )
 
 
 # ============================================================

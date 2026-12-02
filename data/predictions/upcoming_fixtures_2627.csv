@@ -1,24 +1,4 @@
 match_date,home_team,away_team
-2026-11-21,Man City,Fulham
-2026-11-21,Aston Villa,Sunderland
-2026-11-21,Bournemouth,Nott'm Forest
-2026-11-21,Chelsea,Leeds
-2026-11-21,Coventry,Crystal Palace
-2026-11-21,Tottenham,Ipswich
-2026-11-21,Newcastle,Arsenal
-2026-11-22,Hull,Brighton
-2026-11-22,Liverpool,Man United
-2026-11-23,Brentford,Everton
-2026-11-27,Nott'm Forest,Chelsea
-2026-11-28,Leeds,Coventry
-2026-11-28,Man United,Brentford
-2026-11-28,Ipswich,Aston Villa
-2026-11-29,Everton,Liverpool
-2026-11-29,Brighton,Newcastle
-2026-11-29,Crystal Palace,Hull
-2026-11-29,Fulham,Bournemouth
-2026-11-29,Sunderland,Tottenham
-2026-11-29,Arsenal,Man City
 2026-12-01,Coventry,Ipswich
 2026-12-02,Chelsea,Crystal Palace
 2026-12-02,Hull,Nott'm Forest
@@ -99,36 +79,36 @@ match_date,home_team,away_team
 2027-01-06,Ipswich,Coventry
 2027-01-06,Leeds,Man City
 2027-01-07,Man United,Newcastle
-2027-01-16,Aston Villa,Man United
-2027-01-16,Bournemouth,Ipswich
-2027-01-16,Brentford,Brighton
-2027-01-16,Chelsea,Sunderland
 2027-01-16,Coventry,Everton
+2027-01-16,Chelsea,Sunderland
 2027-01-16,Hull,Arsenal
 2027-01-16,Liverpool,Crystal Palace
 2027-01-16,Man City,Nott'm Forest
 2027-01-16,Newcastle,Fulham
-2027-01-16,Tottenham,Leeds
-2027-01-23,Arsenal,Newcastle
-2027-01-23,Brighton,Man City
-2027-01-23,Crystal Palace,Tottenham
-2027-01-23,Everton,Brentford
+2027-01-16,Aston Villa,Man United
+2027-01-17,Bournemouth,Ipswich
+2027-01-17,Tottenham,Leeds
+2027-01-18,Brentford,Brighton
 2027-01-23,Fulham,Aston Villa
 2027-01-23,Ipswich,Hull
-2027-01-23,Leeds,Chelsea
-2027-01-23,Man United,Liverpool
-2027-01-23,Nott'm Forest,Bournemouth
-2027-01-23,Sunderland,Coventry
-2027-01-30,Aston Villa,Ipswich
-2027-01-30,Bournemouth,Fulham
-2027-01-30,Brentford,Man United
-2027-01-30,Chelsea,Nott'm Forest
-2027-01-30,Coventry,Leeds
-2027-01-30,Hull,Crystal Palace
+2027-01-23,Arsenal,Newcastle
+2027-01-23,Brighton,Man City
+2027-01-24,Crystal Palace,Tottenham
+2027-01-24,Everton,Brentford
+2027-01-24,Nott'm Forest,Bournemouth
+2027-01-24,Sunderland,Coventry
+2027-01-24,Man United,Liverpool
+2027-01-25,Leeds,Chelsea
 2027-01-30,Liverpool,Everton
-2027-01-30,Man City,Arsenal
+2027-01-30,Aston Villa,Ipswich
 2027-01-30,Newcastle,Brighton
-2027-01-30,Tottenham,Sunderland
+2027-01-30,Chelsea,Nott'm Forest
+2027-01-31,Bournemouth,Fulham
+2027-01-31,Coventry,Leeds
+2027-01-31,Hull,Crystal Palace
+2027-01-31,Tottenham,Sunderland
+2027-01-31,Man City,Arsenal
+2027-02-01,Brentford,Man United
 2027-02-06,Arsenal,Liverpool
 2027-02-06,Brighton,Hull
 2027-02-06,Crystal Palace,Coventry

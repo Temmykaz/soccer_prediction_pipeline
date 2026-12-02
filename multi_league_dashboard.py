@@ -21,6 +21,11 @@ from dashboard_ui_theme import (
     get_league_badge_html,
     render_prob_bar,
     get_plotly_dark_layout,
+    merge_actual_results,
+    render_actual_result_badge,
+    sync_live_actual_results,
+    auto_sync_actual_results_if_stale,
+    render_sync_sidebar_widget,
 )
 
 
@@ -29,6 +34,13 @@ from dashboard_ui_theme import (
 # ============================================================
 
 ROOT = Path(__file__).resolve().parent
+
+# Automatically sync latest completed match results when stale (> 30 min)
+if "auto_synced_once" not in st.session_state:
+    _sync_info = auto_sync_actual_results_if_stale(ROOT, max_age_minutes=30)
+    if _sync_info and _sync_info.get("added_rows", 0) > 0:
+        st.cache_data.clear()
+    st.session_state["auto_synced_once"] = True
 PREDICTIONS_DIR = ROOT / "data" / "predictions"
 UPDATER_SCRIPT = ROOT / "scripts" / "auto_update_pipeline.py"
 STATUS_FILE = PREDICTIONS_DIR / "update_status.json"
@@ -152,6 +164,8 @@ st.sidebar.markdown(
 
 # Manual Refresh in Sidebar
 st.sidebar.markdown("### Data Management")
+render_sync_sidebar_widget(ROOT)
+
 manual_refresh = st.sidebar.button(
     "🔄 Full Data Refresh",
     help="Download latest match data, recalculate features and regenerate model predictions.",
@@ -221,6 +235,11 @@ def load_predictions():
 
 
 predictions, load_errors = load_predictions()
+
+if not predictions.empty:
+    actual_path = ROOT / "data" / "goal_prediction" / "history" / "actual_results.csv"
+    actual_df = pd.read_csv(actual_path) if actual_path.exists() else pd.DataFrame()
+    predictions = merge_actual_results(predictions, actual_df)
 
 if predictions.empty:
     st.error("No prediction data could be loaded.")
@@ -468,6 +487,7 @@ with tab_matches:
                         </div>
                     </div>
                     {p_bar}
+                    {render_actual_result_badge(row)}
                 </div>
                 """
                 st.markdown(clean_html(card), unsafe_allow_html=True)
@@ -488,6 +508,8 @@ with tab_matches:
             ]
         ].copy()
         disp["match_date"] = disp["match_date"].dt.strftime("%Y-%m-%d")
+        disp["Actual FT"] = filtered["actual_score_str"].fillna("Pending").values
+        disp["Status"] = filtered["is_correct"].map({True: "✓ Hit", False: "✗ Miss"}).fillna("Pending").values
 
         st.dataframe(
             disp.rename(
@@ -536,21 +558,21 @@ with tab_single:
     l_badge = get_league_badge_html(match["league"])
     st.markdown(
         clean_html(f"""
-        <div style="background: linear-gradient(135deg, #111827 0%, #172033 100%); border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 14px; padding: 22px; margin-bottom: 20px;">
-            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 12px;">
+        <div class="match-inspector-card">
+            <div class="match-inspector-header">
                 <div>{l_badge}</div>
                 <div style="color: #94a3b8; font-size: 0.85rem;">📅 {match['match_date'].strftime('%A, %d %B %Y')}</div>
             </div>
-            <div style="display: flex; justify-content: space-between; align-items: center; text-align: center;">
-                <div style="flex: 1; text-align: left;">
-                    <div style="font-size: 1.6rem; font-weight: 800; color: #ffffff;">{match['home_team']}</div>
+            <div class="inspector-teams-row">
+                <div class="inspector-team-home">
+                    <div class="inspector-team-title">{match['home_team']}</div>
                     <div style="font-size: 0.85rem; color: #10b981; font-weight: 600;">Home Team</div>
                 </div>
-                <div style="padding: 0 20px;">
+                <div class="inspector-vs-block">
                     <div class="vs-pill" style="font-size: 1rem; padding: 6px 14px;">VS</div>
                 </div>
-                <div style="flex: 1; text-align: right;">
-                    <div style="font-size: 1.6rem; font-weight: 800; color: #ffffff;">{match['away_team']}</div>
+                <div class="inspector-team-away">
+                    <div class="inspector-team-title">{match['away_team']}</div>
                     <div style="font-size: 0.85rem; color: #f43f5e; font-weight: 600;">Away Team</div>
                 </div>
             </div>

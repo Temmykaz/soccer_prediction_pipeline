@@ -1,9 +1,9 @@
 {
     "league": "serie_a",
-    "total_matches": 6190,
-    "training_matches": 4649,
-    "validation_matches": 780,
-    "test_matches": 761,
+    "total_matches": 6210,
+    "training_matches": 4661,
+    "validation_matches": 786,
+    "test_matches": 763,
     "features": [
         "home_team",
         "away_team",
@@ -44,14 +44,14 @@
     "split_method": "chronological",
     "train_date_range": [
         "2010-08-28 00:00:00",
-        "2022-10-09 00:00:00"
+        "2022-10-21 00:00:00"
     ],
     "validation_date_range": [
-        "2022-10-10 00:00:00",
-        "2024-11-04 00:00:00"
+        "2022-10-22 00:00:00",
+        "2024-11-24 00:00:00"
     ],
     "test_date_range": [
-        "2024-11-07 00:00:00",
-        "2026-11-08 00:00:00"
+        "2024-11-25 00:00:00",
+        "2026-11-30 00:00:00"
     ]
 }

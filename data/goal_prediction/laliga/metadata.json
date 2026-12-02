@@ -1,9 +1,9 @@
 {
     "league": "laliga",
-    "total_matches": 6199,
-    "training_matches": 4498,
+    "total_matches": 6219,
+    "training_matches": 4511,
     "validation_matches": 870,
-    "test_matches": 831,
+    "test_matches": 838,
     "features": [
         "home_team",
         "away_team",
@@ -44,14 +44,14 @@
     "split_method": "chronological",
     "train_date_range": [
         "2010-08-28 00:00:00",
-        "2022-04-17 00:00:00"
+        "2022-04-29 00:00:00"
     ],
     "validation_date_range": [
-        "2022-04-18 00:00:00",
-        "2024-09-15 00:00:00"
+        "2022-04-30 00:00:00",
+        "2024-09-22 00:00:00"
     ],
     "test_date_range": [
-        "2024-09-16 00:00:00",
-        "2026-11-08 00:00:00"
+        "2024-09-23 00:00:00",
+        "2026-11-30 00:00:00"
     ]
 }

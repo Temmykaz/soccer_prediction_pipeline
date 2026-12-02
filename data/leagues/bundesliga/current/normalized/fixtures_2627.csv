@@ -1,22 +1,4 @@
 gw,match_date,kickoff_time,home_team,away_team
-10,2026-11-20,20:30,Bayern Munich,FC Koln
-10,2026-11-21,15:30,Union Berlin,RB Leipzig
-10,2026-11-21,15:30,Leverkusen,Paderborn
-10,2026-11-21,15:30,M'gladbach,Dortmund
-10,2026-11-21,15:30,Ein Frankfurt,Hoffenheim
-10,2026-11-21,15:30,SV 07 Elversberg,Freiburg
-10,2026-11-21,18:30,Schalke 04,Stuttgart
-10,2026-11-22,15:30,Augsburg,Mainz
-10,2026-11-22,17:30,Werder Bremen,Hamburg
-11,2026-11-27,20:30,Werder Bremen,M'gladbach
-11,2026-11-28,15:30,FC Koln,SV 07 Elversberg
-11,2026-11-28,15:30,Mainz,Union Berlin
-11,2026-11-28,15:30,Hamburg,Bayern Munich
-11,2026-11-28,15:30,Paderborn,Schalke 04
-11,2026-11-28,18:30,Stuttgart,Ein Frankfurt
-11,2026-11-29,15:30,Freiburg,RB Leipzig
-11,2026-11-29,17:30,Hoffenheim,Augsburg
-11,2026-11-29,19:30,Dortmund,Leverkusen
 12,2026-12-04,20:30,Bayern Munich,Paderborn
 12,2026-12-05,15:30,Union Berlin,Hamburg
 12,2026-12-05,15:30,Leverkusen,M'gladbach

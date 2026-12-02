@@ -75,7 +75,14 @@ def download_csv(url: str) -> pd.DataFrame:
 
 
 def parse_dates(values: pd.Series, label: str) -> pd.Series:
-    dates = pd.to_datetime(values, errors="coerce", dayfirst=True)
+    as_str = values.astype(str).str.strip()
+    if as_str.str.match(r"^\d{4}-\d{2}-\d{2}").all():
+        dates = pd.to_datetime(as_str, errors="coerce", format="%Y-%m-%d")
+    else:
+        dates = pd.to_datetime(as_str, errors="coerce", dayfirst=True)
+        if dates.isna().any():
+            fallback = pd.to_datetime(as_str, errors="coerce", dayfirst=False)
+            dates = dates.fillna(fallback)
 
     if dates.isna().any():
         bad_count = int(dates.isna().sum())

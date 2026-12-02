@@ -1,3 +1,9 @@
+# Set UTF-8 encoding for console output
+try {
+    [Console]::OutputEncoding = [System.Text.Encoding]::UTF8
+    $OutputEncoding = [System.Text.Encoding]::UTF8
+} catch {}
+
 $ErrorActionPreference = "Stop"
 
 Set-Location $PSScriptRoot
@@ -5,7 +11,7 @@ Set-Location $PSScriptRoot
 $python = Join-Path $PSScriptRoot ".venv\Scripts\python.exe"
 
 if (!(Test-Path $python)) {
-    Write-Host "Python virtual environment not found at .venv" -ForegroundColor Red
+    Write-Host "[ERROR] Python virtual environment not found at .venv" -ForegroundColor Red
     exit 1
 }
 
@@ -39,17 +45,18 @@ while ($true) {
     Write-Host "         SOCCER INTELLIGENCE & PREDICTION PIPELINE         " -ForegroundColor Yellow
     Write-Host "==========================================================" -ForegroundColor Cyan
     Write-Host ""
-    Write-Host "  1. ⚽ Unified Soccer Analytics Portal (Modern Flagship)" -ForegroundColor Green
-    Write-Host "  2. 🎯 Goal & Scoreline Intelligence Dashboard (Modern)"
-    Write-Host "  3. 🏆 Multi-League H/D/A Outcome Dashboard (Modern)"
-    Write-Host "  4. 📊 EPL Residual Walk-Forward Dashboard"
-    Write-Host "  5. 📅 Upcoming EPL Single-League Dashboard"
-    Write-Host "  Q. Exit"
+    Write-Host "  [1] UNIFIED    - Soccer Analytics Portal (Modern Flagship)" -ForegroundColor Green
+    Write-Host "  [2] GOALS      - Goal & Scoreline Intelligence Dashboard" -ForegroundColor Cyan
+    Write-Host "  [3] OUTCOMES   - Multi-League H/D/A Outcome Dashboard" -ForegroundColor Blue
+    Write-Host "  [4] BACKTEST   - EPL Residual Walk-Forward Dashboard" -ForegroundColor Magenta
+    Write-Host "  [5] FIXTURES   - Upcoming EPL Single-League Dashboard" -ForegroundColor DarkCyan
+    Write-Host "  [Q] EXIT       - Exit to Terminal" -ForegroundColor Gray
     Write-Host ""
 
     $choice = Read-Host "Select dashboard [1-5 or Q]"
 
     if ($choice -eq "Q" -or $choice -eq "q") {
+        Write-Host "Exiting dashboard launcher. Goodbye!" -ForegroundColor DarkGray
         break
     }
 

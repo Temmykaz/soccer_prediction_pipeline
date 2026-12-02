@@ -1,22 +1,4 @@
 gw,match_date,kickoff_time,home_team,away_team
-11,2026-11-20,20:45,Troyes,Le Havre
-11,2026-11-21,17:15,Nice,Paris SG
-11,2026-11-21,20:45,Monaco,Auxerre
-11,2026-11-21,20:45,Lille,Lyon
-11,2026-11-21,20:45,Lens,Toulouse
-11,2026-11-21,20:45,Strasbourg,Brest
-11,2026-11-22,15:00,Paris FC,Angers
-11,2026-11-22,17:15,Lorient,Rennes
-11,2026-11-22,20:45,Marseille,Le Mans FC
-12,2026-11-27,20:45,Brest,Paris FC
-12,2026-11-28,17:15,Angers,Lens
-12,2026-11-28,20:45,Le Havre,Strasbourg
-12,2026-11-28,20:45,Le Mans FC,Lille
-12,2026-11-28,20:45,Nice,Troyes
-12,2026-11-28,20:45,Paris SG,Lorient
-12,2026-11-29,15:00,Auxerre,Marseille
-12,2026-11-29,17:15,Toulouse,Rennes
-12,2026-11-29,20:45,Lyon,Monaco
 13,2026-12-04,20:45,Toulouse,Paris SG
 13,2026-12-05,17:15,Lille,Auxerre
 13,2026-12-05,20:45,Monaco,Angers
@@ -39,10 +21,10 @@ gw,match_date,kickoff_time,home_team,away_team
 15,2027-01-02,21:00,Monaco,Nice
 15,2027-01-02,21:00,Troyes,Rennes
 15,2027-01-02,21:00,Lorient,Auxerre
-15,2027-01-02,21:00,Paris FC,Le Havre
 15,2027-01-02,21:00,Toulouse,Angers
 15,2027-01-03,15:00,Le Mans FC,Lyon
 15,2027-01-03,17:15,Lille,Strasbourg
+15,2027-01-03,17:15,Paris FC,Le Havre
 15,2027-01-03,20:45,Lens,Paris SG
 16,2027-01-15,20:45,Marseille,Lille
 16,2027-01-16,17:15,Angers,Paris SG

@@ -1,22 +1,4 @@
 gw,match_date,kickoff_time,home_team,away_team
-11,2026-11-20,20:45,Estac Troyes,Havre Athletic Club
-11,2026-11-21,17:15,OGC Nice,Paris Saint-Germain
-11,2026-11-21,20:45,AS Monaco,AJ Auxerre
-11,2026-11-21,20:45,LOSC Lille,Olympique Lyonnais
-11,2026-11-21,20:45,RC Lens,Toulouse FC
-11,2026-11-21,20:45,RC Strasbourg Alsace,Stade Brestois 29
-11,2026-11-22,15:00,Paris FC,Angers SCO
-11,2026-11-22,17:15,FC Lorient,Stade Rennais FC
-11,2026-11-22,20:45,Olympique de Marseille,Le Mans FC
-12,2026-11-27,20:45,Stade Brestois 29,Paris FC
-12,2026-11-28,17:15,Angers SCO,RC Lens
-12,2026-11-28,20:45,Havre Athletic Club,RC Strasbourg Alsace
-12,2026-11-28,20:45,Le Mans FC,LOSC Lille
-12,2026-11-28,20:45,OGC Nice,Estac Troyes
-12,2026-11-28,20:45,Paris Saint-Germain,FC Lorient
-12,2026-11-29,15:00,AJ Auxerre,Olympique de Marseille
-12,2026-11-29,17:15,Toulouse FC,Stade Rennais FC
-12,2026-11-29,20:45,Olympique Lyonnais,AS Monaco
 13,2026-12-04,20:45,Toulouse FC,Paris Saint-Germain
 13,2026-12-05,17:15,LOSC Lille,AJ Auxerre
 13,2026-12-05,20:45,AS Monaco,Angers SCO
@@ -39,10 +21,10 @@ gw,match_date,kickoff_time,home_team,away_team
 15,2027-01-02,21:00,AS Monaco,OGC Nice
 15,2027-01-02,21:00,Estac Troyes,Stade Rennais FC
 15,2027-01-02,21:00,FC Lorient,AJ Auxerre
-15,2027-01-02,21:00,Paris FC,Havre Athletic Club
 15,2027-01-02,21:00,Toulouse FC,Angers SCO
 15,2027-01-03,15:00,Le Mans FC,Olympique Lyonnais
 15,2027-01-03,17:15,LOSC Lille,RC Strasbourg Alsace
+15,2027-01-03,17:15,Paris FC,Havre Athletic Club
 15,2027-01-03,20:45,RC Lens,Paris Saint-Germain
 16,2027-01-15,20:45,Olympique de Marseille,LOSC Lille
 16,2027-01-16,17:15,Angers SCO,Paris Saint-Germain

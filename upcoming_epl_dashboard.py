@@ -17,6 +17,10 @@ from dashboard_ui_theme import (
     get_league_badge_html,
     render_prob_bar,
     get_plotly_dark_layout,
+    merge_actual_results,
+    render_actual_result_badge,
+    auto_sync_actual_results_if_stale,
+    render_sync_sidebar_widget,
 )
 
 
@@ -25,6 +29,12 @@ from dashboard_ui_theme import (
 # ============================================================
 
 ROOT = Path(__file__).resolve().parent
+
+if "auto_synced_once" not in st.session_state:
+    _sync_info = auto_sync_actual_results_if_stale(ROOT, max_age_minutes=30)
+    if _sync_info and _sync_info.get("added_rows", 0) > 0:
+        st.cache_data.clear()
+    st.session_state["auto_synced_once"] = True
 
 PREDICTIONS_FILE = ROOT / "data" / "predictions" / "upcoming_predictions_2627.csv"
 METRICS_FILE = ROOT / "models" / "football_only_final_test_metrics.json"
@@ -93,6 +103,9 @@ if not METRICS_FILE.exists():
 try:
     predictions = load_predictions(PREDICTIONS_FILE, PREDICTIONS_FILE.stat().st_mtime)
     metrics_data = load_json(METRICS_FILE, METRICS_FILE.stat().st_mtime)
+    _actual_file = ROOT / "data" / "goal_prediction" / "history" / "actual_results.csv"
+    _actual_df = pd.read_csv(_actual_file) if _actual_file.exists() else pd.DataFrame()
+    predictions = merge_actual_results(predictions, _actual_df)
 except Exception as error:
     st.error(f"Could not load dashboard data: {error}")
     st.stop()
@@ -198,6 +211,8 @@ st.markdown("<div style='height: 15px;'></div>", unsafe_allow_html=True)
 # SIDEBAR FILTERS
 # ============================================================
 
+render_sync_sidebar_widget(ROOT)
+st.sidebar.divider()
 st.sidebar.markdown("### Fixture Filters")
 
 minimum_date = predictions["match_date"].min().date()
@@ -298,6 +313,7 @@ with tab_fixtures:
                                     </div>
                                 </div>
                                 {p_bar}
+                                {render_actual_result_badge(row)}
                             </div>
                             """
                         ),
@@ -307,6 +323,8 @@ with tab_fixtures:
         else:
             disp_df = filtered.copy()
             disp_df["Date"] = disp_df["match_date"].dt.strftime("%d %b %Y")
+            disp_df["Actual FT"] = disp_df["actual_score_str"].fillna("Pending")
+            disp_df["1X2 Status"] = disp_df["is_correct"].map({True: "✓ 1X2 Hit", False: "✗ 1X2 Miss"}).fillna("Pending")
             st.dataframe(
                 disp_df[
                     [
@@ -318,6 +336,8 @@ with tab_fixtures:
                         "away_probability",
                         "predicted_outcome",
                         "prediction_confidence",
+                        "Actual FT",
+                        "1X2 Status",
                     ]
                 ].rename(
                     columns={
@@ -353,21 +373,21 @@ with tab_single:
         st.markdown(
             clean_html(
                 f"""
-                <div style="background: linear-gradient(135deg, #111827 0%, #172033 100%); border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 14px; padding: 22px; margin-bottom: 20px;">
-                    <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 12px;">
+                <div class="match-inspector-card">
+                    <div class="match-inspector-header">
                         <div>{get_league_badge_html('Premier League')}</div>
                         <div style="color: #94a3b8; font-size: 0.85rem;">📅 {fixture['match_date'].strftime('%A, %d %B %Y')}</div>
                     </div>
-                    <div style="display: flex; justify-content: space-between; align-items: center; text-align: center;">
-                        <div style="flex: 1; text-align: left;">
-                            <div style="font-size: 1.6rem; font-weight: 800; color: #ffffff;">{fixture['home_team']}</div>
+                    <div class="inspector-teams-row">
+                        <div class="inspector-team-home">
+                            <div class="inspector-team-title">{fixture['home_team']}</div>
                             <div style="font-size: 0.85rem; color: #10b981; font-weight: 600;">Home Team</div>
                         </div>
-                        <div style="padding: 0 20px;">
+                        <div class="inspector-vs-block">
                             <div class="vs-pill" style="font-size: 1rem; padding: 6px 14px;">VS</div>
                         </div>
-                        <div style="flex: 1; text-align: right;">
-                            <div style="font-size: 1.6rem; font-weight: 800; color: #ffffff;">{fixture['away_team']}</div>
+                        <div class="inspector-team-away">
+                            <div class="inspector-team-title">{fixture['away_team']}</div>
                             <div style="font-size: 0.85rem; color: #f43f5e; font-weight: 600;">Away Team</div>
                         </div>
                     </div>

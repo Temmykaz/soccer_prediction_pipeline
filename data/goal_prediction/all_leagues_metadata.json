@@ -67,10 +67,10 @@
     },
     "laliga": {
         "league": "laliga",
-        "total_matches": 6199,
-        "training_matches": 4498,
+        "total_matches": 6219,
+        "training_matches": 4511,
         "validation_matches": 870,
-        "test_matches": 831,
+        "test_matches": 838,
         "features": [
             "home_team",
             "away_team",
@@ -111,23 +111,23 @@
         "split_method": "chronological",
         "train_date_range": [
             "2010-08-28 00:00:00",
-            "2022-04-17 00:00:00"
+            "2022-04-29 00:00:00"
         ],
         "validation_date_range": [
-            "2022-04-18 00:00:00",
-            "2024-09-15 00:00:00"
+            "2022-04-30 00:00:00",
+            "2024-09-22 00:00:00"
         ],
         "test_date_range": [
-            "2024-09-16 00:00:00",
-            "2026-11-08 00:00:00"
+            "2024-09-23 00:00:00",
+            "2026-11-30 00:00:00"
         ]
     },
     "bundesliga": {
         "league": "bundesliga",
-        "total_matches": 4977,
-        "training_matches": 3501,
-        "validation_matches": 738,
-        "test_matches": 738,
+        "total_matches": 4995,
+        "training_matches": 3517,
+        "validation_matches": 737,
+        "test_matches": 741,
         "features": [
             "home_team",
             "away_team",
@@ -168,23 +168,23 @@
         "split_method": "chronological",
         "train_date_range": [
             "2010-08-20 00:00:00",
-            "2021-12-12 00:00:00"
+            "2021-12-18 00:00:00"
         ],
         "validation_date_range": [
-            "2021-12-14 00:00:00",
-            "2024-04-14 00:00:00"
+            "2021-12-19 00:00:00",
+            "2024-04-27 00:00:00"
         ],
         "test_date_range": [
-            "2024-04-19 00:00:00",
-            "2026-11-08 00:00:00"
+            "2024-04-28 00:00:00",
+            "2026-11-29 00:00:00"
         ]
     },
     "serie_a": {
         "league": "serie_a",
-        "total_matches": 6190,
-        "training_matches": 4649,
-        "validation_matches": 780,
-        "test_matches": 761,
+        "total_matches": 6210,
+        "training_matches": 4661,
+        "validation_matches": 786,
+        "test_matches": 763,
         "features": [
             "home_team",
             "away_team",
@@ -225,23 +225,23 @@
         "split_method": "chronological",
         "train_date_range": [
             "2010-08-28 00:00:00",
-            "2022-10-09 00:00:00"
+            "2022-10-21 00:00:00"
         ],
         "validation_date_range": [
-            "2022-10-10 00:00:00",
-            "2024-11-04 00:00:00"
+            "2022-10-22 00:00:00",
+            "2024-11-24 00:00:00"
         ],
         "test_date_range": [
-            "2024-11-07 00:00:00",
-            "2026-11-08 00:00:00"
+            "2024-11-25 00:00:00",
+            "2026-11-30 00:00:00"
         ]
     },
     "ligue_1": {
         "league": "ligue_1",
-        "total_matches": 5847,
-        "training_matches": 4199,
-        "validation_matches": 877,
-        "test_matches": 771,
+        "total_matches": 5865,
+        "training_matches": 4210,
+        "validation_matches": 882,
+        "test_matches": 773,
         "features": [
             "home_team",
             "away_team",
@@ -282,15 +282,15 @@
         "split_method": "chronological",
         "train_date_range": [
             "2010-08-07 00:00:00",
-            "2021-10-31 00:00:00"
+            "2021-11-19 00:00:00"
         ],
         "validation_date_range": [
-            "2021-11-05 00:00:00",
-            "2024-03-30 00:00:00"
+            "2021-11-20 00:00:00",
+            "2024-04-12 00:00:00"
         ],
         "test_date_range": [
-            "2024-03-31 00:00:00",
-            "2026-11-08 00:00:00"
+            "2024-04-13 00:00:00",
+            "2026-11-29 00:00:00"
         ]
     }
 }

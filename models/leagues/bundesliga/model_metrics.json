@@ -46,28 +46,28 @@
         "season",
         "target"
     ],
-    "total_matches": 4977,
-    "training_matches": 3483,
-    "validation_matches": 747,
-    "test_matches": 747,
+    "total_matches": 4995,
+    "training_matches": 3496,
+    "validation_matches": 749,
+    "test_matches": 750,
     "training_start": "2010-08-20",
-    "training_end": "2021-11-28",
-    "validation_start": "2021-12-03",
-    "validation_end": "2024-04-07",
-    "test_start": "2024-04-12",
-    "test_end": "2026-11-08",
+    "training_end": "2021-12-11",
+    "validation_start": "2021-12-11",
+    "validation_end": "2024-04-20",
+    "test_start": "2024-04-21",
+    "test_end": "2026-11-29",
     "validation_metrics": {
-        "accuracy": 0.41365461847389556,
-        "balanced_accuracy": 0.36014513951483207,
-        "macro_f1": 0.3497954614098167,
-        "log_loss": 1.079127518474913,
-        "multiclass_brier_score": 0.6526725515352819
+        "accuracy": 0.42857142857142855,
+        "balanced_accuracy": 0.3823008390345292,
+        "macro_f1": 0.3679591660516883,
+        "log_loss": 1.0673180450578503,
+        "multiclass_brier_score": 0.6443527271313856
     },
     "test_metrics": {
-        "accuracy": 0.44712182061579653,
-        "balanced_accuracy": 0.39476249790390144,
-        "macro_f1": 0.37995213217695656,
-        "log_loss": 1.075708327001316,
-        "multiclass_brier_score": 0.6494446096844784
+        "accuracy": 0.4533333333333333,
+        "balanced_accuracy": 0.41366941031060384,
+        "macro_f1": 0.40010522672877685,
+        "log_loss": 1.058050115838492,
+        "multiclass_brier_score": 0.6379644334172138
     }
 }

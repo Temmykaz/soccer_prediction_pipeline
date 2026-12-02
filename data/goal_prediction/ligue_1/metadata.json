@@ -1,9 +1,9 @@
 {
     "league": "ligue_1",
-    "total_matches": 5847,
-    "training_matches": 4199,
-    "validation_matches": 877,
-    "test_matches": 771,
+    "total_matches": 5865,
+    "training_matches": 4210,
+    "validation_matches": 882,
+    "test_matches": 773,
     "features": [
         "home_team",
         "away_team",
@@ -44,14 +44,14 @@
     "split_method": "chronological",
     "train_date_range": [
         "2010-08-07 00:00:00",
-        "2021-10-31 00:00:00"
+        "2021-11-19 00:00:00"
     ],
     "validation_date_range": [
-        "2021-11-05 00:00:00",
-        "2024-03-30 00:00:00"
+        "2021-11-20 00:00:00",
+        "2024-04-12 00:00:00"
     ],
     "test_date_range": [
-        "2024-03-31 00:00:00",
-        "2026-11-08 00:00:00"
+        "2024-04-13 00:00:00",
+        "2026-11-29 00:00:00"
     ]
 }
