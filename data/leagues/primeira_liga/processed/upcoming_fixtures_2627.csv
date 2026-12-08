@@ -1,0 +1,200 @@
+match_date,kickoff_time,home_team,away_team
+2026-12-04,21:15,Sp Lisbon,Maritimo
+2026-12-05,16:30,Nacional,Benfica
+2026-12-05,19:00,Santa Clara,Porto
+2026-12-05,21:30,Sp Braga,Arouca
+2026-12-06,16:30,Estrela,Gil Vicente
+2026-12-06,16:30,Rio Ave,Casa Pia
+2026-12-06,19:00,Estoril,Guimaraes
+2026-12-06,21:30,Famalicao,Academica
+2026-12-07,21:15,Alverca,Moreirense
+2026-12-11,21:15,Academica,Arouca
+2026-12-12,16:30,Estoril,Santa Clara
+2026-12-12,19:00,Maritimo,Rio Ave
+2026-12-12,21:30,Gil Vicente,Sp Lisbon
+2026-12-13,16:30,Casa Pia,Nacional
+2026-12-13,16:30,Moreirense,Famalicao
+2026-12-13,19:00,Guimaraes,Alverca
+2026-12-13,21:30,Porto,Estrela
+2026-12-14,21:15,Benfica,Sp Braga
+2026-12-19,19:00,Alverca,Gil Vicente
+2026-12-19,21:30,Arouca,Casa Pia
+2026-12-20,16:30,Nacional,Moreirense
+2026-12-20,19:00,Estrela,Maritimo
+2026-12-20,21:30,Santa Clara,Guimaraes
+2026-12-21,19:45,Rio Ave,Benfica
+2026-12-21,21:45,Famalicao,Porto
+2026-12-22,19:45,Sp Braga,Academica
+2026-12-22,21:45,Sp Lisbon,Estoril
+2026-12-27,16:30,Santa Clara,Estrela
+2026-12-28,19:00,Maritimo,Sp Braga
+2026-12-28,19:45,Gil Vicente,Arouca
+2026-12-28,21:45,Porto,Nacional
+2026-12-29,19:45,Casa Pia,Famalicao
+2026-12-29,21:45,Benfica,Sp Lisbon
+2026-12-30,21:15,Estoril,Alverca
+2027-01-02,21:30,Sp Lisbon,Santa Clara
+2027-01-03,16:30,Moreirense,Academica
+2027-01-03,21:30,Guimaraes,Rio Ave
+2027-01-04,21:15,Estoril,Maritimo
+2027-01-10,16:30,Alverca,Maritimo
+2027-01-10,16:30,Nacional,Gil Vicente
+2027-01-10,19:00,Academica,Casa Pia
+2027-01-10,19:00,Arouca,Benfica
+2027-01-10,19:00,Rio Ave,Moreirense
+2027-01-10,21:30,Sp Braga,Porto
+2027-01-11,19:45,Famalicao,Guimaraes
+2027-01-11,21:15,Estrela,Estoril
+2027-01-15,21:15,Alverca,Porto
+2027-01-16,16:30,Nacional,Santa Clara
+2027-01-16,19:00,Sp Braga,Moreirense
+2027-01-16,21:30,Sp Lisbon,Estrela
+2027-01-17,16:30,Casa Pia,Maritimo
+2027-01-17,19:00,Academica,Benfica
+2027-01-17,21:30,Rio Ave,Gil Vicente
+2027-01-18,19:45,Famalicao,Estoril
+2027-01-18,21:45,Arouca,Guimaraes
+2027-01-24,01:00,Benfica,Casa Pia
+2027-01-24,01:00,Estoril,Nacional
+2027-01-24,01:00,Estrela,Alverca
+2027-01-24,01:00,Gil Vicente,Sp Braga
+2027-01-24,01:00,Guimaraes,Sp Lisbon
+2027-01-24,01:00,Maritimo,Famalicao
+2027-01-24,01:00,Moreirense,Arouca
+2027-01-24,01:00,Porto,Rio Ave
+2027-01-24,01:00,Santa Clara,Academica
+2027-01-31,01:00,Academica,Maritimo
+2027-01-31,01:00,Alverca,Sp Lisbon
+2027-01-31,01:00,Arouca,Porto
+2027-01-31,01:00,Benfica,Moreirense
+2027-01-31,01:00,Casa Pia,Gil Vicente
+2027-01-31,01:00,Famalicao,Santa Clara
+2027-01-31,01:00,Nacional,Guimaraes
+2027-01-31,01:00,Rio Ave,Estoril
+2027-01-31,01:00,Sp Braga,Estrela
+2027-02-07,01:00,Estoril,Benfica
+2027-02-07,01:00,Estrela,Nacional
+2027-02-07,01:00,Gil Vicente,Famalicao
+2027-02-07,01:00,Guimaraes,Sp Braga
+2027-02-07,01:00,Maritimo,Arouca
+2027-02-07,01:00,Moreirense,Casa Pia
+2027-02-07,01:00,Porto,Academica
+2027-02-07,01:00,Santa Clara,Alverca
+2027-02-07,01:00,Sp Lisbon,Rio Ave
+2027-02-14,01:00,Academica,Gil Vicente
+2027-02-14,01:00,Arouca,Estoril
+2027-02-14,01:00,Benfica,Maritimo
+2027-02-14,01:00,Casa Pia,Guimaraes
+2027-02-14,01:00,Famalicao,Estrela
+2027-02-14,01:00,Moreirense,Porto
+2027-02-14,01:00,Nacional,Sp Lisbon
+2027-02-14,01:00,Rio Ave,Santa Clara
+2027-02-14,01:00,Sp Braga,Alverca
+2027-02-21,01:00,Alverca,Nacional
+2027-02-21,01:00,Estoril,Sp Braga
+2027-02-21,01:00,Estrela,Rio Ave
+2027-02-21,01:00,Gil Vicente,Benfica
+2027-02-21,01:00,Guimaraes,Academica
+2027-02-21,01:00,Maritimo,Moreirense
+2027-02-21,01:00,Porto,Casa Pia
+2027-02-21,01:00,Santa Clara,Arouca
+2027-02-21,01:00,Sp Lisbon,Famalicao
+2027-02-28,01:00,Academica,Estrela
+2027-02-28,01:00,Arouca,Sp Lisbon
+2027-02-28,01:00,Benfica,Porto
+2027-02-28,01:00,Casa Pia,Estoril
+2027-02-28,01:00,Famalicao,Nacional
+2027-02-28,01:00,Maritimo,Gil Vicente
+2027-02-28,01:00,Moreirense,Guimaraes
+2027-02-28,01:00,Rio Ave,Alverca
+2027-02-28,01:00,Sp Braga,Santa Clara
+2027-03-07,01:00,Alverca,Famalicao
+2027-03-07,01:00,Estoril,Academica
+2027-03-07,01:00,Estrela,Arouca
+2027-03-07,01:00,Gil Vicente,Moreirense
+2027-03-07,01:00,Guimaraes,Benfica
+2027-03-07,01:00,Nacional,Rio Ave
+2027-03-07,01:00,Porto,Maritimo
+2027-03-07,01:00,Santa Clara,Casa Pia
+2027-03-07,01:00,Sp Lisbon,Sp Braga
+2027-03-14,01:00,Academica,Sp Lisbon
+2027-03-14,01:00,Arouca,Alverca
+2027-03-14,01:00,Benfica,Santa Clara
+2027-03-14,01:00,Casa Pia,Estrela
+2027-03-14,01:00,Famalicao,Rio Ave
+2027-03-14,01:00,Maritimo,Guimaraes
+2027-03-14,01:00,Moreirense,Estoril
+2027-03-14,01:00,Porto,Gil Vicente
+2027-03-14,01:00,Sp Braga,Nacional
+2027-03-21,01:00,Alverca,Benfica
+2027-03-21,01:00,Estoril,Porto
+2027-03-21,01:00,Estrela,Moreirense
+2027-03-21,01:00,Famalicao,Sp Braga
+2027-03-21,01:00,Guimaraes,Gil Vicente
+2027-03-21,01:00,Nacional,Arouca
+2027-03-21,01:00,Rio Ave,Academica
+2027-03-21,01:00,Santa Clara,Maritimo
+2027-03-21,01:00,Sp Lisbon,Casa Pia
+2027-04-03,00:00,Academica,Nacional
+2027-04-03,00:00,Arouca,Famalicao
+2027-04-03,00:00,Benfica,Estrela
+2027-04-03,00:00,Casa Pia,Alverca
+2027-04-03,00:00,Gil Vicente,Santa Clara
+2027-04-03,00:00,Maritimo,Estoril
+2027-04-03,00:00,Moreirense,Sp Lisbon
+2027-04-03,00:00,Porto,Guimaraes
+2027-04-03,00:00,Sp Braga,Rio Ave
+2027-04-10,00:00,Alverca,Academica
+2027-04-10,00:00,Estoril,Gil Vicente
+2027-04-10,00:00,Estrela,Guimaraes
+2027-04-10,00:00,Famalicao,Benfica
+2027-04-10,00:00,Nacional,Maritimo
+2027-04-10,00:00,Rio Ave,Arouca
+2027-04-10,00:00,Santa Clara,Moreirense
+2027-04-10,00:00,Sp Braga,Casa Pia
+2027-04-10,00:00,Sp Lisbon,Porto
+2027-04-17,00:00,Academica,Famalicao
+2027-04-17,00:00,Arouca,Sp Braga
+2027-04-17,00:00,Benfica,Nacional
+2027-04-17,00:00,Casa Pia,Rio Ave
+2027-04-17,00:00,Gil Vicente,Estrela
+2027-04-17,00:00,Guimaraes,Estoril
+2027-04-17,00:00,Maritimo,Sp Lisbon
+2027-04-17,00:00,Moreirense,Alverca
+2027-04-17,00:00,Porto,Santa Clara
+2027-04-24,00:00,Alverca,Guimaraes
+2027-04-24,00:00,Arouca,Academica
+2027-04-24,00:00,Estrela,Porto
+2027-04-24,00:00,Famalicao,Moreirense
+2027-04-24,00:00,Nacional,Casa Pia
+2027-04-24,00:00,Rio Ave,Maritimo
+2027-04-24,00:00,Santa Clara,Estoril
+2027-04-24,00:00,Sp Braga,Benfica
+2027-04-24,00:00,Sp Lisbon,Gil Vicente
+2027-05-01,00:00,Academica,Sp Braga
+2027-05-01,00:00,Benfica,Rio Ave
+2027-05-01,00:00,Casa Pia,Arouca
+2027-05-01,00:00,Estoril,Sp Lisbon
+2027-05-01,00:00,Gil Vicente,Alverca
+2027-05-01,00:00,Guimaraes,Santa Clara
+2027-05-01,00:00,Maritimo,Estrela
+2027-05-01,00:00,Moreirense,Nacional
+2027-05-01,00:00,Porto,Famalicao
+2027-05-08,00:00,Academica,Moreirense
+2027-05-08,00:00,Alverca,Estoril
+2027-05-08,00:00,Arouca,Gil Vicente
+2027-05-08,00:00,Estrela,Santa Clara
+2027-05-08,00:00,Famalicao,Casa Pia
+2027-05-08,00:00,Nacional,Porto
+2027-05-08,00:00,Rio Ave,Guimaraes
+2027-05-08,00:00,Sp Braga,Maritimo
+2027-05-08,00:00,Sp Lisbon,Benfica
+2027-05-15,00:00,Benfica,Arouca
+2027-05-15,00:00,Casa Pia,Academica
+2027-05-15,00:00,Estoril,Estrela
+2027-05-15,00:00,Gil Vicente,Nacional
+2027-05-15,00:00,Guimaraes,Famalicao
+2027-05-15,00:00,Maritimo,Alverca
+2027-05-15,00:00,Moreirense,Rio Ave
+2027-05-15,00:00,Porto,Sp Braga
+2027-05-15,00:00,Santa Clara,Sp Lisbon

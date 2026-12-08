@@ -1,0 +1,307 @@
+match_date,home_team,away_team,full_time_home_goals,full_time_away_goals,full_time_result,season
+2014-08-29,Balikesirspor,Akhisar Belediyespor,1,2,A,1415
+2014-08-29,Rizespor,Genclerbirligi,1,1,D,1415
+2014-08-30,Bursaspor,Galatasaray,0,2,A,1415
+2014-08-30,Buyuksehyr,Kasimpasa,1,1,D,1415
+2014-08-30,Eskisehirspor,Konyaspor,2,1,H,1415
+2014-08-30,Mersin Idman Yurdu,Besiktas,0,1,A,1415
+2014-08-31,Erciyesspor,Trabzonspor,0,0,D,1415
+2014-08-31,Fenerbahce,Karabukspor,3,2,H,1415
+2014-08-31,Sivasspor,Gaziantepspor,1,2,A,1415
+2014-09-13,Konyaspor,Balikesirspor,2,0,H,1415
+2014-09-13,Karabukspor,Buyuksehyr,0,0,D,1415
+2014-09-13,Galatasaray,Eskisehirspor,0,0,D,1415
+2014-09-13,Genclerbirligi,Bursaspor,1,2,A,1415
+2014-09-14,Gaziantepspor,Erciyesspor,2,2,D,1415
+2014-09-14,Kasimpasa,Mersin Idman Yurdu,2,2,D,1415
+2014-09-14,Trabzonspor,Fenerbahce,0,0,D,1415
+2014-09-15,Akhisar Belediyespor,Sivasspor,2,2,D,1415
+2014-09-15,Besiktas,Rizespor,1,1,D,1415
+2014-09-19,Eskisehirspor,Genclerbirligi,0,2,A,1415
+2014-09-20,Mersin Idman Yurdu,Rizespor,2,0,H,1415
+2014-09-20,Balikesirspor,Galatasaray,2,0,H,1415
+2014-09-20,Erciyesspor,Akhisar Belediyespor,1,2,A,1415
+2014-09-21,Fenerbahce,Gaziantepspor,1,0,H,1415
+2014-09-21,Kasimpasa,Karabukspor,2,1,H,1415
+2014-09-21,Sivasspor,Konyaspor,0,0,D,1415
+2014-09-22,Bursaspor,Besiktas,0,1,A,1415
+2014-09-22,Buyuksehyr,Trabzonspor,1,1,D,1415
+2014-09-26,Galatasaray,Sivasspor,2,1,H,1415
+2014-09-27,Trabzonspor,Kasimpasa,1,1,D,1415
+2014-09-27,Besiktas,Eskisehirspor,1,1,D,1415
+2014-09-28,Akhisar Belediyespor,Fenerbahce,2,0,H,1415
+2014-09-28,Genclerbirligi,Balikesirspor,3,1,H,1415
+2014-09-28,Konyaspor,Erciyesspor,1,1,D,1415
+2014-09-28,Rizespor,Bursaspor,0,1,A,1415
+2014-09-29,Gaziantepspor,Buyuksehyr,0,0,D,1415
+2014-09-29,Karabukspor,Mersin Idman Yurdu,0,2,A,1415
+2014-10-03,Mersin Idman Yurdu,Bursaspor,2,1,H,1415
+2014-10-04,Sivasspor,Genclerbirligi,1,0,H,1415
+2014-10-04,Kasimpasa,Gaziantepspor,4,2,H,1415
+2014-10-04,Erciyesspor,Galatasaray,1,2,A,1415
+2014-10-04,Fenerbahce,Konyaspor,2,1,H,1415
+2014-10-05,Balikesirspor,Besiktas,0,1,A,1415
+2014-10-05,Buyuksehyr,Akhisar Belediyespor,4,0,H,1415
+2014-10-05,Eskisehirspor,Rizespor,1,2,A,1415
+2014-10-05,Karabukspor,Trabzonspor,3,0,H,1415
+2014-10-18,Galatasaray,Fenerbahce,2,1,H,1415
+2014-10-18,Gaziantepspor,Karabukspor,1,0,H,1415
+2014-10-18,Konyaspor,Buyuksehyr,0,0,D,1415
+2014-10-19,Trabzonspor,Mersin Idman Yurdu,3,1,H,1415
+2014-10-19,Bursaspor,Eskisehirspor,2,2,D,1415
+2014-10-19,Akhisar Belediyespor,Kasimpasa,2,0,H,1415
+2014-10-19,Besiktas,Sivasspor,3,2,H,1415
+2014-10-20,Genclerbirligi,Erciyesspor,0,0,D,1415
+2014-10-20,Rizespor,Balikesirspor,2,2,D,1415
+2014-10-24,Karabukspor,Akhisar Belediyespor,2,1,H,1415
+2014-10-24,Kasimpasa,Konyaspor,2,0,H,1415
+2014-10-25,Sivasspor,Rizespor,0,1,A,1415
+2014-10-25,Fenerbahce,Genclerbirligi,2,1,H,1415
+2014-10-25,Balikesirspor,Bursaspor,0,5,A,1415
+2014-10-26,Buyuksehyr,Galatasaray,4,0,H,1415
+2014-10-26,Mersin Idman Yurdu,Eskisehirspor,4,2,H,1415
+2014-10-26,Trabzonspor,Gaziantepspor,4,4,D,1415
+2014-10-27,Erciyesspor,Besiktas,3,2,H,1415
+2014-10-31,Galatasaray,Kasimpasa,2,1,H,1415
+2014-11-01,Akhisar Belediyespor,Trabzonspor,1,1,D,1415
+2014-11-01,Bursaspor,Sivasspor,3,0,H,1415
+2014-11-01,Genclerbirligi,Buyuksehyr,1,0,H,1415
+2014-11-02,Besiktas,Fenerbahce,0,2,A,1415
+2014-11-02,Gaziantepspor,Mersin Idman Yurdu,1,0,H,1415
+2014-11-02,Rizespor,Erciyesspor,1,1,D,1415
+2014-11-03,Eskisehirspor,Balikesirspor,2,2,D,1415
+2014-11-03,Konyaspor,Karabukspor,1,0,H,1415
+2014-11-07,Sivasspor,Eskisehirspor,1,1,D,1415
+2014-11-07,Gaziantepspor,Akhisar Belediyespor,1,0,H,1415
+2014-11-08,Mersin Idman Yurdu,Balikesirspor,2,1,H,1415
+2014-11-08,Karabukspor,Galatasaray,1,2,A,1415
+2014-11-08,Fenerbahce,Rizespor,2,1,H,1415
+2014-11-09,Buyuksehyr,Besiktas,1,2,A,1415
+2014-11-09,Erciyesspor,Bursaspor,1,1,D,1415
+2014-11-09,Kasimpasa,Genclerbirligi,2,2,D,1415
+2014-11-09,Trabzonspor,Konyaspor,3,2,H,1415
+2014-11-22,Akhisar Belediyespor,Mersin Idman Yurdu,1,1,D,1415
+2014-11-22,Galatasaray,Trabzonspor,0,3,A,1415
+2014-11-22,Rizespor,Buyuksehyr,0,2,A,1415
+2014-11-23,Konyaspor,Gaziantepspor,2,0,H,1415
+2014-11-23,Genclerbirligi,Karabukspor,2,2,D,1415
+2014-11-23,Besiktas,Kasimpasa,2,0,H,1415
+2014-11-23,Eskisehirspor,Erciyesspor,2,1,H,1415
+2014-11-24,Balikesirspor,Sivasspor,1,3,A,1415
+2014-11-24,Bursaspor,Fenerbahce,1,1,D,1415
+2014-11-28,Buyuksehyr,Bursaspor,0,0,D,1415
+2014-11-28,Akhisar Belediyespor,Konyaspor,0,0,D,1415
+2014-11-29,Gaziantepspor,Galatasaray,0,1,A,1415
+2014-11-29,Kasimpasa,Rizespor,3,1,H,1415
+2014-11-29,Erciyesspor,Balikesirspor,4,0,H,1415
+2014-11-30,Fenerbahce,Eskisehirspor,2,2,D,1415
+2014-11-30,Mersin Idman Yurdu,Sivasspor,2,0,H,1415
+2014-12-01,Karabukspor,Besiktas,1,2,A,1415
+2014-12-01,Trabzonspor,Genclerbirligi,4,1,H,1415
+2014-12-06,Balikesirspor,Fenerbahce,0,1,A,1415
+2014-12-06,Galatasaray,Akhisar Belediyespor,2,1,H,1415
+2014-12-06,Genclerbirligi,Gaziantepspor,2,0,H,1415
+2014-12-06,Konyaspor,Mersin Idman Yurdu,2,0,H,1415
+2014-12-07,Besiktas,Trabzonspor,3,0,H,1415
+2014-12-07,Bursaspor,Kasimpasa,5,1,H,1415
+2014-12-07,Eskisehirspor,Buyuksehyr,0,1,A,1415
+2014-12-07,Rizespor,Karabukspor,0,3,A,1415
+2014-12-08,Sivasspor,Erciyesspor,1,1,D,1415
+2014-12-12,Fenerbahce,Sivasspor,4,1,H,1415
+2014-12-13,Kasimpasa,Eskisehirspor,1,0,H,1415
+2014-12-13,Konyaspor,Galatasaray,0,5,A,1415
+2014-12-13,Akhisar Belediyespor,Genclerbirligi,1,1,D,1415
+2014-12-13,Buyuksehyr,Balikesirspor,1,0,H,1415
+2014-12-14,Mersin Idman Yurdu,Erciyesspor,1,1,D,1415
+2014-12-14,Gaziantepspor,Besiktas,0,1,A,1415
+2014-12-14,Karabukspor,Bursaspor,3,2,H,1415
+2014-12-15,Trabzonspor,Rizespor,3,2,H,1415
+2014-12-19,Erciyesspor,Fenerbahce,0,1,A,1415
+2014-12-20,Eskisehirspor,Karabukspor,1,1,D,1415
+2014-12-20,Galatasaray,Mersin Idman Yurdu,3,2,H,1415
+2014-12-20,Genclerbirligi,Konyaspor,5,0,H,1415
+2014-12-20,Sivasspor,Buyuksehyr,0,2,A,1415
+2014-12-21,Balikesirspor,Kasimpasa,5,3,H,1415
+2014-12-21,Besiktas,Akhisar Belediyespor,3,1,H,1415
+2014-12-21,Bursaspor,Trabzonspor,3,3,D,1415
+2014-12-22,Rizespor,Gaziantepspor,0,1,A,1415
+2014-12-26,Genclerbirligi,Galatasaray,1,1,D,1415
+2014-12-27,Buyuksehyr,Erciyesspor,3,1,H,1415
+2014-12-27,Fenerbahce,Mersin Idman Yurdu,1,0,H,1415
+2014-12-27,Karabukspor,Balikesirspor,0,1,A,1415
+2014-12-28,Konyaspor,Besiktas,1,2,A,1415
+2014-12-28,Kasimpasa,Sivasspor,0,0,D,1415
+2014-12-28,Akhisar Belediyespor,Rizespor,0,4,A,1415
+2014-12-28,Gaziantepspor,Bursaspor,1,2,A,1415
+2014-12-29,Trabzonspor,Eskisehirspor,1,4,A,1415
+2015-01-03,Bursaspor,Akhisar Belediyespor,3,1,H,1415
+2015-01-03,Fenerbahce,Buyuksehyr,2,0,H,1415
+2015-01-03,Rizespor,Konyaspor,1,1,D,1415
+2015-01-04,Eskisehirspor,Gaziantepspor,1,3,A,1415
+2015-01-04,Besiktas,Galatasaray,0,2,A,1415
+2015-01-04,Erciyesspor,Kasimpasa,2,5,A,1415
+2015-01-04,Sivasspor,Karabukspor,2,0,H,1415
+2015-01-05,Balikesirspor,Trabzonspor,2,2,D,1415
+2015-01-05,Mersin Idman Yurdu,Genclerbirligi,1,1,D,1415
+2015-01-23,Konyaspor,Bursaspor,2,3,A,1415
+2015-01-23,Trabzonspor,Sivasspor,3,1,H,1415
+2015-01-24,Buyuksehyr,Mersin Idman Yurdu,2,2,D,1415
+2015-01-24,Gaziantepspor,Balikesirspor,1,0,H,1415
+2015-01-24,Akhisar Belediyespor,Eskisehirspor,2,2,D,1415
+2015-01-24,Kasimpasa,Fenerbahce,0,3,A,1415
+2015-01-25,Galatasaray,Rizespor,2,0,H,1415
+2015-01-25,Karabukspor,Erciyesspor,1,2,A,1415
+2015-01-26,Genclerbirligi,Besiktas,0,2,A,1415
+2015-01-30,Akhisar Belediyespor,Balikesirspor,2,2,D,1415
+2015-01-30,Trabzonspor,Erciyesspor,2,1,H,1415
+2015-01-31,Gaziantepspor,Sivasspor,1,3,A,1415
+2015-01-31,Karabukspor,Fenerbahce,1,2,A,1415
+2015-01-31,Kasimpasa,Buyuksehyr,0,1,A,1415
+2015-02-01,Besiktas,Mersin Idman Yurdu,2,1,H,1415
+2015-02-01,Galatasaray,Bursaspor,2,2,D,1415
+2015-02-01,Genclerbirligi,Rizespor,0,2,A,1415
+2015-02-01,Konyaspor,Eskisehirspor,1,0,H,1415
+2015-02-06,Buyuksehyr,Karabukspor,2,2,D,1415
+2015-02-07,Erciyesspor,Gaziantepspor,0,1,A,1415
+2015-02-07,Fenerbahce,Trabzonspor,0,0,D,1415
+2015-02-07,Sivasspor,Akhisar Belediyespor,2,0,H,1415
+2015-02-08,Balikesirspor,Konyaspor,0,1,A,1415
+2015-02-08,Bursaspor,Genclerbirligi,3,1,H,1415
+2015-02-08,Mersin Idman Yurdu,Kasimpasa,6,2,H,1415
+2015-02-08,Rizespor,Besiktas,1,2,A,1415
+2015-02-09,Eskisehirspor,Galatasaray,1,2,A,1415
+2015-02-14,Karabukspor,Kasimpasa,0,0,D,1415
+2015-02-14,Akhisar Belediyespor,Erciyesspor,1,0,H,1415
+2015-02-14,Gaziantepspor,Fenerbahce,0,5,A,1415
+2015-02-15,Besiktas,Bursaspor,3,2,H,1415
+2015-02-15,Konyaspor,Sivasspor,0,1,A,1415
+2015-02-15,Rizespor,Mersin Idman Yurdu,0,4,A,1415
+2015-02-15,Trabzonspor,Buyuksehyr,3,2,H,1415
+2015-02-16,Galatasaray,Balikesirspor,3,1,H,1415
+2015-02-16,Genclerbirligi,Eskisehirspor,1,2,A,1415
+2015-02-20,Erciyesspor,Konyaspor,3,0,H,1415
+2015-02-21,Bursaspor,Rizespor,1,1,D,1415
+2015-02-21,Buyuksehyr,Gaziantepspor,1,0,H,1415
+2015-02-21,Sivasspor,Galatasaray,2,3,A,1415
+2015-02-22,Balikesirspor,Genclerbirligi,0,1,A,1415
+2015-02-22,Eskisehirspor,Besiktas,1,0,H,1415
+2015-02-22,Kasimpasa,Trabzonspor,1,1,D,1415
+2015-02-22,Mersin Idman Yurdu,Karabukspor,2,1,H,1415
+2015-02-23,Fenerbahce,Akhisar Belediyespor,1,2,A,1415
+2015-02-27,Galatasaray,Erciyesspor,3,1,H,1415
+2015-02-28,Rizespor,Eskisehirspor,3,0,H,1415
+2015-02-28,Konyaspor,Fenerbahce,1,1,D,1415
+2015-02-28,Genclerbirligi,Sivasspor,0,0,D,1415
+2015-03-01,Akhisar Belediyespor,Buyuksehyr,0,2,A,1415
+2015-03-01,Besiktas,Balikesirspor,2,2,D,1415
+2015-03-01,Bursaspor,Mersin Idman Yurdu,2,1,H,1415
+2015-03-01,Gaziantepspor,Kasimpasa,0,2,A,1415
+2015-03-02,Trabzonspor,Karabukspor,3,2,H,1415
+2015-03-06,Kasimpasa,Akhisar Belediyespor,2,2,D,1415
+2015-03-07,Eskisehirspor,Bursaspor,0,0,D,1415
+2015-03-07,Erciyesspor,Genclerbirligi,2,4,A,1415
+2015-03-07,Balikesirspor,Rizespor,2,2,D,1415
+2015-03-08,Buyuksehyr,Konyaspor,0,0,D,1415
+2015-03-08,Fenerbahce,Galatasaray,1,0,H,1415
+2015-03-08,Karabukspor,Gaziantepspor,0,0,D,1415
+2015-03-08,Sivasspor,Besiktas,0,1,A,1415
+2015-03-09,Mersin Idman Yurdu,Trabzonspor,1,5,A,1415
+2015-03-13,Bursaspor,Balikesirspor,4,2,H,1415
+2015-03-13,Konyaspor,Kasimpasa,2,1,H,1415
+2015-03-14,Galatasaray,Buyuksehyr,2,2,D,1415
+2015-03-14,Rizespor,Sivasspor,2,1,H,1415
+2015-03-14,Akhisar Belediyespor,Karabukspor,5,1,H,1415
+2015-03-15,Besiktas,Erciyesspor,5,1,H,1415
+2015-03-15,Eskisehirspor,Mersin Idman Yurdu,2,0,H,1415
+2015-03-15,Genclerbirligi,Fenerbahce,2,1,H,1415
+2015-03-16,Gaziantepspor,Trabzonspor,2,0,H,1415
+2015-03-20,Balikesirspor,Eskisehirspor,4,1,H,1415
+2015-03-20,Karabukspor,Konyaspor,0,1,A,1415
+2015-03-21,Mersin Idman Yurdu,Gaziantepspor,0,1,A,1415
+2015-03-21,Sivasspor,Bursaspor,4,1,H,1415
+2015-03-21,Kasimpasa,Galatasaray,2,3,A,1415
+2015-03-21,Erciyesspor,Rizespor,0,3,A,1415
+2015-03-22,Buyuksehyr,Genclerbirligi,3,1,H,1415
+2015-03-22,Fenerbahce,Besiktas,1,0,H,1415
+2015-03-22,Trabzonspor,Akhisar Belediyespor,2,0,H,1415
+2015-04-04,Balikesirspor,Mersin Idman Yurdu,1,3,A,1415
+2015-04-04,Eskisehirspor,Sivasspor,1,3,A,1415
+2015-04-04,Genclerbirligi,Kasimpasa,5,2,H,1415
+2015-04-04,Rizespor,Fenerbahce,1,5,A,1415
+2015-04-05,Konyaspor,Trabzonspor,1,0,H,1415
+2015-04-05,Galatasaray,Karabukspor,4,2,H,1415
+2015-04-05,Akhisar Belediyespor,Gaziantepspor,3,0,H,1415
+2015-04-05,Bursaspor,Erciyesspor,3,0,H,1415
+2015-04-06,Besiktas,Buyuksehyr,0,0,D,1415
+2015-04-17,Gaziantepspor,Konyaspor,1,1,D,1415
+2015-04-18,Karabukspor,Genclerbirligi,2,1,H,1415
+2015-04-18,Kasimpasa,Besiktas,1,5,A,1415
+2015-04-19,Buyuksehyr,Rizespor,3,1,H,1415
+2015-04-19,Erciyesspor,Eskisehirspor,0,1,A,1415
+2015-04-19,Sivasspor,Balikesirspor,1,1,D,1415
+2015-04-19,Trabzonspor,Galatasaray,2,1,H,1415
+2015-04-20,Fenerbahce,Bursaspor,1,0,H,1415
+2015-04-20,Mersin Idman Yurdu,Akhisar Belediyespor,1,1,D,1415
+2015-04-24,Sivasspor,Mersin Idman Yurdu,1,2,A,1415
+2015-04-25,Bursaspor,Buyuksehyr,4,1,H,1415
+2015-04-25,Eskisehirspor,Fenerbahce,1,1,D,1415
+2015-04-25,Rizespor,Kasimpasa,1,3,A,1415
+2015-04-26,Genclerbirligi,Trabzonspor,1,1,D,1415
+2015-04-26,Konyaspor,Akhisar Belediyespor,2,1,H,1415
+2015-04-26,Balikesirspor,Erciyesspor,1,1,D,1415
+2015-04-26,Galatasaray,Gaziantepspor,1,0,H,1415
+2015-04-27,Besiktas,Karabukspor,2,1,H,1415
+2015-05-02,Buyuksehyr,Eskisehirspor,1,1,D,1415
+2015-05-02,Fenerbahce,Balikesirspor,4,3,H,1415
+2015-05-02,Karabukspor,Rizespor,2,0,H,1415
+2015-05-02,Mersin Idman Yurdu,Konyaspor,3,1,H,1415
+2015-05-03,Kasimpasa,Bursaspor,5,3,H,1415
+2015-05-03,Trabzonspor,Besiktas,0,2,A,1415
+2015-05-03,Gaziantepspor,Genclerbirligi,0,3,A,1415
+2015-05-04,Akhisar Belediyespor,Galatasaray,0,2,A,1415
+2015-05-04,Erciyesspor,Sivasspor,2,3,A,1415
+2015-05-08,Erciyesspor,Mersin Idman Yurdu,2,2,D,1415
+2015-05-08,Eskisehirspor,Kasimpasa,4,1,H,1415
+2015-05-08,Galatasaray,Konyaspor,1,0,H,1415
+2015-05-09,Sivasspor,Fenerbahce,2,3,A,1415
+2015-05-09,Balikesirspor,Buyuksehyr,1,2,A,1415
+2015-05-09,Bursaspor,Karabukspor,7,1,H,1415
+2015-05-09,Genclerbirligi,Akhisar Belediyespor,0,0,D,1415
+2015-05-10,Rizespor,Trabzonspor,0,2,A,1415
+2015-05-10,Besiktas,Gaziantepspor,1,1,D,1415
+2015-05-12,Buyuksehyr,Sivasspor,2,1,H,1415
+2015-05-12,Karabukspor,Eskisehirspor,2,2,D,1415
+2015-05-12,Kasimpasa,Balikesirspor,2,3,A,1415
+2015-05-12,Konyaspor,Genclerbirligi,1,0,H,1415
+2015-05-12,Mersin Idman Yurdu,Galatasaray,0,1,A,1415
+2015-05-13,Fenerbahce,Erciyesspor,1,1,D,1415
+2015-05-13,Gaziantepspor,Rizespor,1,2,A,1415
+2015-05-13,Trabzonspor,Bursaspor,1,0,H,1415
+2015-05-14,Akhisar Belediyespor,Besiktas,1,1,D,1415
+2015-05-16,Balikesirspor,Karabukspor,4,2,H,1415
+2015-05-16,Galatasaray,Genclerbirligi,1,0,H,1415
+2015-05-16,Sivasspor,Kasimpasa,1,1,D,1415
+2015-05-17,Eskisehirspor,Trabzonspor,2,0,H,1415
+2015-05-17,Mersin Idman Yurdu,Fenerbahce,0,1,A,1415
+2015-05-17,Bursaspor,Gaziantepspor,2,0,H,1415
+2015-05-17,Erciyesspor,Buyuksehyr,0,1,A,1415
+2015-05-18,Besiktas,Konyaspor,0,1,A,1415
+2015-05-18,Rizespor,Akhisar Belediyespor,3,1,H,1415
+2015-05-22,Genclerbirligi,Mersin Idman Yurdu,1,2,A,1415
+2015-05-23,Kasimpasa,Erciyesspor,3,3,D,1415
+2015-05-23,Konyaspor,Rizespor,1,1,D,1415
+2015-05-23,Trabzonspor,Balikesirspor,3,2,H,1415
+2015-05-24,Karabukspor,Sivasspor,2,1,H,1415
+2015-05-24,Galatasaray,Besiktas,2,0,H,1415
+2015-05-24,Gaziantepspor,Eskisehirspor,3,2,H,1415
+2015-05-25,Akhisar Belediyespor,Bursaspor,0,1,A,1415
+2015-05-25,Buyuksehyr,Fenerbahce,2,2,D,1415
+2015-05-29,Eskisehirspor,Akhisar Belediyespor,1,3,A,1415
+2015-05-29,Balikesirspor,Gaziantepspor,1,1,D,1415
+2015-05-29,Besiktas,Genclerbirligi,2,1,H,1415
+2015-05-29,Erciyesspor,Karabukspor,4,3,H,1415
+2015-05-30,Mersin Idman Yurdu,Buyuksehyr,2,2,D,1415
+2015-05-30,Rizespor,Galatasaray,1,1,D,1415
+2015-05-30,Bursaspor,Konyaspor,0,0,D,1415
+2015-05-30,Fenerbahce,Kasimpasa,2,0,H,1415
+2015-05-30,Sivasspor,Trabzonspor,1,1,D,1415

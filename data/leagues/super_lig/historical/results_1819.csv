@@ -1,0 +1,307 @@
+match_date,home_team,away_team,full_time_home_goals,full_time_away_goals,full_time_result,season
+2018-08-10,Ankaragucu,Galatasaray,1,3,A,1819
+2018-08-11,Fenerbahce,Bursaspor,2,1,H,1819
+2018-08-11,Rizespor,Kasimpasa,2,3,A,1819
+2018-08-11,Sivasspor,Alanyaspor,1,0,H,1819
+2018-08-12,Besiktas,Akhisar Belediyespor,2,1,H,1819
+2018-08-12,Buyuksehyr,Trabzonspor,2,0,H,1819
+2018-08-12,Goztep,Yeni Malatyaspor,1,3,A,1819
+2018-08-12,Konyaspor,Erzurum BB,3,2,H,1819
+2018-08-13,Kayserispor,Antalyaspor,2,0,H,1819
+2018-08-17,Trabzonspor,Sivasspor,3,1,H,1819
+2018-08-18,Antalyaspor,Konyaspor,3,3,D,1819
+2018-08-18,Bursaspor,Kayserispor,0,0,D,1819
+2018-08-18,Yeni Malatyaspor,Fenerbahce,1,0,H,1819
+2018-08-19,Akhisar Belediyespor,Rizespor,1,1,D,1819
+2018-08-19,Alanyaspor,Ankaragucu,0,2,A,1819
+2018-08-19,Erzurum BB,Besiktas,1,3,A,1819
+2018-08-19,Galatasaray,Goztep,1,0,H,1819
+2018-08-20,Kasimpasa,Buyuksehyr,2,1,H,1819
+2018-08-24,Rizespor,Erzurum BB,0,0,D,1819
+2018-08-25,Ankaragucu,Trabzonspor,2,2,D,1819
+2018-08-25,Goztep,Fenerbahce,1,0,H,1819
+2018-08-25,Kayserispor,Yeni Malatyaspor,0,0,D,1819
+2018-08-26,Besiktas,Antalyaspor,2,3,A,1819
+2018-08-26,Konyaspor,Bursaspor,1,1,D,1819
+2018-08-26,Sivasspor,Kasimpasa,0,3,A,1819
+2018-08-27,Galatasaray,Alanyaspor,6,0,H,1819
+2018-08-27,Buyuksehyr,Akhisar Belediyespor,3,1,H,1819
+2018-08-31,Yeni Malatyaspor,Konyaspor,0,1,A,1819
+2018-09-01,Akhisar Belediyespor,Sivasspor,1,1,D,1819
+2018-09-01,Alanyaspor,Goztep,1,0,H,1819
+2018-09-01,Fenerbahce,Kayserispor,2,3,A,1819
+2018-09-01,Trabzonspor,Galatasaray,4,0,H,1819
+2018-09-02,Erzurum BB,Buyuksehyr,0,1,A,1819
+2018-09-02,Antalyaspor,Rizespor,2,1,H,1819
+2018-09-02,Bursaspor,Besiktas,1,1,D,1819
+2018-09-02,Kasimpasa,Ankaragucu,2,1,H,1819
+2018-09-14,Galatasaray,Kasimpasa,4,1,H,1819
+2018-09-15,Ankaragucu,Akhisar Belediyespor,1,0,H,1819
+2018-09-15,Besiktas,Yeni Malatyaspor,2,1,H,1819
+2018-09-15,Goztep,Kayserispor,2,0,H,1819
+2018-09-16,Buyuksehyr,Antalyaspor,4,0,H,1819
+2018-09-16,Konyaspor,Fenerbahce,0,1,A,1819
+2018-09-16,Rizespor,Bursaspor,1,1,D,1819
+2018-09-16,Sivasspor,Erzurum BB,2,2,D,1819
+2018-09-17,Alanyaspor,Trabzonspor,1,0,H,1819
+2018-09-21,Erzurum BB,Ankaragucu,0,1,A,1819
+2018-09-21,Bursaspor,Buyuksehyr,0,0,D,1819
+2018-09-22,Kayserispor,Konyaspor,0,2,A,1819
+2018-09-22,Trabzonspor,Goztep,1,2,A,1819
+2018-09-22,Yeni Malatyaspor,Rizespor,1,0,H,1819
+2018-09-23,Akhisar Belediyespor,Galatasaray,3,0,H,1819
+2018-09-23,Antalyaspor,Sivasspor,2,1,H,1819
+2018-09-23,Kasimpasa,Alanyaspor,1,2,A,1819
+2018-09-24,Fenerbahce,Besiktas,1,1,D,1819
+2018-09-28,Galatasaray,Erzurum BB,1,0,H,1819
+2018-09-29,Trabzonspor,Kasimpasa,4,2,H,1819
+2018-09-29,Alanyaspor,Akhisar Belediyespor,2,1,H,1819
+2018-09-29,Besiktas,Kayserispor,2,0,H,1819
+2018-09-30,Goztep,Konyaspor,3,2,H,1819
+2018-09-30,Rizespor,Fenerbahce,3,0,H,1819
+2018-09-30,Sivasspor,Bursaspor,2,0,H,1819
+2018-10-01,Ankaragucu,Antalyaspor,0,1,A,1819
+2018-10-01,Buyuksehyr,Yeni Malatyaspor,1,1,D,1819
+2018-10-05,Kasimpasa,Goztep,3,1,H,1819
+2018-10-06,Bursaspor,Ankaragucu,1,0,H,1819
+2018-10-06,Antalyaspor,Galatasaray,0,1,A,1819
+2018-10-06,Erzurum BB,Alanyaspor,1,0,H,1819
+2018-10-06,Kayserispor,Rizespor,2,2,D,1819
+2018-10-07,Akhisar Belediyespor,Trabzonspor,1,3,A,1819
+2018-10-07,Fenerbahce,Buyuksehyr,0,0,D,1819
+2018-10-07,Konyaspor,Besiktas,2,2,D,1819
+2018-10-07,Yeni Malatyaspor,Sivasspor,4,4,D,1819
+2018-10-19,Galatasaray,Bursaspor,1,1,D,1819
+2018-10-20,Kasimpasa,Akhisar Belediyespor,5,0,H,1819
+2018-10-20,Sivasspor,Fenerbahce,0,0,D,1819
+2018-10-20,Buyuksehyr,Kayserispor,1,0,H,1819
+2018-10-21,Alanyaspor,Antalyaspor,0,1,A,1819
+2018-10-21,Ankaragucu,Yeni Malatyaspor,1,0,H,1819
+2018-10-21,Goztep,Besiktas,2,0,H,1819
+2018-10-21,Rizespor,Konyaspor,1,1,D,1819
+2018-10-22,Trabzonspor,Erzurum BB,0,0,D,1819
+2018-10-26,Bursaspor,Alanyaspor,2,0,H,1819
+2018-10-27,Erzurum BB,Kasimpasa,1,1,D,1819
+2018-10-27,Konyaspor,Buyuksehyr,0,1,A,1819
+2018-10-27,Antalyaspor,Trabzonspor,1,1,D,1819
+2018-10-28,Fenerbahce,Ankaragucu,1,3,A,1819
+2018-10-28,Kayserispor,Sivasspor,2,0,H,1819
+2018-10-28,Yeni Malatyaspor,Galatasaray,2,0,H,1819
+2018-10-29,Akhisar Belediyespor,Goztep,1,0,H,1819
+2018-10-29,Besiktas,Rizespor,4,1,H,1819
+2018-11-02,Galatasaray,Fenerbahce,2,2,D,1819
+2018-11-03,Kasimpasa,Antalyaspor,1,2,A,1819
+2018-11-03,Akhisar Belediyespor,Erzurum BB,1,1,D,1819
+2018-11-03,Buyuksehyr,Besiktas,1,0,H,1819
+2018-11-04,Trabzonspor,Bursaspor,1,1,D,1819
+2018-11-04,Alanyaspor,Yeni Malatyaspor,0,1,A,1819
+2018-11-04,Ankaragucu,Kayserispor,3,1,H,1819
+2018-11-05,Goztep,Rizespor,2,0,H,1819
+2018-11-05,Sivasspor,Konyaspor,0,0,D,1819
+2018-11-09,Yeni Malatyaspor,Trabzonspor,5,0,H,1819
+2018-11-10,Erzurum BB,Goztep,2,1,H,1819
+2018-11-10,Kayserispor,Galatasaray,0,3,A,1819
+2018-11-10,Konyaspor,Ankaragucu,2,0,H,1819
+2018-11-10,Rizespor,Buyuksehyr,1,2,A,1819
+2018-11-11,Antalyaspor,Akhisar Belediyespor,1,2,A,1819
+2018-11-11,Besiktas,Sivasspor,1,2,A,1819
+2018-11-11,Bursaspor,Kasimpasa,1,2,A,1819
+2018-11-11,Fenerbahce,Alanyaspor,2,0,H,1819
+2018-11-23,Galatasaray,Konyaspor,1,1,D,1819
+2018-11-24,Ankaragucu,Besiktas,1,4,A,1819
+2018-11-24,Erzurum BB,Antalyaspor,1,0,H,1819
+2018-11-24,Alanyaspor,Kayserispor,5,0,H,1819
+2018-11-25,Trabzonspor,Fenerbahce,2,1,H,1819
+2018-11-25,Sivasspor,Rizespor,1,1,D,1819
+2018-11-25,Akhisar Belediyespor,Bursaspor,2,4,A,1819
+2018-11-25,Kasimpasa,Yeni Malatyaspor,3,0,H,1819
+2018-11-26,Goztep,Buyuksehyr,0,2,A,1819
+2018-11-30,Konyaspor,Alanyaspor,2,0,H,1819
+2018-11-30,Rizespor,Ankaragucu,1,1,D,1819
+2018-12-01,Antalyaspor,Goztep,1,0,H,1819
+2018-12-01,Buyuksehyr,Sivasspor,0,1,A,1819
+2018-12-01,Kayserispor,Trabzonspor,0,2,A,1819
+2018-12-02,Besiktas,Galatasaray,1,0,H,1819
+2018-12-02,Bursaspor,Erzurum BB,2,1,H,1819
+2018-12-03,Fenerbahce,Kasimpasa,2,2,D,1819
+2018-12-03,Yeni Malatyaspor,Akhisar Belediyespor,1,1,D,1819
+2018-12-07,Alanyaspor,Besiktas,0,0,D,1819
+2018-12-08,Trabzonspor,Konyaspor,3,0,H,1819
+2018-12-08,Galatasaray,Rizespor,2,2,D,1819
+2018-12-08,Sivasspor,Goztep,2,0,H,1819
+2018-12-09,Erzurum BB,Yeni Malatyaspor,1,3,A,1819
+2018-12-09,Bursaspor,Antalyaspor,0,2,A,1819
+2018-12-09,Akhisar Belediyespor,Fenerbahce,3,0,H,1819
+2018-12-10,Ankaragucu,Buyuksehyr,0,1,A,1819
+2018-12-10,Kasimpasa,Kayserispor,0,3,A,1819
+2018-12-14,Goztep,Bursaspor,0,0,D,1819
+2018-12-15,Buyuksehyr,Galatasaray,1,1,D,1819
+2018-12-15,Konyaspor,Kasimpasa,3,2,H,1819
+2018-12-15,Rizespor,Alanyaspor,1,1,D,1819
+2018-12-15,Sivasspor,Ankaragucu,4,0,H,1819
+2018-12-16,Besiktas,Trabzonspor,2,2,D,1819
+2018-12-16,Kayserispor,Akhisar Belediyespor,1,0,H,1819
+2018-12-16,Yeni Malatyaspor,Antalyaspor,2,0,H,1819
+2018-12-17,Fenerbahce,Erzurum BB,2,2,D,1819
+2018-12-22,Ankaragucu,Goztep,0,3,A,1819
+2018-12-22,Kasimpasa,Besiktas,4,1,H,1819
+2018-12-22,Alanyaspor,Buyuksehyr,1,1,D,1819
+2018-12-23,Erzurum BB,Kayserispor,1,1,D,1819
+2018-12-23,Galatasaray,Sivasspor,4,2,H,1819
+2018-12-23,Bursaspor,Yeni Malatyaspor,1,1,D,1819
+2018-12-23,Trabzonspor,Rizespor,4,1,H,1819
+2018-12-24,Antalyaspor,Fenerbahce,0,0,D,1819
+2018-12-24,Akhisar Belediyespor,Konyaspor,0,0,D,1819
+2019-01-18,Akhisar Belediyespor,Besiktas,1,3,A,1819
+2019-01-19,Antalyaspor,Kayserispor,0,0,D,1819
+2019-01-19,Erzurum BB,Konyaspor,1,2,A,1819
+2019-01-19,Galatasaray,Ankaragucu,6,0,H,1819
+2019-01-19,Yeni Malatyaspor,Goztep,3,2,H,1819
+2019-01-20,Alanyaspor,Sivasspor,2,0,H,1819
+2019-01-20,Trabzonspor,Buyuksehyr,2,4,A,1819
+2019-01-21,Kasimpasa,Rizespor,0,1,A,1819
+2019-01-21,Bursaspor,Fenerbahce,1,1,D,1819
+2019-01-25,Besiktas,Erzurum BB,1,1,D,1819
+2019-01-26,Goztep,Galatasaray,0,1,A,1819
+2019-01-26,Kayserispor,Bursaspor,1,1,D,1819
+2019-01-27,Konyaspor,Antalyaspor,2,0,H,1819
+2019-01-27,Rizespor,Akhisar Belediyespor,3,1,H,1819
+2019-01-27,Sivasspor,Trabzonspor,1,1,D,1819
+2019-01-28,Buyuksehyr,Kasimpasa,2,0,H,1819
+2019-01-28,Ankaragucu,Alanyaspor,0,2,A,1819
+2019-01-28,Fenerbahce,Yeni Malatyaspor,3,2,H,1819
+2019-02-01,Fenerbahce,Goztep,2,0,H,1819
+2019-02-02,Alanyaspor,Galatasaray,1,1,D,1819
+2019-02-02,Kasimpasa,Sivasspor,1,3,A,1819
+2019-02-02,Trabzonspor,Ankaragucu,1,0,H,1819
+2019-02-02,Yeni Malatyaspor,Kayserispor,1,1,D,1819
+2019-02-03,Akhisar Belediyespor,Buyuksehyr,0,3,A,1819
+2019-02-03,Antalyaspor,Besiktas,2,6,A,1819
+2019-02-03,Erzurum BB,Rizespor,0,1,A,1819
+2019-02-04,Bursaspor,Konyaspor,0,0,D,1819
+2019-02-08,Kayserispor,Fenerbahce,1,0,H,1819
+2019-02-09,Rizespor,Antalyaspor,1,1,D,1819
+2019-02-09,Besiktas,Bursaspor,2,0,H,1819
+2019-02-09,Buyuksehyr,Erzurum BB,1,1,D,1819
+2019-02-10,Galatasaray,Trabzonspor,3,1,H,1819
+2019-02-10,Goztep,Alanyaspor,3,2,H,1819
+2019-02-10,Konyaspor,Yeni Malatyaspor,1,1,D,1819
+2019-02-11,Ankaragucu,Kasimpasa,3,0,H,1819
+2019-02-11,Sivasspor,Akhisar Belediyespor,2,1,H,1819
+2019-02-15,Yeni Malatyaspor,Besiktas,1,2,A,1819
+2019-02-16,Fenerbahce,Konyaspor,1,1,D,1819
+2019-02-16,Akhisar Belediyespor,Ankaragucu,0,0,D,1819
+2019-02-16,Bursaspor,Rizespor,0,2,A,1819
+2019-02-17,Erzurum BB,Sivasspor,4,2,H,1819
+2019-02-17,Kasimpasa,Galatasaray,1,4,A,1819
+2019-02-17,Kayserispor,Goztep,2,1,H,1819
+2019-02-17,Trabzonspor,Alanyaspor,0,2,A,1819
+2019-02-18,Antalyaspor,Buyuksehyr,0,1,A,1819
+2019-02-22,Goztep,Trabzonspor,1,3,A,1819
+2019-02-22,Rizespor,Yeni Malatyaspor,3,0,H,1819
+2019-02-23,Sivasspor,Antalyaspor,1,2,A,1819
+2019-02-23,Alanyaspor,Kasimpasa,3,0,H,1819
+2019-02-23,Buyuksehyr,Bursaspor,3,0,H,1819
+2019-02-24,Ankaragucu,Erzurum BB,2,1,H,1819
+2019-02-24,Galatasaray,Akhisar Belediyespor,1,0,H,1819
+2019-02-24,Konyaspor,Kayserispor,0,1,A,1819
+2019-02-25,Besiktas,Fenerbahce,3,3,D,1819
+2019-03-01,Antalyaspor,Ankaragucu,2,4,A,1819
+2019-03-02,Kayserispor,Besiktas,2,2,D,1819
+2019-03-02,Bursaspor,Sivasspor,3,2,H,1819
+2019-03-02,Fenerbahce,Rizespor,3,2,H,1819
+2019-03-03,Erzurum BB,Galatasaray,1,1,D,1819
+2019-03-03,Konyaspor,Goztep,1,1,D,1819
+2019-03-03,Yeni Malatyaspor,Buyuksehyr,0,2,A,1819
+2019-03-04,Akhisar Belediyespor,Alanyaspor,3,1,H,1819
+2019-03-04,Kasimpasa,Trabzonspor,2,2,D,1819
+2019-03-08,Sivasspor,Yeni Malatyaspor,2,0,H,1819
+2019-03-09,Ankaragucu,Bursaspor,0,0,D,1819
+2019-03-09,Buyuksehyr,Fenerbahce,2,1,H,1819
+2019-03-09,Trabzonspor,Akhisar Belediyespor,2,1,H,1819
+2019-03-10,Alanyaspor,Erzurum BB,2,1,H,1819
+2019-03-10,Besiktas,Konyaspor,3,2,H,1819
+2019-03-10,Goztep,Kasimpasa,0,0,D,1819
+2019-03-10,Rizespor,Kayserispor,3,0,H,1819
+2019-03-11,Galatasaray,Antalyaspor,5,0,H,1819
+2019-03-15,Fenerbahce,Sivasspor,2,1,H,1819
+2019-03-16,Erzurum BB,Trabzonspor,0,1,A,1819
+2019-03-16,Konyaspor,Rizespor,0,2,A,1819
+2019-03-16,Besiktas,Goztep,1,0,H,1819
+2019-03-16,Antalyaspor,Alanyaspor,3,0,H,1819
+2019-03-16,Akhisar Belediyespor,Kasimpasa,2,3,A,1819
+2019-03-17,Bursaspor,Galatasaray,2,3,A,1819
+2019-03-17,Kayserispor,Buyuksehyr,1,1,D,1819
+2019-03-17,Yeni Malatyaspor,Ankaragucu,3,1,H,1819
+2019-04-05,Trabzonspor,Antalyaspor,4,1,H,1819
+2019-04-06,Alanyaspor,Bursaspor,1,0,H,1819
+2019-04-06,Galatasaray,Yeni Malatyaspor,3,0,H,1819
+2019-04-06,Sivasspor,Kayserispor,1,3,A,1819
+2019-04-07,Kasimpasa,Erzurum BB,2,1,H,1819
+2019-04-07,Goztep,Akhisar Belediyespor,0,1,A,1819
+2019-04-07,Buyuksehyr,Konyaspor,2,0,H,1819
+2019-04-07,Ankaragucu,Fenerbahce,1,1,D,1819
+2019-04-08,Rizespor,Besiktas,2,7,A,1819
+2019-04-12,Bursaspor,Trabzonspor,0,1,A,1819
+2019-04-13,Besiktas,Buyuksehyr,2,1,H,1819
+2019-04-13,Konyaspor,Sivasspor,1,1,D,1819
+2019-04-13,Rizespor,Goztep,1,0,H,1819
+2019-04-14,Yeni Malatyaspor,Alanyaspor,1,1,D,1819
+2019-04-14,Kayserispor,Ankaragucu,0,2,A,1819
+2019-04-14,Antalyaspor,Kasimpasa,1,0,H,1819
+2019-04-14,Fenerbahce,Galatasaray,1,1,D,1819
+2019-04-15,Erzurum BB,Akhisar Belediyespor,2,1,H,1819
+2019-04-19,Kasimpasa,Bursaspor,1,1,D,1819
+2019-04-20,Akhisar Belediyespor,Antalyaspor,1,2,A,1819
+2019-04-20,Galatasaray,Kayserispor,3,1,H,1819
+2019-04-20,Goztep,Erzurum BB,0,1,A,1819
+2019-04-20,Trabzonspor,Yeni Malatyaspor,2,1,H,1819
+2019-04-21,Alanyaspor,Fenerbahce,1,0,H,1819
+2019-04-21,Ankaragucu,Konyaspor,0,0,D,1819
+2019-04-21,Buyuksehyr,Rizespor,1,1,D,1819
+2019-04-22,Sivasspor,Besiktas,1,2,A,1819
+2019-04-26,Buyuksehyr,Goztep,0,2,A,1819
+2019-04-27,Rizespor,Sivasspor,0,0,D,1819
+2019-04-27,Antalyaspor,Erzurum BB,1,1,D,1819
+2019-04-27,Fenerbahce,Trabzonspor,1,1,D,1819
+2019-04-28,Kayserispor,Alanyaspor,1,1,D,1819
+2019-04-28,Bursaspor,Akhisar Belediyespor,0,0,D,1819
+2019-04-28,Besiktas,Ankaragucu,4,1,H,1819
+2019-04-29,Konyaspor,Galatasaray,0,0,D,1819
+2019-04-29,Yeni Malatyaspor,Kasimpasa,2,1,H,1819
+2019-05-03,Sivasspor,Buyuksehyr,0,0,D,1819
+2019-05-04,Ankaragucu,Rizespor,2,2,D,1819
+2019-05-04,Erzurum BB,Bursaspor,2,0,H,1819
+2019-05-04,Kasimpasa,Fenerbahce,1,3,A,1819
+2019-05-05,Goztep,Antalyaspor,4,1,H,1819
+2019-05-05,Galatasaray,Besiktas,2,0,H,1819
+2019-05-05,Akhisar Belediyespor,Yeni Malatyaspor,0,2,A,1819
+2019-05-06,Alanyaspor,Konyaspor,2,4,A,1819
+2019-05-06,Trabzonspor,Kayserispor,4,2,H,1819
+2019-05-10,Antalyaspor,Bursaspor,0,1,A,1819
+2019-05-11,Fenerbahce,Akhisar Belediyespor,2,1,H,1819
+2019-05-11,Goztep,Sivasspor,3,3,D,1819
+2019-05-11,Rizespor,Galatasaray,2,3,A,1819
+2019-05-12,Yeni Malatyaspor,Erzurum BB,3,1,H,1819
+2019-05-12,Konyaspor,Trabzonspor,2,2,D,1819
+2019-05-12,Kayserispor,Kasimpasa,2,1,H,1819
+2019-05-12,Buyuksehyr,Ankaragucu,2,1,H,1819
+2019-05-13,Besiktas,Alanyaspor,2,1,H,1819
+2019-05-17,Kasimpasa,Konyaspor,1,1,D,1819
+2019-05-18,Antalyaspor,Yeni Malatyaspor,3,0,H,1819
+2019-05-18,Trabzonspor,Besiktas,2,1,H,1819
+2019-05-19,Bursaspor,Goztep,0,0,D,1819
+2019-05-19,Galatasaray,Buyuksehyr,2,1,H,1819
+2019-05-19,Akhisar Belediyespor,Kayserispor,2,2,D,1819
+2019-05-19,Alanyaspor,Rizespor,1,1,D,1819
+2019-05-20,Ankaragucu,Sivasspor,3,1,H,1819
+2019-05-20,Erzurum BB,Fenerbahce,0,1,A,1819
+2019-05-24,Besiktas,Kasimpasa,3,2,H,1819
+2019-05-24,Buyuksehyr,Alanyaspor,1,1,D,1819
+2019-05-24,Rizespor,Trabzonspor,2,3,A,1819
+2019-05-24,Sivasspor,Galatasaray,4,3,H,1819
+2019-05-25,Konyaspor,Akhisar Belediyespor,0,0,D,1819
+2019-05-26,Goztep,Ankaragucu,2,1,H,1819
+2019-05-26,Kayserispor,Erzurum BB,0,2,A,1819
+2019-05-26,Fenerbahce,Antalyaspor,3,1,H,1819
+2019-05-26,Yeni Malatyaspor,Bursaspor,1,2,A,1819

@@ -9,8 +9,8 @@
     },
     "random_forest": {
         "home_goals_mae": 0.9324010764346607,
-        "away_goals_mae": 0.8349212664078637,
-        "combined_goals_mae": 0.8836611714212622,
+        "away_goals_mae": 0.8349212664078638,
+        "combined_goals_mae": 0.8836611714212623,
         "scoreline_log_loss": 2.834890929453716,
         "exact_score_accuracy": 0.1450381679389313,
         "validation_matches": 786

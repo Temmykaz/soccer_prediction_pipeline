@@ -59,6 +59,54 @@ LEAGUES = {
         ),
         "feature_source": "existing_league_features",
     },
+    "championship": {
+        "name": "EFL Championship",
+        "fixture_file": (
+            ROOT / "data" / "leagues" / "championship"
+            / "processed" / "upcoming_fixture_features.csv"
+        ),
+        "feature_source": "existing_league_features",
+    },
+    "eredivisie": {
+        "name": "Eredivisie",
+        "fixture_file": (
+            ROOT / "data" / "leagues" / "eredivisie"
+            / "processed" / "upcoming_fixture_features.csv"
+        ),
+        "feature_source": "existing_league_features",
+    },
+    "primeira_liga": {
+        "name": "Primeira Liga",
+        "fixture_file": (
+            ROOT / "data" / "leagues" / "primeira_liga"
+            / "processed" / "upcoming_fixture_features.csv"
+        ),
+        "feature_source": "existing_league_features",
+    },
+    "pro_league": {
+        "name": "Belgian Pro League",
+        "fixture_file": (
+            ROOT / "data" / "leagues" / "pro_league"
+            / "processed" / "upcoming_fixture_features.csv"
+        ),
+        "feature_source": "existing_league_features",
+    },
+    "super_lig": {
+        "name": "Super Lig",
+        "fixture_file": (
+            ROOT / "data" / "leagues" / "super_lig"
+            / "processed" / "upcoming_fixture_features.csv"
+        ),
+        "feature_source": "existing_league_features",
+    },
+    "scottish_premiership": {
+        "name": "Scottish Premiership",
+        "fixture_file": (
+            ROOT / "data" / "leagues" / "scottish_premiership"
+            / "processed" / "upcoming_fixture_features.csv"
+        ),
+        "feature_source": "existing_league_features",
+    },
 }
 
 SEASON = "2026/27"

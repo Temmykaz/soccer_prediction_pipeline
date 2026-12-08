@@ -20,6 +20,12 @@ LEAGUES = {
     "bundesliga": "Bundesliga",
     "serie_a": "Serie A",
     "ligue_1": "Ligue 1",
+    "championship": "EFL Championship",
+    "eredivisie": "Eredivisie",
+    "primeira_liga": "Primeira Liga",
+    "pro_league": "Belgian Pro League",
+    "super_lig": "Super Lig",
+    "scottish_premiership": "Scottish Premiership",
 }
 
 TARGET_COLUMNS = [

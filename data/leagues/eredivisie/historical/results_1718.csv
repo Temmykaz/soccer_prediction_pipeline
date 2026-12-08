@@ -1,0 +1,307 @@
+match_date,home_team,away_team,full_time_home_goals,full_time_away_goals,full_time_result,season
+2017-08-11,Den Haag,Utrecht,0,3,A,1718
+2017-08-12,Heracles,Ajax,2,1,H,1718
+2017-08-12,PSV Eindhoven,AZ Alkmaar,3,2,H,1718
+2017-08-12,Vitesse,NAC Breda,4,1,H,1718
+2017-08-12,VVV Venlo,Sparta Rotterdam,3,0,H,1718
+2017-08-13,Feyenoord,Twente,2,1,H,1718
+2017-08-13,Groningen,Heerenveen,3,3,D,1718
+2017-08-13,Willem II,Excelsior,1,2,A,1718
+2017-08-13,Zwolle,Roda,4,2,H,1718
+2017-08-18,Roda,Vitesse,1,3,A,1718
+2017-08-19,AZ Alkmaar,Den Haag,2,0,H,1718
+2017-08-19,Heerenveen,Heracles,1,1,D,1718
+2017-08-19,Twente,VVV Venlo,1,2,A,1718
+2017-08-20,Sparta Rotterdam,Zwolle,1,1,D,1718
+2017-08-20,NAC Breda,PSV Eindhoven,1,4,A,1718
+2017-08-20,Utrecht,Willem II,2,0,H,1718
+2017-08-20,Ajax,Groningen,3,1,H,1718
+2017-08-20,Excelsior,Feyenoord,0,1,A,1718
+2017-08-25,NAC Breda,Sparta Rotterdam,2,2,D,1718
+2017-08-26,Den Haag,Heerenveen,1,2,A,1718
+2017-08-26,Heracles,Excelsior,2,2,D,1718
+2017-08-26,Vitesse,AZ Alkmaar,1,2,A,1718
+2017-08-26,Zwolle,Twente,2,0,H,1718
+2017-08-27,VVV Venlo,Ajax,0,2,A,1718
+2017-08-27,PSV Eindhoven,Roda,2,0,H,1718
+2017-08-27,Feyenoord,Willem II,5,0,H,1718
+2017-08-27,Groningen,Utrecht,2,1,H,1718
+2017-09-09,Ajax,Zwolle,3,0,H,1718
+2017-09-09,Excelsior,Vitesse,0,3,A,1718
+2017-09-09,Heracles,Feyenoord,2,4,A,1718
+2017-09-09,Willem II,Den Haag,1,2,A,1718
+2017-09-10,Sparta Rotterdam,Twente,1,0,H,1718
+2017-09-10,AZ Alkmaar,NAC Breda,2,1,H,1718
+2017-09-10,Groningen,VVV Venlo,1,1,D,1718
+2017-09-10,Heerenveen,PSV Eindhoven,2,0,H,1718
+2017-09-10,Utrecht,Roda,2,0,H,1718
+2017-09-15,Sparta Rotterdam,AZ Alkmaar,0,2,A,1718
+2017-09-16,Excelsior,Heerenveen,1,2,A,1718
+2017-09-16,NAC Breda,Groningen,2,1,H,1718
+2017-09-16,Roda,Willem II,1,3,A,1718
+2017-09-16,Zwolle,Heracles,2,1,H,1718
+2017-09-17,Den Haag,Ajax,1,1,D,1718
+2017-09-17,PSV Eindhoven,Feyenoord,1,0,H,1718
+2017-09-17,Twente,Utrecht,4,0,H,1718
+2017-09-17,Vitesse,VVV Venlo,1,1,D,1718
+2017-09-23,Willem II,Heerenveen,1,2,A,1718
+2017-09-23,Heracles,Roda,2,1,H,1718
+2017-09-23,Feyenoord,NAC Breda,0,2,A,1718
+2017-09-23,Den Haag,Sparta Rotterdam,1,0,H,1718
+2017-09-24,Ajax,Vitesse,1,2,A,1718
+2017-09-24,AZ Alkmaar,Excelsior,0,2,A,1718
+2017-09-24,Groningen,Twente,1,0,H,1718
+2017-09-24,Utrecht,PSV Eindhoven,1,7,A,1718
+2017-09-24,VVV Venlo,Zwolle,1,1,D,1718
+2017-09-29,Twente,Heracles,2,1,H,1718
+2017-09-30,Zwolle,Groningen,3,2,H,1718
+2017-09-30,PSV Eindhoven,Willem II,4,0,H,1718
+2017-09-30,Excelsior,VVV Venlo,0,2,A,1718
+2017-09-30,NAC Breda,Den Haag,0,1,A,1718
+2017-10-01,AZ Alkmaar,Feyenoord,0,4,A,1718
+2017-10-01,Heerenveen,Ajax,0,4,A,1718
+2017-10-01,Sparta Rotterdam,Roda,1,2,A,1718
+2017-10-01,Vitesse,Utrecht,1,1,D,1718
+2017-10-14,Ajax,Sparta Rotterdam,4,0,H,1718
+2017-10-14,Feyenoord,Zwolle,0,0,D,1718
+2017-10-14,Roda,NAC Breda,1,0,H,1718
+2017-10-14,Utrecht,Heerenveen,3,1,H,1718
+2017-10-15,Den Haag,Excelsior,1,2,A,1718
+2017-10-15,Groningen,AZ Alkmaar,1,1,D,1718
+2017-10-15,Heracles,Vitesse,1,1,D,1718
+2017-10-15,VVV Venlo,PSV Eindhoven,2,5,A,1718
+2017-10-15,Willem II,Twente,3,1,H,1718
+2017-10-20,Groningen,Willem II,0,1,A,1718
+2017-10-21,Twente,Roda,3,0,H,1718
+2017-10-21,VVV Venlo,Den Haag,0,2,A,1718
+2017-10-21,Excelsior,Sparta Rotterdam,1,1,D,1718
+2017-10-21,NAC Breda,Zwolle,0,2,A,1718
+2017-10-22,AZ Alkmaar,Utrecht,3,0,H,1718
+2017-10-22,Feyenoord,Ajax,1,4,A,1718
+2017-10-22,Heerenveen,Vitesse,0,4,A,1718
+2017-10-22,PSV Eindhoven,Heracles,3,0,H,1718
+2017-10-27,Twente,Excelsior,1,3,A,1718
+2017-10-28,Heracles,VVV Venlo,3,0,H,1718
+2017-10-28,Roda,Feyenoord,1,1,D,1718
+2017-10-28,Willem II,Ajax,1,3,A,1718
+2017-10-28,Zwolle,Den Haag,2,0,H,1718
+2017-10-29,Heerenveen,AZ Alkmaar,1,2,A,1718
+2017-10-29,Sparta Rotterdam,Groningen,2,1,H,1718
+2017-10-29,Utrecht,NAC Breda,2,2,D,1718
+2017-10-29,Vitesse,PSV Eindhoven,2,4,A,1718
+2017-11-03,Sparta Rotterdam,Heerenveen,0,0,D,1718
+2017-11-04,Heracles,Groningen,2,1,H,1718
+2017-11-04,VVV Venlo,NAC Breda,0,0,D,1718
+2017-11-04,AZ Alkmaar,Willem II,3,2,H,1718
+2017-11-04,Excelsior,Roda,1,0,H,1718
+2017-11-05,Vitesse,Zwolle,0,0,D,1718
+2017-11-05,PSV Eindhoven,Twente,4,3,H,1718
+2017-11-05,Ajax,Utrecht,1,2,A,1718
+2017-11-05,Den Haag,Feyenoord,2,2,D,1718
+2017-11-18,Feyenoord,VVV Venlo,1,1,D,1718
+2017-11-18,NAC Breda,Ajax,0,8,A,1718
+2017-11-18,Twente,Heerenveen,0,4,A,1718
+2017-11-18,Willem II,Sparta Rotterdam,2,2,D,1718
+2017-11-19,Utrecht,Excelsior,3,1,H,1718
+2017-11-19,Zwolle,PSV Eindhoven,0,1,A,1718
+2017-11-19,Den Haag,Heracles,4,1,H,1718
+2017-11-19,Groningen,Vitesse,4,2,H,1718
+2017-11-19,Roda,AZ Alkmaar,0,1,A,1718
+2017-11-24,AZ Alkmaar,Twente,2,0,H,1718
+2017-11-25,Groningen,Feyenoord,0,2,A,1718
+2017-11-25,Heerenveen,Zwolle,1,2,A,1718
+2017-11-25,Heracles,NAC Breda,2,1,H,1718
+2017-11-25,VVV Venlo,Willem II,3,3,D,1718
+2017-11-26,Sparta Rotterdam,Utrecht,1,3,A,1718
+2017-11-26,Vitesse,Den Haag,2,0,H,1718
+2017-11-26,Excelsior,PSV Eindhoven,1,2,A,1718
+2017-11-26,Ajax,Roda,5,1,H,1718
+2017-12-01,Zwolle,Utrecht,1,1,D,1718
+2017-12-02,Den Haag,Groningen,0,3,A,1718
+2017-12-02,Feyenoord,Vitesse,1,0,H,1718
+2017-12-02,Twente,Ajax,3,3,D,1718
+2017-12-02,Willem II,Heracles,3,1,H,1718
+2017-12-03,VVV Venlo,AZ Alkmaar,0,2,A,1718
+2017-12-03,Roda,Heerenveen,2,1,H,1718
+2017-12-03,NAC Breda,Excelsior,3,1,H,1718
+2017-12-03,PSV Eindhoven,Sparta Rotterdam,1,0,H,1718
+2017-12-08,Willem II,NAC Breda,1,1,D,1718
+2017-12-09,AZ Alkmaar,Heracles,5,0,H,1718
+2017-12-09,Excelsior,Zwolle,1,2,A,1718
+2017-12-09,Heerenveen,VVV Venlo,2,2,D,1718
+2017-12-09,Twente,Den Haag,2,3,A,1718
+2017-12-10,Roda,Groningen,2,2,D,1718
+2017-12-10,Ajax,PSV Eindhoven,3,0,H,1718
+2017-12-12,Zwolle,AZ Alkmaar,1,1,D,1718
+2017-12-12,NAC Breda,Twente,1,2,A,1718
+2017-12-13,Den Haag,Roda,3,2,H,1718
+2017-12-13,Feyenoord,Heerenveen,1,1,D,1718
+2017-12-13,Groningen,PSV Eindhoven,3,3,D,1718
+2017-12-13,Vitesse,Willem II,2,2,D,1718
+2017-12-13,VVV Venlo,Utrecht,0,1,A,1718
+2017-12-14,Ajax,Excelsior,3,1,H,1718
+2017-12-14,Heracles,Sparta Rotterdam,3,2,H,1718
+2017-12-16,Willem II,Zwolle,2,3,A,1718
+2017-12-16,Twente,Vitesse,1,1,D,1718
+2017-12-16,PSV Eindhoven,Den Haag,3,0,H,1718
+2017-12-16,Heerenveen,NAC Breda,1,0,H,1718
+2017-12-16,Roda,VVV Venlo,0,1,A,1718
+2017-12-17,Utrecht,Heracles,1,1,D,1718
+2017-12-17,AZ Alkmaar,Ajax,1,2,A,1718
+2017-12-17,Excelsior,Groningen,2,0,H,1718
+2017-12-17,Sparta Rotterdam,Feyenoord,0,7,A,1718
+2017-12-22,Den Haag,Zwolle,4,0,H,1718
+2017-12-23,PSV Eindhoven,Vitesse,2,1,H,1718
+2017-12-23,NAC Breda,Utrecht,3,1,H,1718
+2017-12-23,AZ Alkmaar,Heerenveen,3,1,H,1718
+2017-12-23,Excelsior,Twente,0,0,D,1718
+2017-12-24,Ajax,Willem II,3,1,H,1718
+2017-12-24,Feyenoord,Roda,5,1,H,1718
+2017-12-24,Groningen,Sparta Rotterdam,4,0,H,1718
+2017-12-24,VVV Venlo,Heracles,3,1,H,1718
+2018-01-16,Sparta Rotterdam,Vitesse,0,1,A,1718
+2018-01-19,Utrecht,AZ Alkmaar,1,1,D,1718
+2018-01-20,Zwolle,NAC Breda,1,0,H,1718
+2018-01-20,Vitesse,Heerenveen,1,1,D,1718
+2018-01-20,Den Haag,VVV Venlo,1,1,D,1718
+2018-01-20,Roda,Twente,1,1,D,1718
+2018-01-21,Ajax,Feyenoord,2,0,H,1718
+2018-01-21,Heracles,PSV Eindhoven,1,2,A,1718
+2018-01-21,Sparta Rotterdam,Excelsior,2,3,A,1718
+2018-01-21,Willem II,Groningen,1,1,D,1718
+2018-01-24,Utrecht,Feyenoord,1,1,D,1718
+2018-01-26,Heerenveen,Sparta Rotterdam,2,1,H,1718
+2018-01-27,Zwolle,Vitesse,1,2,A,1718
+2018-01-27,Twente,PSV Eindhoven,0,2,A,1718
+2018-01-27,NAC Breda,VVV Venlo,0,1,A,1718
+2018-01-27,Groningen,Heracles,3,3,D,1718
+2018-01-28,Feyenoord,Den Haag,3,1,H,1718
+2018-01-28,Roda,Excelsior,2,1,H,1718
+2018-01-28,Utrecht,Ajax,0,0,D,1718
+2018-01-28,Willem II,AZ Alkmaar,0,2,A,1718
+2018-02-02,Vitesse,Groningen,2,0,H,1718
+2018-02-03,Heracles,Den Haag,1,1,D,1718
+2018-02-03,PSV Eindhoven,Zwolle,4,0,H,1718
+2018-02-03,Heerenveen,Twente,1,0,H,1718
+2018-02-04,Ajax,NAC Breda,3,1,H,1718
+2018-02-04,AZ Alkmaar,Roda,2,2,D,1718
+2018-02-04,Excelsior,Utrecht,2,2,D,1718
+2018-02-04,Sparta Rotterdam,Willem II,1,0,H,1718
+2018-02-04,VVV Venlo,Feyenoord,1,0,H,1718
+2018-02-06,Zwolle,Heerenveen,3,2,H,1718
+2018-02-07,Utrecht,Sparta Rotterdam,1,0,H,1718
+2018-02-07,Willem II,VVV Venlo,3,0,H,1718
+2018-02-07,Twente,AZ Alkmaar,0,4,A,1718
+2018-02-07,PSV Eindhoven,Excelsior,1,0,H,1718
+2018-02-07,NAC Breda,Heracles,6,1,H,1718
+2018-02-07,Roda,Ajax,2,4,A,1718
+2018-02-08,Den Haag,Vitesse,1,0,H,1718
+2018-02-08,Feyenoord,Groningen,3,0,H,1718
+2018-02-10,AZ Alkmaar,VVV Venlo,0,0,D,1718
+2018-02-10,Heerenveen,Roda,1,1,D,1718
+2018-02-10,Heracles,Willem II,1,0,H,1718
+2018-02-10,Sparta Rotterdam,PSV Eindhoven,1,2,A,1718
+2018-02-10,Utrecht,Zwolle,2,1,H,1718
+2018-02-11,Ajax,Twente,2,1,H,1718
+2018-02-11,Excelsior,NAC Breda,0,0,D,1718
+2018-02-11,Groningen,Den Haag,0,0,D,1718
+2018-02-11,Vitesse,Feyenoord,3,1,H,1718
+2018-02-16,VVV Venlo,Groningen,1,1,D,1718
+2018-02-17,PSV Eindhoven,Heerenveen,2,2,D,1718
+2018-02-17,Vitesse,Excelsior,1,2,A,1718
+2018-02-17,NAC Breda,AZ Alkmaar,1,3,A,1718
+2018-02-17,Den Haag,Willem II,2,1,H,1718
+2018-02-18,Feyenoord,Heracles,1,0,H,1718
+2018-02-18,Roda,Utrecht,1,4,A,1718
+2018-02-18,Twente,Sparta Rotterdam,1,1,D,1718
+2018-02-18,Zwolle,Ajax,0,1,A,1718
+2018-02-23,Groningen,NAC Breda,1,1,D,1718
+2018-02-24,AZ Alkmaar,Sparta Rotterdam,2,1,H,1718
+2018-02-24,Heerenveen,Excelsior,0,1,A,1718
+2018-02-24,Heracles,Zwolle,2,1,H,1718
+2018-02-24,VVV Venlo,Vitesse,2,2,D,1718
+2018-02-25,Ajax,Den Haag,0,0,D,1718
+2018-02-25,Feyenoord,PSV Eindhoven,1,3,A,1718
+2018-02-25,Utrecht,Twente,3,1,H,1718
+2018-02-25,Willem II,Roda,1,0,H,1718
+2018-03-02,Roda,Heracles,0,3,A,1718
+2018-03-03,PSV Eindhoven,Utrecht,3,0,H,1718
+2018-03-03,NAC Breda,Feyenoord,2,1,H,1718
+2018-03-03,Heerenveen,Willem II,2,0,H,1718
+2018-03-03,Excelsior,AZ Alkmaar,1,2,A,1718
+2018-03-04,Zwolle,VVV Venlo,1,1,D,1718
+2018-03-04,Vitesse,Ajax,3,2,H,1718
+2018-03-04,Sparta Rotterdam,Den Haag,2,1,H,1718
+2018-03-04,Twente,Groningen,1,1,D,1718
+2018-03-09,Heracles,Twente,2,1,H,1718
+2018-03-10,Den Haag,NAC Breda,0,2,A,1718
+2018-03-10,Roda,Sparta Rotterdam,0,2,A,1718
+2018-03-10,VVV Venlo,Excelsior,2,3,A,1718
+2018-03-10,Willem II,PSV Eindhoven,5,0,H,1718
+2018-03-11,Ajax,Heerenveen,4,1,H,1718
+2018-03-11,Feyenoord,AZ Alkmaar,2,1,H,1718
+2018-03-11,Groningen,Zwolle,2,0,H,1718
+2018-03-11,Utrecht,Vitesse,5,1,H,1718
+2018-03-16,Excelsior,Den Haag,1,2,A,1718
+2018-03-17,Vitesse,Heracles,0,0,D,1718
+2018-03-17,Heerenveen,Utrecht,2,2,D,1718
+2018-03-17,PSV Eindhoven,VVV Venlo,3,0,H,1718
+2018-03-17,Twente,Willem II,2,2,D,1718
+2018-03-18,Zwolle,Feyenoord,3,4,A,1718
+2018-03-18,Sparta Rotterdam,Ajax,2,5,A,1718
+2018-03-18,AZ Alkmaar,Groningen,3,2,H,1718
+2018-03-18,NAC Breda,Roda,0,1,A,1718
+2018-03-31,Den Haag,AZ Alkmaar,0,3,A,1718
+2018-03-31,PSV Eindhoven,NAC Breda,5,1,H,1718
+2018-03-31,Vitesse,Roda,0,3,A,1718
+2018-03-31,Willem II,Utrecht,3,2,H,1718
+2018-03-31,Zwolle,Sparta Rotterdam,2,0,H,1718
+2018-04-01,Feyenoord,Excelsior,5,0,H,1718
+2018-04-01,Groningen,Ajax,1,2,A,1718
+2018-04-01,Heracles,Heerenveen,1,2,A,1718
+2018-04-01,VVV Venlo,Twente,0,0,D,1718
+2018-04-06,Excelsior,Willem II,2,1,H,1718
+2018-04-07,Sparta Rotterdam,VVV Venlo,3,2,H,1718
+2018-04-07,Roda,Zwolle,3,2,H,1718
+2018-04-07,AZ Alkmaar,PSV Eindhoven,2,3,A,1718
+2018-04-07,NAC Breda,Vitesse,1,0,H,1718
+2018-04-08,Utrecht,Den Haag,3,3,D,1718
+2018-04-08,Twente,Feyenoord,1,3,A,1718
+2018-04-08,Ajax,Heracles,1,0,H,1718
+2018-04-08,Heerenveen,Groningen,1,1,D,1718
+2018-04-13,Heracles,AZ Alkmaar,0,3,A,1718
+2018-04-14,Den Haag,Twente,2,1,H,1718
+2018-04-14,Vitesse,Sparta Rotterdam,7,0,H,1718
+2018-04-14,VVV Venlo,Heerenveen,0,2,A,1718
+2018-04-14,Zwolle,Excelsior,1,1,D,1718
+2018-04-15,Feyenoord,Utrecht,3,1,H,1718
+2018-04-15,Groningen,Roda,2,1,H,1718
+2018-04-15,NAC Breda,Willem II,1,2,A,1718
+2018-04-15,PSV Eindhoven,Ajax,3,0,H,1718
+2018-04-17,Heerenveen,Den Haag,2,0,H,1718
+2018-04-17,Twente,Zwolle,2,0,H,1718
+2018-04-18,Willem II,Feyenoord,1,5,A,1718
+2018-04-18,Sparta Rotterdam,NAC Breda,2,1,H,1718
+2018-04-18,Excelsior,Heracles,2,2,D,1718
+2018-04-18,AZ Alkmaar,Vitesse,4,3,H,1718
+2018-04-18,Roda,PSV Eindhoven,2,2,D,1718
+2018-04-19,Ajax,VVV Venlo,4,1,H,1718
+2018-04-19,Utrecht,Groningen,1,1,D,1718
+2018-04-29,NAC Breda,Heerenveen,3,0,H,1718
+2018-04-29,Vitesse,Twente,5,0,H,1718
+2018-04-29,Heracles,Utrecht,2,2,D,1718
+2018-04-29,VVV Venlo,Roda,1,4,A,1718
+2018-04-29,Feyenoord,Sparta Rotterdam,3,1,H,1718
+2018-04-29,Den Haag,PSV Eindhoven,3,3,D,1718
+2018-04-29,Ajax,AZ Alkmaar,3,0,H,1718
+2018-04-29,Groningen,Excelsior,4,0,H,1718
+2018-04-29,Zwolle,Willem II,0,1,A,1718
+2018-05-06,Sparta Rotterdam,Heracles,2,5,A,1718
+2018-05-06,Twente,NAC Breda,1,1,D,1718
+2018-05-06,Roda,Den Haag,2,3,A,1718
+2018-05-06,Utrecht,VVV Venlo,1,0,H,1718
+2018-05-06,Heerenveen,Feyenoord,2,3,A,1718
+2018-05-06,Excelsior,Ajax,1,2,A,1718
+2018-05-06,AZ Alkmaar,Zwolle,6,0,H,1718
+2018-05-06,PSV Eindhoven,Groningen,0,0,D,1718
+2018-05-06,Willem II,Vitesse,2,2,D,1718

@@ -1,0 +1,108 @@
+match_date,home_team,away_team,full_time_home_goals,full_time_away_goals,full_time_result,season
+2026-08-07,Estoril,Famalicao,1,1,D,2627
+2026-08-08,Maritimo,Casa Pia,1,0,H,2627
+2026-08-08,Guimaraes,Arouca,0,1,A,2627
+2026-08-08,Estrela,Sp Lisbon,2,2,D,2627
+2026-08-09,Porto,Alverca,2,0,H,2627
+2026-08-09,Gil Vicente,Rio Ave,1,0,H,2627
+2026-08-09,Moreirense,Sp Braga,2,2,D,2627
+2026-08-09,Benfica,Academica,2,2,D,2627
+2026-08-10,Santa Clara,Nacional,2,2,D,2627
+2026-08-14,Sp Lisbon,Guimaraes,3,2,H,2627
+2026-08-15,Academica,Santa Clara,0,1,A,2627
+2026-08-15,Rio Ave,Porto,0,2,A,2627
+2026-08-15,Alverca,Estrela,2,2,D,2627
+2026-08-16,Nacional,Estoril,2,0,H,2627
+2026-08-16,Arouca,Moreirense,4,0,H,2627
+2026-08-16,Famalicao,Maritimo,1,2,A,2627
+2026-08-17,Casa Pia,Benfica,0,7,A,2627
+2026-08-22,Maritimo,Academica,2,2,D,2627
+2026-08-22,Estoril,Rio Ave,0,2,A,2627
+2026-08-22,Sp Lisbon,Alverca,3,1,H,2627
+2026-08-23,Guimaraes,Nacional,1,0,H,2627
+2026-08-23,Santa Clara,Famalicao,1,0,H,2627
+2026-08-23,Porto,Arouca,2,0,H,2627
+2026-08-24,Gil Vicente,Casa Pia,2,0,H,2627
+2026-08-28,Rio Ave,Sp Lisbon,0,4,A,2627
+2026-08-29,Arouca,Maritimo,2,1,H,2627
+2026-08-29,Academica,Porto,0,3,A,2627
+2026-08-29,Alverca,Santa Clara,1,1,D,2627
+2026-08-30,Nacional,Estrela,2,3,A,2627
+2026-08-30,Casa Pia,Moreirense,0,1,A,2627
+2026-08-30,Famalicao,Gil Vicente,0,0,D,2627
+2026-08-31,Sp Braga,Guimaraes,1,0,H,2627
+2026-08-31,Benfica,Estoril,2,1,H,2627
+2026-09-04,Porto,Moreirense,2,1,H,2627
+2026-09-05,Estrela,Famalicao,2,2,D,2627
+2026-09-05,Alverca,Sp Braga,1,2,A,2627
+2026-09-05,Maritimo,Benfica,0,3,A,2627
+2026-09-05,Sp Lisbon,Nacional,2,0,H,2627
+2026-09-06,Gil Vicente,Academica,0,1,A,2627
+2026-09-06,Guimaraes,Casa Pia,0,0,D,2627
+2026-09-06,Santa Clara,Rio Ave,4,0,H,2627
+2026-09-07,Estoril,Arouca,0,0,D,2627
+2026-09-09,Moreirense,Benfica,0,4,A,2627
+2026-09-10,Estrela,Sp Braga,2,1,H,2627
+2026-09-12,Nacional,Alverca,1,3,A,2627
+2026-09-12,Casa Pia,Porto,1,4,A,2627
+2026-09-12,Academica,Guimaraes,2,1,H,2627
+2026-09-13,Arouca,Santa Clara,1,2,A,2627
+2026-09-13,Benfica,Gil Vicente,3,1,H,2627
+2026-09-13,Famalicao,Sp Lisbon,1,1,D,2627
+2026-09-14,Rio Ave,Estrela,3,3,D,2627
+2026-09-14,Moreirense,Maritimo,3,1,H,2627
+2026-09-14,Sp Braga,Estoril,1,0,H,2627
+2026-09-19,Sp Lisbon,Arouca,2,2,D,2627
+2026-09-19,Alverca,Rio Ave,1,0,H,2627
+2026-09-19,Nacional,Famalicao,0,4,A,2627
+2026-09-19,Gil Vicente,Maritimo,1,1,D,2627
+2026-09-20,Estrela,Academica,0,2,A,2627
+2026-09-20,Guimaraes,Moreirense,1,1,D,2627
+2026-09-20,Estoril,Casa Pia,1,2,A,2627
+2026-09-20,Santa Clara,Sp Braga,0,0,D,2627
+2026-09-20,Porto,Benfica,3,1,H,2627
+2026-10-09,Moreirense,Gil Vicente,0,1,A,2627
+2026-10-09,Sp Braga,Sp Lisbon,1,3,A,2627
+2026-10-10,Maritimo,Porto,1,2,A,2627
+2026-10-10,Academica,Estoril,2,1,H,2627
+2026-10-10,Casa Pia,Santa Clara,0,1,A,2627
+2026-10-11,Arouca,Estrela,1,0,H,2627
+2026-10-11,Benfica,Guimaraes,2,0,H,2627
+2026-10-11,Rio Ave,Nacional,3,2,H,2627
+2026-10-12,Famalicao,Alverca,1,4,A,2627
+2026-10-19,Sp Braga,Gil Vicente,1,2,A,2627
+2026-10-23,Guimaraes,Maritimo,5,0,H,2627
+2026-10-24,Estrela,Casa Pia,0,2,A,2627
+2026-10-24,Alverca,Arouca,0,1,A,2627
+2026-10-24,Gil Vicente,Porto,0,1,A,2627
+2026-10-25,Estoril,Moreirense,1,3,A,2627
+2026-10-25,Nacional,Sp Braga,1,0,H,2627
+2026-10-25,Rio Ave,Famalicao,0,4,A,2627
+2026-10-25,Sp Lisbon,Academica,1,2,A,2627
+2026-10-26,Santa Clara,Benfica,1,2,A,2627
+2026-10-30,Casa Pia,Sp Lisbon,0,2,A,2627
+2026-10-31,Moreirense,Estrela,2,1,H,2627
+2026-10-31,Porto,Estoril,4,0,H,2627
+2026-11-01,Arouca,Nacional,1,0,H,2627
+2026-11-01,Academica,Rio Ave,2,1,H,2627
+2026-11-01,Maritimo,Santa Clara,0,2,A,2627
+2026-11-01,Sp Braga,Famalicao,3,0,H,2627
+2026-11-02,Gil Vicente,Guimaraes,0,0,D,2627
+2026-11-02,Benfica,Alverca,1,0,H,2627
+2026-11-06,Famalicao,Arouca,1,0,H,2627
+2026-11-07,Alverca,Casa Pia,1,1,D,2627
+2026-11-07,Sp Lisbon,Moreirense,1,0,H,2627
+2026-11-08,Rio Ave,Sp Braga,0,1,A,2627
+2026-11-08,Estrela,Benfica,2,3,A,2627
+2026-11-08,Nacional,Academica,1,0,H,2627
+2026-11-08,Santa Clara,Gil Vicente,1,2,A,2627
+2026-11-08,Guimaraes,Porto,1,2,A,2627
+2026-11-27,Maritimo,Nacional,1,2,A,2627
+2026-11-28,Arouca,Rio Ave,0,0,D,2627
+2026-11-28,Moreirense,Santa Clara,0,2,A,2627
+2026-11-28,Academica,Alverca,1,2,A,2627
+2026-11-28,Guimaraes,Estrela,1,1,D,2627
+2026-11-29,Gil Vicente,Estoril,4,1,H,2627
+2026-11-29,Porto,Sp Lisbon,2,0,H,2627
+2026-11-30,Casa Pia,Sp Braga,1,1,D,2627
+2026-11-30,Benfica,Famalicao,4,0,H,2627

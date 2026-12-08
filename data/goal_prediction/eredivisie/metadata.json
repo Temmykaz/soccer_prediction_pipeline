@@ -1,0 +1,57 @@
+{
+    "league": "eredivisie",
+    "total_matches": 4948,
+    "training_matches": 3498,
+    "validation_matches": 733,
+    "test_matches": 717,
+    "features": [
+        "home_team",
+        "away_team",
+        "match_month",
+        "match_day_of_week",
+        "home_matches_played",
+        "away_matches_played",
+        "home_days_since_last_match",
+        "away_days_since_last_match",
+        "home_has_previous_match",
+        "away_has_previous_match",
+        "home_form_points_last5",
+        "home_goals_for_avg_last5",
+        "home_goals_against_avg_last5",
+        "home_form_matches",
+        "away_form_points_last5",
+        "away_goals_for_avg_last5",
+        "away_goals_against_avg_last5",
+        "away_form_matches",
+        "home_home_points_last5",
+        "home_home_goals_for_avg_last5",
+        "home_home_goals_against_avg_last5",
+        "home_home_matches",
+        "away_away_points_last5",
+        "away_away_goals_for_avg_last5",
+        "away_away_goals_against_avg_last5",
+        "away_away_matches",
+        "home_elo",
+        "away_elo",
+        "elo_difference",
+        "elo_expected_home"
+    ],
+    "feature_count": 30,
+    "target_columns": [
+        "full_time_home_goals",
+        "full_time_away_goals"
+    ],
+    "split_method": "chronological",
+    "train_date_range": [
+        "2010-08-06 00:00:00",
+        "2022-02-20 00:00:00"
+    ],
+    "validation_date_range": [
+        "2022-02-25 00:00:00",
+        "2024-08-24 00:00:00"
+    ],
+    "test_date_range": [
+        "2024-08-25 00:00:00",
+        "2026-11-29 00:00:00"
+    ]
+}

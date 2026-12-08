@@ -45,10 +45,10 @@
             "validation_matches": 737
         },
         "random_forest": {
-            "home_goals_mae": 1.0786525763403574,
+            "home_goals_mae": 1.0786525763403576,
             "away_goals_mae": 0.9439862973648329,
-            "combined_goals_mae": 1.011319436852595,
-            "scoreline_log_loss": 3.112886343740376,
+            "combined_goals_mae": 1.0113194368525953,
+            "scoreline_log_loss": 3.1128863437403758,
             "exact_score_accuracy": 0.11804613297150611,
             "validation_matches": 737
         }
@@ -64,8 +64,8 @@
         },
         "random_forest": {
             "home_goals_mae": 0.9324010764346607,
-            "away_goals_mae": 0.8349212664078637,
-            "combined_goals_mae": 0.8836611714212622,
+            "away_goals_mae": 0.8349212664078638,
+            "combined_goals_mae": 0.8836611714212623,
             "scoreline_log_loss": 2.834890929453716,
             "exact_score_accuracy": 0.1450381679389313,
             "validation_matches": 786
@@ -81,12 +81,120 @@
             "validation_matches": 882
         },
         "random_forest": {
-            "home_goals_mae": 0.9613510088005924,
+            "home_goals_mae": 0.9613510088005923,
             "away_goals_mae": 0.8609545786535566,
             "combined_goals_mae": 0.9111527937270745,
             "scoreline_log_loss": 2.9172907707831106,
             "exact_score_accuracy": 0.10997732426303855,
             "validation_matches": 882
+        }
+    },
+    "championship": {
+        "poisson_regression": {
+            "home_goals_mae": 0.9412934318910423,
+            "away_goals_mae": 0.829912244420789,
+            "combined_goals_mae": 0.8856028381559157,
+            "scoreline_log_loss": 2.8693038469825654,
+            "exact_score_accuracy": 0.116410670978173,
+            "validation_matches": 1237
+        },
+        "random_forest": {
+            "home_goals_mae": 0.9385481012341326,
+            "away_goals_mae": 0.8442185333625792,
+            "combined_goals_mae": 0.8913833172983558,
+            "scoreline_log_loss": 2.8686040760592193,
+            "exact_score_accuracy": 0.1269199676637025,
+            "validation_matches": 1237
+        }
+    },
+    "eredivisie": {
+        "poisson_regression": {
+            "home_goals_mae": 1.0306376377165516,
+            "away_goals_mae": 0.9266108664748379,
+            "combined_goals_mae": 0.9786242520956947,
+            "scoreline_log_loss": 3.022132276002041,
+            "exact_score_accuracy": 0.10368349249658936,
+            "validation_matches": 733
+        },
+        "random_forest": {
+            "home_goals_mae": 1.0522995924542404,
+            "away_goals_mae": 0.9514201737278135,
+            "combined_goals_mae": 1.001859883091027,
+            "scoreline_log_loss": 3.062410823881253,
+            "exact_score_accuracy": 0.09686221009549795,
+            "validation_matches": 733
+        }
+    },
+    "primeira_liga": {
+        "poisson_regression": {
+            "home_goals_mae": 0.939933688753147,
+            "away_goals_mae": 0.8191138813308154,
+            "combined_goals_mae": 0.8795237850419813,
+            "scoreline_log_loss": 2.830586874793906,
+            "exact_score_accuracy": 0.1463768115942029,
+            "validation_matches": 690
+        },
+        "random_forest": {
+            "home_goals_mae": 0.9408809319901463,
+            "away_goals_mae": 0.832861466308662,
+            "combined_goals_mae": 0.8868711991494042,
+            "scoreline_log_loss": 2.8436106411845974,
+            "exact_score_accuracy": 0.13333333333333333,
+            "validation_matches": 690
+        }
+    },
+    "pro_league": {
+        "poisson_regression": {
+            "home_goals_mae": 1.0011621450284691,
+            "away_goals_mae": 0.8932331742175278,
+            "combined_goals_mae": 0.9471976596229985,
+            "scoreline_log_loss": 2.980062041182195,
+            "exact_score_accuracy": 0.12995245641838352,
+            "validation_matches": 631
+        },
+        "random_forest": {
+            "home_goals_mae": 1.0162737046781423,
+            "away_goals_mae": 0.9114864093589181,
+            "combined_goals_mae": 0.9638800570185302,
+            "scoreline_log_loss": 3.0076396196513837,
+            "exact_score_accuracy": 0.10935023771790808,
+            "validation_matches": 631
+        }
+    },
+    "super_lig": {
+        "poisson_regression": {
+            "home_goals_mae": 1.0002006743934349,
+            "away_goals_mae": 0.9064949517845353,
+            "combined_goals_mae": 0.9533478130889851,
+            "scoreline_log_loss": 3.016395992534083,
+            "exact_score_accuracy": 0.12602100350058343,
+            "validation_matches": 857
+        },
+        "random_forest": {
+            "home_goals_mae": 1.0345507612390727,
+            "away_goals_mae": 0.9057988411355086,
+            "combined_goals_mae": 0.9701748011872906,
+            "scoreline_log_loss": 3.0428946623234703,
+            "exact_score_accuracy": 0.11785297549591599,
+            "validation_matches": 857
+        }
+    },
+    "scottish_premiership": {
+        "poisson_regression": {
+            "home_goals_mae": 0.9093002759110769,
+            "away_goals_mae": 0.8189938700332431,
+            "combined_goals_mae": 0.86414707297216,
+            "scoreline_log_loss": 2.821290812772419,
+            "exact_score_accuracy": 0.14675767918088736,
+            "validation_matches": 586
+        },
+        "random_forest": {
+            "home_goals_mae": 0.9175285882798289,
+            "away_goals_mae": 0.8383794005907729,
+            "combined_goals_mae": 0.8779539944353009,
+            "scoreline_log_loss": 2.8434203228604016,
+            "exact_score_accuracy": 0.12457337883959044,
+            "validation_matches": 586
         }
     }
 }

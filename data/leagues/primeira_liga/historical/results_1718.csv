@@ -1,0 +1,307 @@
+match_date,home_team,away_team,full_time_home_goals,full_time_away_goals,full_time_result,season
+2017-08-06,Aves,Sp Lisbon,0,2,A,1718
+2017-08-06,Setubal,Moreirense,1,1,D,1718
+2017-08-07,Feirense,Tondela,1,1,D,1718
+2017-08-07,Portimonense,Boavista,2,1,H,1718
+2017-08-07,Rio Ave,Belenenses,1,0,H,1718
+2017-08-08,Maritimo,Pacos Ferreira,1,0,H,1718
+2017-08-09,Benfica,Sp Braga,3,1,H,1718
+2017-08-09,Porto,Estoril,4,0,H,1718
+2017-08-10,Guimaraes,Chaves,3,2,H,1718
+2017-08-11,Sp Lisbon,Setubal,1,0,H,1718
+2017-08-12,Belenenses,Maritimo,1,0,H,1718
+2017-08-12,Boavista,Rio Ave,1,2,A,1718
+2017-08-12,Moreirense,Feirense,0,0,D,1718
+2017-08-13,Pacos Ferreira,Aves,2,2,D,1718
+2017-08-13,Sp Braga,Portimonense,2,1,H,1718
+2017-08-13,Tondela,Porto,0,1,A,1718
+2017-08-14,Chaves,Benfica,0,1,A,1718
+2017-08-14,Estoril,Guimaraes,3,0,H,1718
+2017-08-18,Rio Ave,Portimonense,2,0,H,1718
+2017-08-19,Benfica,Belenenses,5,0,H,1718
+2017-08-19,Guimaraes,Sp Lisbon,0,5,A,1718
+2017-08-19,Tondela,Estoril,2,3,A,1718
+2017-08-20,Aves,Sp Braga,0,2,A,1718
+2017-08-20,Maritimo,Boavista,1,0,H,1718
+2017-08-20,Porto,Moreirense,3,0,H,1718
+2017-08-20,Setubal,Chaves,1,1,D,1718
+2017-08-21,Feirense,Pacos Ferreira,2,1,H,1718
+2017-08-25,Belenenses,Setubal,1,1,D,1718
+2017-08-26,Chaves,Feirense,0,2,A,1718
+2017-08-26,Moreirense,Tondela,0,3,A,1718
+2017-08-26,Pacos Ferreira,Guimaraes,0,0,D,1718
+2017-08-26,Rio Ave,Benfica,1,1,D,1718
+2017-08-27,Boavista,Aves,1,0,H,1718
+2017-08-27,Sp Braga,Porto,0,1,A,1718
+2017-08-27,Sp Lisbon,Estoril,2,1,H,1718
+2017-08-28,Portimonense,Maritimo,1,2,A,1718
+2017-09-08,Feirense,Sp Lisbon,2,3,A,1718
+2017-09-08,Benfica,Portimonense,2,1,H,1718
+2017-09-09,Maritimo,Rio Ave,1,0,H,1718
+2017-09-09,Porto,Chaves,3,0,H,1718
+2017-09-09,Tondela,Pacos Ferreira,2,2,D,1718
+2017-09-10,Estoril,Moreirense,0,2,A,1718
+2017-09-10,Guimaraes,Boavista,1,0,H,1718
+2017-09-10,Setubal,Sp Braga,2,0,H,1718
+2017-09-11,Aves,Belenenses,2,1,H,1718
+2017-09-15,Pacos Ferreira,Setubal,1,0,H,1718
+2017-09-16,Sp Lisbon,Tondela,2,0,H,1718
+2017-09-16,Boavista,Benfica,2,1,H,1718
+2017-09-16,Maritimo,Aves,2,1,H,1718
+2017-09-17,Belenenses,Estoril,2,1,H,1718
+2017-09-17,Rio Ave,Porto,1,2,A,1718
+2017-09-17,Sp Braga,Guimaraes,2,1,H,1718
+2017-09-18,Chaves,Moreirense,3,0,H,1718
+2017-09-18,Portimonense,Feirense,2,1,H,1718
+2017-09-22,Porto,Portimonense,5,2,H,1718
+2017-09-23,Moreirense,Sp Lisbon,1,1,D,1718
+2017-09-23,Benfica,Pacos Ferreira,2,0,H,1718
+2017-09-23,Estoril,Chaves,0,2,A,1718
+2017-09-24,Aves,Rio Ave,0,0,D,1718
+2017-09-24,Feirense,Belenenses,1,4,A,1718
+2017-09-24,Guimaraes,Maritimo,2,1,H,1718
+2017-09-24,Tondela,Sp Braga,1,2,A,1718
+2017-09-25,Setubal,Boavista,1,1,D,1718
+2017-09-29,Chaves,Tondela,1,1,D,1718
+2017-09-30,Pacos Ferreira,Moreirense,3,2,H,1718
+2017-09-30,Boavista,Feirense,1,0,H,1718
+2017-09-30,Portimonense,Aves,2,2,D,1718
+2017-09-30,Rio Ave,Setubal,2,1,H,1718
+2017-10-01,Belenenses,Guimaraes,1,0,H,1718
+2017-10-01,Maritimo,Benfica,1,1,D,1718
+2017-10-01,Sp Braga,Estoril,6,0,H,1718
+2017-10-01,Sp Lisbon,Porto,0,0,D,1718
+2017-10-20,Estoril,Boavista,0,3,A,1718
+2017-10-21,Porto,Pacos Ferreira,6,1,H,1718
+2017-10-21,Setubal,Maritimo,3,1,H,1718
+2017-10-21,Feirense,Rio Ave,1,0,H,1718
+2017-10-22,Aves,Benfica,1,3,A,1718
+2017-10-22,Sp Lisbon,Chaves,5,1,H,1718
+2017-10-22,Tondela,Belenenses,2,0,H,1718
+2017-10-23,Guimaraes,Portimonense,3,3,D,1718
+2017-10-23,Moreirense,Sp Braga,0,1,A,1718
+2017-10-27,Benfica,Feirense,1,0,H,1718
+2017-10-27,Rio Ave,Sp Lisbon,0,1,A,1718
+2017-10-28,Maritimo,Tondela,2,0,H,1718
+2017-10-28,Belenenses,Moreirense,3,0,H,1718
+2017-10-28,Boavista,Porto,0,3,A,1718
+2017-10-29,Aves,Guimaraes,1,3,A,1718
+2017-10-29,Pacos Ferreira,Estoril,1,0,H,1718
+2017-10-29,Sp Braga,Chaves,1,0,H,1718
+2017-10-30,Portimonense,Setubal,5,2,H,1718
+2017-11-03,Setubal,Aves,0,1,A,1718
+2017-11-04,Tondela,Boavista,3,2,H,1718
+2017-11-04,Porto,Belenenses,2,0,H,1718
+2017-11-04,Moreirense,Portimonense,1,1,D,1718
+2017-11-04,Estoril,Rio Ave,0,2,A,1718
+2017-11-05,Chaves,Pacos Ferreira,4,2,H,1718
+2017-11-05,Feirense,Maritimo,0,1,A,1718
+2017-11-05,Guimaraes,Benfica,1,3,A,1718
+2017-11-05,Sp Lisbon,Sp Braga,2,2,D,1718
+2017-11-24,Belenenses,Chaves,0,1,A,1718
+2017-11-25,Boavista,Moreirense,1,0,H,1718
+2017-11-25,Portimonense,Tondela,2,0,H,1718
+2017-11-25,Aves,Porto,1,1,D,1718
+2017-11-26,Benfica,Setubal,6,0,H,1718
+2017-11-26,Maritimo,Estoril,0,0,D,1718
+2017-11-26,Pacos Ferreira,Sp Lisbon,1,2,A,1718
+2017-11-27,Rio Ave,Guimaraes,0,1,A,1718
+2017-11-27,Sp Braga,Feirense,3,1,H,1718
+2017-12-01,Sp Lisbon,Belenenses,1,0,H,1718
+2017-12-01,Porto,Benfica,0,0,D,1718
+2017-12-02,Tondela,Rio Ave,1,3,A,1718
+2017-12-02,Moreirense,Maritimo,1,1,D,1718
+2017-12-02,Chaves,Boavista,0,0,D,1718
+2017-12-03,Feirense,Aves,0,1,A,1718
+2017-12-03,Setubal,Guimaraes,1,2,A,1718
+2017-12-03,Sp Braga,Pacos Ferreira,3,0,H,1718
+2017-12-04,Estoril,Portimonense,0,0,D,1718
+2017-12-08,Rio Ave,Moreirense,2,1,H,1718
+2017-12-09,Aves,Tondela,0,1,A,1718
+2017-12-09,Benfica,Estoril,3,1,H,1718
+2017-12-09,Boavista,Sp Lisbon,1,3,A,1718
+2017-12-10,Setubal,Porto,0,5,A,1718
+2017-12-10,Belenenses,Pacos Ferreira,1,1,D,1718
+2017-12-10,Portimonense,Chaves,0,1,A,1718
+2017-12-11,Guimaraes,Feirense,1,0,H,1718
+2017-12-11,Maritimo,Sp Braga,1,0,H,1718
+2017-12-15,Pacos Ferreira,Boavista,1,2,A,1718
+2017-12-16,Estoril,Aves,3,2,H,1718
+2017-12-16,Sp Braga,Belenenses,4,0,H,1718
+2017-12-17,Tondela,Benfica,1,5,A,1718
+2017-12-17,Sp Lisbon,Portimonense,2,0,H,1718
+2017-12-17,Feirense,Setubal,1,0,H,1718
+2017-12-17,Chaves,Rio Ave,1,1,D,1718
+2017-12-18,Moreirense,Guimaraes,2,1,H,1718
+2017-12-18,Porto,Maritimo,3,1,H,1718
+2017-12-23,Guimaraes,Tondela,0,1,A,1718
+2018-01-03,Rio Ave,Pacos Ferreira,4,2,H,1718
+2018-01-03,Feirense,Porto,1,2,A,1718
+2018-01-03,Maritimo,Chaves,1,2,A,1718
+2018-01-03,Benfica,Sp Lisbon,1,1,D,1718
+2018-01-03,Aves,Moreirense,1,2,A,1718
+2018-01-03,Boavista,Sp Braga,1,3,A,1718
+2018-01-04,Portimonense,Belenenses,0,0,D,1718
+2018-01-04,Setubal,Estoril,2,2,D,1718
+2018-01-06,Sp Braga,Rio Ave,2,1,H,1718
+2018-01-07,Porto,Guimaraes,4,2,H,1718
+2018-01-07,Chaves,Aves,1,1,D,1718
+2018-01-07,Moreirense,Benfica,0,2,A,1718
+2018-01-07,Sp Lisbon,Maritimo,5,0,H,1718
+2018-01-08,Estoril,Feirense,0,2,A,1718
+2018-01-08,Pacos Ferreira,Portimonense,1,1,D,1718
+2018-01-09,Tondela,Setubal,1,1,D,1718
+2018-01-09,Belenenses,Boavista,1,1,D,1718
+2018-01-12,Chaves,Guimaraes,4,3,H,1718
+2018-01-13,Pacos Ferreira,Maritimo,0,0,D,1718
+2018-01-13,Sp Braga,Benfica,1,3,A,1718
+2018-01-14,Belenenses,Rio Ave,1,2,A,1718
+2018-01-14,Boavista,Portimonense,2,0,H,1718
+2018-01-14,Sp Lisbon,Aves,3,0,H,1718
+2018-01-14,Tondela,Feirense,3,1,H,1718
+2018-01-15,Moreirense,Setubal,2,2,D,1718
+2018-01-19,Setubal,Sp Lisbon,1,1,D,1718
+2018-01-19,Porto,Tondela,1,0,H,1718
+2018-01-20,Benfica,Chaves,3,0,H,1718
+2018-01-20,Maritimo,Belenenses,0,0,D,1718
+2018-01-20,Portimonense,Sp Braga,1,2,A,1718
+2018-01-21,Aves,Pacos Ferreira,0,2,A,1718
+2018-01-21,Feirense,Moreirense,1,0,H,1718
+2018-01-21,Guimaraes,Estoril,3,1,H,1718
+2018-01-21,Rio Ave,Boavista,2,0,H,1718
+2018-01-29,Portimonense,Rio Ave,4,1,H,1718
+2018-01-29,Belenenses,Benfica,1,1,D,1718
+2018-01-29,Pacos Ferreira,Feirense,2,1,H,1718
+2018-01-30,Estoril,Tondela,3,0,H,1718
+2018-01-30,Moreirense,Porto,0,0,D,1718
+2018-01-30,Sp Braga,Aves,2,0,H,1718
+2018-01-31,Boavista,Maritimo,2,1,H,1718
+2018-01-31,Chaves,Setubal,2,2,D,1718
+2018-01-31,Sp Lisbon,Guimaraes,1,0,H,1718
+2018-02-03,Porto,Sp Braga,3,1,H,1718
+2018-02-03,Benfica,Rio Ave,5,1,H,1718
+2018-02-04,Estoril,Sp Lisbon,2,0,H,1718
+2018-02-04,Feirense,Chaves,1,2,A,1718
+2018-02-04,Guimaraes,Pacos Ferreira,3,2,H,1718
+2018-02-04,Tondela,Moreirense,1,2,A,1718
+2018-02-05,Maritimo,Portimonense,0,3,A,1718
+2018-02-05,Setubal,Belenenses,3,0,H,1718
+2018-02-06,Aves,Boavista,3,0,H,1718
+2018-02-09,Pacos Ferreira,Tondela,0,2,A,1718
+2018-02-10,Sp Braga,Setubal,3,1,H,1718
+2018-02-10,Portimonense,Benfica,1,3,A,1718
+2018-02-10,Rio Ave,Maritimo,3,0,H,1718
+2018-02-11,Belenenses,Aves,2,5,A,1718
+2018-02-11,Boavista,Guimaraes,1,0,H,1718
+2018-02-11,Chaves,Porto,0,4,A,1718
+2018-02-11,Sp Lisbon,Feirense,2,0,H,1718
+2018-02-12,Moreirense,Estoril,1,2,A,1718
+2018-02-16,Feirense,Portimonense,1,3,A,1718
+2018-02-17,Estoril,Belenenses,0,2,A,1718
+2018-02-17,Benfica,Boavista,4,0,H,1718
+2018-02-17,Aves,Maritimo,0,0,D,1718
+2018-02-18,Guimaraes,Sp Braga,0,5,A,1718
+2018-02-18,Moreirense,Chaves,0,1,A,1718
+2018-02-18,Porto,Rio Ave,5,0,H,1718
+2018-02-18,Setubal,Pacos Ferreira,1,0,H,1718
+2018-02-19,Tondela,Sp Lisbon,1,2,A,1718
+2018-02-21,Estoril,Porto,1,3,A,1718
+2018-02-23,Rio Ave,Aves,0,0,D,1718
+2018-02-24,Pacos Ferreira,Benfica,1,3,A,1718
+2018-02-24,Belenenses,Feirense,1,0,H,1718
+2018-02-24,Maritimo,Guimaraes,3,2,H,1718
+2018-02-25,Boavista,Setubal,4,0,H,1718
+2018-02-25,Chaves,Estoril,2,0,H,1718
+2018-02-25,Portimonense,Porto,1,5,A,1718
+2018-02-26,Sp Braga,Tondela,1,0,H,1718
+2018-02-26,Sp Lisbon,Moreirense,1,0,H,1718
+2018-03-02,Porto,Sp Lisbon,2,1,H,1718
+2018-03-03,Benfica,Maritimo,5,0,H,1718
+2018-03-03,Estoril,Sp Braga,0,6,A,1718
+2018-03-03,Feirense,Boavista,3,0,H,1718
+2018-03-04,Tondela,Chaves,2,0,H,1718
+2018-03-04,Guimaraes,Belenenses,0,0,D,1718
+2018-03-04,Moreirense,Pacos Ferreira,2,0,H,1718
+2018-03-04,Setubal,Rio Ave,1,0,H,1718
+2018-03-05,Aves,Portimonense,3,0,H,1718
+2018-03-09,Sp Braga,Moreirense,3,0,H,1718
+2018-03-10,Rio Ave,Feirense,2,1,H,1718
+2018-03-10,Benfica,Aves,2,0,H,1718
+2018-03-10,Boavista,Estoril,1,0,H,1718
+2018-03-11,Belenenses,Tondela,0,0,D,1718
+2018-03-11,Maritimo,Setubal,4,2,H,1718
+2018-03-11,Pacos Ferreira,Porto,1,0,H,1718
+2018-03-11,Portimonense,Guimaraes,2,1,H,1718
+2018-03-12,Chaves,Sp Lisbon,1,2,A,1718
+2018-03-16,Setubal,Portimonense,1,1,D,1718
+2018-03-17,Tondela,Maritimo,1,2,A,1718
+2018-03-17,Porto,Boavista,2,0,H,1718
+2018-03-17,Feirense,Benfica,0,2,A,1718
+2018-03-17,Estoril,Pacos Ferreira,1,1,D,1718
+2018-03-18,Chaves,Sp Braga,1,4,A,1718
+2018-03-18,Guimaraes,Aves,2,1,H,1718
+2018-03-18,Moreirense,Belenenses,2,1,H,1718
+2018-03-18,Sp Lisbon,Rio Ave,2,0,H,1718
+2018-03-29,Aves,Setubal,1,4,A,1718
+2018-03-30,Rio Ave,Estoril,2,0,H,1718
+2018-03-30,Maritimo,Feirense,4,1,H,1718
+2018-03-30,Boavista,Tondela,1,1,D,1718
+2018-03-31,Benfica,Guimaraes,2,0,H,1718
+2018-03-31,Pacos Ferreira,Chaves,2,0,H,1718
+2018-03-31,Portimonense,Moreirense,4,3,H,1718
+2018-03-31,Sp Braga,Sp Lisbon,1,0,H,1718
+2018-04-02,Belenenses,Porto,2,0,H,1718
+2018-04-06,Guimaraes,Rio Ave,3,0,H,1718
+2018-04-07,Tondela,Portimonense,2,2,D,1718
+2018-04-07,Setubal,Benfica,1,2,A,1718
+2018-04-07,Feirense,Sp Braga,2,2,D,1718
+2018-04-07,Estoril,Maritimo,1,1,D,1718
+2018-04-08,Chaves,Belenenses,1,1,D,1718
+2018-04-08,Porto,Aves,2,0,H,1718
+2018-04-08,Sp Lisbon,Pacos Ferreira,2,0,H,1718
+2018-04-09,Moreirense,Boavista,1,0,H,1718
+2018-04-13,Pacos Ferreira,Sp Braga,1,5,A,1718
+2018-04-14,Portimonense,Estoril,0,1,A,1718
+2018-04-14,Guimaraes,Setubal,1,1,D,1718
+2018-04-14,Boavista,Chaves,3,3,D,1718
+2018-04-14,Aves,Feirense,1,0,H,1718
+2018-04-15,Belenenses,Sp Lisbon,3,4,A,1718
+2018-04-15,Benfica,Porto,0,1,A,1718
+2018-04-15,Maritimo,Moreirense,1,1,D,1718
+2018-04-16,Rio Ave,Tondela,1,1,D,1718
+2018-04-20,Sp Braga,Maritimo,2,0,H,1718
+2018-04-21,Estoril,Benfica,1,2,A,1718
+2018-04-21,Feirense,Guimaraes,2,1,H,1718
+2018-04-21,Pacos Ferreira,Belenenses,1,1,D,1718
+2018-04-22,Chaves,Portimonense,2,1,H,1718
+2018-04-22,Moreirense,Rio Ave,2,1,H,1718
+2018-04-22,Sp Lisbon,Boavista,1,0,H,1718
+2018-04-22,Tondela,Aves,3,0,H,1718
+2018-04-23,Porto,Setubal,5,1,H,1718
+2018-04-27,Guimaraes,Moreirense,1,0,H,1718
+2018-04-28,Portimonense,Sp Lisbon,1,2,A,1718
+2018-04-28,Setubal,Feirense,0,2,A,1718
+2018-04-28,Benfica,Tondela,2,3,A,1718
+2018-04-29,Belenenses,Sp Braga,0,1,A,1718
+2018-04-29,Boavista,Pacos Ferreira,1,0,H,1718
+2018-04-29,Maritimo,Porto,0,1,A,1718
+2018-04-29,Rio Ave,Chaves,2,1,H,1718
+2018-04-30,Aves,Estoril,1,0,H,1718
+2018-05-04,Sp Braga,Boavista,1,1,D,1718
+2018-05-05,Sp Lisbon,Benfica,0,0,D,1718
+2018-05-05,Belenenses,Portimonense,3,2,H,1718
+2018-05-05,Tondela,Guimaraes,1,4,A,1718
+2018-05-06,Chaves,Maritimo,4,1,H,1718
+2018-05-06,Estoril,Setubal,2,1,H,1718
+2018-05-06,Moreirense,Aves,0,3,A,1718
+2018-05-06,Porto,Feirense,2,1,H,1718
+2018-05-07,Pacos Ferreira,Rio Ave,0,0,D,1718
+2018-05-11,Aves,Chaves,2,3,A,1718
+2018-05-12,Boavista,Belenenses,1,0,H,1718
+2018-05-12,Guimaraes,Porto,0,1,A,1718
+2018-05-13,Portimonense,Pacos Ferreira,3,1,H,1718
+2018-05-13,Maritimo,Sp Lisbon,2,1,H,1718
+2018-05-13,Rio Ave,Sp Braga,1,0,H,1718
+2018-05-13,Benfica,Moreirense,1,0,H,1718
+2018-05-13,Feirense,Estoril,0,0,D,1718
+2018-05-13,Setubal,Tondela,1,0,H,1718

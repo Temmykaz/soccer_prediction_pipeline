@@ -12,6 +12,12 @@ LEAGUES = [
     "bundesliga",
     "serie_a",
     "ligue_1",
+    "championship",
+    "eredivisie",
+    "primeira_liga",
+    "pro_league",
+    "super_lig",
+    "scottish_premiership",
 ]
 
 RESULT_COLUMNS = [
@@ -36,6 +42,12 @@ NEW_TEAMS_WITHOUT_HISTORY = {
     "bundesliga": {"SV 07 Elversberg"},
     "serie_a": set(),
     "ligue_1": {"Le Mans FC"},
+    "championship": {"Lincoln City"},
+    "eredivisie": set(),
+    "primeira_liga": set(),
+    "pro_league": {"Lommel SK"},
+    "super_lig": {"Amedspor", "Çorum"},
+    "scottish_premiership": set(),
 }
 
 

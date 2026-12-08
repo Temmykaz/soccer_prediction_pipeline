@@ -46,11 +46,20 @@ UPDATER_SCRIPT = ROOT / "scripts" / "auto_update_pipeline.py"
 STATUS_FILE = PREDICTIONS_DIR / "update_status.json"
 
 LEAGUE_FILES = {
+    "Champions League": ROOT / "data/leagues/champions_league/predictions/upcoming_predictions_2627.csv",
+    "Europa League": ROOT / "data/leagues/europa_league/predictions/upcoming_predictions_2627.csv",
+    "Conference League": ROOT / "data/leagues/conference_league/predictions/upcoming_predictions_2627.csv",
     "EPL": PREDICTIONS_DIR / "upcoming_predictions_2627.csv",
     "La Liga": ROOT / "data/leagues/laliga/predictions/upcoming_predictions_2627.csv",
     "Bundesliga": ROOT / "data/leagues/bundesliga/predictions/upcoming_predictions_2627.csv",
     "Serie A": ROOT / "data/leagues/serie_a/predictions/upcoming_predictions_2627.csv",
     "Ligue 1": ROOT / "data/leagues/ligue_1/predictions/upcoming_predictions_2627.csv",
+    "EFL Championship": ROOT / "data/leagues/championship/predictions/upcoming_predictions_2627.csv",
+    "Eredivisie": ROOT / "data/leagues/eredivisie/predictions/upcoming_predictions_2627.csv",
+    "Primeira Liga": ROOT / "data/leagues/primeira_liga/predictions/upcoming_predictions_2627.csv",
+    "Belgian Pro League": ROOT / "data/leagues/pro_league/predictions/upcoming_predictions_2627.csv",
+    "Super Lig": ROOT / "data/leagues/super_lig/predictions/upcoming_predictions_2627.csv",
+    "Scottish Premiership": ROOT / "data/leagues/scottish_premiership/predictions/upcoming_predictions_2627.csv",
 }
 
 REQUIRED_COLUMNS = [

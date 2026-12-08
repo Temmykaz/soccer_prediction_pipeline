@@ -29,6 +29,12 @@ LEAGUES = {
     "bundesliga": "GER_1_bundesliga",
     "serie_a": "ITA_1_serie-a",
     "ligue_1": "FRA_1_ligue-1",
+    "championship": "ENG_2_championship",
+    "eredivisie": "NED_1_eredivisie",
+    "primeira_liga": "POR_1_primeira-liga",
+    "pro_league": "BEL_1_pro-league",
+    "super_lig": "TUR_1_super-lig",
+    "scottish_premiership": "SCO_1_premiership",
 }
 
 EPL_FOLDER = "ENG_1_premier-league"

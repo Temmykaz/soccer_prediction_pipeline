@@ -91,7 +91,92 @@ LEAGUE_CONFIG = {
         "border": "#00ff85",
         "icon": "🦁",
         "short": "EPL"
-    }
+    },
+    "Champions League": {
+        "color": "#1d4ed8",
+        "accent": "#93c5fd",
+        "bg_badge": "rgba(29, 78, 216, 0.4)",
+        "border": "#3b82f6",
+        "icon": "🏆",
+        "short": "UCL"
+    },
+    "Europa League": {
+        "color": "#d97706",
+        "accent": "#fcd34d",
+        "bg_badge": "rgba(217, 119, 6, 0.35)",
+        "border": "#f59e0b",
+        "icon": "🟠",
+        "short": "UEL"
+    },
+    "Conference League": {
+        "color": "#059669",
+        "accent": "#6ee7b7",
+        "bg_badge": "rgba(5, 150, 105, 0.35)",
+        "border": "#10b981",
+        "icon": "🟢",
+        "short": "UECL"
+    },
+    "EFL Championship": {
+        "color": "#4338ca",
+        "accent": "#a5b4fc",
+        "bg_badge": "rgba(67, 56, 202, 0.35)",
+        "border": "#6366f1",
+        "icon": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
+        "short": "EFL"
+    },
+    "Eredivisie": {
+        "color": "#dc2626",
+        "accent": "#fca5a5",
+        "bg_badge": "rgba(220, 38, 38, 0.35)",
+        "border": "#ef4444",
+        "icon": "🇳🇱",
+        "short": "NED"
+    },
+    "Primeira Liga": {
+        "color": "#15803d",
+        "accent": "#86efac",
+        "bg_badge": "rgba(21, 128, 61, 0.35)",
+        "border": "#22c55e",
+        "icon": "🇵🇹",
+        "short": "POR"
+    },
+    "Belgian Pro League": {
+        "color": "#ca8a04",
+        "accent": "#fde047",
+        "bg_badge": "rgba(202, 138, 4, 0.35)",
+        "border": "#eab308",
+        "icon": "🇧🇪",
+        "short": "BEL"
+    },
+    "Super Lig": {
+        "color": "#b91c1c",
+        "accent": "#fca5a5",
+        "bg_badge": "rgba(185, 28, 28, 0.35)",
+        "border": "#ef4444",
+        "icon": "🇹🇷",
+        "short": "TUR"
+    },
+    "Scottish Premiership": {
+        "color": "#1e40af",
+        "accent": "#93c5fd",
+        "bg_badge": "rgba(30, 64, 175, 0.35)",
+        "border": "#3b82f6",
+        "icon": "🏴󠁧󠁢󠁳󠁣󠁴󠁿",
+        "short": "SCO"
+    },
+}
+
+COMPETITION_GROUPS = {
+    "UEFA European Cups": ["Champions League", "Europa League", "Conference League"],
+    "Top 5 Leagues": ["Premier League", "La Liga", "Bundesliga", "Serie A", "Ligue 1"],
+    "Other Major Leagues": [
+        "EFL Championship",
+        "Eredivisie",
+        "Primeira Liga",
+        "Belgian Pro League",
+        "Super Lig",
+        "Scottish Premiership",
+    ],
 }
 
 
@@ -1120,6 +1205,12 @@ def load_test_predictions_all_leagues(root: Path) -> pd.DataFrame:
         "bundesliga": "Bundesliga",
         "serie_a": "Serie A",
         "ligue_1": "Ligue 1",
+        "championship": "EFL Championship",
+        "eredivisie": "Eredivisie",
+        "primeira_liga": "Primeira Liga",
+        "pro_league": "Belgian Pro League",
+        "super_lig": "Super Lig",
+        "scottish_premiership": "Scottish Premiership",
     }
     frames = []
     for folder, display_name in league_map.items():
@@ -1188,6 +1279,15 @@ def sync_live_actual_results(root: Path) -> Dict[str, Any]:
         ("bundesliga", "Bundesliga", "GER_1_bundesliga"),
         ("serie_a", "Serie A", "ITA_1_serie-a"),
         ("ligue_1", "Ligue 1", "FRA_1_ligue-1"),
+        ("champions_league", "Champions League", "UEFA_1_champions-league"),
+        ("europa_league", "Europa League", "UEFA_1_europa-league"),
+        ("conference_league", "Conference League", "UEFA_1_conference-league"),
+        ("championship", "EFL Championship", "ENG_2_championship"),
+        ("eredivisie", "Eredivisie", "NED_1_eredivisie"),
+        ("primeira_liga", "Primeira Liga", "POR_1_primeira-liga"),
+        ("pro_league", "Belgian Pro League", "BEL_1_pro-league"),
+        ("super_lig", "Super Lig", "TUR_1_super-lig"),
+        ("scottish_premiership", "Scottish Premiership", "SCO_1_premiership"),
     ]
 
     # Load existing normalizers from scripts/

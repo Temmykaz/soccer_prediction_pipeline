@@ -15,6 +15,7 @@ from dashboard_ui_theme import (
     CUSTOM_CSS,
     THEME,
     LEAGUE_CONFIG,
+    COMPETITION_GROUPS,
     clean_html,
     get_league_badge_html,
     render_prob_bar,
@@ -83,19 +84,46 @@ LEAGUE_NAMES = {
     "bundesliga": "Bundesliga",
     "serie_a": "Serie A",
     "ligue_1": "Ligue 1",
+    "champions_league": "Champions League",
+    "europa_league": "Europa League",
+    "conference_league": "Conference League",
+    "championship": "EFL Championship",
+    "eredivisie": "Eredivisie",
+    "primeira_liga": "Primeira Liga",
+    "pro_league": "Belgian Pro League",
+    "super_lig": "Super Lig",
+    "scottish_premiership": "Scottish Premiership",
     "Premier League": "Premier League",
     "La Liga": "La Liga",
     "Bundesliga": "Bundesliga",
     "Serie A": "Serie A",
     "Ligue 1": "Ligue 1",
+    "Champions League": "Champions League",
+    "Europa League": "Europa League",
+    "Conference League": "Conference League",
+    "EFL Championship": "EFL Championship",
+    "Eredivisie": "Eredivisie",
+    "Primeira Liga": "Primeira Liga",
+    "Belgian Pro League": "Belgian Pro League",
+    "Super Lig": "Super Lig",
+    "Scottish Premiership": "Scottish Premiership",
 }
 
 LEAGUE_ORDER = [
+    "Champions League",
+    "Europa League",
+    "Conference League",
     "Premier League",
     "La Liga",
     "Bundesliga",
     "Serie A",
     "Ligue 1",
+    "EFL Championship",
+    "Eredivisie",
+    "Primeira Liga",
+    "Belgian Pro League",
+    "Super Lig",
+    "Scottish Premiership",
 ]
 
 
@@ -297,16 +325,27 @@ st.sidebar.markdown(
 
 st.sidebar.markdown("### Match Filters")
 
-available_leagues = [l for l in LEAGUE_ORDER if l in predictions["league_display"].unique()]
-
-selected_league = st.sidebar.selectbox(
-    "League Filter",
-    ["All Leagues"] + available_leagues,
+comp_group = st.sidebar.selectbox(
+    "Competition Tier",
+    ["All Competitions"] + list(COMPETITION_GROUPS.keys()),
     index=0,
 )
 
-filtered = predictions.copy()
-if selected_league != "All Leagues":
+if comp_group == "All Competitions":
+    group_leagues = LEAGUE_ORDER
+else:
+    group_leagues = COMPETITION_GROUPS[comp_group]
+
+available_leagues = [l for l in group_leagues if l in predictions["league_display"].unique()]
+
+selected_league = st.sidebar.selectbox(
+    "Competition Filter",
+    ["All in Tier"] + available_leagues,
+    index=0,
+)
+
+filtered = predictions[predictions["league_display"].isin(group_leagues)].copy()
+if selected_league != "All in Tier":
     filtered = filtered[filtered["league_display"] == selected_league]
 
 # Date Range Filter
@@ -385,9 +424,9 @@ st.markdown(
     <div class="hero-banner">
         <div style="display: flex; justify-content: space-between; align-items: flex-start; flex-wrap: wrap; gap: 15px;">
             <div>
-                <h1 class="hero-title">⚽ Five-League Goal Intelligence Hub</h1>
+                <h1 class="hero-title">⚽ Multi-Competition Goal Intelligence Hub</h1>
                 <div class="hero-subtitle">
-                    Advanced statistical expected goals (xG), full scoreline joint distributions, and model walk-forward backtesting | 2026/27 Season
+                    Advanced statistical expected goals (xG), full scoreline joint distributions &amp; 1X2 probabilities across UEFA European Cups and 11 Domestic Leagues | 2026/27 Season
                 </div>
             </div>
             <div style="display: flex; gap: 10px; align-items: center;">
@@ -395,7 +434,7 @@ st.markdown(
                     LIVE SYNCED
                 </span>
                 <span style="background: rgba(16, 185, 129, 0.15); border: 1px solid rgba(16, 185, 129, 0.35); color: #34d399; padding: 6px 14px; border-radius: 20px; font-size: 0.82rem; font-weight: 700;">
-                    5 TOP LEAGUES
+                    14 COMPETITIONS
                 </span>
             </div>
         </div>

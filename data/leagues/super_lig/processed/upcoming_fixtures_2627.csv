@@ -1,0 +1,190 @@
+match_date,kickoff_time,home_team,away_team
+2026-12-04,18:00,Galatasaray,Rizespor
+2026-12-05,11:30,Konyaspor,Gaziantep
+2026-12-05,14:00,Amedspor,Alanyaspor
+2026-12-05,17:00,Buyuksehyr,Fenerbahce
+2026-12-06,11:30,Erzurum BB,Kocaelispor
+2026-12-06,14:00,Besiktas,Samsunspor
+2026-12-06,14:00,Genclerbirligi,Eyupspor
+2026-12-06,17:00,Trabzonspor,Çorum
+2026-12-07,18:00,Kasimpasa,Goztep
+2026-12-11,18:00,Çorum,Amedspor
+2026-12-12,11:30,Erzurum BB,Kasimpasa
+2026-12-12,14:00,Alanyaspor,Samsunspor
+2026-12-12,17:00,Eyupspor,Galatasaray
+2026-12-13,11:30,Kocaelispor,Genclerbirligi
+2026-12-13,14:00,Goztep,Konyaspor
+2026-12-13,14:00,Rizespor,Buyuksehyr
+2026-12-13,17:00,Fenerbahce,Trabzonspor
+2026-12-14,18:00,Gaziantep,Besiktas
+2026-12-18,18:00,Amedspor,Goztep
+2026-12-18,18:00,Kasimpasa,Fenerbahce
+2026-12-19,11:30,Konyaspor,Eyupspor
+2026-12-19,14:00,Buyuksehyr,Erzurum BB
+2026-12-19,17:00,Galatasaray,Alanyaspor
+2026-12-20,11:30,Genclerbirligi,Çorum
+2026-12-20,14:00,Samsunspor,Gaziantep
+2026-12-20,17:00,Besiktas,Rizespor
+2026-12-21,18:00,Trabzonspor,Kocaelispor
+2027-01-16,22:00,Alanyaspor,Buyuksehyr
+2027-01-16,22:00,Erzurum BB,Trabzonspor
+2027-01-16,22:00,Eyupspor,Samsunspor
+2027-01-16,22:00,Fenerbahce,Amedspor
+2027-01-16,22:00,Gaziantep,Galatasaray
+2027-01-16,22:00,Goztep,Besiktas
+2027-01-16,22:00,Kocaelispor,Kasimpasa
+2027-01-16,22:00,Rizespor,Genclerbirligi
+2027-01-16,22:00,Çorum,Konyaspor
+2027-01-23,22:00,Alanyaspor,Gaziantep
+2027-01-23,22:00,Erzurum BB,Amedspor
+2027-01-23,22:00,Eyupspor,Besiktas
+2027-01-23,22:00,Fenerbahce,Genclerbirligi
+2027-01-23,22:00,Goztep,Samsunspor
+2027-01-23,22:00,Kocaelispor,Buyuksehyr
+2027-01-23,22:00,Rizespor,Konyaspor
+2027-01-23,22:00,Trabzonspor,Kasimpasa
+2027-01-23,22:00,Çorum,Galatasaray
+2027-01-30,22:00,Amedspor,Kocaelispor
+2027-01-30,22:00,Besiktas,Alanyaspor
+2027-01-30,22:00,Buyuksehyr,Trabzonspor
+2027-01-30,22:00,Galatasaray,Erzurum BB
+2027-01-30,22:00,Gaziantep,Eyupspor
+2027-01-30,22:00,Genclerbirligi,Goztep
+2027-01-30,22:00,Kasimpasa,Çorum
+2027-01-30,22:00,Konyaspor,Fenerbahce
+2027-01-30,22:00,Samsunspor,Rizespor
+2027-02-06,22:00,Alanyaspor,Eyupspor
+2027-02-06,22:00,Erzurum BB,Genclerbirligi
+2027-02-06,22:00,Fenerbahce,Samsunspor
+2027-02-06,22:00,Goztep,Galatasaray
+2027-02-06,22:00,Kasimpasa,Buyuksehyr
+2027-02-06,22:00,Kocaelispor,Konyaspor
+2027-02-06,22:00,Rizespor,Gaziantep
+2027-02-06,22:00,Trabzonspor,Amedspor
+2027-02-06,22:00,Çorum,Besiktas
+2027-02-13,22:00,Alanyaspor,Rizespor
+2027-02-13,22:00,Amedspor,Kasimpasa
+2027-02-13,22:00,Besiktas,Fenerbahce
+2027-02-13,22:00,Eyupspor,Çorum
+2027-02-13,22:00,Galatasaray,Buyuksehyr
+2027-02-13,22:00,Gaziantep,Goztep
+2027-02-13,22:00,Genclerbirligi,Trabzonspor
+2027-02-13,22:00,Konyaspor,Erzurum BB
+2027-02-13,22:00,Samsunspor,Kocaelispor
+2027-02-20,22:00,Buyuksehyr,Amedspor
+2027-02-20,22:00,Erzurum BB,Besiktas
+2027-02-20,22:00,Fenerbahce,Gaziantep
+2027-02-20,22:00,Goztep,Alanyaspor
+2027-02-20,22:00,Kasimpasa,Genclerbirligi
+2027-02-20,22:00,Kocaelispor,Galatasaray
+2027-02-20,22:00,Rizespor,Eyupspor
+2027-02-20,22:00,Trabzonspor,Konyaspor
+2027-02-20,22:00,Çorum,Samsunspor
+2027-02-27,22:00,Alanyaspor,Çorum
+2027-02-27,22:00,Besiktas,Amedspor
+2027-02-27,22:00,Eyupspor,Fenerbahce
+2027-02-27,22:00,Galatasaray,Trabzonspor
+2027-02-27,22:00,Gaziantep,Kocaelispor
+2027-02-27,22:00,Genclerbirligi,Buyuksehyr
+2027-02-27,22:00,Konyaspor,Kasimpasa
+2027-02-27,22:00,Rizespor,Goztep
+2027-02-27,22:00,Samsunspor,Erzurum BB
+2027-03-06,22:00,Amedspor,Genclerbirligi
+2027-03-06,22:00,Buyuksehyr,Konyaspor
+2027-03-06,22:00,Erzurum BB,Alanyaspor
+2027-03-06,22:00,Fenerbahce,Rizespor
+2027-03-06,22:00,Goztep,Eyupspor
+2027-03-06,22:00,Kasimpasa,Galatasaray
+2027-03-06,22:00,Kocaelispor,Besiktas
+2027-03-06,22:00,Trabzonspor,Samsunspor
+2027-03-06,22:00,Çorum,Gaziantep
+2027-03-13,22:00,Alanyaspor,Fenerbahce
+2027-03-13,22:00,Besiktas,Trabzonspor
+2027-03-13,22:00,Eyupspor,Erzurum BB
+2027-03-13,22:00,Galatasaray,Genclerbirligi
+2027-03-13,22:00,Gaziantep,Buyuksehyr
+2027-03-13,22:00,Goztep,Kocaelispor
+2027-03-13,22:00,Konyaspor,Amedspor
+2027-03-13,22:00,Rizespor,Çorum
+2027-03-13,22:00,Samsunspor,Kasimpasa
+2027-03-20,22:00,Amedspor,Samsunspor
+2027-03-20,22:00,Buyuksehyr,Besiktas
+2027-03-20,22:00,Erzurum BB,Gaziantep
+2027-03-20,22:00,Fenerbahce,Galatasaray
+2027-03-20,22:00,Genclerbirligi,Konyaspor
+2027-03-20,22:00,Kasimpasa,Eyupspor
+2027-03-20,22:00,Kocaelispor,Alanyaspor
+2027-03-20,22:00,Trabzonspor,Rizespor
+2027-03-20,22:00,Çorum,Goztep
+2027-04-03,22:00,Alanyaspor,Genclerbirligi
+2027-04-03,22:00,Besiktas,Kasimpasa
+2027-04-03,22:00,Eyupspor,Amedspor
+2027-04-03,22:00,Galatasaray,Konyaspor
+2027-04-03,22:00,Gaziantep,Trabzonspor
+2027-04-03,22:00,Goztep,Fenerbahce
+2027-04-03,22:00,Rizespor,Kocaelispor
+2027-04-03,22:00,Samsunspor,Buyuksehyr
+2027-04-03,22:00,Çorum,Erzurum BB
+2027-04-10,22:00,Amedspor,Galatasaray
+2027-04-10,22:00,Buyuksehyr,Goztep
+2027-04-10,22:00,Erzurum BB,Rizespor
+2027-04-10,22:00,Fenerbahce,Çorum
+2027-04-10,22:00,Genclerbirligi,Besiktas
+2027-04-10,22:00,Kasimpasa,Gaziantep
+2027-04-10,22:00,Kocaelispor,Eyupspor
+2027-04-10,22:00,Konyaspor,Samsunspor
+2027-04-10,22:00,Trabzonspor,Alanyaspor
+2027-04-17,22:00,Alanyaspor,Kasimpasa
+2027-04-17,22:00,Besiktas,Konyaspor
+2027-04-17,22:00,Eyupspor,Trabzonspor
+2027-04-17,22:00,Fenerbahce,Kocaelispor
+2027-04-17,22:00,Gaziantep,Genclerbirligi
+2027-04-17,22:00,Goztep,Erzurum BB
+2027-04-17,22:00,Rizespor,Amedspor
+2027-04-17,22:00,Samsunspor,Galatasaray
+2027-04-17,22:00,Çorum,Buyuksehyr
+2027-04-24,22:00,Amedspor,Gaziantep
+2027-04-24,22:00,Buyuksehyr,Eyupspor
+2027-04-24,22:00,Erzurum BB,Fenerbahce
+2027-04-24,22:00,Galatasaray,Besiktas
+2027-04-24,22:00,Genclerbirligi,Samsunspor
+2027-04-24,22:00,Kasimpasa,Rizespor
+2027-04-24,22:00,Kocaelispor,Çorum
+2027-04-24,22:00,Konyaspor,Alanyaspor
+2027-04-24,22:00,Trabzonspor,Goztep
+2027-05-01,22:00,Alanyaspor,Amedspor
+2027-05-01,22:00,Eyupspor,Genclerbirligi
+2027-05-01,22:00,Fenerbahce,Buyuksehyr
+2027-05-01,22:00,Gaziantep,Konyaspor
+2027-05-01,22:00,Goztep,Kasimpasa
+2027-05-01,22:00,Kocaelispor,Erzurum BB
+2027-05-01,22:00,Rizespor,Galatasaray
+2027-05-01,22:00,Samsunspor,Besiktas
+2027-05-01,22:00,Çorum,Trabzonspor
+2027-05-08,22:00,Amedspor,Çorum
+2027-05-08,22:00,Besiktas,Gaziantep
+2027-05-08,22:00,Buyuksehyr,Rizespor
+2027-05-08,22:00,Galatasaray,Eyupspor
+2027-05-08,22:00,Genclerbirligi,Kocaelispor
+2027-05-08,22:00,Kasimpasa,Erzurum BB
+2027-05-08,22:00,Konyaspor,Goztep
+2027-05-08,22:00,Samsunspor,Alanyaspor
+2027-05-08,22:00,Trabzonspor,Fenerbahce
+2027-05-15,22:00,Alanyaspor,Galatasaray
+2027-05-15,22:00,Erzurum BB,Buyuksehyr
+2027-05-15,22:00,Eyupspor,Konyaspor
+2027-05-15,22:00,Fenerbahce,Kasimpasa
+2027-05-15,22:00,Gaziantep,Samsunspor
+2027-05-15,22:00,Goztep,Amedspor
+2027-05-15,22:00,Kocaelispor,Trabzonspor
+2027-05-15,22:00,Rizespor,Besiktas
+2027-05-15,22:00,Çorum,Genclerbirligi
+2027-05-22,22:00,Amedspor,Fenerbahce
+2027-05-22,22:00,Besiktas,Goztep
+2027-05-22,22:00,Buyuksehyr,Alanyaspor
+2027-05-22,22:00,Galatasaray,Gaziantep
+2027-05-22,22:00,Genclerbirligi,Rizespor
+2027-05-22,22:00,Kasimpasa,Kocaelispor
+2027-05-22,22:00,Konyaspor,Çorum
+2027-05-22,22:00,Samsunspor,Eyupspor
+2027-05-22,22:00,Trabzonspor,Erzurum BB

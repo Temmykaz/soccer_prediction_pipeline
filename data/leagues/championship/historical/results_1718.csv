@@ -1,0 +1,553 @@
+match_date,home_team,away_team,full_time_home_goals,full_time_away_goals,full_time_result,season
+2017-08-04,Nott'm Forest,Millwall,1,0,H,1718
+2017-08-04,Sunderland,Derby,1,1,D,1718
+2017-08-05,Wolves,Middlesbrough,1,0,H,1718
+2017-08-05,Sheffield United,Brentford,1,0,H,1718
+2017-08-05,Preston,Sheffield Weds,1,0,H,1718
+2017-08-05,Ipswich,Birmingham,1,0,H,1718
+2017-08-05,QPR,Reading,2,0,H,1718
+2017-08-05,Burton,Cardiff,0,1,A,1718
+2017-08-05,Bristol City,Barnsley,3,1,H,1718
+2017-08-05,Aston Villa,Hull,1,1,D,1718
+2017-08-05,Fulham,Norwich,1,1,D,1718
+2017-08-06,Bolton,Leeds,2,3,A,1718
+2017-08-12,Middlesbrough,Sheffield United,1,0,H,1718
+2017-08-12,Sheffield Weds,QPR,1,1,D,1718
+2017-08-12,Reading,Fulham,1,1,D,1718
+2017-08-12,Millwall,Bolton,1,1,D,1718
+2017-08-12,Leeds,Preston,0,0,D,1718
+2017-08-12,Birmingham,Bristol City,2,1,H,1718
+2017-08-12,Derby,Wolves,0,2,A,1718
+2017-08-12,Cardiff,Aston Villa,3,0,H,1718
+2017-08-12,Brentford,Nott'm Forest,3,4,A,1718
+2017-08-12,Barnsley,Ipswich,1,2,A,1718
+2017-08-12,Hull,Burton,4,1,H,1718
+2017-08-13,Norwich,Sunderland,1,3,A,1718
+2017-08-15,Leeds,Fulham,0,0,D,1718
+2017-08-15,Reading,Aston Villa,2,1,H,1718
+2017-08-15,Middlesbrough,Burton,2,0,H,1718
+2017-08-15,Hull,Wolves,2,3,A,1718
+2017-08-15,Millwall,Ipswich,3,4,A,1718
+2017-08-15,Cardiff,Sheffield United,2,0,H,1718
+2017-08-15,Brentford,Bristol City,2,2,D,1718
+2017-08-15,Birmingham,Bolton,0,0,D,1718
+2017-08-15,Derby,Preston,1,0,H,1718
+2017-08-15,Barnsley,Nott'm Forest,2,1,H,1718
+2017-08-16,Norwich,QPR,2,0,H,1718
+2017-08-16,Sheffield Weds,Sunderland,1,1,D,1718
+2017-08-18,Burton,Birmingham,2,1,H,1718
+2017-08-19,Sunderland,Leeds,0,2,A,1718
+2017-08-19,Sheffield United,Barnsley,1,0,H,1718
+2017-08-19,QPR,Hull,2,1,H,1718
+2017-08-19,Preston,Reading,1,0,H,1718
+2017-08-19,Nott'm Forest,Middlesbrough,2,1,H,1718
+2017-08-19,Wolves,Cardiff,1,2,A,1718
+2017-08-19,Fulham,Sheffield Weds,0,1,A,1718
+2017-08-19,Bristol City,Millwall,0,0,D,1718
+2017-08-19,Bolton,Derby,1,2,A,1718
+2017-08-19,Aston Villa,Norwich,4,2,H,1718
+2017-08-19,Ipswich,Brentford,2,0,H,1718
+2017-08-25,Bristol City,Aston Villa,1,1,D,1718
+2017-08-25,Hull,Bolton,4,0,H,1718
+2017-08-26,Sheffield United,Derby,3,1,H,1718
+2017-08-26,Nott'm Forest,Leeds,0,2,A,1718
+2017-08-26,Millwall,Norwich,4,0,H,1718
+2017-08-26,Middlesbrough,Preston,0,0,D,1718
+2017-08-26,Ipswich,Fulham,0,2,A,1718
+2017-08-26,Cardiff,QPR,2,1,H,1718
+2017-08-26,Brentford,Wolves,0,0,D,1718
+2017-08-26,Birmingham,Reading,0,2,A,1718
+2017-08-26,Barnsley,Sunderland,3,0,H,1718
+2017-08-26,Burton,Sheffield Weds,1,1,D,1718
+2017-09-08,Derby,Hull,5,0,H,1718
+2017-09-09,Reading,Bristol City,0,1,A,1718
+2017-09-09,Wolves,Millwall,1,0,H,1718
+2017-09-09,Sunderland,Sheffield United,1,2,A,1718
+2017-09-09,Sheffield Weds,Nott'm Forest,3,1,H,1718
+2017-09-09,Preston,Barnsley,1,1,D,1718
+2017-09-09,QPR,Ipswich,2,1,H,1718
+2017-09-09,Leeds,Burton,5,0,H,1718
+2017-09-09,Fulham,Cardiff,1,1,D,1718
+2017-09-09,Bolton,Middlesbrough,0,3,A,1718
+2017-09-09,Aston Villa,Brentford,0,0,D,1718
+2017-09-09,Norwich,Birmingham,1,0,H,1718
+2017-09-12,Wolves,Bristol City,3,3,D,1718
+2017-09-12,Sunderland,Nott'm Forest,0,1,A,1718
+2017-09-12,Sheffield Weds,Brentford,2,1,H,1718
+2017-09-12,QPR,Millwall,2,2,D,1718
+2017-09-12,Preston,Cardiff,3,0,H,1718
+2017-09-12,Norwich,Burton,0,0,D,1718
+2017-09-12,Leeds,Birmingham,2,0,H,1718
+2017-09-12,Bolton,Sheffield United,0,1,A,1718
+2017-09-12,Aston Villa,Middlesbrough,0,0,D,1718
+2017-09-13,Fulham,Hull,2,1,H,1718
+2017-09-16,Nott'm Forest,Wolves,1,2,A,1718
+2017-09-16,Millwall,Leeds,1,0,H,1718
+2017-09-16,Middlesbrough,QPR,3,2,H,1718
+2017-09-16,Ipswich,Bolton,2,0,H,1718
+2017-09-16,Hull,Sunderland,1,1,D,1718
+2017-09-16,Barnsley,Aston Villa,0,3,A,1718
+2017-09-16,Burton,Fulham,2,1,H,1718
+2017-09-16,Bristol City,Derby,4,1,H,1718
+2017-09-16,Brentford,Reading,1,1,D,1718
+2017-09-16,Birmingham,Preston,1,3,A,1718
+2017-09-16,Sheffield United,Norwich,0,1,A,1718
+2017-09-16,Cardiff,Sheffield Weds,1,1,D,1718
+2017-09-23,Reading,Hull,1,1,D,1718
+2017-09-23,QPR,Burton,0,0,D,1718
+2017-09-23,Wolves,Barnsley,2,1,H,1718
+2017-09-23,Sunderland,Cardiff,1,2,A,1718
+2017-09-23,Preston,Millwall,0,0,D,1718
+2017-09-23,Norwich,Bristol City,0,0,D,1718
+2017-09-23,Leeds,Ipswich,3,2,H,1718
+2017-09-23,Fulham,Middlesbrough,1,1,D,1718
+2017-09-23,Derby,Birmingham,1,1,D,1718
+2017-09-23,Bolton,Brentford,0,3,A,1718
+2017-09-23,Aston Villa,Nott'm Forest,2,1,H,1718
+2017-09-24,Sheffield Weds,Sheffield United,2,4,A,1718
+2017-09-26,Millwall,Reading,2,1,H,1718
+2017-09-26,Middlesbrough,Norwich,0,1,A,1718
+2017-09-26,Ipswich,Sunderland,5,2,H,1718
+2017-09-26,Hull,Preston,1,2,A,1718
+2017-09-26,Bristol City,Bolton,2,0,H,1718
+2017-09-26,Burton,Aston Villa,0,4,A,1718
+2017-09-26,Nott'm Forest,Fulham,1,3,A,1718
+2017-09-26,Brentford,Derby,1,1,D,1718
+2017-09-26,Barnsley,QPR,1,1,D,1718
+2017-09-26,Cardiff,Leeds,3,1,H,1718
+2017-09-27,Sheffield United,Wolves,2,0,H,1718
+2017-09-27,Birmingham,Sheffield Weds,1,0,H,1718
+2017-09-29,QPR,Fulham,1,2,A,1718
+2017-09-30,Aston Villa,Bolton,1,0,H,1718
+2017-09-30,Burton,Wolves,0,4,A,1718
+2017-09-30,Cardiff,Derby,0,0,D,1718
+2017-09-30,Hull,Birmingham,6,1,H,1718
+2017-09-30,Ipswich,Bristol City,1,3,A,1718
+2017-09-30,Middlesbrough,Brentford,2,2,D,1718
+2017-09-30,Millwall,Barnsley,1,3,A,1718
+2017-09-30,Nott'm Forest,Sheffield United,2,1,H,1718
+2017-09-30,Preston,Sunderland,2,2,D,1718
+2017-09-30,Reading,Norwich,1,2,A,1718
+2017-10-01,Sheffield Weds,Leeds,3,0,H,1718
+2017-10-13,Birmingham,Cardiff,1,0,H,1718
+2017-10-13,Bristol City,Burton,0,0,D,1718
+2017-10-14,Sunderland,QPR,1,1,D,1718
+2017-10-14,Sheffield United,Ipswich,1,0,H,1718
+2017-10-14,Wolves,Aston Villa,2,0,H,1718
+2017-10-14,Norwich,Hull,1,1,D,1718
+2017-10-14,Brentford,Millwall,1,0,H,1718
+2017-10-14,Fulham,Preston,2,2,D,1718
+2017-10-14,Leeds,Reading,0,1,A,1718
+2017-10-14,Bolton,Sheffield Weds,2,1,H,1718
+2017-10-14,Barnsley,Middlesbrough,2,2,D,1718
+2017-10-15,Derby,Nott'm Forest,2,0,H,1718
+2017-10-21,Aston Villa,Fulham,2,1,H,1718
+2017-10-21,Barnsley,Hull,0,1,A,1718
+2017-10-21,Bolton,QPR,1,1,D,1718
+2017-10-21,Brentford,Sunderland,3,3,D,1718
+2017-10-21,Bristol City,Leeds,0,3,A,1718
+2017-10-21,Derby,Sheffield Weds,2,0,H,1718
+2017-10-21,Middlesbrough,Cardiff,0,1,A,1718
+2017-10-21,Millwall,Birmingham,2,0,H,1718
+2017-10-21,Nott'm Forest,Burton,2,0,H,1718
+2017-10-21,Sheffield United,Reading,2,1,H,1718
+2017-10-21,Wolves,Preston,3,2,H,1718
+2017-10-22,Ipswich,Norwich,0,1,A,1718
+2017-10-27,Leeds,Sheffield United,1,2,A,1718
+2017-10-28,Burton,Ipswich,1,2,A,1718
+2017-10-28,Cardiff,Millwall,0,0,D,1718
+2017-10-28,Fulham,Bolton,1,1,D,1718
+2017-10-28,Hull,Nott'm Forest,2,3,A,1718
+2017-10-28,Norwich,Derby,1,2,A,1718
+2017-10-28,Preston,Brentford,2,3,A,1718
+2017-10-28,QPR,Wolves,2,1,H,1718
+2017-10-28,Reading,Middlesbrough,0,2,A,1718
+2017-10-28,Sheffield Weds,Barnsley,1,1,D,1718
+2017-10-28,Sunderland,Bristol City,1,2,A,1718
+2017-10-29,Birmingham,Aston Villa,0,0,D,1718
+2017-10-31,Sunderland,Bolton,3,3,D,1718
+2017-10-31,Sheffield Weds,Millwall,2,1,H,1718
+2017-10-31,Reading,Nott'm Forest,3,1,H,1718
+2017-10-31,QPR,Sheffield United,1,0,H,1718
+2017-10-31,Norwich,Wolves,0,2,A,1718
+2017-10-31,Hull,Middlesbrough,1,3,A,1718
+2017-10-31,Fulham,Bristol City,0,2,A,1718
+2017-10-31,Cardiff,Ipswich,3,1,H,1718
+2017-10-31,Burton,Barnsley,2,4,A,1718
+2017-10-31,Leeds,Derby,1,2,A,1718
+2017-11-01,Birmingham,Brentford,0,2,A,1718
+2017-11-01,Preston,Aston Villa,0,2,A,1718
+2017-11-03,Wolves,Fulham,2,0,H,1718
+2017-11-04,Sheffield United,Hull,4,1,H,1718
+2017-11-04,Nott'm Forest,QPR,4,0,H,1718
+2017-11-04,Ipswich,Preston,3,0,H,1718
+2017-11-04,Derby,Reading,2,4,A,1718
+2017-11-04,Millwall,Burton,0,1,A,1718
+2017-11-04,Brentford,Leeds,3,1,H,1718
+2017-11-04,Bolton,Norwich,2,1,H,1718
+2017-11-04,Barnsley,Birmingham,2,0,H,1718
+2017-11-04,Aston Villa,Sheffield Weds,1,2,A,1718
+2017-11-04,Bristol City,Cardiff,2,1,H,1718
+2017-11-05,Middlesbrough,Sunderland,1,0,H,1718
+2017-11-17,Burton,Sheffield United,1,3,A,1718
+2017-11-17,Preston,Bolton,0,0,D,1718
+2017-11-18,Sunderland,Millwall,2,2,D,1718
+2017-11-18,Sheffield Weds,Bristol City,0,0,D,1718
+2017-11-18,Reading,Wolves,0,2,A,1718
+2017-11-18,QPR,Aston Villa,1,2,A,1718
+2017-11-18,Cardiff,Brentford,2,0,H,1718
+2017-11-18,Hull,Ipswich,2,2,D,1718
+2017-11-18,Fulham,Derby,1,1,D,1718
+2017-11-18,Birmingham,Nott'm Forest,1,0,H,1718
+2017-11-18,Norwich,Barnsley,1,1,D,1718
+2017-11-19,Leeds,Middlesbrough,2,1,H,1718
+2017-11-21,Sheffield United,Fulham,4,5,A,1718
+2017-11-21,Millwall,Hull,0,0,D,1718
+2017-11-21,Nott'm Forest,Norwich,1,0,H,1718
+2017-11-21,Derby,QPR,2,0,H,1718
+2017-11-21,Barnsley,Cardiff,0,1,A,1718
+2017-11-21,Brentford,Burton,1,1,D,1718
+2017-11-21,Bolton,Reading,2,2,D,1718
+2017-11-21,Aston Villa,Sunderland,2,1,H,1718
+2017-11-21,Bristol City,Preston,1,2,A,1718
+2017-11-22,Ipswich,Sheffield Weds,2,2,D,1718
+2017-11-22,Middlesbrough,Birmingham,2,0,H,1718
+2017-11-22,Wolves,Leeds,4,1,H,1718
+2017-11-25,Wolves,Bolton,5,1,H,1718
+2017-11-25,Sheffield United,Birmingham,1,1,D,1718
+2017-11-25,Reading,Sheffield Weds,0,0,D,1718
+2017-11-25,Middlesbrough,Derby,0,3,A,1718
+2017-11-25,Norwich,Preston,1,1,D,1718
+2017-11-25,Fulham,Millwall,1,0,H,1718
+2017-11-25,Burton,Sunderland,0,2,A,1718
+2017-11-25,Barnsley,Leeds,0,2,A,1718
+2017-11-25,Aston Villa,Ipswich,2,0,H,1718
+2017-11-25,Hull,Bristol City,2,3,A,1718
+2017-11-26,Nott'm Forest,Cardiff,0,2,A,1718
+2017-11-27,QPR,Brentford,2,2,D,1718
+2017-11-28,Derby,Ipswich,0,1,A,1718
+2017-11-28,Reading,Barnsley,3,0,H,1718
+2017-12-01,Cardiff,Norwich,3,1,H,1718
+2017-12-01,Leeds,Aston Villa,1,1,D,1718
+2017-12-02,Millwall,Sheffield United,3,1,H,1718
+2017-12-02,Sheffield Weds,Hull,2,2,D,1718
+2017-12-02,Preston,QPR,1,0,H,1718
+2017-12-02,Ipswich,Nott'm Forest,4,2,H,1718
+2017-12-02,Sunderland,Reading,1,3,A,1718
+2017-12-02,Bristol City,Middlesbrough,2,1,H,1718
+2017-12-02,Brentford,Fulham,3,1,H,1718
+2017-12-02,Bolton,Barnsley,3,1,H,1718
+2017-12-02,Derby,Burton,1,0,H,1718
+2017-12-04,Birmingham,Wolves,0,1,A,1718
+2017-12-08,Sheffield United,Bristol City,1,2,A,1718
+2017-12-09,QPR,Leeds,1,3,A,1718
+2017-12-09,Nott'm Forest,Bolton,3,2,H,1718
+2017-12-09,Norwich,Sheffield Weds,3,1,H,1718
+2017-12-09,Middlesbrough,Ipswich,2,0,H,1718
+2017-12-09,Burton,Preston,1,2,A,1718
+2017-12-09,Fulham,Birmingham,1,0,H,1718
+2017-12-09,Wolves,Sunderland,0,0,D,1718
+2017-12-09,Barnsley,Derby,0,3,A,1718
+2017-12-09,Aston Villa,Millwall,0,0,D,1718
+2017-12-09,Hull,Brentford,3,2,H,1718
+2017-12-11,Reading,Cardiff,2,2,D,1718
+2017-12-15,Sheffield Weds,Wolves,0,1,A,1718
+2017-12-16,Birmingham,QPR,1,2,A,1718
+2017-12-16,Sunderland,Fulham,1,0,H,1718
+2017-12-16,Preston,Sheffield United,1,0,H,1718
+2017-12-16,Leeds,Norwich,1,0,H,1718
+2017-12-16,Ipswich,Reading,2,0,H,1718
+2017-12-16,Millwall,Middlesbrough,2,1,H,1718
+2017-12-16,Cardiff,Hull,1,0,H,1718
+2017-12-16,Bristol City,Nott'm Forest,2,1,H,1718
+2017-12-16,Brentford,Barnsley,0,0,D,1718
+2017-12-16,Bolton,Burton,0,1,A,1718
+2017-12-16,Derby,Aston Villa,2,0,H,1718
+2017-12-22,Norwich,Brentford,1,2,A,1718
+2017-12-23,QPR,Bristol City,1,1,D,1718
+2017-12-23,Sunderland,Birmingham,1,1,D,1718
+2017-12-23,Sheffield Weds,Middlesbrough,1,2,A,1718
+2017-12-23,Reading,Burton,1,2,A,1718
+2017-12-23,Preston,Nott'm Forest,1,1,D,1718
+2017-12-23,Wolves,Ipswich,1,0,H,1718
+2017-12-23,Fulham,Barnsley,2,1,H,1718
+2017-12-23,Aston Villa,Sheffield United,2,2,D,1718
+2017-12-23,Leeds,Hull,1,0,H,1718
+2017-12-23,Derby,Millwall,3,0,H,1718
+2017-12-23,Bolton,Cardiff,2,0,H,1718
+2017-12-26,Barnsley,Preston,0,0,D,1718
+2017-12-26,Birmingham,Norwich,0,2,A,1718
+2017-12-26,Brentford,Aston Villa,2,1,H,1718
+2017-12-26,Bristol City,Reading,2,0,H,1718
+2017-12-26,Burton,Leeds,1,2,A,1718
+2017-12-26,Cardiff,Fulham,2,4,A,1718
+2017-12-26,Hull,Derby,0,0,D,1718
+2017-12-26,Ipswich,QPR,0,0,D,1718
+2017-12-26,Middlesbrough,Bolton,2,0,H,1718
+2017-12-26,Millwall,Wolves,2,2,D,1718
+2017-12-26,Nott'm Forest,Sheffield Weds,0,3,A,1718
+2017-12-26,Sheffield United,Sunderland,3,0,H,1718
+2017-12-29,Millwall,QPR,1,0,H,1718
+2017-12-29,Cardiff,Preston,0,1,A,1718
+2017-12-30,Barnsley,Reading,1,1,D,1718
+2017-12-30,Birmingham,Leeds,1,0,H,1718
+2017-12-30,Brentford,Sheffield Weds,2,0,H,1718
+2017-12-30,Bristol City,Wolves,1,2,A,1718
+2017-12-30,Burton,Norwich,0,0,D,1718
+2017-12-30,Hull,Fulham,2,2,D,1718
+2017-12-30,Ipswich,Derby,1,2,A,1718
+2017-12-30,Middlesbrough,Aston Villa,0,1,A,1718
+2017-12-30,Nott'm Forest,Sunderland,0,1,A,1718
+2017-12-30,Sheffield United,Bolton,0,1,A,1718
+2018-01-01,Preston,Middlesbrough,2,3,A,1718
+2018-01-01,Sheffield Weds,Burton,0,3,A,1718
+2018-01-01,QPR,Cardiff,2,1,H,1718
+2018-01-01,Norwich,Millwall,2,1,H,1718
+2018-01-01,Sunderland,Barnsley,0,1,A,1718
+2018-01-01,Derby,Sheffield United,1,1,D,1718
+2018-01-01,Bolton,Hull,1,0,H,1718
+2018-01-01,Aston Villa,Bristol City,5,0,H,1718
+2018-01-01,Leeds,Nott'm Forest,0,0,D,1718
+2018-01-02,Wolves,Brentford,3,0,H,1718
+2018-01-02,Fulham,Ipswich,4,1,H,1718
+2018-01-02,Reading,Birmingham,0,2,A,1718
+2018-01-12,Sheffield United,Sheffield Weds,0,0,D,1718
+2018-01-13,Nott'm Forest,Aston Villa,0,1,A,1718
+2018-01-13,Millwall,Preston,1,1,D,1718
+2018-01-13,Middlesbrough,Fulham,0,1,A,1718
+2018-01-13,Hull,Reading,0,0,D,1718
+2018-01-13,Cardiff,Sunderland,4,0,H,1718
+2018-01-13,Ipswich,Leeds,1,0,H,1718
+2018-01-13,Bristol City,Norwich,0,1,A,1718
+2018-01-13,Brentford,Bolton,2,0,H,1718
+2018-01-13,Birmingham,Derby,0,3,A,1718
+2018-01-13,Barnsley,Wolves,0,0,D,1718
+2018-01-13,Burton,QPR,1,3,A,1718
+2018-01-19,Derby,Bristol City,0,0,D,1718
+2018-01-20,Reading,Brentford,0,1,A,1718
+2018-01-20,Wolves,Nott'm Forest,0,2,A,1718
+2018-01-20,Sunderland,Hull,1,0,H,1718
+2018-01-20,Sheffield Weds,Cardiff,0,0,D,1718
+2018-01-20,QPR,Middlesbrough,0,3,A,1718
+2018-01-20,Bolton,Ipswich,1,1,D,1718
+2018-01-20,Norwich,Sheffield United,1,2,A,1718
+2018-01-20,Leeds,Millwall,3,4,A,1718
+2018-01-20,Fulham,Burton,6,0,H,1718
+2018-01-20,Aston Villa,Barnsley,3,1,H,1718
+2018-01-20,Preston,Birmingham,1,1,D,1718
+2018-01-27,Barnsley,Fulham,1,3,A,1718
+2018-01-27,Brentford,Norwich,0,1,A,1718
+2018-01-27,Bristol City,QPR,2,0,H,1718
+2018-01-27,Ipswich,Wolves,0,1,A,1718
+2018-01-30,Millwall,Derby,0,0,D,1718
+2018-01-30,Nott'm Forest,Preston,0,3,A,1718
+2018-01-30,Sheffield United,Aston Villa,0,1,A,1718
+2018-01-30,Hull,Leeds,0,0,D,1718
+2018-01-30,Burton,Reading,1,3,A,1718
+2018-01-30,Middlesbrough,Sheffield Weds,0,0,D,1718
+2018-01-30,Birmingham,Sunderland,3,1,H,1718
+2018-02-02,Bolton,Bristol City,1,0,H,1718
+2018-02-03,Wolves,Sheffield United,3,0,H,1718
+2018-02-03,Sunderland,Ipswich,0,2,A,1718
+2018-02-03,Sheffield Weds,Birmingham,1,3,A,1718
+2018-02-03,QPR,Barnsley,1,0,H,1718
+2018-02-03,Preston,Hull,2,1,H,1718
+2018-02-03,Reading,Millwall,0,2,A,1718
+2018-02-03,Leeds,Cardiff,1,4,A,1718
+2018-02-03,Fulham,Nott'm Forest,2,0,H,1718
+2018-02-03,Derby,Brentford,3,0,H,1718
+2018-02-03,Aston Villa,Burton,3,2,H,1718
+2018-02-03,Norwich,Middlesbrough,1,0,H,1718
+2018-02-09,Millwall,Cardiff,1,1,D,1718
+2018-02-10,Middlesbrough,Reading,2,1,H,1718
+2018-02-10,Wolves,QPR,2,1,H,1718
+2018-02-10,Sheffield United,Leeds,2,1,H,1718
+2018-02-10,Nott'm Forest,Hull,0,2,A,1718
+2018-02-10,Ipswich,Burton,0,0,D,1718
+2018-02-10,Barnsley,Sheffield Weds,1,1,D,1718
+2018-02-10,Bristol City,Sunderland,3,3,D,1718
+2018-02-10,Brentford,Preston,1,1,D,1718
+2018-02-10,Bolton,Fulham,1,1,D,1718
+2018-02-10,Derby,Norwich,1,1,D,1718
+2018-02-11,Aston Villa,Birmingham,2,0,H,1718
+2018-02-13,Cardiff,Bolton,2,0,H,1718
+2018-02-13,Sheffield Weds,Derby,2,0,H,1718
+2018-02-17,Sunderland,Brentford,0,2,A,1718
+2018-02-17,Fulham,Aston Villa,2,0,H,1718
+2018-02-17,QPR,Bolton,2,0,H,1718
+2018-02-17,Burton,Nott'm Forest,0,0,D,1718
+2018-02-17,Cardiff,Middlesbrough,1,0,H,1718
+2018-02-17,Birmingham,Millwall,0,1,A,1718
+2018-02-17,Preston,Wolves,1,1,D,1718
+2018-02-18,Leeds,Bristol City,2,2,D,1718
+2018-02-18,Norwich,Ipswich,1,1,D,1718
+2018-02-20,Aston Villa,Preston,1,1,D,1718
+2018-02-20,Barnsley,Burton,1,2,A,1718
+2018-02-20,Bolton,Sunderland,1,0,H,1718
+2018-02-20,Brentford,Birmingham,5,0,H,1718
+2018-02-20,Middlesbrough,Hull,3,1,H,1718
+2018-02-20,Millwall,Sheffield Weds,2,1,H,1718
+2018-02-20,Nott'm Forest,Reading,1,1,D,1718
+2018-02-20,Sheffield United,QPR,2,1,H,1718
+2018-02-21,Ipswich,Cardiff,0,1,A,1718
+2018-02-21,Wolves,Norwich,2,2,D,1718
+2018-02-21,Bristol City,Fulham,1,1,D,1718
+2018-02-21,Derby,Leeds,2,2,D,1718
+2018-02-23,Hull,Sheffield United,1,0,H,1718
+2018-02-24,Sunderland,Middlesbrough,3,3,D,1718
+2018-02-24,Sheffield Weds,Aston Villa,2,4,A,1718
+2018-02-24,Reading,Derby,3,3,D,1718
+2018-02-24,Preston,Ipswich,0,1,A,1718
+2018-02-24,QPR,Nott'm Forest,2,5,A,1718
+2018-02-24,Leeds,Brentford,1,0,H,1718
+2018-02-24,Fulham,Wolves,2,0,H,1718
+2018-02-24,Burton,Millwall,0,1,A,1718
+2018-02-24,Norwich,Bolton,0,0,D,1718
+2018-02-24,Birmingham,Barnsley,0,2,A,1718
+2018-02-25,Cardiff,Bristol City,1,0,H,1718
+2018-02-27,Hull,Barnsley,1,1,D,1718
+2018-02-27,Reading,Sheffield United,1,3,A,1718
+2018-03-02,Middlesbrough,Leeds,3,0,H,1718
+2018-03-03,Nott'm Forest,Birmingham,2,1,H,1718
+2018-03-03,Millwall,Sunderland,1,1,D,1718
+2018-03-03,Derby,Fulham,1,2,A,1718
+2018-03-03,Bolton,Preston,1,3,A,1718
+2018-03-03,Bristol City,Sheffield Weds,4,0,H,1718
+2018-03-06,Sunderland,Aston Villa,0,3,A,1718
+2018-03-06,Sheffield Weds,Ipswich,1,2,A,1718
+2018-03-06,Reading,Bolton,1,1,D,1718
+2018-03-06,Preston,Bristol City,2,1,H,1718
+2018-03-06,Norwich,Nott'm Forest,0,0,D,1718
+2018-03-06,QPR,Derby,1,1,D,1718
+2018-03-06,Fulham,Sheffield United,3,0,H,1718
+2018-03-06,Cardiff,Barnsley,2,1,H,1718
+2018-03-06,Burton,Brentford,0,2,A,1718
+2018-03-06,Birmingham,Middlesbrough,0,1,A,1718
+2018-03-06,Hull,Millwall,1,2,A,1718
+2018-03-07,Leeds,Wolves,0,3,A,1718
+2018-03-10,Preston,Fulham,1,2,A,1718
+2018-03-10,Sheffield Weds,Bolton,1,1,D,1718
+2018-03-10,Reading,Leeds,2,2,D,1718
+2018-03-10,QPR,Sunderland,1,0,H,1718
+2018-03-10,Millwall,Brentford,1,0,H,1718
+2018-03-10,Ipswich,Sheffield United,0,0,D,1718
+2018-03-10,Hull,Norwich,4,3,H,1718
+2018-03-10,Cardiff,Birmingham,3,2,H,1718
+2018-03-10,Burton,Bristol City,0,0,D,1718
+2018-03-10,Aston Villa,Wolves,4,1,H,1718
+2018-03-10,Middlesbrough,Barnsley,3,1,H,1718
+2018-03-11,Nott'm Forest,Derby,0,0,D,1718
+2018-03-13,Brentford,Cardiff,1,3,A,1718
+2018-03-13,Aston Villa,QPR,1,3,A,1718
+2018-03-13,Barnsley,Norwich,1,1,D,1718
+2018-03-13,Ipswich,Hull,0,3,A,1718
+2018-03-13,Sheffield United,Burton,2,0,H,1718
+2018-03-13,Wolves,Reading,3,0,H,1718
+2018-03-17,Sheffield United,Nott'm Forest,0,0,D,1718
+2018-03-17,Norwich,Reading,3,2,H,1718
+2018-03-17,Wolves,Burton,3,1,H,1718
+2018-03-17,Sunderland,Preston,0,2,A,1718
+2018-03-17,Leeds,Sheffield Weds,1,2,A,1718
+2018-03-17,Brentford,Middlesbrough,1,1,D,1718
+2018-03-17,Bristol City,Ipswich,1,0,H,1718
+2018-03-17,Fulham,QPR,2,2,D,1718
+2018-03-17,Bolton,Aston Villa,1,0,H,1718
+2018-03-17,Birmingham,Hull,3,0,H,1718
+2018-03-17,Barnsley,Millwall,0,2,A,1718
+2018-03-30,Barnsley,Bristol City,2,2,D,1718
+2018-03-30,Brentford,Sheffield United,1,1,D,1718
+2018-03-30,Cardiff,Burton,3,1,H,1718
+2018-03-30,Derby,Sunderland,1,4,A,1718
+2018-03-30,Leeds,Bolton,2,1,H,1718
+2018-03-30,Middlesbrough,Wolves,1,2,A,1718
+2018-03-30,Millwall,Nott'm Forest,2,0,H,1718
+2018-03-30,Norwich,Fulham,0,2,A,1718
+2018-03-30,Reading,QPR,1,0,H,1718
+2018-03-30,Sheffield Weds,Preston,4,1,H,1718
+2018-03-31,Hull,Aston Villa,0,0,D,1718
+2018-03-31,Birmingham,Ipswich,1,0,H,1718
+2018-04-02,Bristol City,Brentford,0,1,A,1718
+2018-04-02,Burton,Middlesbrough,1,1,D,1718
+2018-04-02,Ipswich,Millwall,2,2,D,1718
+2018-04-02,Preston,Derby,0,1,A,1718
+2018-04-02,QPR,Norwich,4,1,H,1718
+2018-04-02,Sheffield United,Cardiff,1,1,D,1718
+2018-04-02,Sunderland,Sheffield Weds,1,3,A,1718
+2018-04-03,Aston Villa,Reading,3,0,H,1718
+2018-04-03,Bolton,Birmingham,0,1,A,1718
+2018-04-03,Fulham,Leeds,2,0,H,1718
+2018-04-03,Wolves,Hull,2,2,D,1718
+2018-04-06,Cardiff,Wolves,0,1,A,1718
+2018-04-07,Sheffield Weds,Fulham,0,1,A,1718
+2018-04-07,Millwall,Bristol City,2,0,H,1718
+2018-04-07,Reading,Preston,1,0,H,1718
+2018-04-07,Norwich,Aston Villa,3,1,H,1718
+2018-04-07,Middlesbrough,Nott'm Forest,2,0,H,1718
+2018-04-07,Brentford,Ipswich,1,0,H,1718
+2018-04-07,Hull,QPR,4,0,H,1718
+2018-04-07,Derby,Bolton,3,0,H,1718
+2018-04-07,Birmingham,Burton,1,1,D,1718
+2018-04-07,Barnsley,Sheffield United,3,2,H,1718
+2018-04-07,Leeds,Sunderland,1,1,D,1718
+2018-04-10,Sheffield United,Middlesbrough,2,1,H,1718
+2018-04-10,QPR,Sheffield Weds,4,2,H,1718
+2018-04-10,Preston,Leeds,3,1,H,1718
+2018-04-10,Nott'm Forest,Brentford,0,1,A,1718
+2018-04-10,Ipswich,Barnsley,1,0,H,1718
+2018-04-10,Burton,Hull,0,5,A,1718
+2018-04-10,Sunderland,Norwich,1,1,D,1718
+2018-04-10,Bristol City,Birmingham,3,1,H,1718
+2018-04-10,Bolton,Millwall,0,2,A,1718
+2018-04-10,Aston Villa,Cardiff,1,0,H,1718
+2018-04-10,Fulham,Reading,1,0,H,1718
+2018-04-11,Wolves,Derby,2,0,H,1718
+2018-04-13,Aston Villa,Leeds,1,0,H,1718
+2018-04-14,Barnsley,Bolton,2,2,D,1718
+2018-04-14,Sheffield United,Millwall,1,1,D,1718
+2018-04-14,QPR,Preston,1,2,A,1718
+2018-04-14,Nott'm Forest,Ipswich,2,1,H,1718
+2018-04-14,Norwich,Cardiff,0,2,A,1718
+2018-04-14,Reading,Sunderland,2,2,D,1718
+2018-04-14,Hull,Sheffield Weds,0,1,A,1718
+2018-04-14,Fulham,Brentford,1,1,D,1718
+2018-04-14,Burton,Derby,3,1,H,1718
+2018-04-14,Middlesbrough,Bristol City,2,1,H,1718
+2018-04-15,Wolves,Birmingham,2,0,H,1718
+2018-04-20,Millwall,Fulham,0,3,A,1718
+2018-04-21,Sunderland,Burton,1,2,A,1718
+2018-04-21,Sheffield Weds,Reading,3,0,H,1718
+2018-04-21,Preston,Norwich,0,0,D,1718
+2018-04-21,Leeds,Barnsley,2,1,H,1718
+2018-04-21,Ipswich,Aston Villa,0,4,A,1718
+2018-04-21,Bristol City,Hull,5,5,D,1718
+2018-04-21,Cardiff,Nott'm Forest,2,1,H,1718
+2018-04-21,Brentford,QPR,2,1,H,1718
+2018-04-21,Bolton,Wolves,0,4,A,1718
+2018-04-21,Birmingham,Sheffield United,2,1,H,1718
+2018-04-21,Derby,Middlesbrough,1,2,A,1718
+2018-04-24,Derby,Cardiff,3,1,H,1718
+2018-04-24,Nott'm Forest,Barnsley,3,0,H,1718
+2018-04-27,Fulham,Sunderland,2,1,H,1718
+2018-04-28,Wolves,Sheffield Weds,0,0,D,1718
+2018-04-28,Sheffield United,Preston,0,1,A,1718
+2018-04-28,Reading,Ipswich,0,4,A,1718
+2018-04-28,Nott'm Forest,Bristol City,0,0,D,1718
+2018-04-28,Norwich,Leeds,2,1,H,1718
+2018-04-28,QPR,Birmingham,3,1,H,1718
+2018-04-28,Hull,Cardiff,0,2,A,1718
+2018-04-28,Burton,Bolton,2,0,H,1718
+2018-04-28,Barnsley,Brentford,2,0,H,1718
+2018-04-28,Aston Villa,Derby,1,1,D,1718
+2018-04-28,Middlesbrough,Millwall,2,0,H,1718
+2018-05-06,Preston,Burton,2,1,H,1718
+2018-05-06,Millwall,Aston Villa,1,0,H,1718
+2018-05-06,Leeds,QPR,2,0,H,1718
+2018-05-06,Ipswich,Middlesbrough,2,2,D,1718
+2018-05-06,Derby,Barnsley,4,1,H,1718
+2018-05-06,Bristol City,Sheffield United,2,3,A,1718
+2018-05-06,Brentford,Hull,1,1,D,1718
+2018-05-06,Bolton,Nott'm Forest,3,2,H,1718
+2018-05-06,Birmingham,Fulham,3,1,H,1718
+2018-05-06,Sheffield Weds,Norwich,5,1,H,1718
+2018-05-06,Cardiff,Reading,0,0,D,1718
+2018-05-06,Sunderland,Wolves,3,0,H,1718

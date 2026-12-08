@@ -1,0 +1,190 @@
+match_date,kickoff_time,home_team,away_team
+2026-12-11,20:45,Genk,Oud-Heverlee Leuven
+2026-12-12,16:00,Kortrijk,Lommel SK
+2026-12-12,18:15,RAAL La Louviere,Antwerp
+2026-12-12,20:45,Waasland-Beveren,Cercle Brugge
+2026-12-12,20:45,Waregem,Standard
+2026-12-13,13:30,Anderlecht,Charleroi
+2026-12-13,16:00,Club Brugge,Westerlo
+2026-12-13,18:30,Mechelen,St. Gilloise
+2026-12-13,19:15,Gent,St Truiden
+2026-12-18,20:45,Antwerp,Oud-Heverlee Leuven
+2026-12-19,16:00,Waasland-Beveren,Mechelen
+2026-12-19,18:15,Cercle Brugge,Waregem
+2026-12-19,20:45,Charleroi,Genk
+2026-12-19,20:45,Lommel SK,RAAL La Louviere
+2026-12-20,13:30,Standard,Anderlecht
+2026-12-20,16:00,St Truiden,Kortrijk
+2026-12-20,18:30,St. Gilloise,Club Brugge
+2026-12-20,19:15,Westerlo,Gent
+2026-12-26,13:30,Club Brugge,Charleroi
+2026-12-26,16:00,Kortrijk,Cercle Brugge
+2026-12-26,18:15,Oud-Heverlee Leuven,Westerlo
+2026-12-26,20:45,RAAL La Louviere,Waasland-Beveren
+2026-12-26,20:45,Standard,St. Gilloise
+2026-12-27,13:30,Anderlecht,St Truiden
+2026-12-27,16:00,Genk,Lommel SK
+2026-12-27,18:30,Gent,Antwerp
+2026-12-27,19:15,Mechelen,Waregem
+2027-01-15,20:45,Waasland-Beveren,Club Brugge
+2027-01-16,16:00,Lommel SK,Anderlecht
+2027-01-16,18:15,St. Gilloise,RAAL La Louviere
+2027-01-16,20:45,Antwerp,Mechelen
+2027-01-16,20:45,Westerlo,Kortrijk
+2027-01-17,13:30,St Truiden,Standard
+2027-01-17,16:00,Cercle Brugge,Genk
+2027-01-17,18:30,Charleroi,Gent
+2027-01-17,19:15,Waregem,Oud-Heverlee Leuven
+2027-01-23,21:00,Charleroi,Antwerp
+2027-01-23,21:00,Club Brugge,RAAL La Louviere
+2027-01-23,21:00,Genk,Waregem
+2027-01-23,21:00,Gent,Cercle Brugge
+2027-01-23,21:00,Kortrijk,Anderlecht
+2027-01-23,21:00,Mechelen,Lommel SK
+2027-01-23,21:00,Oud-Heverlee Leuven,St Truiden
+2027-01-23,21:00,St. Gilloise,Waasland-Beveren
+2027-01-23,21:00,Standard,Westerlo
+2027-01-30,21:00,Anderlecht,Gent
+2027-01-30,21:00,Antwerp,Club Brugge
+2027-01-30,21:00,Cercle Brugge,Standard
+2027-01-30,21:00,Lommel SK,Oud-Heverlee Leuven
+2027-01-30,21:00,RAAL La Louviere,Charleroi
+2027-01-30,21:00,St Truiden,Mechelen
+2027-01-30,21:00,Waasland-Beveren,Kortrijk
+2027-01-30,21:00,Waregem,St. Gilloise
+2027-01-30,21:00,Westerlo,Genk
+2027-02-06,21:00,Charleroi,Westerlo
+2027-02-06,21:00,Club Brugge,Standard
+2027-02-06,21:00,Genk,Antwerp
+2027-02-06,21:00,Gent,Waasland-Beveren
+2027-02-06,21:00,Kortrijk,RAAL La Louviere
+2027-02-06,21:00,Mechelen,Cercle Brugge
+2027-02-06,21:00,Oud-Heverlee Leuven,Anderlecht
+2027-02-06,21:00,St. Gilloise,St Truiden
+2027-02-06,21:00,Waregem,Lommel SK
+2027-02-13,21:00,Anderlecht,Mechelen
+2027-02-13,21:00,Antwerp,Kortrijk
+2027-02-13,21:00,Cercle Brugge,Charleroi
+2027-02-13,21:00,Lommel SK,St. Gilloise
+2027-02-13,21:00,RAAL La Louviere,Oud-Heverlee Leuven
+2027-02-13,21:00,St Truiden,Gent
+2027-02-13,21:00,Standard,Waregem
+2027-02-13,21:00,Waasland-Beveren,Genk
+2027-02-13,21:00,Westerlo,Club Brugge
+2027-02-20,21:00,Charleroi,Standard
+2027-02-20,21:00,Club Brugge,Lommel SK
+2027-02-20,21:00,Gent,RAAL La Louviere
+2027-02-20,21:00,Kortrijk,Genk
+2027-02-20,21:00,Mechelen,Waasland-Beveren
+2027-02-20,21:00,Oud-Heverlee Leuven,Antwerp
+2027-02-20,21:00,St Truiden,Cercle Brugge
+2027-02-20,21:00,St. Gilloise,Westerlo
+2027-02-20,21:00,Waregem,Anderlecht
+2027-02-27,21:00,Anderlecht,Club Brugge
+2027-02-27,21:00,Antwerp,Waregem
+2027-02-27,21:00,Cercle Brugge,Oud-Heverlee Leuven
+2027-02-27,21:00,Genk,St. Gilloise
+2027-02-27,21:00,Lommel SK,Kortrijk
+2027-02-27,21:00,RAAL La Louviere,St Truiden
+2027-02-27,21:00,Standard,Gent
+2027-02-27,21:00,Waasland-Beveren,Charleroi
+2027-02-27,21:00,Westerlo,Mechelen
+2027-03-06,21:00,Club Brugge,Waasland-Beveren
+2027-03-06,21:00,Gent,Charleroi
+2027-03-06,21:00,Mechelen,Kortrijk
+2027-03-06,21:00,Oud-Heverlee Leuven,Genk
+2027-03-06,21:00,RAAL La Louviere,Lommel SK
+2027-03-06,21:00,St Truiden,Antwerp
+2027-03-06,21:00,St. Gilloise,Standard
+2027-03-06,21:00,Waregem,Cercle Brugge
+2027-03-06,21:00,Westerlo,Anderlecht
+2027-03-13,21:00,Anderlecht,Lommel SK
+2027-03-13,21:00,Antwerp,RAAL La Louviere
+2027-03-13,21:00,Cercle Brugge,St. Gilloise
+2027-03-13,21:00,Charleroi,Club Brugge
+2027-03-13,21:00,Genk,St Truiden
+2027-03-13,21:00,Gent,Waregem
+2027-03-13,21:00,Kortrijk,Oud-Heverlee Leuven
+2027-03-13,21:00,Standard,Mechelen
+2027-03-13,21:00,Waasland-Beveren,Westerlo
+2027-03-20,19:00,Anderlecht,Standard
+2027-03-20,19:00,Club Brugge,Gent
+2027-03-20,19:00,Lommel SK,Antwerp
+2027-03-20,19:00,Mechelen,Charleroi
+2027-03-20,19:00,Oud-Heverlee Leuven,St. Gilloise
+2027-03-20,19:00,RAAL La Louviere,Genk
+2027-03-20,19:00,St Truiden,Waasland-Beveren
+2027-03-20,19:00,Waregem,Kortrijk
+2027-03-20,19:00,Westerlo,Cercle Brugge
+2027-04-03,19:00,Cercle Brugge,RAAL La Louviere
+2027-04-03,19:00,Charleroi,Lommel SK
+2027-04-03,19:00,Genk,Anderlecht
+2027-04-03,19:00,Gent,Westerlo
+2027-04-03,19:00,Kortrijk,Club Brugge
+2027-04-03,19:00,Oud-Heverlee Leuven,Waregem
+2027-04-03,19:00,St. Gilloise,Mechelen
+2027-04-03,19:00,Standard,St Truiden
+2027-04-03,19:00,Waasland-Beveren,Antwerp
+2027-04-10,19:00,Anderlecht,Waasland-Beveren
+2027-04-10,19:00,Antwerp,Cercle Brugge
+2027-04-10,19:00,Club Brugge,Oud-Heverlee Leuven
+2027-04-10,19:00,Kortrijk,Standard
+2027-04-10,19:00,Lommel SK,Genk
+2027-04-10,19:00,Mechelen,Gent
+2027-04-10,19:00,RAAL La Louviere,St. Gilloise
+2027-04-10,19:00,St Truiden,Charleroi
+2027-04-10,19:00,Waregem,Westerlo
+2027-04-17,19:00,Cercle Brugge,Kortrijk
+2027-04-17,19:00,Charleroi,Anderlecht
+2027-04-17,19:00,Genk,Club Brugge
+2027-04-17,19:00,Gent,Lommel SK
+2027-04-17,19:00,Mechelen,RAAL La Louviere
+2027-04-17,19:00,St. Gilloise,Antwerp
+2027-04-17,19:00,Standard,Oud-Heverlee Leuven
+2027-04-17,19:00,Waasland-Beveren,Waregem
+2027-04-17,19:00,Westerlo,St Truiden
+2027-04-24,19:00,Anderlecht,Cercle Brugge
+2027-04-24,19:00,Antwerp,Gent
+2027-04-24,19:00,Club Brugge,St. Gilloise
+2027-04-24,19:00,Genk,Charleroi
+2027-04-24,19:00,Kortrijk,Westerlo
+2027-04-24,19:00,Lommel SK,St Truiden
+2027-04-24,19:00,Oud-Heverlee Leuven,Waasland-Beveren
+2027-04-24,19:00,RAAL La Louviere,Standard
+2027-04-24,19:00,Waregem,Mechelen
+2027-05-01,19:00,Cercle Brugge,Club Brugge
+2027-05-01,19:00,Charleroi,Waregem
+2027-05-01,19:00,Gent,Genk
+2027-05-01,19:00,Mechelen,Antwerp
+2027-05-01,19:00,St Truiden,Anderlecht
+2027-05-01,19:00,St. Gilloise,Kortrijk
+2027-05-01,19:00,Standard,Lommel SK
+2027-05-01,19:00,Waasland-Beveren,RAAL La Louviere
+2027-05-01,19:00,Westerlo,Oud-Heverlee Leuven
+2027-05-08,19:00,Anderlecht,St. Gilloise
+2027-05-08,19:00,Antwerp,Standard
+2027-05-08,19:00,Club Brugge,Mechelen
+2027-05-08,19:00,Genk,Cercle Brugge
+2027-05-08,19:00,Kortrijk,Gent
+2027-05-08,19:00,Lommel SK,Waasland-Beveren
+2027-05-08,19:00,Oud-Heverlee Leuven,Charleroi
+2027-05-08,19:00,RAAL La Louviere,Westerlo
+2027-05-08,19:00,Waregem,St Truiden
+2027-05-15,19:00,Anderlecht,Antwerp
+2027-05-15,19:00,Cercle Brugge,Waasland-Beveren
+2027-05-15,19:00,Charleroi,Kortrijk
+2027-05-15,19:00,Gent,St. Gilloise
+2027-05-15,19:00,Mechelen,Oud-Heverlee Leuven
+2027-05-15,19:00,St Truiden,Club Brugge
+2027-05-15,19:00,Standard,Genk
+2027-05-15,19:00,Waregem,RAAL La Louviere
+2027-05-15,19:00,Westerlo,Lommel SK
+2027-05-22,19:00,Antwerp,Westerlo
+2027-05-22,19:00,Club Brugge,Waregem
+2027-05-22,19:00,Genk,Mechelen
+2027-05-22,19:00,Kortrijk,St Truiden
+2027-05-22,19:00,Lommel SK,Cercle Brugge
+2027-05-22,19:00,Oud-Heverlee Leuven,Gent
+2027-05-22,19:00,RAAL La Louviere,Anderlecht
+2027-05-22,19:00,St. Gilloise,Charleroi
+2027-05-22,19:00,Waasland-Beveren,Standard

@@ -1,0 +1,118 @@
+match_date,home_team,away_team,full_time_home_goals,full_time_away_goals,full_time_result,season
+2026-08-14,Galatasaray,Çorum,2,2,D,2627
+2026-08-15,Kasimpasa,Trabzonspor,1,1,D,2627
+2026-08-15,Konyaspor,Çaykur Rizespor,0,1,A,2627
+2026-08-15,Gaziantep,Alanyaspor,1,1,D,2627
+2026-08-15,Gençlerbirligi,Fenerbahçe,2,1,H,2627
+2026-08-16,Istanbul Basaksehir,Kocaelispor,2,0,H,2627
+2026-08-16,Amedspor,Erzurumspor,3,0,H,2627
+2026-08-16,Besiktas,Eyüpspor,1,0,H,2627
+2026-08-17,Samsunspor,Göztepe,3,3,D,2627
+2026-08-21,Erzurumspor,Galatasaray,0,4,A,2627
+2026-08-22,Çaykur Rizespor,Samsunspor,0,2,A,2627
+2026-08-22,Çorum,Kasimpasa,0,1,A,2627
+2026-08-22,Fenerbahçe,Konyaspor,4,2,H,2627
+2026-08-23,Göztepe,Gençlerbirligi,0,1,A,2627
+2026-08-23,Alanyaspor,Besiktas,1,0,H,2627
+2026-08-23,Eyüpspor,Gaziantep,0,1,A,2627
+2026-08-23,Trabzonspor,Istanbul Basaksehir,2,1,H,2627
+2026-08-24,Kocaelispor,Amedspor,2,0,H,2627
+2026-08-28,Gençlerbirligi,Erzurumspor,1,1,D,2627
+2026-08-29,Konyaspor,Kocaelispor,1,2,A,2627
+2026-08-29,Galatasaray,Göztepe,3,2,H,2627
+2026-08-29,Gaziantep,Çaykur Rizespor,1,2,A,2627
+2026-08-30,Eyüpspor,Alanyaspor,2,1,H,2627
+2026-08-30,Istanbul Basaksehir,Kasimpasa,1,1,D,2627
+2026-08-30,Samsunspor,Fenerbahçe,0,2,A,2627
+2026-08-31,Amedspor,Trabzonspor,2,1,H,2627
+2026-08-31,Besiktas,Çorum,6,2,H,2627
+2026-09-04,Istanbul Basaksehir,Galatasaray,2,3,A,2627
+2026-09-05,Erzurumspor,Konyaspor,1,0,H,2627
+2026-09-05,Fenerbahçe,Besiktas,1,2,A,2627
+2026-09-06,Kasimpasa,Amedspor,2,2,D,2627
+2026-09-06,Çorum,Eyüpspor,3,0,H,2627
+2026-09-06,Kocaelispor,Samsunspor,1,0,H,2627
+2026-09-06,Trabzonspor,Gençlerbirligi,5,0,H,2627
+2026-09-07,Göztepe,Gaziantep,2,4,A,2627
+2026-09-07,Çaykur Rizespor,Alanyaspor,0,1,A,2627
+2026-09-11,Besiktas,Erzurumspor,3,0,H,2627
+2026-09-12,Eyüpspor,Çaykur Rizespor,0,2,A,2627
+2026-09-12,Samsunspor,Çorum,1,5,A,2627
+2026-09-12,Alanyaspor,Göztepe,2,2,D,2627
+2026-09-12,Konyaspor,Trabzonspor,1,0,H,2627
+2026-09-13,Galatasaray,Kocaelispor,1,0,H,2627
+2026-09-13,Gençlerbirligi,Kasimpasa,1,2,A,2627
+2026-09-13,Amedspor,Istanbul Basaksehir,5,0,H,2627
+2026-09-14,Gaziantep,Fenerbahçe,0,0,D,2627
+2026-09-18,Kasimpasa,Konyaspor,0,0,D,2627
+2026-09-19,Kocaelispor,Gaziantep,2,0,H,2627
+2026-09-19,Çorum,Alanyaspor,1,2,A,2627
+2026-09-19,Istanbul Basaksehir,Gençlerbirligi,4,0,H,2627
+2026-09-19,Trabzonspor,Galatasaray,4,0,H,2627
+2026-09-20,Erzurumspor,Samsunspor,1,0,H,2627
+2026-09-20,Fenerbahçe,Eyüpspor,8,0,H,2627
+2026-09-20,Amedspor,Besiktas,3,2,H,2627
+2026-09-20,Göztepe,Çaykur Rizespor,2,2,D,2627
+2026-10-09,Galatasaray,Kasimpasa,3,1,H,2627
+2026-10-10,Samsunspor,Trabzonspor,0,3,A,2627
+2026-10-10,Çaykur Rizespor,Fenerbahçe,0,3,A,2627
+2026-10-10,Gençlerbirligi,Amedspor,2,2,D,2627
+2026-10-10,Alanyaspor,Erzurumspor,0,0,D,2627
+2026-10-11,Konyaspor,Istanbul Basaksehir,0,0,D,2627
+2026-10-11,Gaziantep,Çorum,0,3,A,2627
+2026-10-11,Besiktas,Kocaelispor,2,1,H,2627
+2026-10-12,Eyüpspor,Göztepe,0,4,A,2627
+2026-10-16,Çorum,Çaykur Rizespor,2,1,H,2627
+2026-10-17,Erzurumspor,Eyüpspor,2,0,H,2627
+2026-10-17,Amedspor,Konyaspor,1,0,H,2627
+2026-10-17,Gençlerbirligi,Galatasaray,0,1,A,2627
+2026-10-17,Fenerbahçe,Alanyaspor,3,0,H,2627
+2026-10-18,Kasimpasa,Samsunspor,4,1,H,2627
+2026-10-18,Kocaelispor,Göztepe,1,2,A,2627
+2026-10-18,Istanbul Basaksehir,Gaziantep,2,1,H,2627
+2026-10-19,Trabzonspor,Besiktas,2,0,H,2627
+2026-10-23,Alanyaspor,Kocaelispor,1,2,A,2627
+2026-10-24,Eyüpspor,Kasimpasa,0,1,A,2627
+2026-10-24,Gaziantep,Erzurumspor,1,3,A,2627
+2026-10-24,Samsunspor,Amedspor,1,2,A,2627
+2026-10-25,Konyaspor,Gençlerbirligi,2,0,H,2627
+2026-10-25,Göztepe,Çorum,2,0,H,2627
+2026-10-26,Besiktas,Istanbul Basaksehir,2,0,H,2627
+2026-10-26,Çaykur Rizespor,Trabzonspor,3,4,A,2627
+2026-10-26,Galatasaray,Fenerbahçe,2,1,H,2627
+2026-10-30,Konyaspor,Galatasaray,0,4,A,2627
+2026-10-31,Erzurumspor,Çorum,1,3,A,2627
+2026-10-31,Kocaelispor,Çaykur Rizespor,0,0,D,2627
+2026-10-31,Fenerbahçe,Göztepe,1,2,A,2627
+2026-11-01,Kasimpasa,Besiktas,2,2,D,2627
+2026-11-01,Trabzonspor,Gaziantep,2,0,H,2627
+2026-11-01,Istanbul Basaksehir,Samsunspor,5,2,H,2627
+2026-11-01,Amedspor,Eyüpspor,5,1,H,2627
+2026-11-02,Gençlerbirligi,Alanyaspor,5,0,H,2627
+2026-11-06,Gaziantep,Kasimpasa,0,2,A,2627
+2026-11-07,Eyüpspor,Kocaelispor,0,2,A,2627
+2026-11-07,Samsunspor,Konyaspor,1,0,H,2627
+2026-11-07,Galatasaray,Amedspor,4,3,H,2627
+2026-11-07,Göztepe,Istanbul Basaksehir,1,2,A,2627
+2026-11-08,Çaykur Rizespor,Erzurumspor,2,1,H,2627
+2026-11-08,Çorum,Fenerbahçe,0,5,A,2627
+2026-11-08,Alanyaspor,Trabzonspor,0,2,A,2627
+2026-11-08,Besiktas,Gençlerbirligi,3,0,H,2627
+2026-11-21,Kocaelispor,Fenerbahçe,2,2,D,2627
+2026-11-21,Galatasaray,Samsunspor,2,1,H,2627
+2026-11-21,Gençlerbirligi,Gaziantep,1,0,H,2627
+2026-11-21,Amedspor,Çaykur Rizespor,0,2,A,2627
+2026-11-22,Erzurumspor,Göztepe,0,1,A,2627
+2026-11-22,Kasimpasa,Alanyaspor,2,1,H,2627
+2026-11-22,Konyaspor,Besiktas,2,4,A,2627
+2026-11-22,Trabzonspor,Eyüpspor,1,0,H,2627
+2026-11-23,Istanbul Basaksehir,Çorum,4,2,H,2627
+2026-11-27,Alanyaspor,Konyaspor,1,2,A,2627
+2026-11-27,Çaykur Rizespor,Kasimpasa,3,2,H,2627
+2026-11-28,Samsunspor,Gençlerbirligi,3,1,H,2627
+2026-11-28,Gaziantep,Amedspor,1,2,A,2627
+2026-11-29,Eyüpspor,Istanbul Basaksehir,1,5,A,2627
+2026-11-29,Çorum,Kocaelispor,0,1,A,2627
+2026-11-29,Fenerbahçe,Erzurumspor,3,0,H,2627
+2026-11-30,Göztepe,Trabzonspor,0,1,A,2627
+2026-11-30,Besiktas,Galatasaray,1,1,D,2627

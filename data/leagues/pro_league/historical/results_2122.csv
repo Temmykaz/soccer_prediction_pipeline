@@ -1,0 +1,307 @@
+match_date,home_team,away_team,full_time_home_goals,full_time_away_goals,full_time_result,season
+2021-07-23,Standard,Genk,1,1,D,2122
+2021-07-24,Oud-Heverlee Leuven,Waregem,1,1,D,2122
+2021-07-24,Kortrijk,Seraing,2,0,H,2122
+2021-07-24,Oostende,Charleroi,0,3,A,2122
+2021-07-25,Mechelen,Antwerp,3,2,H,2122
+2021-07-25,Club Brugge,Eupen,2,2,D,2122
+2021-07-25,Anderlecht,St. Gilloise,1,3,A,2122
+2021-07-25,St Truiden,Gent,2,1,H,2122
+2021-07-27,Beerschot VA,Cercle Brugge,0,1,A,2122
+2021-07-30,Genk,Oostende,3,4,A,2122
+2021-07-31,Charleroi,St Truiden,0,0,D,2122
+2021-07-31,Cercle Brugge,Oud-Heverlee Leuven,1,1,D,2122
+2021-07-31,Seraing,Mechelen,1,0,H,2122
+2021-07-31,Eupen,Anderlecht,1,1,D,2122
+2021-08-01,Gent,Beerschot VA,2,2,D,2122
+2021-08-01,Antwerp,Kortrijk,0,1,A,2122
+2021-08-01,St. Gilloise,Club Brugge,0,1,A,2122
+2021-08-01,Waregem,Standard,1,2,A,2122
+2021-08-06,Club Brugge,Cercle Brugge,1,1,D,2122
+2021-08-07,Beerschot VA,St. Gilloise,0,3,A,2122
+2021-08-07,Mechelen,Eupen,1,3,A,2122
+2021-08-07,St Truiden,Waregem,1,3,A,2122
+2021-08-07,Kortrijk,Genk,1,2,A,2122
+2021-08-08,Oostende,Gent,1,0,H,2122
+2021-08-08,Anderlecht,Seraing,3,0,H,2122
+2021-08-08,Standard,Antwerp,2,5,A,2122
+2021-08-08,Oud-Heverlee Leuven,Charleroi,1,1,D,2122
+2021-08-13,Charleroi,Antwerp,1,1,D,2122
+2021-08-14,St. Gilloise,Kortrijk,2,0,H,2122
+2021-08-14,Eupen,St Truiden,2,1,H,2122
+2021-08-14,Seraing,Oostende,2,3,A,2122
+2021-08-14,Genk,Oud-Heverlee Leuven,4,0,H,2122
+2021-08-15,Cercle Brugge,Anderlecht,1,2,A,2122
+2021-08-15,Beerschot VA,Standard,0,1,A,2122
+2021-08-15,Gent,Mechelen,2,0,H,2122
+2021-08-15,Waregem,Club Brugge,0,4,A,2122
+2021-08-20,Standard,Oostende,1,0,H,2122
+2021-08-21,Seraing,Cercle Brugge,2,1,H,2122
+2021-08-21,Oud-Heverlee Leuven,Eupen,1,4,A,2122
+2021-08-21,St Truiden,Kortrijk,0,2,A,2122
+2021-08-22,Waregem,Charleroi,2,2,D,2122
+2021-08-22,Club Brugge,Beerschot VA,3,2,H,2122
+2021-08-22,Mechelen,St. Gilloise,3,1,H,2122
+2021-08-27,Kortrijk,Mechelen,2,2,D,2122
+2021-08-28,St. Gilloise,Standard,4,0,H,2122
+2021-08-28,Eupen,Seraing,1,2,A,2122
+2021-08-28,Charleroi,Beerschot VA,5,2,H,2122
+2021-08-28,Cercle Brugge,St Truiden,0,1,A,2122
+2021-08-29,Gent,Club Brugge,6,1,H,2122
+2021-08-29,Antwerp,Oud-Heverlee Leuven,2,2,D,2122
+2021-08-29,Genk,Anderlecht,1,0,H,2122
+2021-08-29,Oostende,Waregem,0,2,A,2122
+2021-09-10,Club Brugge,Oostende,3,0,H,2122
+2021-09-11,Eupen,Antwerp,0,1,A,2122
+2021-09-11,Waregem,Cercle Brugge,2,4,A,2122
+2021-09-12,Oud-Heverlee Leuven,Kortrijk,2,1,H,2122
+2021-09-12,Genk,St. Gilloise,1,1,D,2122
+2021-09-12,Anderlecht,Mechelen,7,2,H,2122
+2021-09-12,Gent,Charleroi,2,3,A,2122
+2021-09-12,Seraing,Standard,0,1,A,2122
+2021-09-13,Beerschot VA,St Truiden,0,1,A,2122
+2021-09-17,Cercle Brugge,Eupen,1,2,A,2122
+2021-09-18,Oostende,Beerschot VA,3,1,H,2122
+2021-09-18,Mechelen,Oud-Heverlee Leuven,2,0,H,2122
+2021-09-18,St. Gilloise,Waregem,2,1,H,2122
+2021-09-18,Charleroi,Club Brugge,0,1,A,2122
+2021-09-19,St Truiden,Genk,1,2,A,2122
+2021-09-19,Antwerp,Seraing,2,1,H,2122
+2021-09-19,Standard,Anderlecht,0,1,A,2122
+2021-09-19,Kortrijk,Gent,1,0,H,2122
+2021-09-22,Antwerp,Genk,4,2,H,2122
+2021-09-23,Anderlecht,Gent,1,1,D,2122
+2021-09-24,Club Brugge,Oud-Heverlee Leuven,1,1,D,2122
+2021-09-25,Standard,St Truiden,1,2,A,2122
+2021-09-25,Waregem,Kortrijk,2,2,D,2122
+2021-09-25,Beerschot VA,Eupen,0,3,A,2122
+2021-09-26,St. Gilloise,Antwerp,1,2,A,2122
+2021-09-26,Gent,Cercle Brugge,2,1,H,2122
+2021-09-26,Oostende,Anderlecht,2,2,D,2122
+2021-09-26,Charleroi,Mechelen,0,2,A,2122
+2021-09-26,Genk,Seraing,3,0,H,2122
+2021-10-01,Mechelen,Standard,3,1,H,2122
+2021-10-02,Oud-Heverlee Leuven,Beerschot VA,0,0,D,2122
+2021-10-02,St Truiden,Oostende,1,1,D,2122
+2021-10-02,Cercle Brugge,St. Gilloise,0,3,A,2122
+2021-10-02,Kortrijk,Charleroi,2,2,D,2122
+2021-10-03,Anderlecht,Club Brugge,1,1,D,2122
+2021-10-03,Seraing,Waregem,5,1,H,2122
+2021-10-03,Antwerp,Gent,1,0,H,2122
+2021-10-03,Eupen,Genk,3,2,H,2122
+2021-10-15,Club Brugge,Kortrijk,2,0,H,2122
+2021-10-16,Standard,Oud-Heverlee Leuven,2,2,D,2122
+2021-10-16,Waregem,Antwerp,2,1,H,2122
+2021-10-16,Oostende,Cercle Brugge,2,1,H,2122
+2021-10-16,St. Gilloise,Seraing,4,2,H,2122
+2021-10-17,St Truiden,Anderlecht,2,2,D,2122
+2021-10-17,Beerschot VA,Mechelen,0,1,A,2122
+2021-10-17,Charleroi,Genk,2,0,H,2122
+2021-10-17,Gent,Eupen,2,0,H,2122
+2021-10-22,Seraing,Charleroi,1,3,A,2122
+2021-10-23,Cercle Brugge,Standard,1,1,D,2122
+2021-10-23,Kortrijk,Oostende,1,0,H,2122
+2021-10-23,Mechelen,Waregem,2,2,D,2122
+2021-10-23,Eupen,St. Gilloise,2,3,A,2122
+2021-10-24,Antwerp,Club Brugge,1,1,D,2122
+2021-10-24,Anderlecht,Beerschot VA,4,2,H,2122
+2021-10-24,Genk,Gent,0,3,A,2122
+2021-10-24,Oud-Heverlee Leuven,St Truiden,4,1,H,2122
+2021-10-29,Oostende,Mechelen,2,4,A,2122
+2021-10-30,Standard,Kortrijk,1,1,D,2122
+2021-10-30,St Truiden,Club Brugge,1,2,A,2122
+2021-10-30,Charleroi,Eupen,3,0,H,2122
+2021-10-30,Beerschot VA,Seraing,3,0,H,2122
+2021-10-31,Waregem,Genk,2,6,A,2122
+2021-10-31,Cercle Brugge,Antwerp,0,1,A,2122
+2021-10-31,Anderlecht,Oud-Heverlee Leuven,2,2,D,2122
+2021-10-31,Gent,St. Gilloise,0,2,A,2122
+2021-11-05,Oud-Heverlee Leuven,Oostende,1,0,H,2122
+2021-11-06,St. Gilloise,Charleroi,4,0,H,2122
+2021-11-06,Mechelen,St Truiden,0,1,A,2122
+2021-11-06,Kortrijk,Beerschot VA,1,1,D,2122
+2021-11-06,Eupen,Waregem,1,1,D,2122
+2021-11-07,Club Brugge,Standard,2,2,D,2122
+2021-11-07,Seraing,Gent,0,0,D,2122
+2021-11-07,Antwerp,Anderlecht,2,0,H,2122
+2021-11-07,Genk,Cercle Brugge,1,1,D,2122
+2021-11-19,Mechelen,Club Brugge,2,1,H,2122
+2021-11-20,Waregem,Gent,1,2,A,2122
+2021-11-20,Standard,Eupen,1,0,H,2122
+2021-11-20,Cercle Brugge,Charleroi,1,2,A,2122
+2021-11-20,Oud-Heverlee Leuven,Seraing,1,3,A,2122
+2021-11-21,Anderlecht,Kortrijk,1,1,D,2122
+2021-11-21,St Truiden,Antwerp,2,1,H,2122
+2021-11-21,Oostende,St. Gilloise,1,7,A,2122
+2021-11-21,Beerschot VA,Genk,2,0,H,2122
+2021-11-26,St. Gilloise,Oud-Heverlee Leuven,1,3,A,2122
+2021-11-27,Eupen,Kortrijk,2,2,D,2122
+2021-11-27,Charleroi,Anderlecht,1,3,A,2122
+2021-11-27,Seraing,St Truiden,2,0,H,2122
+2021-11-27,Cercle Brugge,Mechelen,3,1,H,2122
+2021-11-28,Genk,Club Brugge,2,3,A,2122
+2021-11-28,Waregem,Beerschot VA,2,0,H,2122
+2021-11-28,Gent,Standard,3,1,H,2122
+2021-11-28,Antwerp,Oostende,3,0,H,2122
+2021-12-03,St Truiden,St. Gilloise,1,2,A,2122
+2021-12-04,Club Brugge,Seraing,3,2,H,2122
+2021-12-04,Oud-Heverlee Leuven,Gent,0,1,A,2122
+2021-12-04,Kortrijk,Cercle Brugge,0,2,A,2122
+2021-12-04,Oostende,Eupen,2,1,H,2122
+2021-12-05,Standard,Charleroi,0,3,A,2122
+2021-12-05,Mechelen,Genk,1,1,D,2122
+2021-12-05,Beerschot VA,Antwerp,0,1,A,2122
+2021-12-05,Anderlecht,Waregem,3,2,H,2122
+2021-12-10,Charleroi,Oostende,1,0,H,2122
+2021-12-11,Kortrijk,Oud-Heverlee Leuven,2,1,H,2122
+2021-12-11,Eupen,Beerschot VA,1,0,H,2122
+2021-12-11,St Truiden,Cercle Brugge,1,2,A,2122
+2021-12-11,Seraing,Anderlecht,0,5,A,2122
+2021-12-12,Gent,Genk,1,0,H,2122
+2021-12-12,Club Brugge,Waregem,3,0,H,2122
+2021-12-12,Antwerp,Standard,2,3,A,2122
+2021-12-12,St. Gilloise,Mechelen,2,0,H,2122
+2021-12-14,Cercle Brugge,Seraing,2,0,H,2122
+2021-12-14,Anderlecht,St Truiden,2,0,H,2122
+2021-12-14,Oostende,Kortrijk,0,2,A,2122
+2021-12-15,Mechelen,Gent,4,3,H,2122
+2021-12-15,Waregem,St. Gilloise,0,2,A,2122
+2021-12-15,Oud-Heverlee Leuven,Club Brugge,1,4,A,2122
+2021-12-16,Antwerp,Eupen,4,2,H,2122
+2021-12-16,Genk,Charleroi,4,2,H,2122
+2021-12-17,Seraing,Kortrijk,0,2,A,2122
+2021-12-18,Beerschot VA,Oostende,0,2,A,2122
+2021-12-18,St. Gilloise,Cercle Brugge,3,2,H,2122
+2021-12-18,Waregem,Mechelen,3,2,H,2122
+2021-12-18,Gent,St Truiden,2,1,H,2122
+2021-12-19,Club Brugge,Anderlecht,2,2,D,2122
+2021-12-19,Eupen,Charleroi,0,4,A,2122
+2021-12-19,Genk,Antwerp,1,1,D,2122
+2021-12-19,Oud-Heverlee Leuven,Standard,2,1,H,2122
+2021-12-26,Oostende,Genk,0,4,A,2122
+2021-12-26,St. Gilloise,Gent,0,0,D,2122
+2021-12-26,Cercle Brugge,Club Brugge,2,0,H,2122
+2021-12-26,Standard,Waregem,0,1,A,2122
+2021-12-27,St Truiden,Eupen,2,0,H,2122
+2021-12-27,Charleroi,Oud-Heverlee Leuven,0,3,A,2122
+2021-12-27,Mechelen,Seraing,2,0,H,2122
+2021-12-27,Beerschot VA,Anderlecht,0,7,A,2122
+2022-01-14,Gent,Kortrijk,2,2,D,2122
+2022-01-15,Club Brugge,St Truiden,2,0,H,2122
+2022-01-15,Oud-Heverlee Leuven,Mechelen,5,0,H,2122
+2022-01-16,Antwerp,Charleroi,3,0,H,2122
+2022-01-16,Eupen,Cercle Brugge,0,2,A,2122
+2022-01-16,Anderlecht,Standard,1,1,D,2122
+2022-01-16,Genk,Beerschot VA,4,1,H,2122
+2022-01-18,Seraing,St. Gilloise,0,4,A,2122
+2022-01-21,Oostende,Antwerp,1,2,A,2122
+2022-01-22,Charleroi,Gent,0,0,D,2122
+2022-01-22,St Truiden,Seraing,3,1,H,2122
+2022-01-22,Kortrijk,Eupen,1,1,D,2122
+2022-01-22,Beerschot VA,Oud-Heverlee Leuven,3,1,H,2122
+2022-01-23,Standard,Club Brugge,2,2,D,2122
+2022-01-23,St. Gilloise,Genk,2,1,H,2122
+2022-01-23,Mechelen,Anderlecht,0,1,A,2122
+2022-01-23,Cercle Brugge,Waregem,3,1,H,2122
+2022-01-25,Antwerp,St Truiden,1,1,D,2122
+2022-01-25,Charleroi,Kortrijk,1,1,D,2122
+2022-01-25,Gent,Oostende,1,1,D,2122
+2022-01-26,Seraing,Beerschot VA,2,1,H,2122
+2022-01-26,Anderlecht,Cercle Brugge,0,2,A,2122
+2022-01-26,Eupen,Standard,0,2,A,2122
+2022-01-26,Waregem,Oud-Heverlee Leuven,1,1,D,2122
+2022-01-27,Club Brugge,St. Gilloise,0,0,D,2122
+2022-01-28,St Truiden,Charleroi,0,1,A,2122
+2022-01-29,Beerschot VA,Waregem,3,3,D,2122
+2022-01-29,Seraing,Eupen,0,0,D,2122
+2022-01-29,Cercle Brugge,Oostende,0,1,A,2122
+2022-01-30,Standard,Mechelen,1,2,A,2122
+2022-01-30,St. Gilloise,Anderlecht,1,0,H,2122
+2022-01-30,Gent,Antwerp,0,1,A,2122
+2022-01-30,Kortrijk,Club Brugge,0,1,A,2122
+2022-02-02,Kortrijk,Antwerp,0,2,A,2122
+2022-02-04,Charleroi,Seraing,2,0,H,2122
+2022-02-05,Standard,Cercle Brugge,1,1,D,2122
+2022-02-05,Antwerp,St. Gilloise,0,2,A,2122
+2022-02-05,Kortrijk,St Truiden,1,3,A,2122
+2022-02-05,Oostende,Oud-Heverlee Leuven,1,3,A,2122
+2022-02-06,Genk,Waregem,2,0,H,2122
+2022-02-06,Anderlecht,Eupen,4,1,H,2122
+2022-02-06,Club Brugge,Gent,1,2,A,2122
+2022-02-06,Mechelen,Beerschot VA,3,2,H,2122
+2022-02-09,Waregem,Oostende,0,0,D,2122
+2022-02-09,Oud-Heverlee Leuven,Genk,2,1,H,2122
+2022-02-11,Seraing,Antwerp,0,1,A,2122
+2022-02-12,Eupen,Gent,0,1,A,2122
+2022-02-12,Mechelen,Oostende,3,0,H,2122
+2022-02-12,Oud-Heverlee Leuven,Cercle Brugge,3,2,H,2122
+2022-02-12,Waregem,Anderlecht,1,2,A,2122
+2022-02-13,Beerschot VA,Kortrijk,2,1,H,2122
+2022-02-13,Club Brugge,Charleroi,2,0,H,2122
+2022-02-13,St. Gilloise,St Truiden,0,1,A,2122
+2022-02-13,Genk,Standard,2,0,H,2122
+2022-02-16,Genk,Mechelen,4,1,H,2122
+2022-02-19,Cercle Brugge,Beerschot VA,2,0,H,2122
+2022-02-19,Kortrijk,Waregem,5,0,H,2122
+2022-02-19,Oostende,Standard,1,0,H,2122
+2022-02-19,Charleroi,St. Gilloise,0,3,A,2122
+2022-02-20,St Truiden,Oud-Heverlee Leuven,2,0,H,2122
+2022-02-20,Anderlecht,Genk,2,0,H,2122
+2022-02-20,Eupen,Club Brugge,1,3,A,2122
+2022-02-20,Antwerp,Mechelen,1,2,A,2122
+2022-02-23,Gent,Seraing,4,0,H,2122
+2022-02-25,Beerschot VA,Charleroi,2,3,A,2122
+2022-02-26,St. Gilloise,Eupen,0,0,D,2122
+2022-02-26,Mechelen,Cercle Brugge,2,2,D,2122
+2022-02-26,Oostende,St Truiden,0,0,D,2122
+2022-02-26,Oud-Heverlee Leuven,Anderlecht,0,0,D,2122
+2022-02-27,Waregem,Seraing,1,0,H,2122
+2022-02-27,Standard,Gent,0,1,A,2122
+2022-02-27,Genk,Kortrijk,2,0,H,2122
+2022-02-27,Club Brugge,Antwerp,4,1,H,2122
+2022-03-02,Standard,Beerschot VA,1,0,H,2122
+2022-03-04,St Truiden,Mechelen,1,1,D,2122
+2022-03-05,Cercle Brugge,Genk,2,2,D,2122
+2022-03-05,Kortrijk,St. Gilloise,2,3,A,2122
+2022-03-05,Seraing,Club Brugge,0,5,A,2122
+2022-03-06,Eupen,Oud-Heverlee Leuven,3,1,H,2122
+2022-03-06,Gent,Waregem,2,1,H,2122
+2022-03-06,Anderlecht,Oostende,3,0,H,2122
+2022-03-06,Antwerp,Beerschot VA,2,1,H,2122
+2022-03-06,Charleroi,Standard,0,0,D,2122
+2022-03-11,Oud-Heverlee Leuven,St. Gilloise,1,4,A,2122
+2022-03-12,Mechelen,Charleroi,2,2,D,2122
+2022-03-12,Cercle Brugge,Kortrijk,2,0,H,2122
+2022-03-12,Waregem,Eupen,3,0,H,2122
+2022-03-12,Oostende,Club Brugge,1,3,A,2122
+2022-03-13,Anderlecht,Antwerp,2,1,H,2122
+2022-03-13,Beerschot VA,Gent,0,2,A,2122
+2022-03-13,Standard,Seraing,0,1,A,2122
+2022-03-13,Genk,St Truiden,0,1,A,2122
+2022-03-18,St. Gilloise,Oostende,1,1,D,2122
+2022-03-19,Antwerp,Waregem,1,0,H,2122
+2022-03-19,Eupen,Mechelen,1,1,D,2122
+2022-03-19,Charleroi,Cercle Brugge,5,0,H,2122
+2022-03-19,Seraing,Oud-Heverlee Leuven,1,1,D,2122
+2022-03-20,St Truiden,Beerschot VA,3,2,H,2122
+2022-03-20,Gent,Anderlecht,1,0,H,2122
+2022-03-20,Club Brugge,Genk,3,1,H,2122
+2022-03-20,Kortrijk,Standard,0,1,A,2122
+2022-04-01,Beerschot VA,Club Brugge,1,3,A,2122
+2022-04-02,Waregem,St Truiden,0,2,A,2122
+2022-04-02,Mechelen,Kortrijk,3,2,H,2122
+2022-04-02,Oostende,Seraing,2,2,D,2122
+2022-04-02,Oud-Heverlee Leuven,Antwerp,0,1,A,2122
+2022-04-03,Genk,Eupen,5,0,H,2122
+2022-04-03,Anderlecht,Charleroi,4,0,H,2122
+2022-04-03,Standard,St. Gilloise,1,3,A,2122
+2022-04-03,Cercle Brugge,Gent,2,2,D,2122
+2022-04-09,Eupen,Oostende,0,2,A,2122
+2022-04-09,Antwerp,Cercle Brugge,1,1,D,2122
+2022-04-10,St. Gilloise,Beerschot VA,5,0,H,2122
+2022-04-10,Charleroi,Waregem,3,0,H,2122
+2022-04-10,Club Brugge,Mechelen,2,0,H,2122
+2022-04-10,Gent,Oud-Heverlee Leuven,5,0,H,2122
+2022-04-10,Kortrijk,Anderlecht,2,3,A,2122
+2022-04-10,Seraing,Genk,0,2,A,2122
+2022-04-10,St Truiden,Standard,3,0,H,2122

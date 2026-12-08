@@ -1,0 +1,110 @@
+match_date,kickoff_time,home_team,away_team,league,home_probability,draw_probability,away_probability,predicted_outcome,prediction_confidence,model_training_end,historical_matches_used
+2026-12-02,20:45,Dundee,Celtic,scottish_premiership,0.2072,0.3257,0.4671,A,0.4671,2026-11-29,3688
+2026-12-02,20:45,Falkirk,Motherwell,scottish_premiership,0.3985,0.2803,0.3211,H,0.3985,2026-11-29,3688
+2026-12-02,20:45,Hearts,Aberdeen,scottish_premiership,0.5368,0.232,0.2311,H,0.5368,2026-11-29,3688
+2026-12-02,20:45,Kilmarnock,Hibernian,scottish_premiership,0.3136,0.3547,0.3317,D,0.3547,2026-11-29,3688
+2026-12-02,20:45,Rangers,Dundee United,scottish_premiership,0.5067,0.2843,0.2089,H,0.5067,2026-11-29,3688
+2026-12-02,20:45,St Johnstone,St Mirren,scottish_premiership,0.307,0.4044,0.2886,D,0.4044,2026-11-29,3688
+2026-12-05,16:00,Aberdeen,Dundee United,scottish_premiership,0.3057,0.3329,0.3613,A,0.3613,2026-11-29,3688
+2026-12-05,16:00,Celtic,St Johnstone,scottish_premiership,0.5465,0.2362,0.2173,H,0.5465,2026-11-29,3688
+2026-12-05,16:00,Dundee,Falkirk,scottish_premiership,0.2664,0.2923,0.4413,A,0.4413,2026-11-29,3688
+2026-12-05,16:00,Motherwell,Kilmarnock,scottish_premiership,0.4033,0.2861,0.3105,H,0.4033,2026-11-29,3688
+2026-12-05,18:30,St Mirren,Hearts,scottish_premiership,0.2348,0.3737,0.3915,A,0.3915,2026-11-29,3688
+2026-12-07,21:00,Hibernian,Rangers,scottish_premiership,0.2619,0.2859,0.4522,A,0.4522,2026-11-29,3688
+2026-12-12,16:00,Dundee United,St Mirren,scottish_premiership,0.3883,0.2933,0.3184,H,0.3883,2026-11-29,3688
+2026-12-12,16:00,Falkirk,Aberdeen,scottish_premiership,0.4525,0.2978,0.2498,H,0.4525,2026-11-29,3688
+2026-12-12,16:00,Kilmarnock,Dundee,scottish_premiership,0.3872,0.2851,0.3277,H,0.3872,2026-11-29,3688
+2026-12-13,16:00,Hearts,Motherwell,scottish_premiership,0.5932,0.1619,0.2449,H,0.5932,2026-11-29,3688
+2026-12-19,16:00,Dundee United,Kilmarnock,scottish_premiership,0.4312,0.2627,0.3061,H,0.4312,2026-11-29,3688
+2026-12-19,16:00,Hibernian,St Johnstone,scottish_premiership,0.4313,0.2741,0.2946,H,0.4313,2026-11-29,3688
+2026-12-19,16:00,Motherwell,Dundee,scottish_premiership,0.3858,0.2661,0.348,H,0.3858,2026-11-29,3688
+2026-12-19,16:00,St Mirren,Falkirk,scottish_premiership,0.3009,0.3072,0.3919,A,0.3919,2026-11-29,3688
+2026-12-20,13:00,Aberdeen,Celtic,scottish_premiership,0.2077,0.3607,0.4316,A,0.4316,2026-11-29,3688
+2026-12-20,15:30,Rangers,Hearts,scottish_premiership,0.4489,0.2781,0.2729,H,0.4489,2026-11-29,3688
+2026-12-26,16:00,Celtic,Motherwell,scottish_premiership,0.618,0.1471,0.2349,H,0.618,2026-11-29,3688
+2026-12-26,16:00,Dundee,St Mirren,scottish_premiership,0.3419,0.3522,0.3058,D,0.3522,2026-11-29,3688
+2026-12-26,16:00,Falkirk,Dundee United,scottish_premiership,0.3962,0.3324,0.2715,H,0.3962,2026-11-29,3688
+2026-12-26,16:00,St Johnstone,Aberdeen,scottish_premiership,0.3576,0.3404,0.302,H,0.3576,2026-11-29,3688
+2026-12-26,18:45,Kilmarnock,Rangers,scottish_premiership,0.2317,0.4076,0.3607,D,0.4076,2026-11-29,3688
+2026-12-27,13:00,Hearts,Hibernian,scottish_premiership,0.618,0.1707,0.2112,H,0.618,2026-11-29,3688
+2026-12-30,20:45,Aberdeen,Motherwell,scottish_premiership,0.3279,0.298,0.3741,A,0.3741,2026-11-29,3688
+2026-12-30,20:45,Dundee United,Celtic,scottish_premiership,0.2482,0.3389,0.4129,A,0.4129,2026-11-29,3688
+2026-12-30,20:45,Hibernian,St Mirren,scottish_premiership,0.3921,0.2701,0.3378,H,0.3921,2026-11-29,3688
+2026-12-30,20:45,Kilmarnock,Falkirk,scottish_premiership,0.3357,0.2596,0.4046,A,0.4046,2026-11-29,3688
+2026-12-30,20:45,Rangers,Dundee,scottish_premiership,0.6546,0.1972,0.1482,H,0.6546,2026-11-29,3688
+2026-12-30,20:45,St Johnstone,Hearts,scottish_premiership,0.2457,0.4111,0.3432,D,0.4111,2026-11-29,3688
+2027-01-02,13:30,Dundee,Dundee United,scottish_premiership,0.3413,0.3715,0.2872,D,0.3715,2026-11-29,3688
+2027-01-02,16:00,Falkirk,Hibernian,scottish_premiership,0.4303,0.2962,0.2736,H,0.4303,2026-11-29,3688
+2027-01-02,16:00,Hearts,Kilmarnock,scottish_premiership,0.574,0.2204,0.2057,H,0.574,2026-11-29,3688
+2027-01-02,16:00,Motherwell,St Johnstone,scottish_premiership,0.4567,0.258,0.2853,H,0.4567,2026-11-29,3688
+2027-01-03,13:00,Rangers,Celtic,scottish_premiership,0.3804,0.2619,0.3577,H,0.3804,2026-11-29,3688
+2027-01-03,15:30,St Mirren,Aberdeen,scottish_premiership,0.355,0.3484,0.2966,H,0.355,2026-11-29,3688
+2027-01-09,16:00,Aberdeen,Hearts,scottish_premiership,0.2506,0.4486,0.3007,D,0.4486,2026-11-29,3688
+2027-01-09,16:00,Celtic,Dundee,scottish_premiership,0.5679,0.2225,0.2095,H,0.5679,2026-11-29,3688
+2027-01-09,16:00,Hibernian,Motherwell,scottish_premiership,0.3856,0.2551,0.3594,H,0.3856,2026-11-29,3688
+2027-01-09,16:00,Kilmarnock,St Mirren,scottish_premiership,0.3703,0.3374,0.2923,H,0.3703,2026-11-29,3688
+2027-01-09,16:00,St Johnstone,Falkirk,scottish_premiership,0.3302,0.27,0.3997,A,0.3997,2026-11-29,3688
+2027-01-09,18:30,Dundee United,Rangers,scottish_premiership,0.2507,0.3358,0.4135,A,0.4135,2026-11-29,3688
+2027-01-12,20:45,Dundee United,Hearts,scottish_premiership,0.276,0.3746,0.3494,D,0.3746,2026-11-29,3688
+2027-01-13,20:45,Celtic,Hibernian,scottish_premiership,0.6002,0.1785,0.2212,H,0.6002,2026-11-29,3688
+2027-01-13,21:00,St Johnstone,Rangers,scottish_premiership,0.2491,0.3193,0.4316,A,0.4316,2026-11-29,3688
+2027-01-23,16:00,Dundee,Aberdeen,scottish_premiership,0.3725,0.3514,0.2761,H,0.3725,2026-11-29,3688
+2027-01-23,16:00,Hibernian,Kilmarnock,scottish_premiership,0.445,0.2516,0.3034,H,0.445,2026-11-29,3688
+2027-01-23,16:00,Motherwell,Dundee United,scottish_premiership,0.3665,0.3676,0.2659,D,0.3676,2026-11-29,3688
+2027-01-23,16:00,Rangers,St Johnstone,scottish_premiership,0.6181,0.212,0.1699,H,0.6181,2026-11-29,3688
+2027-01-23,18:45,Falkirk,Hearts,scottish_premiership,0.3128,0.324,0.3632,A,0.3632,2026-11-29,3688
+2027-01-24,16:00,St Mirren,Celtic,scottish_premiership,0.2258,0.3866,0.3876,A,0.3876,2026-11-29,3688
+2027-01-29,21:00,Aberdeen,Rangers,scottish_premiership,0.2562,0.3461,0.3977,A,0.3977,2026-11-29,3688
+2027-01-30,16:00,Dundee,Hibernian,scottish_premiership,0.3632,0.3423,0.2945,H,0.3632,2026-11-29,3688
+2027-01-30,16:00,Kilmarnock,Motherwell,scottish_premiership,0.357,0.2943,0.3487,H,0.357,2026-11-29,3688
+2027-01-30,16:00,St Johnstone,Dundee United,scottish_premiership,0.374,0.3669,0.2591,H,0.374,2026-11-29,3688
+2027-01-30,18:45,Hearts,St Mirren,scottish_premiership,0.4749,0.2868,0.2384,H,0.4749,2026-11-29,3688
+2027-01-31,16:00,Celtic,Falkirk,scottish_premiership,0.4756,0.2823,0.2421,H,0.4756,2026-11-29,3688
+2027-02-03,20:45,Aberdeen,Falkirk,scottish_premiership,0.3514,0.2372,0.4114,A,0.4114,2026-11-29,3688
+2027-02-03,20:45,Dundee United,Hibernian,scottish_premiership,0.4018,0.2933,0.305,H,0.4018,2026-11-29,3688
+2027-02-03,20:45,Hearts,Dundee,scottish_premiership,0.5446,0.2431,0.2123,H,0.5446,2026-11-29,3688
+2027-02-03,20:45,Rangers,Kilmarnock,scottish_premiership,0.6705,0.1942,0.1353,H,0.6705,2026-11-29,3688
+2027-02-03,20:45,St Mirren,St Johnstone,scottish_premiership,0.3724,0.357,0.2705,H,0.3724,2026-11-29,3688
+2027-02-03,21:00,Motherwell,Celtic,scottish_premiership,0.2423,0.3032,0.4546,A,0.4546,2026-11-29,3688
+2027-02-13,16:00,Celtic,Hearts,scottish_premiership,0.5221,0.2329,0.245,H,0.5221,2026-11-29,3688
+2027-02-13,16:00,Dundee,St Johnstone,scottish_premiership,0.3773,0.3653,0.2575,H,0.3773,2026-11-29,3688
+2027-02-13,16:00,Falkirk,Rangers,scottish_premiership,0.2634,0.2795,0.4571,A,0.4571,2026-11-29,3688
+2027-02-13,16:00,Hibernian,Aberdeen,scottish_premiership,0.4172,0.2947,0.2881,H,0.4172,2026-11-29,3688
+2027-02-13,16:00,Kilmarnock,Dundee United,scottish_premiership,0.3781,0.34,0.2819,H,0.3781,2026-11-29,3688
+2027-02-13,16:00,St Mirren,Motherwell,scottish_premiership,0.3755,0.308,0.3166,H,0.3755,2026-11-29,3688
+2027-02-20,16:00,Dundee United,Aberdeen,scottish_premiership,0.4458,0.2974,0.2568,H,0.4458,2026-11-29,3688
+2027-02-20,16:00,Falkirk,Dundee,scottish_premiership,0.4669,0.2707,0.2624,H,0.4669,2026-11-29,3688
+2027-02-20,16:00,Hibernian,Celtic,scottish_premiership,0.2449,0.3169,0.4382,A,0.4382,2026-11-29,3688
+2027-02-20,16:00,Motherwell,Hearts,scottish_premiership,0.2808,0.3522,0.3669,A,0.3669,2026-11-29,3688
+2027-02-20,16:00,Rangers,St Mirren,scottish_premiership,0.6004,0.246,0.1536,H,0.6004,2026-11-29,3688
+2027-02-20,16:00,St Johnstone,Kilmarnock,scottish_premiership,0.3726,0.3268,0.3006,H,0.3726,2026-11-29,3688
+2027-02-27,16:00,Aberdeen,St Johnstone,scottish_premiership,0.3895,0.3597,0.2508,H,0.3895,2026-11-29,3688
+2027-02-27,16:00,Celtic,Rangers,scottish_premiership,0.4013,0.2695,0.3292,H,0.4013,2026-11-29,3688
+2027-02-27,16:00,Dundee,Kilmarnock,scottish_premiership,0.3901,0.3391,0.2708,H,0.3901,2026-11-29,3688
+2027-02-27,16:00,Hearts,Dundee United,scottish_premiership,0.515,0.2645,0.2206,H,0.515,2026-11-29,3688
+2027-02-27,16:00,Motherwell,Falkirk,scottish_premiership,0.3594,0.2422,0.3983,A,0.3983,2026-11-29,3688
+2027-02-27,16:00,St Mirren,Hibernian,scottish_premiership,0.4161,0.2947,0.2892,H,0.4161,2026-11-29,3688
+2027-03-13,16:00,Aberdeen,St Mirren,scottish_premiership,0.3326,0.3639,0.3035,D,0.3639,2026-11-29,3688
+2027-03-13,16:00,Dundee United,Dundee,scottish_premiership,0.437,0.2801,0.2829,H,0.437,2026-11-29,3688
+2027-03-13,16:00,Hibernian,Falkirk,scottish_premiership,0.3459,0.2429,0.4112,A,0.4112,2026-11-29,3688
+2027-03-13,16:00,Kilmarnock,Hearts,scottish_premiership,0.2292,0.4384,0.3324,D,0.4384,2026-11-29,3688
+2027-03-13,16:00,Rangers,Motherwell,scottish_premiership,0.6596,0.1803,0.16,H,0.6596,2026-11-29,3688
+2027-03-13,16:00,St Johnstone,Celtic,scottish_premiership,0.228,0.3606,0.4114,A,0.4114,2026-11-29,3688
+2027-03-20,16:00,Celtic,Aberdeen,scottish_premiership,0.5538,0.2092,0.2369,H,0.5538,2026-11-29,3688
+2027-03-20,16:00,Dundee,Motherwell,scottish_premiership,0.3436,0.3136,0.3428,H,0.3436,2026-11-29,3688
+2027-03-20,16:00,Falkirk,Kilmarnock,scottish_premiership,0.5584,0.2209,0.2207,H,0.5584,2026-11-29,3688
+2027-03-20,16:00,Hearts,Rangers,scottish_premiership,0.3134,0.2368,0.4498,A,0.4498,2026-11-29,3688
+2027-03-20,16:00,St Johnstone,Hibernian,scottish_premiership,0.3833,0.3274,0.2893,H,0.3833,2026-11-29,3688
+2027-03-20,16:00,St Mirren,Dundee United,scottish_premiership,0.3793,0.3365,0.2842,H,0.3793,2026-11-29,3688
+2027-04-03,15:00,Dundee United,Falkirk,scottish_premiership,0.318,0.282,0.4,A,0.4,2026-11-29,3688
+2027-04-03,15:00,Hearts,St Johnstone,scottish_premiership,0.545,0.2278,0.2272,H,0.545,2026-11-29,3688
+2027-04-03,15:00,Kilmarnock,Celtic,scottish_premiership,0.2277,0.3841,0.3882,A,0.3882,2026-11-29,3688
+2027-04-03,15:00,Motherwell,Aberdeen,scottish_premiership,0.3956,0.3075,0.2969,H,0.3956,2026-11-29,3688
+2027-04-03,15:00,Rangers,Hibernian,scottish_premiership,0.6593,0.1904,0.1503,H,0.6593,2026-11-29,3688
+2027-04-03,15:00,St Mirren,Dundee,scottish_premiership,0.4042,0.2882,0.3076,H,0.4042,2026-11-29,3688
+2027-04-10,15:00,Aberdeen,Kilmarnock,scottish_premiership,0.3861,0.326,0.2879,H,0.3861,2026-11-29,3688
+2027-04-10,15:00,Celtic,Dundee United,scottish_premiership,0.5133,0.2676,0.2191,H,0.5133,2026-11-29,3688
+2027-04-10,15:00,Dundee,Rangers,scottish_premiership,0.2183,0.4161,0.3657,D,0.4161,2026-11-29,3688
+2027-04-10,15:00,Falkirk,St Mirren,scottish_premiership,0.5344,0.2414,0.2242,H,0.5344,2026-11-29,3688
+2027-04-10,15:00,Hibernian,Hearts,scottish_premiership,0.2751,0.3843,0.3406,D,0.3843,2026-11-29,3688
+2027-04-10,15:00,St Johnstone,Motherwell,scottish_premiership,0.332,0.3581,0.3099,D,0.3581,2026-11-29,3688

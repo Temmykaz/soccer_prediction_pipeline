@@ -28892,19 +28892,125 @@ Serie A,2026-05-24,Napoli,Udinese,1,0,"('serie a', '2026-05-24', 'napoli', 'udin
 Serie A,2026-05-24,Parma,Sassuolo,1,0,"('serie a', '2026-05-24', 'parma', 'sassuolo')",H
 Serie A,2026-05-24,Torino,Juventus,2,2,"('serie a', '2026-05-24', 'torino', 'juventus')",D
 Serie A,2026-05-24,Verona,Roma,0,2,"('serie a', '2026-05-24', 'verona', 'roma')",A
+Scottish Premiership,2026-07-31,Dundee United,Rangers,1,1,"('scottish premiership', '2026-07-31', 'dundee united', 'rangers')",D
+Scottish Premiership,2026-08-01,Aberdeen,Hearts,2,1,"('scottish premiership', '2026-08-01', 'aberdeen', 'hearts')",H
+Scottish Premiership,2026-08-01,Falkirk,St Mirren,0,2,"('scottish premiership', '2026-08-01', 'falkirk', 'st mirren')",A
+Scottish Premiership,2026-08-02,Hibernian,Motherwell,1,2,"('scottish premiership', '2026-08-02', 'hibernian', 'motherwell')",A
+Scottish Premiership,2026-08-02,St Johnstone,Kilmarnock,4,3,"('scottish premiership', '2026-08-02', 'st johnstone', 'kilmarnock')",H
+Scottish Premiership,2026-08-03,Celtic,Dundee,1,0,"('scottish premiership', '2026-08-03', 'celtic', 'dundee')",H
+Belgian Pro League,2026-08-07,Club Brugge,Kortrijk,3,0,"('belgian pro league', '2026-08-07', 'club brugge', 'kortrijk')",H
+Eredivisie,2026-08-07,Cambuur,Excelsior,0,4,"('eredivisie', '2026-08-07', 'cambuur', 'excelsior')",A
+Primeira Liga,2026-08-07,Estoril,Famalicao,1,1,"('primeira liga', '2026-08-07', 'estoril', 'famalicao')",D
+Belgian Pro League,2026-08-08,St Truiden,Lommel SK,1,1,"('belgian pro league', '2026-08-08', 'st truiden', 'lommel sk')",D
+Belgian Pro League,2026-08-08,Standard,Cercle Brugge,2,2,"('belgian pro league', '2026-08-08', 'standard', 'cercle brugge')",D
+Belgian Pro League,2026-08-08,Westerlo,St. Gilloise,1,5,"('belgian pro league', '2026-08-08', 'westerlo', 'st. gilloise')",A
+Eredivisie,2026-08-08,AZ Alkmaar,Den Haag,2,0,"('eredivisie', '2026-08-08', 'az alkmaar', 'den haag')",H
+Eredivisie,2026-08-08,Go Ahead Eagles,Willem II,4,1,"('eredivisie', '2026-08-08', 'go ahead eagles', 'willem ii')",H
+Eredivisie,2026-08-08,Nijmegen,Telstar,1,2,"('eredivisie', '2026-08-08', 'nijmegen', 'telstar')",A
+Eredivisie,2026-08-08,PSV Eindhoven,For Sittard,2,2,"('eredivisie', '2026-08-08', 'psv eindhoven', 'for sittard')",D
+Primeira Liga,2026-08-08,Estrela,Sp Lisbon,2,2,"('primeira liga', '2026-08-08', 'estrela', 'sp lisbon')",D
+Primeira Liga,2026-08-08,Guimaraes,Arouca,0,1,"('primeira liga', '2026-08-08', 'guimaraes', 'arouca')",A
+Primeira Liga,2026-08-08,Maritimo,Casa Pia,1,0,"('primeira liga', '2026-08-08', 'maritimo', 'casa pia')",H
+Scottish Premiership,2026-08-08,Dundee,Aberdeen,2,0,"('scottish premiership', '2026-08-08', 'dundee', 'aberdeen')",H
+Scottish Premiership,2026-08-08,St Mirren,St Johnstone,1,0,"('scottish premiership', '2026-08-08', 'st mirren', 'st johnstone')",H
+Belgian Pro League,2026-08-09,Anderlecht,RAAL La Louviere,2,1,"('belgian pro league', '2026-08-09', 'anderlecht', 'raal la louviere')",H
+Belgian Pro League,2026-08-09,Antwerp,Waasland-Beveren,2,1,"('belgian pro league', '2026-08-09', 'antwerp', 'waasland-beveren')",H
+Belgian Pro League,2026-08-09,Charleroi,Oud-Heverlee Leuven,3,1,"('belgian pro league', '2026-08-09', 'charleroi', 'oud-heverlee leuven')",H
+Belgian Pro League,2026-08-09,Gent,Mechelen,2,0,"('belgian pro league', '2026-08-09', 'gent', 'mechelen')",H
+Belgian Pro League,2026-08-09,Waregem,Genk,2,1,"('belgian pro league', '2026-08-09', 'waregem', 'genk')",H
+Eredivisie,2026-08-09,Groningen,Utrecht,2,1,"('eredivisie', '2026-08-09', 'groningen', 'utrecht')",H
+Eredivisie,2026-08-09,Heerenveen,Twente,1,0,"('eredivisie', '2026-08-09', 'heerenveen', 'twente')",H
+Eredivisie,2026-08-09,Sparta Rotterdam,Feyenoord,0,1,"('eredivisie', '2026-08-09', 'sparta rotterdam', 'feyenoord')",A
+Eredivisie,2026-08-09,Zwolle,Ajax,0,2,"('eredivisie', '2026-08-09', 'zwolle', 'ajax')",A
+Primeira Liga,2026-08-09,Benfica,Academica,2,2,"('primeira liga', '2026-08-09', 'benfica', 'academica')",D
+Primeira Liga,2026-08-09,Gil Vicente,Rio Ave,1,0,"('primeira liga', '2026-08-09', 'gil vicente', 'rio ave')",H
+Primeira Liga,2026-08-09,Moreirense,Sp Braga,2,2,"('primeira liga', '2026-08-09', 'moreirense', 'sp braga')",D
+Primeira Liga,2026-08-09,Porto,Alverca,2,0,"('primeira liga', '2026-08-09', 'porto', 'alverca')",H
+Scottish Premiership,2026-08-09,Hearts,Dundee United,4,0,"('scottish premiership', '2026-08-09', 'hearts', 'dundee united')",H
+Scottish Premiership,2026-08-09,Kilmarnock,Celtic,1,5,"('scottish premiership', '2026-08-09', 'kilmarnock', 'celtic')",A
+Scottish Premiership,2026-08-09,Motherwell,Falkirk,0,0,"('scottish premiership', '2026-08-09', 'motherwell', 'falkirk')",D
+Scottish Premiership,2026-08-09,Rangers,Hibernian,1,2,"('scottish premiership', '2026-08-09', 'rangers', 'hibernian')",A
+Primeira Liga,2026-08-10,Santa Clara,Nacional,2,2,"('primeira liga', '2026-08-10', 'santa clara', 'nacional')",D
+Belgian Pro League,2026-08-14,Cercle Brugge,St Truiden,3,3,"('belgian pro league', '2026-08-14', 'cercle brugge', 'st truiden')",D
+EFL Championship,2026-08-14,Wolves,Blackburn,2,2,"('efl championship', '2026-08-14', 'wolves', 'blackburn')",D
+Eredivisie,2026-08-14,Telstar,Sparta Rotterdam,1,3,"('eredivisie', '2026-08-14', 'telstar', 'sparta rotterdam')",A
+Primeira Liga,2026-08-14,Sp Lisbon,Guimaraes,3,2,"('primeira liga', '2026-08-14', 'sp lisbon', 'guimaraes')",H
+Super Lig,2026-08-14,Galatasaray,Çorum,2,2,"('super lig', '2026-08-14', 'galatasaray', 'çorum')",D
+Belgian Pro League,2026-08-15,Genk,Westerlo,3,2,"('belgian pro league', '2026-08-15', 'genk', 'westerlo')",H
+Belgian Pro League,2026-08-15,Kortrijk,Antwerp,0,3,"('belgian pro league', '2026-08-15', 'kortrijk', 'antwerp')",A
+Belgian Pro League,2026-08-15,Oud-Heverlee Leuven,Club Brugge,0,3,"('belgian pro league', '2026-08-15', 'oud-heverlee leuven', 'club brugge')",A
+Belgian Pro League,2026-08-15,St. Gilloise,Waregem,0,0,"('belgian pro league', '2026-08-15', 'st. gilloise', 'waregem')",D
+EFL Championship,2026-08-15,Bolton,Preston,2,1,"('efl championship', '2026-08-15', 'bolton', 'preston')",H
+EFL Championship,2026-08-15,Bristol City,Millwall,0,2,"('efl championship', '2026-08-15', 'bristol city', 'millwall')",A
+EFL Championship,2026-08-15,Charlton,Derby,2,1,"('efl championship', '2026-08-15', 'charlton', 'derby')",H
+EFL Championship,2026-08-15,Middlesbrough,Lincoln City,2,1,"('efl championship', '2026-08-15', 'middlesbrough', 'lincoln city')",H
+EFL Championship,2026-08-15,Norwich,West Brom,1,2,"('efl championship', '2026-08-15', 'norwich', 'west brom')",A
+EFL Championship,2026-08-15,Portsmouth,QPR,1,3,"('efl championship', '2026-08-15', 'portsmouth', 'qpr')",A
+EFL Championship,2026-08-15,Sheffield United,Birmingham,0,0,"('efl championship', '2026-08-15', 'sheffield united', 'birmingham')",D
+EFL Championship,2026-08-15,Stoke,Swansea,1,2,"('efl championship', '2026-08-15', 'stoke', 'swansea')",A
+Eredivisie,2026-08-15,Excelsior,PSV Eindhoven,1,2,"('eredivisie', '2026-08-15', 'excelsior', 'psv eindhoven')",A
+Eredivisie,2026-08-15,For Sittard,Cambuur,3,1,"('eredivisie', '2026-08-15', 'for sittard', 'cambuur')",H
+Eredivisie,2026-08-15,Utrecht,AZ Alkmaar,1,4,"('eredivisie', '2026-08-15', 'utrecht', 'az alkmaar')",A
+Eredivisie,2026-08-15,Willem II,Nijmegen,1,4,"('eredivisie', '2026-08-15', 'willem ii', 'nijmegen')",A
 La Liga,2026-08-15,Alaves,Getafe,3,0,"('la liga', '2026-08-15', 'alaves', 'getafe')",H
 La Liga,2026-08-15,Sevilla,Vallecano,2,1,"('la liga', '2026-08-15', 'sevilla', 'vallecano')",H
+Primeira Liga,2026-08-15,Academica,Santa Clara,0,1,"('primeira liga', '2026-08-15', 'academica', 'santa clara')",A
+Primeira Liga,2026-08-15,Alverca,Estrela,2,2,"('primeira liga', '2026-08-15', 'alverca', 'estrela')",D
+Primeira Liga,2026-08-15,Rio Ave,Porto,0,2,"('primeira liga', '2026-08-15', 'rio ave', 'porto')",A
+Super Lig,2026-08-15,Gaziantep,Alanyaspor,1,1,"('super lig', '2026-08-15', 'gaziantep', 'alanyaspor')",D
+Super Lig,2026-08-15,Genclerbirligi,Fenerbahce,2,1,"('super lig', '2026-08-15', 'genclerbirligi', 'fenerbahce')",H
+Super Lig,2026-08-15,Kasimpasa,Trabzonspor,1,1,"('super lig', '2026-08-15', 'kasimpasa', 'trabzonspor')",D
+Super Lig,2026-08-15,Konyaspor,Rizespor,0,1,"('super lig', '2026-08-15', 'konyaspor', 'rizespor')",A
+Belgian Pro League,2026-08-16,Lommel SK,Charleroi,0,1,"('belgian pro league', '2026-08-16', 'lommel sk', 'charleroi')",A
+Belgian Pro League,2026-08-16,Mechelen,Standard,3,3,"('belgian pro league', '2026-08-16', 'mechelen', 'standard')",D
+Belgian Pro League,2026-08-16,RAAL La Louviere,Gent,1,2,"('belgian pro league', '2026-08-16', 'raal la louviere', 'gent')",A
+Belgian Pro League,2026-08-16,Waasland-Beveren,Anderlecht,1,0,"('belgian pro league', '2026-08-16', 'waasland-beveren', 'anderlecht')",H
+EFL Championship,2026-08-16,Burnley,West Ham,2,2,"('efl championship', '2026-08-16', 'burnley', 'west ham')",D
+EFL Championship,2026-08-16,Watford,Southampton,2,1,"('efl championship', '2026-08-16', 'watford', 'southampton')",H
+Eredivisie,2026-08-16,Ajax,Heerenveen,2,2,"('eredivisie', '2026-08-16', 'ajax', 'heerenveen')",D
+Eredivisie,2026-08-16,Den Haag,Groningen,1,4,"('eredivisie', '2026-08-16', 'den haag', 'groningen')",A
+Eredivisie,2026-08-16,Feyenoord,Go Ahead Eagles,2,2,"('eredivisie', '2026-08-16', 'feyenoord', 'go ahead eagles')",D
+Eredivisie,2026-08-16,Twente,Zwolle,3,1,"('eredivisie', '2026-08-16', 'twente', 'zwolle')",H
 La Liga,2026-08-16,Espanol,Levante,3,0,"('la liga', '2026-08-16', 'espanol', 'levante')",H
 La Liga,2026-08-16,Santander,Villarreal,2,2,"('la liga', '2026-08-16', 'santander', 'villarreal')",D
+Primeira Liga,2026-08-16,Arouca,Moreirense,4,0,"('primeira liga', '2026-08-16', 'arouca', 'moreirense')",H
+Primeira Liga,2026-08-16,Famalicao,Maritimo,1,2,"('primeira liga', '2026-08-16', 'famalicao', 'maritimo')",A
+Primeira Liga,2026-08-16,Nacional,Estoril,2,0,"('primeira liga', '2026-08-16', 'nacional', 'estoril')",H
+Super Lig,2026-08-16,Amedspor,Erzurum BB,3,0,"('super lig', '2026-08-16', 'amedspor', 'erzurum bb')",H
+Super Lig,2026-08-16,Besiktas,Eyupspor,1,0,"('super lig', '2026-08-16', 'besiktas', 'eyupspor')",H
+Super Lig,2026-08-16,Buyuksehyr,Kocaelispor,2,0,"('super lig', '2026-08-16', 'buyuksehyr', 'kocaelispor')",H
+EFL Championship,2026-08-17,Cardiff,Wrexham,1,1,"('efl championship', '2026-08-17', 'cardiff', 'wrexham')",D
 La Liga,2026-08-17,La Coruna,Elche,1,1,"('la liga', '2026-08-17', 'la coruna', 'elche')",D
+Primeira Liga,2026-08-17,Casa Pia,Benfica,0,7,"('primeira liga', '2026-08-17', 'casa pia', 'benfica')",A
+Super Lig,2026-08-17,Samsunspor,Goztep,3,3,"('super lig', '2026-08-17', 'samsunspor', 'goztep')",D
 La Liga,2026-08-19,Ath Madrid,Malaga,2,0,"('la liga', '2026-08-19', 'ath madrid', 'malaga')",H
 La Liga,2026-08-20,Vallecano,Alaves,1,1,"('la liga', '2026-08-20', 'vallecano', 'alaves')",D
+Belgian Pro League,2026-08-21,Standard,RAAL La Louviere,2,0,"('belgian pro league', '2026-08-21', 'standard', 'raal la louviere')",H
 La Liga,2026-08-21,Betis,Sociedad,1,0,"('la liga', '2026-08-21', 'betis', 'sociedad')",H
 Ligue 1,2026-08-21,Marseille,Strasbourg,4,0,"('ligue 1', '2026-08-21', 'marseille', 'strasbourg')",H
 Premier League,2026-08-21,Arsenal,Coventry,3,0,"('premier league', '2026-08-21', 'arsenal', 'coventry')",H
+Super Lig,2026-08-21,Erzurum BB,Galatasaray,0,4,"('super lig', '2026-08-21', 'erzurum bb', 'galatasaray')",A
+Belgian Pro League,2026-08-22,Antwerp,Genk,4,4,"('belgian pro league', '2026-08-22', 'antwerp', 'genk')",D
+Belgian Pro League,2026-08-22,Charleroi,Mechelen,2,0,"('belgian pro league', '2026-08-22', 'charleroi', 'mechelen')",H
+Belgian Pro League,2026-08-22,Waregem,Waasland-Beveren,4,0,"('belgian pro league', '2026-08-22', 'waregem', 'waasland-beveren')",H
+EFL Championship,2026-08-22,Birmingham,Bristol City,2,2,"('efl championship', '2026-08-22', 'birmingham', 'bristol city')",D
+EFL Championship,2026-08-22,Blackburn,Middlesbrough,2,1,"('efl championship', '2026-08-22', 'blackburn', 'middlesbrough')",H
+EFL Championship,2026-08-22,Derby,Cardiff,2,2,"('efl championship', '2026-08-22', 'derby', 'cardiff')",D
+EFL Championship,2026-08-22,Lincoln City,Portsmouth,1,3,"('efl championship', '2026-08-22', 'lincoln city', 'portsmouth')",A
+EFL Championship,2026-08-22,Millwall,Norwich,3,0,"('efl championship', '2026-08-22', 'millwall', 'norwich')",H
+EFL Championship,2026-08-22,Preston,Wolves,1,3,"('efl championship', '2026-08-22', 'preston', 'wolves')",A
+EFL Championship,2026-08-22,QPR,Bolton,0,0,"('efl championship', '2026-08-22', 'qpr', 'bolton')",D
+EFL Championship,2026-08-22,Southampton,Stoke,3,1,"('efl championship', '2026-08-22', 'southampton', 'stoke')",H
+EFL Championship,2026-08-22,Swansea,Sheffield United,0,0,"('efl championship', '2026-08-22', 'swansea', 'sheffield united')",D
+EFL Championship,2026-08-22,West Ham,Charlton,1,2,"('efl championship', '2026-08-22', 'west ham', 'charlton')",A
+EFL Championship,2026-08-22,Wrexham,Watford,1,1,"('efl championship', '2026-08-22', 'wrexham', 'watford')",D
+Eredivisie,2026-08-22,For Sittard,AZ Alkmaar,0,2,"('eredivisie', '2026-08-22', 'for sittard', 'az alkmaar')",A
+Eredivisie,2026-08-22,Heerenveen,Zwolle,0,2,"('eredivisie', '2026-08-22', 'heerenveen', 'zwolle')",A
+Eredivisie,2026-08-22,Sparta Rotterdam,Utrecht,3,3,"('eredivisie', '2026-08-22', 'sparta rotterdam', 'utrecht')",D
 La Liga,2026-08-22,Ath Bilbao,Sevilla,1,3,"('la liga', '2026-08-22', 'ath bilbao', 'sevilla')",A
 La Liga,2026-08-22,Espanol,Real Madrid,1,2,"('la liga', '2026-08-22', 'espanol', 'real madrid')",A
 La Liga,2026-08-22,Valencia,Celta,0,0,"('la liga', '2026-08-22', 'valencia', 'celta')",D
+Ligue 1,2026-08-22,ESTAC Troyes,Paris FC,0,0,"('ligue 1', '2026-08-22', 'estac troyes', 'paris fc')",D
 Ligue 1,2026-08-22,Le Mans FC,Brest,2,2,"('ligue 1', '2026-08-22', 'le mans fc', 'brest')",D
 Ligue 1,2026-08-22,Lens,Auxerre,5,2,"('ligue 1', '2026-08-22', 'lens', 'auxerre')",H
 Ligue 1,2026-08-22,Nice,Lorient,0,0,"('ligue 1', '2026-08-22', 'nice', 'lorient')",D
@@ -28915,10 +29021,23 @@ Premier League,2026-08-22,Everton,Crystal Palace,2,0,"('premier league', '2026-0
 Premier League,2026-08-22,Hull,Man United,2,0,"('premier league', '2026-08-22', 'hull', 'man united')",H
 Premier League,2026-08-22,Ipswich,Sunderland,2,1,"('premier league', '2026-08-22', 'ipswich', 'sunderland')",H
 Premier League,2026-08-22,Nott'm Forest,Leeds,0,1,"('premier league', '2026-08-22', ""nott'm forest"", 'leeds')",A
+Primeira Liga,2026-08-22,Estoril,Rio Ave,0,2,"('primeira liga', '2026-08-22', 'estoril', 'rio ave')",A
+Primeira Liga,2026-08-22,Maritimo,Academica,2,2,"('primeira liga', '2026-08-22', 'maritimo', 'academica')",D
+Primeira Liga,2026-08-22,Sp Lisbon,Alverca,3,1,"('primeira liga', '2026-08-22', 'sp lisbon', 'alverca')",H
+Scottish Premiership,2026-08-22,Dundee United,Dundee,0,2,"('scottish premiership', '2026-08-22', 'dundee united', 'dundee')",A
 Serie A,2026-08-22,Genoa,Napoli,0,2,"('serie a', '2026-08-22', 'genoa', 'napoli')",A
 Serie A,2026-08-22,Inter,Monza,4,1,"('serie a', '2026-08-22', 'inter', 'monza')",H
 Serie A,2026-08-22,Parma,Cagliari,0,1,"('serie a', '2026-08-22', 'parma', 'cagliari')",A
 Serie A,2026-08-22,Udinese,Como,1,1,"('serie a', '2026-08-22', 'udinese', 'como')",D
+Super Lig,2026-08-22,Fenerbahce,Konyaspor,4,2,"('super lig', '2026-08-22', 'fenerbahce', 'konyaspor')",H
+Super Lig,2026-08-22,Rizespor,Samsunspor,0,2,"('super lig', '2026-08-22', 'rizespor', 'samsunspor')",A
+Super Lig,2026-08-22,Çorum,Kasimpasa,0,1,"('super lig', '2026-08-22', 'çorum', 'kasimpasa')",A
+Belgian Pro League,2026-08-23,Club Brugge,Cercle Brugge,1,0,"('belgian pro league', '2026-08-23', 'club brugge', 'cercle brugge')",H
+Belgian Pro League,2026-08-23,Lommel SK,Westerlo,4,0,"('belgian pro league', '2026-08-23', 'lommel sk', 'westerlo')",H
+EFL Championship,2026-08-23,West Brom,Burnley,3,1,"('efl championship', '2026-08-23', 'west brom', 'burnley')",H
+Eredivisie,2026-08-23,Cambuur,Feyenoord,2,5,"('eredivisie', '2026-08-23', 'cambuur', 'feyenoord')",A
+Eredivisie,2026-08-23,Go Ahead Eagles,Den Haag,3,1,"('eredivisie', '2026-08-23', 'go ahead eagles', 'den haag')",H
+Eredivisie,2026-08-23,PSV Eindhoven,Groningen,5,1,"('eredivisie', '2026-08-23', 'psv eindhoven', 'groningen')",H
 La Liga,2026-08-23,Ath Madrid,Villarreal,2,2,"('la liga', '2026-08-23', 'ath madrid', 'villarreal')",D
 La Liga,2026-08-23,Elche,Barcelona,0,5,"('la liga', '2026-08-23', 'elche', 'barcelona')",A
 La Liga,2026-08-23,Getafe,Santander,1,0,"('la liga', '2026-08-23', 'getafe', 'santander')",H
@@ -28928,49 +29047,100 @@ Ligue 1,2026-08-23,Rennes,Paris SG,2,2,"('ligue 1', '2026-08-23', 'rennes', 'par
 Premier League,2026-08-23,Brighton,Aston Villa,4,0,"('premier league', '2026-08-23', 'brighton', 'aston villa')",H
 Premier League,2026-08-23,Man City,Bournemouth,2,1,"('premier league', '2026-08-23', 'man city', 'bournemouth')",H
 Premier League,2026-08-23,Newcastle,Liverpool,2,2,"('premier league', '2026-08-23', 'newcastle', 'liverpool')",D
+Primeira Liga,2026-08-23,Guimaraes,Nacional,1,0,"('primeira liga', '2026-08-23', 'guimaraes', 'nacional')",H
+Primeira Liga,2026-08-23,Porto,Arouca,2,0,"('primeira liga', '2026-08-23', 'porto', 'arouca')",H
+Primeira Liga,2026-08-23,Santa Clara,Famalicao,1,0,"('primeira liga', '2026-08-23', 'santa clara', 'famalicao')",H
 Serie A,2026-08-23,Atalanta,Sassuolo,2,1,"('serie a', '2026-08-23', 'atalanta', 'sassuolo')",H
 Serie A,2026-08-23,Frosinone,Juventus,0,1,"('serie a', '2026-08-23', 'frosinone', 'juventus')",A
 Serie A,2026-08-23,Torino,Milan,1,2,"('serie a', '2026-08-23', 'torino', 'milan')",A
 Serie A,2026-08-23,Venezia,Lecce,0,2,"('serie a', '2026-08-23', 'venezia', 'lecce')",A
+Super Lig,2026-08-23,Alanyaspor,Besiktas,1,0,"('super lig', '2026-08-23', 'alanyaspor', 'besiktas')",H
+Super Lig,2026-08-23,Eyupspor,Gaziantep,0,1,"('super lig', '2026-08-23', 'eyupspor', 'gaziantep')",A
+Super Lig,2026-08-23,Goztep,Genclerbirligi,0,1,"('super lig', '2026-08-23', 'goztep', 'genclerbirligi')",A
+Super Lig,2026-08-23,Trabzonspor,Buyuksehyr,2,1,"('super lig', '2026-08-23', 'trabzonspor', 'buyuksehyr')",H
 La Liga,2026-08-24,Malaga,La Coruna,1,1,"('la liga', '2026-08-24', 'malaga', 'la coruna')",D
 La Liga,2026-08-24,Osasuna,Levante,0,0,"('la liga', '2026-08-24', 'osasuna', 'levante')",D
 Premier League,2026-08-24,Fulham,Chelsea,2,3,"('premier league', '2026-08-24', 'fulham', 'chelsea')",A
+Primeira Liga,2026-08-24,Gil Vicente,Casa Pia,2,0,"('primeira liga', '2026-08-24', 'gil vicente', 'casa pia')",H
 Serie A,2026-08-24,Bologna,Lazio,0,1,"('serie a', '2026-08-24', 'bologna', 'lazio')",A
 Serie A,2026-08-24,Roma,Fiorentina,4,0,"('serie a', '2026-08-24', 'roma', 'fiorentina')",H
+Super Lig,2026-08-24,Kocaelispor,Amedspor,2,0,"('super lig', '2026-08-24', 'kocaelispor', 'amedspor')",H
 La Liga,2026-08-25,Valencia,Betis,0,1,"('la liga', '2026-08-25', 'valencia', 'betis')",A
 La Liga,2026-08-26,Real Madrid,Sociedad,4,1,"('la liga', '2026-08-26', 'real madrid', 'sociedad')",H
 La Liga,2026-08-27,Barcelona,Ath Bilbao,2,0,"('la liga', '2026-08-27', 'barcelona', 'ath bilbao')",H
 La Liga,2026-08-27,Celta,Osasuna,1,2,"('la liga', '2026-08-27', 'celta', 'osasuna')",A
+Belgian Pro League,2026-08-28,Genk,Waasland-Beveren,4,0,"('belgian pro league', '2026-08-28', 'genk', 'waasland-beveren')",H
 Bundesliga,2026-08-28,Bayern Munich,Stuttgart,5,1,"('bundesliga', '2026-08-28', 'bayern munich', 'stuttgart')",H
+EFL Championship,2026-08-28,Wrexham,Birmingham,1,2,"('efl championship', '2026-08-28', 'wrexham', 'birmingham')",A
+Eredivisie,2026-08-28,Groningen,For Sittard,2,3,"('eredivisie', '2026-08-28', 'groningen', 'for sittard')",A
 La Liga,2026-08-28,Alaves,Villarreal,1,0,"('la liga', '2026-08-28', 'alaves', 'villarreal')",H
 La Liga,2026-08-28,Santander,Elche,3,2,"('la liga', '2026-08-28', 'santander', 'elche')",H
 Ligue 1,2026-08-28,Lille,Paris SG,2,2,"('ligue 1', '2026-08-28', 'lille', 'paris sg')",D
 Premier League,2026-08-28,Crystal Palace,Man City,1,4,"('premier league', '2026-08-28', 'crystal palace', 'man city')",A
+Primeira Liga,2026-08-28,Rio Ave,Sp Lisbon,0,4,"('primeira liga', '2026-08-28', 'rio ave', 'sp lisbon')",A
 Serie A,2026-08-28,Milan,Venezia,2,0,"('serie a', '2026-08-28', 'milan', 'venezia')",H
+Super Lig,2026-08-28,Genclerbirligi,Erzurum BB,1,1,"('super lig', '2026-08-28', 'genclerbirligi', 'erzurum bb')",D
+Belgian Pro League,2026-08-29,Cercle Brugge,Lommel SK,0,1,"('belgian pro league', '2026-08-29', 'cercle brugge', 'lommel sk')",A
+Belgian Pro League,2026-08-29,Kortrijk,Charleroi,1,3,"('belgian pro league', '2026-08-29', 'kortrijk', 'charleroi')",A
+Belgian Pro League,2026-08-29,Oud-Heverlee Leuven,Standard,1,2,"('belgian pro league', '2026-08-29', 'oud-heverlee leuven', 'standard')",A
+Belgian Pro League,2026-08-29,RAAL La Louviere,Mechelen,2,2,"('belgian pro league', '2026-08-29', 'raal la louviere', 'mechelen')",D
 Bundesliga,2026-08-29,Dortmund,Hamburg,2,0,"('bundesliga', '2026-08-29', 'dortmund', 'hamburg')",H
 Bundesliga,2026-08-29,FC Koln,Hoffenheim,3,2,"('bundesliga', '2026-08-29', 'fc koln', 'hoffenheim')",H
 Bundesliga,2026-08-29,Mainz,Paderborn,0,0,"('bundesliga', '2026-08-29', 'mainz', 'paderborn')",D
 Bundesliga,2026-08-29,RB Leipzig,M'gladbach,3,0,"('bundesliga', '2026-08-29', 'rb leipzig', ""m'gladbach"")",H
 Bundesliga,2026-08-29,SV 07 Elversberg,Leverkusen,3,2,"('bundesliga', '2026-08-29', 'sv 07 elversberg', 'leverkusen')",H
 Bundesliga,2026-08-29,Union Berlin,Ein Frankfurt,3,3,"('bundesliga', '2026-08-29', 'union berlin', 'ein frankfurt')",D
+EFL Championship,2026-08-29,Blackburn,QPR,1,2,"('efl championship', '2026-08-29', 'blackburn', 'qpr')",A
+EFL Championship,2026-08-29,Bolton,Lincoln City,0,1,"('efl championship', '2026-08-29', 'bolton', 'lincoln city')",A
+EFL Championship,2026-08-29,Bristol City,Portsmouth,2,1,"('efl championship', '2026-08-29', 'bristol city', 'portsmouth')",H
+EFL Championship,2026-08-29,Cardiff,Sheffield United,2,2,"('efl championship', '2026-08-29', 'cardiff', 'sheffield united')",D
+EFL Championship,2026-08-29,Charlton,Preston,1,0,"('efl championship', '2026-08-29', 'charlton', 'preston')",H
+EFL Championship,2026-08-29,Derby,Swansea,0,3,"('efl championship', '2026-08-29', 'derby', 'swansea')",A
+EFL Championship,2026-08-29,Middlesbrough,West Brom,3,1,"('efl championship', '2026-08-29', 'middlesbrough', 'west brom')",H
+EFL Championship,2026-08-29,Norwich,Burnley,4,1,"('efl championship', '2026-08-29', 'norwich', 'burnley')",H
+EFL Championship,2026-08-29,Southampton,Millwall,5,1,"('efl championship', '2026-08-29', 'southampton', 'millwall')",H
+EFL Championship,2026-08-29,Watford,West Ham,1,1,"('efl championship', '2026-08-29', 'watford', 'west ham')",D
+EFL Championship,2026-08-29,Wolves,Stoke,4,1,"('efl championship', '2026-08-29', 'wolves', 'stoke')",H
+Eredivisie,2026-08-29,AZ Alkmaar,Go Ahead Eagles,5,2,"('eredivisie', '2026-08-29', 'az alkmaar', 'go ahead eagles')",H
+Eredivisie,2026-08-29,Excelsior,Sparta Rotterdam,2,1,"('eredivisie', '2026-08-29', 'excelsior', 'sparta rotterdam')",H
+Eredivisie,2026-08-29,Zwolle,Nijmegen,1,3,"('eredivisie', '2026-08-29', 'zwolle', 'nijmegen')",A
 La Liga,2026-08-29,Levante,Betis,5,2,"('la liga', '2026-08-29', 'levante', 'betis')",H
 La Liga,2026-08-29,Sevilla,Ath Madrid,1,3,"('la liga', '2026-08-29', 'sevilla', 'ath madrid')",A
 La Liga,2026-08-29,Sociedad,Espanol,2,1,"('la liga', '2026-08-29', 'sociedad', 'espanol')",H
 Ligue 1,2026-08-29,Auxerre,Angers,1,3,"('ligue 1', '2026-08-29', 'auxerre', 'angers')",A
 Ligue 1,2026-08-29,Brest,Toulouse,2,2,"('ligue 1', '2026-08-29', 'brest', 'toulouse')",D
 Ligue 1,2026-08-29,Lorient,Troyes,1,2,"('ligue 1', '2026-08-29', 'lorient', 'troyes')",A
+Ligue 1,2026-08-29,Lorient,ESTAC Troyes,1,2,"('ligue 1', '2026-08-29', 'lorient', 'estac troyes')",A
 Ligue 1,2026-08-29,Lyon,Le Havre,1,1,"('ligue 1', '2026-08-29', 'lyon', 'le havre')",D
 Ligue 1,2026-08-29,Strasbourg,Lens,2,1,"('ligue 1', '2026-08-29', 'strasbourg', 'lens')",H
 Premier League,2026-08-29,Bournemouth,Everton,1,1,"('premier league', '2026-08-29', 'bournemouth', 'everton')",D
 Premier League,2026-08-29,Coventry,Hull,0,1,"('premier league', '2026-08-29', 'coventry', 'hull')",A
 Premier League,2026-08-29,Liverpool,Nott'm Forest,2,2,"('premier league', '2026-08-29', 'liverpool', ""nott'm forest"")",D
 Premier League,2026-08-29,Tottenham,Newcastle,0,2,"('premier league', '2026-08-29', 'tottenham', 'newcastle')",A
+Primeira Liga,2026-08-29,Academica,Porto,0,3,"('primeira liga', '2026-08-29', 'academica', 'porto')",A
+Primeira Liga,2026-08-29,Alverca,Santa Clara,1,1,"('primeira liga', '2026-08-29', 'alverca', 'santa clara')",D
+Primeira Liga,2026-08-29,Arouca,Maritimo,2,1,"('primeira liga', '2026-08-29', 'arouca', 'maritimo')",H
+Scottish Premiership,2026-08-29,Celtic,Falkirk,2,1,"('scottish premiership', '2026-08-29', 'celtic', 'falkirk')",H
+Scottish Premiership,2026-08-29,Hearts,St Johnstone,2,1,"('scottish premiership', '2026-08-29', 'hearts', 'st johnstone')",H
+Scottish Premiership,2026-08-29,Kilmarnock,Dundee United,0,4,"('scottish premiership', '2026-08-29', 'kilmarnock', 'dundee united')",A
 Serie A,2026-08-29,Fiorentina,Frosinone,0,3,"('serie a', '2026-08-29', 'fiorentina', 'frosinone')",A
 Serie A,2026-08-29,Juventus,Parma,2,0,"('serie a', '2026-08-29', 'juventus', 'parma')",H
 Serie A,2026-08-29,Monza,Udinese,2,3,"('serie a', '2026-08-29', 'monza', 'udinese')",A
 Serie A,2026-08-29,Sassuolo,Torino,2,1,"('serie a', '2026-08-29', 'sassuolo', 'torino')",H
+Super Lig,2026-08-29,Galatasaray,Goztep,3,2,"('super lig', '2026-08-29', 'galatasaray', 'goztep')",H
+Super Lig,2026-08-29,Gaziantep,Rizespor,1,2,"('super lig', '2026-08-29', 'gaziantep', 'rizespor')",A
+Super Lig,2026-08-29,Konyaspor,Kocaelispor,1,2,"('super lig', '2026-08-29', 'konyaspor', 'kocaelispor')",A
+Belgian Pro League,2026-08-30,Antwerp,St Truiden,1,4,"('belgian pro league', '2026-08-30', 'antwerp', 'st truiden')",A
+Belgian Pro League,2026-08-30,Gent,Club Brugge,2,1,"('belgian pro league', '2026-08-30', 'gent', 'club brugge')",H
+Belgian Pro League,2026-08-30,St. Gilloise,Anderlecht,3,0,"('belgian pro league', '2026-08-30', 'st. gilloise', 'anderlecht')",H
+Belgian Pro League,2026-08-30,Westerlo,Waregem,2,2,"('belgian pro league', '2026-08-30', 'westerlo', 'waregem')",D
 Bundesliga,2026-08-30,Augsburg,Schalke 04,3,0,"('bundesliga', '2026-08-30', 'augsburg', 'schalke 04')",H
 Bundesliga,2026-08-30,Freiburg,Werder Bremen,4,1,"('bundesliga', '2026-08-30', 'freiburg', 'werder bremen')",H
+Eredivisie,2026-08-30,Cambuur,Twente,1,4,"('eredivisie', '2026-08-30', 'cambuur', 'twente')",A
+Eredivisie,2026-08-30,Feyenoord,Den Haag,2,2,"('eredivisie', '2026-08-30', 'feyenoord', 'den haag')",D
+Eredivisie,2026-08-30,Telstar,Ajax,0,4,"('eredivisie', '2026-08-30', 'telstar', 'ajax')",A
+Eredivisie,2026-08-30,Utrecht,PSV Eindhoven,1,6,"('eredivisie', '2026-08-30', 'utrecht', 'psv eindhoven')",A
+Eredivisie,2026-08-30,Willem II,Heerenveen,2,2,"('eredivisie', '2026-08-30', 'willem ii', 'heerenveen')",D
 La Liga,2026-08-30,Celta,Ath Bilbao,0,2,"('la liga', '2026-08-30', 'celta', 'ath bilbao')",A
 La Liga,2026-08-30,La Coruna,Valencia,3,1,"('la liga', '2026-08-30', 'la coruna', 'valencia')",H
 La Liga,2026-08-30,Real Madrid,Malaga,4,0,"('la liga', '2026-08-30', 'real madrid', 'malaga')",H
@@ -28981,28 +29151,84 @@ Premier League,2026-08-30,Chelsea,Brighton,4,3,"('premier league', '2026-08-30',
 Premier League,2026-08-30,Leeds,Brentford,1,1,"('premier league', '2026-08-30', 'leeds', 'brentford')",D
 Premier League,2026-08-30,Man United,Ipswich,5,2,"('premier league', '2026-08-30', 'man united', 'ipswich')",H
 Premier League,2026-08-30,Sunderland,Fulham,1,0,"('premier league', '2026-08-30', 'sunderland', 'fulham')",H
+Primeira Liga,2026-08-30,Casa Pia,Moreirense,0,1,"('primeira liga', '2026-08-30', 'casa pia', 'moreirense')",A
+Primeira Liga,2026-08-30,Famalicao,Gil Vicente,0,0,"('primeira liga', '2026-08-30', 'famalicao', 'gil vicente')",D
+Primeira Liga,2026-08-30,Nacional,Estrela,2,3,"('primeira liga', '2026-08-30', 'nacional', 'estrela')",A
+Scottish Premiership,2026-08-30,Aberdeen,Rangers,0,1,"('scottish premiership', '2026-08-30', 'aberdeen', 'rangers')",A
+Scottish Premiership,2026-08-30,Dundee,Hibernian,1,2,"('scottish premiership', '2026-08-30', 'dundee', 'hibernian')",A
+Scottish Premiership,2026-08-30,St Mirren,Motherwell,3,3,"('scottish premiership', '2026-08-30', 'st mirren', 'motherwell')",D
 Serie A,2026-08-30,Cagliari,Inter,0,1,"('serie a', '2026-08-30', 'cagliari', 'inter')",A
 Serie A,2026-08-30,Lazio,Genoa,1,0,"('serie a', '2026-08-30', 'lazio', 'genoa')",H
 Serie A,2026-08-30,Napoli,Como,1,2,"('serie a', '2026-08-30', 'napoli', 'como')",A
+Super Lig,2026-08-30,Buyuksehyr,Kasimpasa,1,1,"('super lig', '2026-08-30', 'buyuksehyr', 'kasimpasa')",D
+Super Lig,2026-08-30,Eyupspor,Alanyaspor,2,1,"('super lig', '2026-08-30', 'eyupspor', 'alanyaspor')",H
+Super Lig,2026-08-30,Samsunspor,Fenerbahce,0,2,"('super lig', '2026-08-30', 'samsunspor', 'fenerbahce')",A
 La Liga,2026-08-31,Barcelona,Vallecano,5,2,"('la liga', '2026-08-31', 'barcelona', 'vallecano')",H
 La Liga,2026-08-31,Osasuna,Getafe,1,0,"('la liga', '2026-08-31', 'osasuna', 'getafe')",H
 Premier League,2026-08-31,Aston Villa,Arsenal,0,1,"('premier league', '2026-08-31', 'aston villa', 'arsenal')",A
+Primeira Liga,2026-08-31,Benfica,Estoril,2,1,"('primeira liga', '2026-08-31', 'benfica', 'estoril')",H
+Primeira Liga,2026-08-31,Sp Braga,Guimaraes,1,0,"('primeira liga', '2026-08-31', 'sp braga', 'guimaraes')",H
 Serie A,2026-08-31,Atalanta,Bologna,1,0,"('serie a', '2026-08-31', 'atalanta', 'bologna')",H
 Serie A,2026-08-31,Lecce,Roma,0,4,"('serie a', '2026-08-31', 'lecce', 'roma')",A
+Super Lig,2026-08-31,Amedspor,Trabzonspor,2,1,"('super lig', '2026-08-31', 'amedspor', 'trabzonspor')",H
+Super Lig,2026-08-31,Besiktas,Çorum,6,2,"('super lig', '2026-08-31', 'besiktas', 'çorum')",H
+EFL Championship,2026-09-01,Birmingham,Southampton,1,1,"('efl championship', '2026-09-01', 'birmingham', 'southampton')",D
+EFL Championship,2026-09-01,Lincoln City,Blackburn,0,0,"('efl championship', '2026-09-01', 'lincoln city', 'blackburn')",D
+EFL Championship,2026-09-01,Portsmouth,Derby,0,2,"('efl championship', '2026-09-01', 'portsmouth', 'derby')",A
+EFL Championship,2026-09-01,Preston,Bristol City,1,3,"('efl championship', '2026-09-01', 'preston', 'bristol city')",A
+EFL Championship,2026-09-01,Sheffield United,Bolton,3,2,"('efl championship', '2026-09-01', 'sheffield united', 'bolton')",H
+EFL Championship,2026-09-01,Stoke,Norwich,1,0,"('efl championship', '2026-09-01', 'stoke', 'norwich')",H
+EFL Championship,2026-09-01,Swansea,Watford,2,0,"('efl championship', '2026-09-01', 'swansea', 'watford')",H
+EFL Championship,2026-09-01,West Ham,Wolves,4,2,"('efl championship', '2026-09-01', 'west ham', 'wolves')",H
+Belgian Pro League,2026-09-02,St Truiden,St. Gilloise,0,3,"('belgian pro league', '2026-09-02', 'st truiden', 'st. gilloise')",A
+EFL Championship,2026-09-02,Burnley,Middlesbrough,1,1,"('efl championship', '2026-09-02', 'burnley', 'middlesbrough')",D
+EFL Championship,2026-09-02,Millwall,Wrexham,0,3,"('efl championship', '2026-09-02', 'millwall', 'wrexham')",A
+EFL Championship,2026-09-02,QPR,Cardiff,2,1,"('efl championship', '2026-09-02', 'qpr', 'cardiff')",H
+EFL Championship,2026-09-02,West Brom,Charlton,1,1,"('efl championship', '2026-09-02', 'west brom', 'charlton')",D
+Scottish Premiership,2026-09-02,Celtic,Aberdeen,3,0,"('scottish premiership', '2026-09-02', 'celtic', 'aberdeen')",H
+Scottish Premiership,2026-09-02,Dundee,St Johnstone,1,1,"('scottish premiership', '2026-09-02', 'dundee', 'st johnstone')",D
+Scottish Premiership,2026-09-02,Falkirk,Rangers,1,2,"('scottish premiership', '2026-09-02', 'falkirk', 'rangers')",A
+Scottish Premiership,2026-09-02,Kilmarnock,St Mirren,0,1,"('scottish premiership', '2026-09-02', 'kilmarnock', 'st mirren')",A
+Scottish Premiership,2026-09-02,Motherwell,Dundee United,3,0,"('scottish premiership', '2026-09-02', 'motherwell', 'dundee united')",H
+Belgian Pro League,2026-09-03,Anderlecht,Kortrijk,1,0,"('belgian pro league', '2026-09-03', 'anderlecht', 'kortrijk')",H
+Belgian Pro League,2026-09-03,Gent,Oud-Heverlee Leuven,1,0,"('belgian pro league', '2026-09-03', 'gent', 'oud-heverlee leuven')",H
 La Liga,2026-09-03,Sociedad,Celta,0,0,"('la liga', '2026-09-03', 'sociedad', 'celta')",D
 Ligue 1,2026-09-03,Toulouse,Lille,0,1,"('ligue 1', '2026-09-03', 'toulouse', 'lille')",A
+Scottish Premiership,2026-09-03,Hibernian,Hearts,1,3,"('scottish premiership', '2026-09-03', 'hibernian', 'hearts')",A
+Belgian Pro League,2026-09-04,Lommel SK,Club Brugge,0,1,"('belgian pro league', '2026-09-04', 'lommel sk', 'club brugge')",A
 Bundesliga,2026-09-04,Stuttgart,FC Koln,4,1,"('bundesliga', '2026-09-04', 'stuttgart', 'fc koln')",H
+Eredivisie,2026-09-04,Sparta Rotterdam,Zwolle,2,2,"('eredivisie', '2026-09-04', 'sparta rotterdam', 'zwolle')",D
 La Liga,2026-09-04,Betis,Real Madrid,1,0,"('la liga', '2026-09-04', 'betis', 'real madrid')",H
 Ligue 1,2026-09-04,Lyon,Auxerre,3,1,"('ligue 1', '2026-09-04', 'lyon', 'auxerre')",H
 Ligue 1,2026-09-04,Paris SG,Monaco,1,2,"('ligue 1', '2026-09-04', 'paris sg', 'monaco')",A
 Premier League,2026-09-04,Ipswich,Liverpool,0,2,"('premier league', '2026-09-04', 'ipswich', 'liverpool')",A
+Primeira Liga,2026-09-04,Porto,Moreirense,2,1,"('primeira liga', '2026-09-04', 'porto', 'moreirense')",H
 Serie A,2026-09-04,Genoa,Como,1,4,"('serie a', '2026-09-04', 'genoa', 'como')",A
+Super Lig,2026-09-04,Buyuksehyr,Galatasaray,2,3,"('super lig', '2026-09-04', 'buyuksehyr', 'galatasaray')",A
+Belgian Pro League,2026-09-05,Charleroi,St. Gilloise,2,3,"('belgian pro league', '2026-09-05', 'charleroi', 'st. gilloise')",A
+Belgian Pro League,2026-09-05,Mechelen,Westerlo,0,4,"('belgian pro league', '2026-09-05', 'mechelen', 'westerlo')",A
+Belgian Pro League,2026-09-05,St Truiden,RAAL La Louviere,4,0,"('belgian pro league', '2026-09-05', 'st truiden', 'raal la louviere')",H
+Belgian Pro League,2026-09-05,Standard,Antwerp,1,0,"('belgian pro league', '2026-09-05', 'standard', 'antwerp')",H
 Bundesliga,2026-09-05,Hoffenheim,Dortmund,2,3,"('bundesliga', '2026-09-05', 'hoffenheim', 'dortmund')",A
 Bundesliga,2026-09-05,Leverkusen,Union Berlin,4,0,"('bundesliga', '2026-09-05', 'leverkusen', 'union berlin')",H
 Bundesliga,2026-09-05,M'gladbach,SV 07 Elversberg,3,4,"('bundesliga', '2026-09-05', ""m'gladbach"", 'sv 07 elversberg')",A
 Bundesliga,2026-09-05,Paderborn,Freiburg,0,1,"('bundesliga', '2026-09-05', 'paderborn', 'freiburg')",A
 Bundesliga,2026-09-05,Schalke 04,Bayern Munich,0,0,"('bundesliga', '2026-09-05', 'schalke 04', 'bayern munich')",D
 Bundesliga,2026-09-05,Werder Bremen,RB Leipzig,3,1,"('bundesliga', '2026-09-05', 'werder bremen', 'rb leipzig')",H
+EFL Championship,2026-09-05,Burnley,Bristol City,1,2,"('efl championship', '2026-09-05', 'burnley', 'bristol city')",A
+EFL Championship,2026-09-05,Lincoln City,Southampton,1,1,"('efl championship', '2026-09-05', 'lincoln city', 'southampton')",D
+EFL Championship,2026-09-05,Millwall,Bolton,4,0,"('efl championship', '2026-09-05', 'millwall', 'bolton')",H
+EFL Championship,2026-09-05,Portsmouth,Cardiff,2,0,"('efl championship', '2026-09-05', 'portsmouth', 'cardiff')",H
+EFL Championship,2026-09-05,Preston,Blackburn,2,1,"('efl championship', '2026-09-05', 'preston', 'blackburn')",H
+EFL Championship,2026-09-05,QPR,Middlesbrough,0,1,"('efl championship', '2026-09-05', 'qpr', 'middlesbrough')",A
+EFL Championship,2026-09-05,Sheffield United,Norwich,1,3,"('efl championship', '2026-09-05', 'sheffield united', 'norwich')",A
+EFL Championship,2026-09-05,Stoke,Charlton,4,0,"('efl championship', '2026-09-05', 'stoke', 'charlton')",H
+EFL Championship,2026-09-05,Swansea,Wrexham,0,0,"('efl championship', '2026-09-05', 'swansea', 'wrexham')",D
+EFL Championship,2026-09-05,West Brom,Watford,1,0,"('efl championship', '2026-09-05', 'west brom', 'watford')",H
+EFL Championship,2026-09-05,West Ham,Derby,3,0,"('efl championship', '2026-09-05', 'west ham', 'derby')",H
+Eredivisie,2026-09-05,Ajax,PSV Eindhoven,1,3,"('eredivisie', '2026-09-05', 'ajax', 'psv eindhoven')",A
+Eredivisie,2026-09-05,Nijmegen,Feyenoord,1,3,"('eredivisie', '2026-09-05', 'nijmegen', 'feyenoord')",A
+Eredivisie,2026-09-05,Willem II,Excelsior,0,3,"('eredivisie', '2026-09-05', 'willem ii', 'excelsior')",A
 La Liga,2026-09-05,Ath Bilbao,Ath Madrid,3,0,"('la liga', '2026-09-05', 'ath bilbao', 'ath madrid')",H
 La Liga,2026-09-05,Vallecano,Santander,3,2,"('la liga', '2026-09-05', 'vallecano', 'santander')",H
 La Liga,2026-09-05,Villarreal,La Coruna,2,3,"('la liga', '2026-09-05', 'villarreal', 'la coruna')",A
@@ -29016,38 +29242,126 @@ Premier League,2026-09-05,Hull,Aston Villa,0,0,"('premier league', '2026-09-05',
 Premier League,2026-09-05,Man City,Coventry,1,0,"('premier league', '2026-09-05', 'man city', 'coventry')",H
 Premier League,2026-09-05,Newcastle,Bournemouth,2,2,"('premier league', '2026-09-05', 'newcastle', 'bournemouth')",D
 Premier League,2026-09-05,Nott'm Forest,Tottenham,0,0,"('premier league', '2026-09-05', ""nott'm forest"", 'tottenham')",D
+Primeira Liga,2026-09-05,Alverca,Sp Braga,1,2,"('primeira liga', '2026-09-05', 'alverca', 'sp braga')",A
+Primeira Liga,2026-09-05,Estrela,Famalicao,2,2,"('primeira liga', '2026-09-05', 'estrela', 'famalicao')",D
+Primeira Liga,2026-09-05,Maritimo,Benfica,0,3,"('primeira liga', '2026-09-05', 'maritimo', 'benfica')",A
+Primeira Liga,2026-09-05,Sp Lisbon,Nacional,2,0,"('primeira liga', '2026-09-05', 'sp lisbon', 'nacional')",H
+Scottish Premiership,2026-09-05,Aberdeen,Kilmarnock,0,0,"('scottish premiership', '2026-09-05', 'aberdeen', 'kilmarnock')",D
+Scottish Premiership,2026-09-05,Dundee United,Falkirk,1,1,"('scottish premiership', '2026-09-05', 'dundee united', 'falkirk')",D
+Scottish Premiership,2026-09-05,Rangers,Motherwell,1,0,"('scottish premiership', '2026-09-05', 'rangers', 'motherwell')",H
+Scottish Premiership,2026-09-05,St Mirren,Celtic,1,2,"('scottish premiership', '2026-09-05', 'st mirren', 'celtic')",A
 Serie A,2026-09-05,Fiorentina,Torino,1,2,"('serie a', '2026-09-05', 'fiorentina', 'torino')",A
 Serie A,2026-09-05,Inter,Napoli,3,2,"('serie a', '2026-09-05', 'inter', 'napoli')",H
 Serie A,2026-09-05,Roma,Atalanta,2,1,"('serie a', '2026-09-05', 'roma', 'atalanta')",H
+Super Lig,2026-09-05,Erzurum BB,Konyaspor,1,0,"('super lig', '2026-09-05', 'erzurum bb', 'konyaspor')",H
+Super Lig,2026-09-05,Fenerbahce,Besiktas,1,2,"('super lig', '2026-09-05', 'fenerbahce', 'besiktas')",A
+Belgian Pro League,2026-09-06,Anderlecht,Genk,0,0,"('belgian pro league', '2026-09-06', 'anderlecht', 'genk')",D
+Belgian Pro League,2026-09-06,Cercle Brugge,Gent,0,3,"('belgian pro league', '2026-09-06', 'cercle brugge', 'gent')",A
+Belgian Pro League,2026-09-06,Kortrijk,Waregem,0,2,"('belgian pro league', '2026-09-06', 'kortrijk', 'waregem')",A
+Belgian Pro League,2026-09-06,Waasland-Beveren,Oud-Heverlee Leuven,3,0,"('belgian pro league', '2026-09-06', 'waasland-beveren', 'oud-heverlee leuven')",H
 Bundesliga,2026-09-06,Ein Frankfurt,Augsburg,1,4,"('bundesliga', '2026-09-06', 'ein frankfurt', 'augsburg')",A
 Bundesliga,2026-09-06,Hamburg,Mainz,0,5,"('bundesliga', '2026-09-06', 'hamburg', 'mainz')",A
+EFL Championship,2026-09-06,Birmingham,Wolves,2,2,"('efl championship', '2026-09-06', 'birmingham', 'wolves')",D
+Eredivisie,2026-09-06,Den Haag,For Sittard,2,3,"('eredivisie', '2026-09-06', 'den haag', 'for sittard')",A
+Eredivisie,2026-09-06,Groningen,Twente,2,2,"('eredivisie', '2026-09-06', 'groningen', 'twente')",D
+Eredivisie,2026-09-06,Heerenveen,AZ Alkmaar,2,3,"('eredivisie', '2026-09-06', 'heerenveen', 'az alkmaar')",A
+Eredivisie,2026-09-06,Telstar,Cambuur,2,2,"('eredivisie', '2026-09-06', 'telstar', 'cambuur')",D
 La Liga,2026-09-06,Alaves,Osasuna,5,2,"('la liga', '2026-09-06', 'alaves', 'osasuna')",H
 La Liga,2026-09-06,Espanol,Sevilla,1,1,"('la liga', '2026-09-06', 'espanol', 'sevilla')",D
 La Liga,2026-09-06,Malaga,Levante,0,0,"('la liga', '2026-09-06', 'malaga', 'levante')",D
 La Liga,2026-09-06,Valencia,Barcelona,0,5,"('la liga', '2026-09-06', 'valencia', 'barcelona')",A
 Ligue 1,2026-09-06,Angers,Rennes,1,2,"('ligue 1', '2026-09-06', 'angers', 'rennes')",A
+Ligue 1,2026-09-06,ESTAC Troyes,Strasbourg,2,6,"('ligue 1', '2026-09-06', 'estac troyes', 'strasbourg')",A
 Ligue 1,2026-09-06,Marseille,Paris FC,2,3,"('ligue 1', '2026-09-06', 'marseille', 'paris fc')",A
 Ligue 1,2026-09-06,Troyes,Strasbourg,2,6,"('ligue 1', '2026-09-06', 'troyes', 'strasbourg')",A
 Premier League,2026-09-06,Arsenal,Chelsea,2,1,"('premier league', '2026-09-06', 'arsenal', 'chelsea')",H
 Premier League,2026-09-06,Everton,Man United,2,2,"('premier league', '2026-09-06', 'everton', 'man united')",D
+Primeira Liga,2026-09-06,Gil Vicente,Academica,0,1,"('primeira liga', '2026-09-06', 'gil vicente', 'academica')",A
+Primeira Liga,2026-09-06,Guimaraes,Casa Pia,0,0,"('primeira liga', '2026-09-06', 'guimaraes', 'casa pia')",D
+Primeira Liga,2026-09-06,Santa Clara,Rio Ave,4,0,"('primeira liga', '2026-09-06', 'santa clara', 'rio ave')",H
+Scottish Premiership,2026-09-06,Hearts,Dundee,2,1,"('scottish premiership', '2026-09-06', 'hearts', 'dundee')",H
+Scottish Premiership,2026-09-06,St Johnstone,Hibernian,2,1,"('scottish premiership', '2026-09-06', 'st johnstone', 'hibernian')",H
 Serie A,2026-09-06,Bologna,Sassuolo,2,2,"('serie a', '2026-09-06', 'bologna', 'sassuolo')",D
 Serie A,2026-09-06,Frosinone,Venezia,3,2,"('serie a', '2026-09-06', 'frosinone', 'venezia')",H
 Serie A,2026-09-06,Juventus,Milan,1,1,"('serie a', '2026-09-06', 'juventus', 'milan')",D
 Serie A,2026-09-06,Parma,Monza,1,1,"('serie a', '2026-09-06', 'parma', 'monza')",D
+Super Lig,2026-09-06,Kasimpasa,Amedspor,2,2,"('super lig', '2026-09-06', 'kasimpasa', 'amedspor')",D
+Super Lig,2026-09-06,Kocaelispor,Samsunspor,1,0,"('super lig', '2026-09-06', 'kocaelispor', 'samsunspor')",H
+Super Lig,2026-09-06,Trabzonspor,Genclerbirligi,5,0,"('super lig', '2026-09-06', 'trabzonspor', 'genclerbirligi')",H
+Super Lig,2026-09-06,Çorum,Eyupspor,3,0,"('super lig', '2026-09-06', 'çorum', 'eyupspor')",H
 La Liga,2026-09-07,Elche,Sociedad,2,3,"('la liga', '2026-09-07', 'elche', 'sociedad')",A
 La Liga,2026-09-07,Getafe,Celta,1,1,"('la liga', '2026-09-07', 'getafe', 'celta')",D
+Primeira Liga,2026-09-07,Estoril,Arouca,0,0,"('primeira liga', '2026-09-07', 'estoril', 'arouca')",D
 Serie A,2026-09-07,Cagliari,Lecce,1,0,"('serie a', '2026-09-07', 'cagliari', 'lecce')",H
 Serie A,2026-09-07,Udinese,Lazio,1,2,"('serie a', '2026-09-07', 'udinese', 'lazio')",A
+Super Lig,2026-09-07,Goztep,Gaziantep,2,4,"('super lig', '2026-09-07', 'goztep', 'gaziantep')",A
+Super Lig,2026-09-07,Rizespor,Alanyaspor,0,1,"('super lig', '2026-09-07', 'rizespor', 'alanyaspor')",A
+Champions League,2026-09-08,AEK Athens,LASK,1,0,"('champions league', '2026-09-08', 'aek athens', 'lask')",H
+Champions League,2026-09-08,B. Dortmund,Villarreal,3,2,"('champions league', '2026-09-08', 'b. dortmund', 'villarreal')",H
+Champions League,2026-09-08,Club Brugge,Aston Villa,2,3,"('champions league', '2026-09-08', 'club brugge', 'aston villa')",A
+Champions League,2026-09-08,Lille,Real Betis,2,3,"('champions league', '2026-09-08', 'lille', 'real betis')",A
+Champions League,2026-09-08,Porto,Man City,0,2,"('champions league', '2026-09-08', 'porto', 'man city')",A
+Champions League,2026-09-08,Real Madrid,Inter,2,1,"('champions league', '2026-09-08', 'real madrid', 'inter')",H
+EFL Championship,2026-09-08,Blackburn,Sheffield United,1,2,"('efl championship', '2026-09-08', 'blackburn', 'sheffield united')",A
+EFL Championship,2026-09-08,Bolton,West Ham,2,3,"('efl championship', '2026-09-08', 'bolton', 'west ham')",A
+EFL Championship,2026-09-08,Cardiff,Stoke,1,1,"('efl championship', '2026-09-08', 'cardiff', 'stoke')",D
+EFL Championship,2026-09-08,Southampton,Swansea,3,1,"('efl championship', '2026-09-08', 'southampton', 'swansea')",H
+EFL Championship,2026-09-08,Watford,Preston,2,1,"('efl championship', '2026-09-08', 'watford', 'preston')",H
+EFL Championship,2026-09-08,Wrexham,Burnley,1,1,"('efl championship', '2026-09-08', 'wrexham', 'burnley')",D
+Eredivisie,2026-09-08,Nijmegen,Excelsior,2,2,"('eredivisie', '2026-09-08', 'nijmegen', 'excelsior')",D
+Eredivisie,2026-09-08,Utrecht,Go Ahead Eagles,3,3,"('eredivisie', '2026-09-08', 'utrecht', 'go ahead eagles')",D
+Champions League,2026-09-09,Barcelona,Feyenoord,5,1,"('champions league', '2026-09-09', 'barcelona', 'feyenoord')",H
+Champions League,2026-09-09,Liverpool,Atleti,2,1,"('champions league', '2026-09-09', 'liverpool', 'atleti')",H
+Champions League,2026-09-09,Napoli,Arsenal,0,1,"('champions league', '2026-09-09', 'napoli', 'arsenal')",A
+Champions League,2026-09-09,Paris,S. Bratislava,6,1,"('champions league', '2026-09-09', 'paris', 's. bratislava')",H
+Champions League,2026-09-09,Sporting CP,Galatasaray,3,1,"('champions league', '2026-09-09', 'sporting cp', 'galatasaray')",H
+Champions League,2026-09-09,Stuttgart,Viking,3,1,"('champions league', '2026-09-09', 'stuttgart', 'viking')",H
+EFL Championship,2026-09-09,Charlton,QPR,0,0,"('efl championship', '2026-09-09', 'charlton', 'qpr')",D
+EFL Championship,2026-09-09,Derby,West Brom,0,1,"('efl championship', '2026-09-09', 'derby', 'west brom')",A
+EFL Championship,2026-09-09,Norwich,Birmingham,2,1,"('efl championship', '2026-09-09', 'norwich', 'birmingham')",H
+Eredivisie,2026-09-09,Twente,Telstar,1,0,"('eredivisie', '2026-09-09', 'twente', 'telstar')",H
+Primeira Liga,2026-09-09,Moreirense,Benfica,0,4,"('primeira liga', '2026-09-09', 'moreirense', 'benfica')",A
+Scottish Premiership,2026-09-09,Rangers,St Mirren,1,0,"('scottish premiership', '2026-09-09', 'rangers', 'st mirren')",H
+Scottish Premiership,2026-09-09,St Johnstone,Celtic,0,1,"('scottish premiership', '2026-09-09', 'st johnstone', 'celtic')",A
+Champions League,2026-09-10,Bayern München,Bodø/Glimt,5,0,"('champions league', '2026-09-10', 'bayern münchen', 'bodø/glimt')",H
+Champions League,2026-09-10,Como,Leipzig,4,1,"('champions league', '2026-09-10', 'como', 'leipzig')",H
+Champions League,2026-09-10,Fenerbahçe,Roma,1,1,"('champions league', '2026-09-10', 'fenerbahçe', 'roma')",D
+Champions League,2026-09-10,Man Utd,Sabah,4,0,"('champions league', '2026-09-10', 'man utd', 'sabah')",H
+Champions League,2026-09-10,PSV,Shakhtar,1,1,"('champions league', '2026-09-10', 'psv', 'shakhtar')",D
+Champions League,2026-09-10,Slavia Praha,Lens,2,3,"('champions league', '2026-09-10', 'slavia praha', 'lens')",A
+Primeira Liga,2026-09-10,Estrela,Sp Braga,2,1,"('primeira liga', '2026-09-10', 'estrela', 'sp braga')",H
+Belgian Pro League,2026-09-11,Mechelen,Anderlecht,0,1,"('belgian pro league', '2026-09-11', 'mechelen', 'anderlecht')",A
 Bundesliga,2026-09-11,Union Berlin,Schalke 04,1,3,"('bundesliga', '2026-09-11', 'union berlin', 'schalke 04')",A
+EFL Championship,2026-09-11,West Ham,Wrexham,6,0,"('efl championship', '2026-09-11', 'west ham', 'wrexham')",H
+Eredivisie,2026-09-11,AZ Alkmaar,Willem II,1,1,"('eredivisie', '2026-09-11', 'az alkmaar', 'willem ii')",D
 La Liga,2026-09-11,Sevilla,Valencia,1,0,"('la liga', '2026-09-11', 'sevilla', 'valencia')",H
 Ligue 1,2026-09-11,Rennes,Marseille,1,0,"('ligue 1', '2026-09-11', 'rennes', 'marseille')",H
 Serie A,2026-09-11,Venezia,Fiorentina,2,4,"('serie a', '2026-09-11', 'venezia', 'fiorentina')",A
+Super Lig,2026-09-11,Besiktas,Erzurum BB,3,0,"('super lig', '2026-09-11', 'besiktas', 'erzurum bb')",H
+Belgian Pro League,2026-09-12,Oud-Heverlee Leuven,Cercle Brugge,1,1,"('belgian pro league', '2026-09-12', 'oud-heverlee leuven', 'cercle brugge')",D
+Belgian Pro League,2026-09-12,St. Gilloise,Lommel SK,5,0,"('belgian pro league', '2026-09-12', 'st. gilloise', 'lommel sk')",H
+Belgian Pro League,2026-09-12,Waasland-Beveren,St Truiden,2,0,"('belgian pro league', '2026-09-12', 'waasland-beveren', 'st truiden')",H
+Belgian Pro League,2026-09-12,Westerlo,Standard,4,2,"('belgian pro league', '2026-09-12', 'westerlo', 'standard')",H
 Bundesliga,2026-09-12,Augsburg,Leverkusen,2,2,"('bundesliga', '2026-09-12', 'augsburg', 'leverkusen')",D
 Bundesliga,2026-09-12,Dortmund,Paderborn,3,0,"('bundesliga', '2026-09-12', 'dortmund', 'paderborn')",H
 Bundesliga,2026-09-12,FC Koln,Werder Bremen,1,1,"('bundesliga', '2026-09-12', 'fc koln', 'werder bremen')",D
 Bundesliga,2026-09-12,Freiburg,M'gladbach,5,0,"('bundesliga', '2026-09-12', 'freiburg', ""m'gladbach"")",H
 Bundesliga,2026-09-12,Hoffenheim,Stuttgart,2,1,"('bundesliga', '2026-09-12', 'hoffenheim', 'stuttgart')",H
 Bundesliga,2026-09-12,Mainz,Ein Frankfurt,1,3,"('bundesliga', '2026-09-12', 'mainz', 'ein frankfurt')",A
+EFL Championship,2026-09-12,Blackburn,Millwall,3,1,"('efl championship', '2026-09-12', 'blackburn', 'millwall')",H
+EFL Championship,2026-09-12,Bolton,Cardiff,1,0,"('efl championship', '2026-09-12', 'bolton', 'cardiff')",H
+EFL Championship,2026-09-12,Charlton,Portsmouth,0,0,"('efl championship', '2026-09-12', 'charlton', 'portsmouth')",D
+EFL Championship,2026-09-12,Derby,Birmingham,1,2,"('efl championship', '2026-09-12', 'derby', 'birmingham')",A
+EFL Championship,2026-09-12,Middlesbrough,Norwich,4,3,"('efl championship', '2026-09-12', 'middlesbrough', 'norwich')",H
+EFL Championship,2026-09-12,Preston,Lincoln City,0,1,"('efl championship', '2026-09-12', 'preston', 'lincoln city')",A
+EFL Championship,2026-09-12,Southampton,Bristol City,4,1,"('efl championship', '2026-09-12', 'southampton', 'bristol city')",H
+EFL Championship,2026-09-12,Swansea,Burnley,3,1,"('efl championship', '2026-09-12', 'swansea', 'burnley')",H
+EFL Championship,2026-09-12,Watford,Stoke,1,2,"('efl championship', '2026-09-12', 'watford', 'stoke')",A
+EFL Championship,2026-09-12,West Brom,QPR,1,1,"('efl championship', '2026-09-12', 'west brom', 'qpr')",D
+Eredivisie,2026-09-12,Cambuur,Nijmegen,3,0,"('eredivisie', '2026-09-12', 'cambuur', 'nijmegen')",H
+Eredivisie,2026-09-12,For Sittard,Ajax,1,5,"('eredivisie', '2026-09-12', 'for sittard', 'ajax')",A
+Eredivisie,2026-09-12,Go Ahead Eagles,Groningen,1,1,"('eredivisie', '2026-09-12', 'go ahead eagles', 'groningen')",D
+Eredivisie,2026-09-12,Twente,Den Haag,2,0,"('eredivisie', '2026-09-12', 'twente', 'den haag')",H
 La Liga,2026-09-12,Ath Bilbao,Elche,1,1,"('la liga', '2026-09-12', 'ath bilbao', 'elche')",D
 La Liga,2026-09-12,Osasuna,Espanol,0,2,"('la liga', '2026-09-12', 'osasuna', 'espanol')",A
 La Liga,2026-09-12,Real Madrid,Vallecano,4,1,"('la liga', '2026-09-12', 'real madrid', 'vallecano')",H
@@ -29064,11 +29378,27 @@ Premier League,2026-09-12,Crystal Palace,Ipswich,2,3,"('premier league', '2026-0
 Premier League,2026-09-12,Liverpool,Fulham,0,0,"('premier league', '2026-09-12', 'liverpool', 'fulham')",D
 Premier League,2026-09-12,Sunderland,Arsenal,0,2,"('premier league', '2026-09-12', 'sunderland', 'arsenal')",A
 Premier League,2026-09-12,Tottenham,Everton,0,0,"('premier league', '2026-09-12', 'tottenham', 'everton')",D
+Primeira Liga,2026-09-12,Academica,Guimaraes,2,1,"('primeira liga', '2026-09-12', 'academica', 'guimaraes')",H
+Primeira Liga,2026-09-12,Casa Pia,Porto,1,4,"('primeira liga', '2026-09-12', 'casa pia', 'porto')",A
+Primeira Liga,2026-09-12,Nacional,Alverca,1,3,"('primeira liga', '2026-09-12', 'nacional', 'alverca')",A
 Serie A,2026-09-12,Atalanta,Cagliari,1,2,"('serie a', '2026-09-12', 'atalanta', 'cagliari')",A
 Serie A,2026-09-12,Genoa,Frosinone,1,1,"('serie a', '2026-09-12', 'genoa', 'frosinone')",D
 Serie A,2026-09-12,Lazio,Milan,2,2,"('serie a', '2026-09-12', 'lazio', 'milan')",D
+Super Lig,2026-09-12,Alanyaspor,Goztep,2,2,"('super lig', '2026-09-12', 'alanyaspor', 'goztep')",D
+Super Lig,2026-09-12,Eyupspor,Rizespor,0,2,"('super lig', '2026-09-12', 'eyupspor', 'rizespor')",A
+Super Lig,2026-09-12,Konyaspor,Trabzonspor,1,0,"('super lig', '2026-09-12', 'konyaspor', 'trabzonspor')",H
+Super Lig,2026-09-12,Samsunspor,Çorum,1,5,"('super lig', '2026-09-12', 'samsunspor', 'çorum')",A
+Belgian Pro League,2026-09-13,Club Brugge,Antwerp,3,1,"('belgian pro league', '2026-09-13', 'club brugge', 'antwerp')",H
+Belgian Pro League,2026-09-13,Genk,Gent,1,1,"('belgian pro league', '2026-09-13', 'genk', 'gent')",D
+Belgian Pro League,2026-09-13,RAAL La Louviere,Kortrijk,3,0,"('belgian pro league', '2026-09-13', 'raal la louviere', 'kortrijk')",H
+Belgian Pro League,2026-09-13,Waregem,Charleroi,0,1,"('belgian pro league', '2026-09-13', 'waregem', 'charleroi')",A
 Bundesliga,2026-09-13,RB Leipzig,Hamburg,5,0,"('bundesliga', '2026-09-13', 'rb leipzig', 'hamburg')",H
 Bundesliga,2026-09-13,SV 07 Elversberg,Bayern Munich,1,2,"('bundesliga', '2026-09-13', 'sv 07 elversberg', 'bayern munich')",A
+EFL Championship,2026-09-13,Sheffield United,Wolves,0,1,"('efl championship', '2026-09-13', 'sheffield united', 'wolves')",A
+Eredivisie,2026-09-13,Excelsior,Utrecht,1,2,"('eredivisie', '2026-09-13', 'excelsior', 'utrecht')",A
+Eredivisie,2026-09-13,Heerenveen,Telstar,0,0,"('eredivisie', '2026-09-13', 'heerenveen', 'telstar')",D
+Eredivisie,2026-09-13,PSV Eindhoven,Sparta Rotterdam,4,1,"('eredivisie', '2026-09-13', 'psv eindhoven', 'sparta rotterdam')",H
+Eredivisie,2026-09-13,Zwolle,Feyenoord,0,7,"('eredivisie', '2026-09-13', 'zwolle', 'feyenoord')",A
 La Liga,2026-09-13,Celta,Malaga,1,1,"('la liga', '2026-09-13', 'celta', 'malaga')",D
 La Liga,2026-09-13,Getafe,La Coruna,1,1,"('la liga', '2026-09-13', 'getafe', 'la coruna')",D
 La Liga,2026-09-13,Levante,Barcelona,2,4,"('la liga', '2026-09-13', 'levante', 'barcelona')",A
@@ -29076,39 +29406,96 @@ La Liga,2026-09-13,Sociedad,Ath Madrid,0,3,"('la liga', '2026-09-13', 'sociedad'
 Ligue 1,2026-09-13,Brest,Paris SG,0,1,"('ligue 1', '2026-09-13', 'brest', 'paris sg')",A
 Ligue 1,2026-09-13,Le Mans FC,Lens,2,2,"('ligue 1', '2026-09-13', 'le mans fc', 'lens')",D
 Ligue 1,2026-09-13,Lille,Troyes,2,0,"('ligue 1', '2026-09-13', 'lille', 'troyes')",H
+Ligue 1,2026-09-13,Lille,ESTAC Troyes,2,0,"('ligue 1', '2026-09-13', 'lille', 'estac troyes')",H
 Premier League,2026-09-13,Coventry,Brighton,0,5,"('premier league', '2026-09-13', 'coventry', 'brighton')",A
 Premier League,2026-09-13,Man United,Man City,0,1,"('premier league', '2026-09-13', 'man united', 'man city')",A
+Primeira Liga,2026-09-13,Arouca,Santa Clara,1,2,"('primeira liga', '2026-09-13', 'arouca', 'santa clara')",A
+Primeira Liga,2026-09-13,Benfica,Gil Vicente,3,1,"('primeira liga', '2026-09-13', 'benfica', 'gil vicente')",H
+Primeira Liga,2026-09-13,Famalicao,Sp Lisbon,1,1,"('primeira liga', '2026-09-13', 'famalicao', 'sp lisbon')",D
 Serie A,2026-09-13,Lecce,Monza,3,2,"('serie a', '2026-09-13', 'lecce', 'monza')",H
 Serie A,2026-09-13,Napoli,Bologna,1,0,"('serie a', '2026-09-13', 'napoli', 'bologna')",H
 Serie A,2026-09-13,Sassuolo,Juventus,3,2,"('serie a', '2026-09-13', 'sassuolo', 'juventus')",H
+Super Lig,2026-09-13,Amedspor,Buyuksehyr,5,0,"('super lig', '2026-09-13', 'amedspor', 'buyuksehyr')",H
+Super Lig,2026-09-13,Galatasaray,Kocaelispor,1,0,"('super lig', '2026-09-13', 'galatasaray', 'kocaelispor')",H
+Super Lig,2026-09-13,Genclerbirligi,Kasimpasa,1,2,"('super lig', '2026-09-13', 'genclerbirligi', 'kasimpasa')",A
 La Liga,2026-09-14,Villarreal,Betis,1,2,"('la liga', '2026-09-14', 'villarreal', 'betis')",A
 Premier League,2026-09-14,Leeds,Newcastle,4,1,"('premier league', '2026-09-14', 'leeds', 'newcastle')",H
+Primeira Liga,2026-09-14,Moreirense,Maritimo,3,1,"('primeira liga', '2026-09-14', 'moreirense', 'maritimo')",H
+Primeira Liga,2026-09-14,Rio Ave,Estrela,3,3,"('primeira liga', '2026-09-14', 'rio ave', 'estrela')",D
+Primeira Liga,2026-09-14,Sp Braga,Estoril,1,0,"('primeira liga', '2026-09-14', 'sp braga', 'estoril')",H
 Serie A,2026-09-14,Como,Parma,2,1,"('serie a', '2026-09-14', 'como', 'parma')",H
 Serie A,2026-09-14,Inter,Udinese,5,3,"('serie a', '2026-09-14', 'inter', 'udinese')",H
 Serie A,2026-09-14,Torino,Roma,0,2,"('serie a', '2026-09-14', 'torino', 'roma')",A
+Super Lig,2026-09-14,Gaziantep,Fenerbahce,0,0,"('super lig', '2026-09-14', 'gaziantep', 'fenerbahce')",D
+EFL Championship,2026-09-15,Bristol City,Lincoln City,0,1,"('efl championship', '2026-09-15', 'bristol city', 'lincoln city')",A
+EFL Championship,2026-09-15,Middlesbrough,Millwall,2,2,"('efl championship', '2026-09-15', 'middlesbrough', 'millwall')",D
+Eredivisie,2026-09-15,Ajax,Willem II,5,1,"('eredivisie', '2026-09-15', 'ajax', 'willem ii')",H
 La Liga,2026-09-15,Alaves,Valencia,0,1,"('la liga', '2026-09-15', 'alaves', 'valencia')",A
 La Liga,2026-09-15,Elche,Real Madrid,2,3,"('la liga', '2026-09-15', 'elche', 'real madrid')",A
 La Liga,2026-09-15,Vallecano,Espanol,2,1,"('la liga', '2026-09-15', 'vallecano', 'espanol')",H
+Scottish Premiership,2026-09-15,Falkirk,Hearts,2,1,"('scottish premiership', '2026-09-15', 'falkirk', 'hearts')",H
+Scottish Premiership,2026-09-15,Hibernian,Kilmarnock,0,1,"('scottish premiership', '2026-09-15', 'hibernian', 'kilmarnock')",A
+Scottish Premiership,2026-09-15,Motherwell,Aberdeen,0,4,"('scottish premiership', '2026-09-15', 'motherwell', 'aberdeen')",A
+Europa League,2026-09-16,Anderlecht,Lyon,1,2,"('europa league', '2026-09-16', 'anderlecht', 'lyon')",A
+Europa League,2026-09-16,Ararat-Armenia,Sparta Praha,1,4,"('europa league', '2026-09-16', 'ararat-armenia', 'sparta praha')",A
+Europa League,2026-09-16,H. Beer-Sheva,GNK Dinamo,0,0,"('europa league', '2026-09-16', 'h. beer-sheva', 'gnk dinamo')",D
+Europa League,2026-09-16,Leverkusen,Celje,2,0,"('europa league', '2026-09-16', 'leverkusen', 'celje')",H
+Europa League,2026-09-16,Milan,Benfica,0,2,"('europa league', '2026-09-16', 'milan', 'benfica')",A
+Europa League,2026-09-16,Olympiacos,Jagiellonia,2,1,"('europa league', '2026-09-16', 'olympiacos', 'jagiellonia')",H
+Europa League,2026-09-16,Omonia,Celta,1,0,"('europa league', '2026-09-16', 'omonia', 'celta')",H
+Europa League,2026-09-16,Sturm Graz,Rennes,0,0,"('europa league', '2026-09-16', 'sturm graz', 'rennes')",D
+Europa League,2026-09-16,Sunderland,AZ Alkmaar,1,0,"('europa league', '2026-09-16', 'sunderland', 'az alkmaar')",H
 La Liga,2026-09-16,Ath Madrid,Osasuna,4,0,"('la liga', '2026-09-16', 'ath madrid', 'osasuna')",H
 La Liga,2026-09-16,Barcelona,Santander,7,2,"('la liga', '2026-09-16', 'barcelona', 'santander')",H
 La Liga,2026-09-16,La Coruna,Sevilla,0,1,"('la liga', '2026-09-16', 'la coruna', 'sevilla')",A
+Europa League,2026-09-17,Besiktas,Marseille,4,1,"('europa league', '2026-09-17', 'besiktas', 'marseille')",H
+Europa League,2026-09-17,Celtic,Ferencváros,1,3,"('europa league', '2026-09-17', 'celtic', 'ferencváros')",A
+Europa League,2026-09-17,Crystal Palace,Lech Poznan,4,0,"('europa league', '2026-09-17', 'crystal palace', 'lech poznan')",H
+Europa League,2026-09-17,Juventus,N.E.C.,5,0,"('europa league', '2026-09-17', 'juventus', 'n.e.c.')",H
+Europa League,2026-09-17,Levski Sofia,Salzburg,0,1,"('europa league', '2026-09-17', 'levski sofia', 'salzburg')",A
+Europa League,2026-09-17,Lillestrøm,Torreense,1,2,"('europa league', '2026-09-17', 'lillestrøm', 'torreense')",A
+Europa League,2026-09-17,OFI Crete,Hoffenheim,2,0,"('europa league', '2026-09-17', 'ofi crete', 'hoffenheim')",H
+Europa League,2026-09-17,Real Sociedad,Bournemouth,1,2,"('europa league', '2026-09-17', 'real sociedad', 'bournemouth')",A
+Europa League,2026-09-17,Viktoria Plzen,Union SG,0,3,"('europa league', '2026-09-17', 'viktoria plzen', 'union sg')",A
 La Liga,2026-09-17,Betis,Getafe,1,0,"('la liga', '2026-09-17', 'betis', 'getafe')",H
 La Liga,2026-09-17,Malaga,Villarreal,1,3,"('la liga', '2026-09-17', 'malaga', 'villarreal')",A
+Belgian Pro League,2026-09-18,Gent,Standard,2,1,"('belgian pro league', '2026-09-18', 'gent', 'standard')",H
 Bundesliga,2026-09-18,Bayern Munich,Union Berlin,7,0,"('bundesliga', '2026-09-18', 'bayern munich', 'union berlin')",H
+EFL Championship,2026-09-18,Bristol City,Watford,1,0,"('efl championship', '2026-09-18', 'bristol city', 'watford')",H
+Eredivisie,2026-09-18,Groningen,Zwolle,3,0,"('eredivisie', '2026-09-18', 'groningen', 'zwolle')",H
 La Liga,2026-09-18,Espanol,Elche,1,3,"('la liga', '2026-09-18', 'espanol', 'elche')",A
 Ligue 1,2026-09-18,Monaco,Lens,2,1,"('ligue 1', '2026-09-18', 'monaco', 'lens')",H
 Premier League,2026-09-18,Brentford,Chelsea,3,0,"('premier league', '2026-09-18', 'brentford', 'chelsea')",H
 Serie A,2026-09-18,Monza,Sassuolo,2,1,"('serie a', '2026-09-18', 'monza', 'sassuolo')",H
+Super Lig,2026-09-18,Kasimpasa,Konyaspor,0,0,"('super lig', '2026-09-18', 'kasimpasa', 'konyaspor')",D
+Belgian Pro League,2026-09-19,Anderlecht,Waregem,3,0,"('belgian pro league', '2026-09-19', 'anderlecht', 'waregem')",H
+Belgian Pro League,2026-09-19,Charleroi,Cercle Brugge,3,2,"('belgian pro league', '2026-09-19', 'charleroi', 'cercle brugge')",H
+Belgian Pro League,2026-09-19,Lommel SK,Mechelen,0,0,"('belgian pro league', '2026-09-19', 'lommel sk', 'mechelen')",D
+Belgian Pro League,2026-09-19,Oud-Heverlee Leuven,RAAL La Louviere,2,0,"('belgian pro league', '2026-09-19', 'oud-heverlee leuven', 'raal la louviere')",H
 Bundesliga,2026-09-19,Ein Frankfurt,Freiburg,2,2,"('bundesliga', '2026-09-19', 'ein frankfurt', 'freiburg')",D
 Bundesliga,2026-09-19,Hamburg,FC Koln,2,1,"('bundesliga', '2026-09-19', 'hamburg', 'fc koln')",H
 Bundesliga,2026-09-19,M'gladbach,Mainz,3,4,"('bundesliga', '2026-09-19', ""m'gladbach"", 'mainz')",A
 Bundesliga,2026-09-19,Stuttgart,Dortmund,0,1,"('bundesliga', '2026-09-19', 'stuttgart', 'dortmund')",A
 Bundesliga,2026-09-19,Werder Bremen,Augsburg,3,2,"('bundesliga', '2026-09-19', 'werder bremen', 'augsburg')",H
+EFL Championship,2026-09-19,Birmingham,Middlesbrough,2,2,"('efl championship', '2026-09-19', 'birmingham', 'middlesbrough')",D
+EFL Championship,2026-09-19,Burnley,Derby,1,1,"('efl championship', '2026-09-19', 'burnley', 'derby')",D
+EFL Championship,2026-09-19,Cardiff,Charlton,3,1,"('efl championship', '2026-09-19', 'cardiff', 'charlton')",H
+EFL Championship,2026-09-19,Lincoln City,Swansea,1,2,"('efl championship', '2026-09-19', 'lincoln city', 'swansea')",A
+EFL Championship,2026-09-19,Millwall,West Ham,2,2,"('efl championship', '2026-09-19', 'millwall', 'west ham')",D
+EFL Championship,2026-09-19,Portsmouth,Blackburn,2,2,"('efl championship', '2026-09-19', 'portsmouth', 'blackburn')",D
+EFL Championship,2026-09-19,QPR,Preston,2,2,"('efl championship', '2026-09-19', 'qpr', 'preston')",D
+EFL Championship,2026-09-19,Stoke,Sheffield United,2,1,"('efl championship', '2026-09-19', 'stoke', 'sheffield united')",H
+EFL Championship,2026-09-19,Wrexham,Southampton,2,1,"('efl championship', '2026-09-19', 'wrexham', 'southampton')",H
+Eredivisie,2026-09-19,Ajax,Excelsior,2,2,"('eredivisie', '2026-09-19', 'ajax', 'excelsior')",D
+Eredivisie,2026-09-19,Den Haag,Cambuur,1,1,"('eredivisie', '2026-09-19', 'den haag', 'cambuur')",D
+Eredivisie,2026-09-19,Sparta Rotterdam,Heerenveen,0,4,"('eredivisie', '2026-09-19', 'sparta rotterdam', 'heerenveen')",A
+Eredivisie,2026-09-19,Willem II,For Sittard,0,1,"('eredivisie', '2026-09-19', 'willem ii', 'for sittard')",A
 La Liga,2026-09-19,Ath Bilbao,Alaves,0,0,"('la liga', '2026-09-19', 'ath bilbao', 'alaves')",D
 La Liga,2026-09-19,Celta,Santander,5,0,"('la liga', '2026-09-19', 'celta', 'santander')",H
 La Liga,2026-09-19,Osasuna,Vallecano,1,1,"('la liga', '2026-09-19', 'osasuna', 'vallecano')",D
 La Liga,2026-09-19,Sevilla,Barcelona,1,3,"('la liga', '2026-09-19', 'sevilla', 'barcelona')",A
 Ligue 1,2026-09-19,Angers,Troyes,2,0,"('ligue 1', '2026-09-19', 'angers', 'troyes')",H
+Ligue 1,2026-09-19,Angers,ESTAC Troyes,2,0,"('ligue 1', '2026-09-19', 'angers', 'estac troyes')",H
 Ligue 1,2026-09-19,Le Mans FC,Lorient,2,1,"('ligue 1', '2026-09-19', 'le mans fc', 'lorient')",H
 Ligue 1,2026-09-19,Lyon,Rennes,4,0,"('ligue 1', '2026-09-19', 'lyon', 'rennes')",H
 Ligue 1,2026-09-19,Paris FC,Strasbourg,2,1,"('ligue 1', '2026-09-19', 'paris fc', 'strasbourg')",H
@@ -29118,13 +29505,36 @@ Premier League,2026-09-19,Everton,Ipswich,1,0,"('premier league', '2026-09-19', 
 Premier League,2026-09-19,Newcastle,Hull,2,1,"('premier league', '2026-09-19', 'newcastle', 'hull')",H
 Premier League,2026-09-19,Nott'm Forest,Coventry,0,1,"('premier league', '2026-09-19', ""nott'm forest"", 'coventry')",A
 Premier League,2026-09-19,Tottenham,Aston Villa,2,3,"('premier league', '2026-09-19', 'tottenham', 'aston villa')",A
+Primeira Liga,2026-09-19,Alverca,Rio Ave,1,0,"('primeira liga', '2026-09-19', 'alverca', 'rio ave')",H
+Primeira Liga,2026-09-19,Gil Vicente,Maritimo,1,1,"('primeira liga', '2026-09-19', 'gil vicente', 'maritimo')",D
+Primeira Liga,2026-09-19,Nacional,Famalicao,0,4,"('primeira liga', '2026-09-19', 'nacional', 'famalicao')",A
+Primeira Liga,2026-09-19,Sp Lisbon,Arouca,2,2,"('primeira liga', '2026-09-19', 'sp lisbon', 'arouca')",D
+Scottish Premiership,2026-09-19,Dundee,Motherwell,2,1,"('scottish premiership', '2026-09-19', 'dundee', 'motherwell')",H
+Scottish Premiership,2026-09-19,Hibernian,Aberdeen,1,1,"('scottish premiership', '2026-09-19', 'hibernian', 'aberdeen')",D
+Scottish Premiership,2026-09-19,Kilmarnock,Hearts,1,1,"('scottish premiership', '2026-09-19', 'kilmarnock', 'hearts')",D
+Scottish Premiership,2026-09-19,St Johnstone,Falkirk,1,1,"('scottish premiership', '2026-09-19', 'st johnstone', 'falkirk')",D
+Scottish Premiership,2026-09-19,St Mirren,Dundee United,0,3,"('scottish premiership', '2026-09-19', 'st mirren', 'dundee united')",A
 Serie A,2026-09-19,Bologna,Torino,1,1,"('serie a', '2026-09-19', 'bologna', 'torino')",D
 Serie A,2026-09-19,Roma,Inter,2,2,"('serie a', '2026-09-19', 'roma', 'inter')",D
 Serie A,2026-09-19,Udinese,Cagliari,0,1,"('serie a', '2026-09-19', 'udinese', 'cagliari')",A
 Serie A,2026-09-19,Venezia,Lazio,0,2,"('serie a', '2026-09-19', 'venezia', 'lazio')",A
+Super Lig,2026-09-19,Buyuksehyr,Genclerbirligi,4,0,"('super lig', '2026-09-19', 'buyuksehyr', 'genclerbirligi')",H
+Super Lig,2026-09-19,Kocaelispor,Gaziantep,2,0,"('super lig', '2026-09-19', 'kocaelispor', 'gaziantep')",H
+Super Lig,2026-09-19,Trabzonspor,Galatasaray,4,0,"('super lig', '2026-09-19', 'trabzonspor', 'galatasaray')",H
+Super Lig,2026-09-19,Çorum,Alanyaspor,1,2,"('super lig', '2026-09-19', 'çorum', 'alanyaspor')",A
+Belgian Pro League,2026-09-20,Antwerp,St. Gilloise,0,2,"('belgian pro league', '2026-09-20', 'antwerp', 'st. gilloise')",A
+Belgian Pro League,2026-09-20,Club Brugge,Genk,3,0,"('belgian pro league', '2026-09-20', 'club brugge', 'genk')",H
+Belgian Pro League,2026-09-20,Kortrijk,Waasland-Beveren,1,0,"('belgian pro league', '2026-09-20', 'kortrijk', 'waasland-beveren')",H
+Belgian Pro League,2026-09-20,St Truiden,Westerlo,0,2,"('belgian pro league', '2026-09-20', 'st truiden', 'westerlo')",A
 Bundesliga,2026-09-20,Leverkusen,RB Leipzig,2,0,"('bundesliga', '2026-09-20', 'leverkusen', 'rb leipzig')",H
 Bundesliga,2026-09-20,Paderborn,Hoffenheim,3,1,"('bundesliga', '2026-09-20', 'paderborn', 'hoffenheim')",H
 Bundesliga,2026-09-20,Schalke 04,SV 07 Elversberg,0,0,"('bundesliga', '2026-09-20', 'schalke 04', 'sv 07 elversberg')",D
+EFL Championship,2026-09-20,Norwich,Bolton,3,4,"('efl championship', '2026-09-20', 'norwich', 'bolton')",A
+EFL Championship,2026-09-20,Wolves,West Brom,1,0,"('efl championship', '2026-09-20', 'wolves', 'west brom')",H
+Eredivisie,2026-09-20,AZ Alkmaar,Telstar,1,0,"('eredivisie', '2026-09-20', 'az alkmaar', 'telstar')",H
+Eredivisie,2026-09-20,Feyenoord,Utrecht,5,0,"('eredivisie', '2026-09-20', 'feyenoord', 'utrecht')",H
+Eredivisie,2026-09-20,Nijmegen,Go Ahead Eagles,1,1,"('eredivisie', '2026-09-20', 'nijmegen', 'go ahead eagles')",D
+Eredivisie,2026-09-20,Twente,PSV Eindhoven,3,2,"('eredivisie', '2026-09-20', 'twente', 'psv eindhoven')",H
 La Liga,2026-09-20,Ath Madrid,Real Madrid,2,1,"('la liga', '2026-09-20', 'ath madrid', 'real madrid')",H
 La Liga,2026-09-20,Getafe,Malaga,1,0,"('la liga', '2026-09-20', 'getafe', 'malaga')",H
 La Liga,2026-09-20,La Coruna,Betis,1,1,"('la liga', '2026-09-20', 'la coruna', 'betis')",D
@@ -29137,20 +29547,54 @@ Premier League,2026-09-20,Bournemouth,Liverpool,0,1,"('premier league', '2026-09
 Premier League,2026-09-20,Fulham,Man United,1,1,"('premier league', '2026-09-20', 'fulham', 'man united')",D
 Premier League,2026-09-20,Leeds,Crystal Palace,0,0,"('premier league', '2026-09-20', 'leeds', 'crystal palace')",D
 Premier League,2026-09-20,Man City,Sunderland,5,3,"('premier league', '2026-09-20', 'man city', 'sunderland')",H
+Primeira Liga,2026-09-20,Estoril,Casa Pia,1,2,"('primeira liga', '2026-09-20', 'estoril', 'casa pia')",A
+Primeira Liga,2026-09-20,Estrela,Academica,0,2,"('primeira liga', '2026-09-20', 'estrela', 'academica')",A
+Primeira Liga,2026-09-20,Guimaraes,Moreirense,1,1,"('primeira liga', '2026-09-20', 'guimaraes', 'moreirense')",D
+Primeira Liga,2026-09-20,Porto,Benfica,3,1,"('primeira liga', '2026-09-20', 'porto', 'benfica')",H
+Primeira Liga,2026-09-20,Santa Clara,Sp Braga,0,0,"('primeira liga', '2026-09-20', 'santa clara', 'sp braga')",D
+Scottish Premiership,2026-09-20,Celtic,Rangers,0,1,"('scottish premiership', '2026-09-20', 'celtic', 'rangers')",A
 Serie A,2026-09-20,Fiorentina,Napoli,1,1,"('serie a', '2026-09-20', 'fiorentina', 'napoli')",D
 Serie A,2026-09-20,Frosinone,Como,2,0,"('serie a', '2026-09-20', 'frosinone', 'como')",H
 Serie A,2026-09-20,Juventus,Atalanta,2,0,"('serie a', '2026-09-20', 'juventus', 'atalanta')",H
 Serie A,2026-09-20,Milan,Lecce,3,0,"('serie a', '2026-09-20', 'milan', 'lecce')",H
 Serie A,2026-09-20,Parma,Genoa,2,1,"('serie a', '2026-09-20', 'parma', 'genoa')",H
+Super Lig,2026-09-20,Amedspor,Besiktas,3,2,"('super lig', '2026-09-20', 'amedspor', 'besiktas')",H
+Super Lig,2026-09-20,Erzurum BB,Samsunspor,1,0,"('super lig', '2026-09-20', 'erzurum bb', 'samsunspor')",H
+Super Lig,2026-09-20,Fenerbahce,Eyupspor,8,0,"('super lig', '2026-09-20', 'fenerbahce', 'eyupspor')",H
+Super Lig,2026-09-20,Goztep,Rizespor,2,2,"('super lig', '2026-09-20', 'goztep', 'rizespor')",D
+Belgian Pro League,2026-10-09,Waasland-Beveren,Lommel SK,1,3,"('belgian pro league', '2026-10-09', 'waasland-beveren', 'lommel sk')",A
 Bundesliga,2026-10-09,Dortmund,Werder Bremen,2,2,"('bundesliga', '2026-10-09', 'dortmund', 'werder bremen')",D
+EFL Championship,2026-10-09,West Ham,QPR,1,1,"('efl championship', '2026-10-09', 'west ham', 'qpr')",D
+Eredivisie,2026-10-09,PSV Eindhoven,Heerenveen,2,0,"('eredivisie', '2026-10-09', 'psv eindhoven', 'heerenveen')",H
 La Liga,2026-10-09,Malaga,Espanol,1,1,"('la liga', '2026-10-09', 'malaga', 'espanol')",D
 Ligue 1,2026-10-09,Lens,Lyon,2,1,"('ligue 1', '2026-10-09', 'lens', 'lyon')",H
+Primeira Liga,2026-10-09,Moreirense,Gil Vicente,0,1,"('primeira liga', '2026-10-09', 'moreirense', 'gil vicente')",A
+Primeira Liga,2026-10-09,Sp Braga,Sp Lisbon,1,3,"('primeira liga', '2026-10-09', 'sp braga', 'sp lisbon')",A
+Super Lig,2026-10-09,Galatasaray,Kasimpasa,3,1,"('super lig', '2026-10-09', 'galatasaray', 'kasimpasa')",H
+Belgian Pro League,2026-10-10,Cercle Brugge,Anderlecht,1,2,"('belgian pro league', '2026-10-10', 'cercle brugge', 'anderlecht')",A
+Belgian Pro League,2026-10-10,Genk,Kortrijk,3,0,"('belgian pro league', '2026-10-10', 'genk', 'kortrijk')",H
+Belgian Pro League,2026-10-10,RAAL La Louviere,Club Brugge,1,4,"('belgian pro league', '2026-10-10', 'raal la louviere', 'club brugge')",A
+Belgian Pro League,2026-10-10,Waregem,Gent,0,2,"('belgian pro league', '2026-10-10', 'waregem', 'gent')",A
 Bundesliga,2026-10-10,Augsburg,Bayern Munich,2,2,"('bundesliga', '2026-10-10', 'augsburg', 'bayern munich')",D
 Bundesliga,2026-10-10,Hoffenheim,Hamburg,2,3,"('bundesliga', '2026-10-10', 'hoffenheim', 'hamburg')",A
 Bundesliga,2026-10-10,Mainz,Leverkusen,3,4,"('bundesliga', '2026-10-10', 'mainz', 'leverkusen')",A
 Bundesliga,2026-10-10,Paderborn,Stuttgart,0,2,"('bundesliga', '2026-10-10', 'paderborn', 'stuttgart')",A
 Bundesliga,2026-10-10,RB Leipzig,Ein Frankfurt,6,0,"('bundesliga', '2026-10-10', 'rb leipzig', 'ein frankfurt')",H
 Bundesliga,2026-10-10,Union Berlin,SV 07 Elversberg,1,0,"('bundesliga', '2026-10-10', 'union berlin', 'sv 07 elversberg')",H
+EFL Championship,2026-10-10,Blackburn,Cardiff,2,1,"('efl championship', '2026-10-10', 'blackburn', 'cardiff')",H
+EFL Championship,2026-10-10,Bolton,Stoke,1,2,"('efl championship', '2026-10-10', 'bolton', 'stoke')",A
+EFL Championship,2026-10-10,Charlton,Bristol City,1,1,"('efl championship', '2026-10-10', 'charlton', 'bristol city')",D
+EFL Championship,2026-10-10,Derby,Wrexham,1,1,"('efl championship', '2026-10-10', 'derby', 'wrexham')",D
+EFL Championship,2026-10-10,Middlesbrough,Wolves,1,0,"('efl championship', '2026-10-10', 'middlesbrough', 'wolves')",H
+EFL Championship,2026-10-10,Preston,Millwall,0,1,"('efl championship', '2026-10-10', 'preston', 'millwall')",A
+EFL Championship,2026-10-10,Sheffield United,Lincoln City,3,0,"('efl championship', '2026-10-10', 'sheffield united', 'lincoln city')",H
+EFL Championship,2026-10-10,Swansea,Norwich,2,1,"('efl championship', '2026-10-10', 'swansea', 'norwich')",H
+EFL Championship,2026-10-10,Watford,Burnley,0,4,"('efl championship', '2026-10-10', 'watford', 'burnley')",A
+EFL Championship,2026-10-10,West Brom,Birmingham,0,1,"('efl championship', '2026-10-10', 'west brom', 'birmingham')",A
+Eredivisie,2026-10-10,Ajax,Nijmegen,1,1,"('eredivisie', '2026-10-10', 'ajax', 'nijmegen')",D
+Eredivisie,2026-10-10,Feyenoord,AZ Alkmaar,2,0,"('eredivisie', '2026-10-10', 'feyenoord', 'az alkmaar')",H
+Eredivisie,2026-10-10,For Sittard,Twente,1,1,"('eredivisie', '2026-10-10', 'for sittard', 'twente')",D
+Eredivisie,2026-10-10,Go Ahead Eagles,Sparta Rotterdam,3,3,"('eredivisie', '2026-10-10', 'go ahead eagles', 'sparta rotterdam')",D
 La Liga,2026-10-10,Alaves,Ath Madrid,1,2,"('la liga', '2026-10-10', 'alaves', 'ath madrid')",A
 La Liga,2026-10-10,Barcelona,Getafe,3,0,"('la liga', '2026-10-10', 'barcelona', 'getafe')",H
 La Liga,2026-10-10,Real Madrid,Villarreal,1,0,"('la liga', '2026-10-10', 'real madrid', 'villarreal')",H
@@ -29165,44 +29609,159 @@ Premier League,2026-10-10,Chelsea,Bournemouth,5,1,"('premier league', '2026-10-1
 Premier League,2026-10-10,Ipswich,Fulham,2,1,"('premier league', '2026-10-10', 'ipswich', 'fulham')",H
 Premier League,2026-10-10,Man United,Tottenham,1,1,"('premier league', '2026-10-10', 'man united', 'tottenham')",D
 Premier League,2026-10-10,Sunderland,Brighton,0,2,"('premier league', '2026-10-10', 'sunderland', 'brighton')",A
+Primeira Liga,2026-10-10,Academica,Estoril,2,1,"('primeira liga', '2026-10-10', 'academica', 'estoril')",H
+Primeira Liga,2026-10-10,Casa Pia,Santa Clara,0,1,"('primeira liga', '2026-10-10', 'casa pia', 'santa clara')",A
+Primeira Liga,2026-10-10,Maritimo,Porto,1,2,"('primeira liga', '2026-10-10', 'maritimo', 'porto')",A
+Scottish Premiership,2026-10-10,Dundee United,Hibernian,1,0,"('scottish premiership', '2026-10-10', 'dundee united', 'hibernian')",H
+Scottish Premiership,2026-10-10,Falkirk,Dundee,1,2,"('scottish premiership', '2026-10-10', 'falkirk', 'dundee')",A
+Scottish Premiership,2026-10-10,Hearts,St Mirren,5,0,"('scottish premiership', '2026-10-10', 'hearts', 'st mirren')",H
+Scottish Premiership,2026-10-10,Rangers,Kilmarnock,3,1,"('scottish premiership', '2026-10-10', 'rangers', 'kilmarnock')",H
 Serie A,2026-10-10,Genoa,Fiorentina,2,1,"('serie a', '2026-10-10', 'genoa', 'fiorentina')",H
 Serie A,2026-10-10,Inter,Parma,3,0,"('serie a', '2026-10-10', 'inter', 'parma')",H
 Serie A,2026-10-10,Napoli,Frosinone,3,0,"('serie a', '2026-10-10', 'napoli', 'frosinone')",H
+Super Lig,2026-10-10,Alanyaspor,Erzurum BB,0,0,"('super lig', '2026-10-10', 'alanyaspor', 'erzurum bb')",D
+Super Lig,2026-10-10,Genclerbirligi,Amedspor,2,2,"('super lig', '2026-10-10', 'genclerbirligi', 'amedspor')",D
+Super Lig,2026-10-10,Rizespor,Fenerbahce,0,3,"('super lig', '2026-10-10', 'rizespor', 'fenerbahce')",A
+Super Lig,2026-10-10,Samsunspor,Trabzonspor,0,3,"('super lig', '2026-10-10', 'samsunspor', 'trabzonspor')",A
+Belgian Pro League,2026-10-11,Mechelen,St Truiden,4,3,"('belgian pro league', '2026-10-11', 'mechelen', 'st truiden')",H
+Belgian Pro League,2026-10-11,St. Gilloise,Oud-Heverlee Leuven,1,1,"('belgian pro league', '2026-10-11', 'st. gilloise', 'oud-heverlee leuven')",D
+Belgian Pro League,2026-10-11,Standard,Charleroi,0,1,"('belgian pro league', '2026-10-11', 'standard', 'charleroi')",A
+Belgian Pro League,2026-10-11,Westerlo,Antwerp,5,1,"('belgian pro league', '2026-10-11', 'westerlo', 'antwerp')",H
 Bundesliga,2026-10-11,FC Koln,M'gladbach,2,1,"('bundesliga', '2026-10-11', 'fc koln', ""m'gladbach"")",H
 Bundesliga,2026-10-11,Freiburg,Schalke 04,2,1,"('bundesliga', '2026-10-11', 'freiburg', 'schalke 04')",H
+EFL Championship,2026-10-11,Southampton,Portsmouth,1,0,"('efl championship', '2026-10-11', 'southampton', 'portsmouth')",H
+Eredivisie,2026-10-11,Excelsior,Groningen,1,5,"('eredivisie', '2026-10-11', 'excelsior', 'groningen')",A
+Eredivisie,2026-10-11,Telstar,Den Haag,2,2,"('eredivisie', '2026-10-11', 'telstar', 'den haag')",D
+Eredivisie,2026-10-11,Utrecht,Willem II,3,1,"('eredivisie', '2026-10-11', 'utrecht', 'willem ii')",H
+Eredivisie,2026-10-11,Zwolle,Cambuur,0,1,"('eredivisie', '2026-10-11', 'zwolle', 'cambuur')",A
 La Liga,2026-10-11,Betis,Osasuna,5,2,"('la liga', '2026-10-11', 'betis', 'osasuna')",H
 La Liga,2026-10-11,Elche,Celta,0,0,"('la liga', '2026-10-11', 'elche', 'celta')",D
 La Liga,2026-10-11,Santander,Valencia,2,2,"('la liga', '2026-10-11', 'santander', 'valencia')",D
 La Liga,2026-10-11,Sociedad,La Coruna,3,2,"('la liga', '2026-10-11', 'sociedad', 'la coruna')",H
+Ligue 1,2026-10-11,ESTAC Troyes,Marseille,0,2,"('ligue 1', '2026-10-11', 'estac troyes', 'marseille')",A
 Ligue 1,2026-10-11,Nice,Strasbourg,2,1,"('ligue 1', '2026-10-11', 'nice', 'strasbourg')",H
 Ligue 1,2026-10-11,Rennes,Auxerre,4,1,"('ligue 1', '2026-10-11', 'rennes', 'auxerre')",H
 Ligue 1,2026-10-11,Troyes,Marseille,0,2,"('ligue 1', '2026-10-11', 'troyes', 'marseille')",A
 Premier League,2026-10-11,Crystal Palace,Nott'm Forest,3,1,"('premier league', '2026-10-11', 'crystal palace', ""nott'm forest"")",H
 Premier League,2026-10-11,Hull,Everton,2,2,"('premier league', '2026-10-11', 'hull', 'everton')",D
 Premier League,2026-10-11,Liverpool,Man City,0,3,"('premier league', '2026-10-11', 'liverpool', 'man city')",A
+Primeira Liga,2026-10-11,Arouca,Estrela,1,0,"('primeira liga', '2026-10-11', 'arouca', 'estrela')",H
+Primeira Liga,2026-10-11,Benfica,Guimaraes,2,0,"('primeira liga', '2026-10-11', 'benfica', 'guimaraes')",H
+Primeira Liga,2026-10-11,Rio Ave,Nacional,3,2,"('primeira liga', '2026-10-11', 'rio ave', 'nacional')",H
+Scottish Premiership,2026-10-11,Aberdeen,St Johnstone,0,1,"('scottish premiership', '2026-10-11', 'aberdeen', 'st johnstone')",A
+Scottish Premiership,2026-10-11,Motherwell,Celtic,0,2,"('scottish premiership', '2026-10-11', 'motherwell', 'celtic')",A
 Serie A,2026-10-11,Cagliari,Juventus,1,1,"('serie a', '2026-10-11', 'cagliari', 'juventus')",D
 Serie A,2026-10-11,Como,Roma,0,0,"('serie a', '2026-10-11', 'como', 'roma')",D
 Serie A,2026-10-11,Lazio,Monza,3,1,"('serie a', '2026-10-11', 'lazio', 'monza')",H
 Serie A,2026-10-11,Lecce,Bologna,1,2,"('serie a', '2026-10-11', 'lecce', 'bologna')",A
 Serie A,2026-10-11,Sassuolo,Milan,1,1,"('serie a', '2026-10-11', 'sassuolo', 'milan')",D
+Super Lig,2026-10-11,Besiktas,Kocaelispor,2,1,"('super lig', '2026-10-11', 'besiktas', 'kocaelispor')",H
+Super Lig,2026-10-11,Gaziantep,Çorum,0,3,"('super lig', '2026-10-11', 'gaziantep', 'çorum')",A
+Super Lig,2026-10-11,Konyaspor,Buyuksehyr,0,0,"('super lig', '2026-10-11', 'konyaspor', 'buyuksehyr')",D
 La Liga,2026-10-12,Levante,Sevilla,3,3,"('la liga', '2026-10-12', 'levante', 'sevilla')",D
 Premier League,2026-10-12,Coventry,Newcastle,4,1,"('premier league', '2026-10-12', 'coventry', 'newcastle')",H
+Primeira Liga,2026-10-12,Famalicao,Alverca,1,4,"('primeira liga', '2026-10-12', 'famalicao', 'alverca')",A
 Serie A,2026-10-12,Atalanta,Venezia,3,1,"('serie a', '2026-10-12', 'atalanta', 'venezia')",H
 Serie A,2026-10-12,Torino,Udinese,2,1,"('serie a', '2026-10-12', 'torino', 'udinese')",H
+Super Lig,2026-10-12,Eyupspor,Goztep,0,4,"('super lig', '2026-10-12', 'eyupspor', 'goztep')",A
+Champions League,2026-10-13,Arsenal,Lille,3,0,"('champions league', '2026-10-13', 'arsenal', 'lille')",H
+Champions League,2026-10-13,Atleti,Man Utd,2,0,"('champions league', '2026-10-13', 'atleti', 'man utd')",H
+Champions League,2026-10-13,Galatasaray,Barcelona,1,4,"('champions league', '2026-10-13', 'galatasaray', 'barcelona')",A
+Champions League,2026-10-13,Inter,Club Brugge,3,4,"('champions league', '2026-10-13', 'inter', 'club brugge')",A
+Champions League,2026-10-13,Leipzig,PSV,1,0,"('champions league', '2026-10-13', 'leipzig', 'psv')",H
+Champions League,2026-10-13,Lens,Sporting CP,0,2,"('champions league', '2026-10-13', 'lens', 'sporting cp')",A
+Champions League,2026-10-13,Sabah,Slavia Praha,2,0,"('champions league', '2026-10-13', 'sabah', 'slavia praha')",H
+Champions League,2026-10-13,Viking,Bayern München,3,3,"('champions league', '2026-10-13', 'viking', 'bayern münchen')",D
+Champions League,2026-10-13,Villarreal,Napoli,3,1,"('champions league', '2026-10-13', 'villarreal', 'napoli')",H
+EFL Championship,2026-10-13,Birmingham,Preston,4,0,"('efl championship', '2026-10-13', 'birmingham', 'preston')",H
+EFL Championship,2026-10-13,Bristol City,Blackburn,0,1,"('efl championship', '2026-10-13', 'bristol city', 'blackburn')",A
+EFL Championship,2026-10-13,Burnley,Charlton,2,2,"('efl championship', '2026-10-13', 'burnley', 'charlton')",D
+EFL Championship,2026-10-13,Cardiff,Watford,5,1,"('efl championship', '2026-10-13', 'cardiff', 'watford')",H
+EFL Championship,2026-10-13,Millwall,Swansea,0,1,"('efl championship', '2026-10-13', 'millwall', 'swansea')",A
+EFL Championship,2026-10-13,Stoke,Middlesbrough,2,3,"('efl championship', '2026-10-13', 'stoke', 'middlesbrough')",A
+EFL Championship,2026-10-13,Wolves,Bolton,1,3,"('efl championship', '2026-10-13', 'wolves', 'bolton')",A
+EFL Championship,2026-10-13,Wrexham,West Brom,1,2,"('efl championship', '2026-10-13', 'wrexham', 'west brom')",A
+Champions League,2026-10-14,Aston Villa,Fenerbahçe,6,0,"('champions league', '2026-10-14', 'aston villa', 'fenerbahçe')",H
+Champions League,2026-10-14,Bodø/Glimt,B. Dortmund,1,0,"('champions league', '2026-10-14', 'bodø/glimt', 'b. dortmund')",H
+Champions League,2026-10-14,Feyenoord,Como,3,2,"('champions league', '2026-10-14', 'feyenoord', 'como')",H
+Champions League,2026-10-14,LASK,Liverpool,3,6,"('champions league', '2026-10-14', 'lask', 'liverpool')",A
+Champions League,2026-10-14,Man City,Paris,2,4,"('champions league', '2026-10-14', 'man city', 'paris')",A
+Champions League,2026-10-14,Real Betis,Porto,3,2,"('champions league', '2026-10-14', 'real betis', 'porto')",H
+Champions League,2026-10-14,Roma,Real Madrid,3,4,"('champions league', '2026-10-14', 'roma', 'real madrid')",A
+Champions League,2026-10-14,S. Bratislava,Stuttgart,0,3,"('champions league', '2026-10-14', 's. bratislava', 'stuttgart')",A
+Champions League,2026-10-14,Shakhtar,AEK Athens,3,1,"('champions league', '2026-10-14', 'shakhtar', 'aek athens')",H
+EFL Championship,2026-10-14,Lincoln City,West Ham,0,6,"('efl championship', '2026-10-14', 'lincoln city', 'west ham')",A
+EFL Championship,2026-10-14,Norwich,Southampton,0,1,"('efl championship', '2026-10-14', 'norwich', 'southampton')",A
+EFL Championship,2026-10-14,Portsmouth,Sheffield United,3,2,"('efl championship', '2026-10-14', 'portsmouth', 'sheffield united')",H
+EFL Championship,2026-10-14,QPR,Derby,4,1,"('efl championship', '2026-10-14', 'qpr', 'derby')",H
+Conference League,2026-10-15,Atalanta,Pafos,3,1,"('conference league', '2026-10-15', 'atalanta', 'pafos')",H
+Conference League,2026-10-15,Brann,L. Red Imps,2,1,"('conference league', '2026-10-15', 'brann', 'l. red imps')",H
+Conference League,2026-10-15,Brighton,Kauno Žalgiris,4,0,"('conference league', '2026-10-15', 'brighton', 'kauno žalgiris')",H
+Conference League,2026-10-15,CSKA Sofia,Monaco,1,2,"('conference league', '2026-10-15', 'cska sofia', 'monaco')",A
+Conference League,2026-10-15,Copenhagen,Braga,3,0,"('conference league', '2026-10-15', 'copenhagen', 'braga')",H
+Conference League,2026-10-15,Egnatia,Midtjylland,1,1,"('conference league', '2026-10-15', 'egnatia', 'midtjylland')",D
+Conference League,2026-10-15,Freiburg,Jablonec,3,2,"('conference league', '2026-10-15', 'freiburg', 'jablonec')",H
+Conference League,2026-10-15,Gent,Aarhus,1,0,"('conference league', '2026-10-15', 'gent', 'aarhus')",H
+Conference League,2026-10-15,Hajduk Split,Ajax,2,1,"('conference league', '2026-10-15', 'hajduk split', 'ajax')",H
+Conference League,2026-10-15,Hearts,Nordsjælland,1,1,"('conference league', '2026-10-15', 'hearts', 'nordsjælland')",D
+Conference League,2026-10-15,KuPS Kuopio,Trabzonspor,2,4,"('conference league', '2026-10-15', 'kups kuopio', 'trabzonspor')",A
+Conference League,2026-10-15,Lugano,Crvena Zvezda,3,2,"('conference league', '2026-10-15', 'lugano', 'crvena zvezda')",H
+Conference League,2026-10-15,Mjällby,Inter Escaldes,2,0,"('conference league', '2026-10-15', 'mjällby', 'inter escaldes')",H
+Conference League,2026-10-15,Panathinaikos,Borac,2,1,"('conference league', '2026-10-15', 'panathinaikos', 'borac')",H
+Conference League,2026-10-15,Riga,Kairat Almaty,1,1,"('conference league', '2026-10-15', 'riga', 'kairat almaty')",D
+Conference League,2026-10-15,Sint-Truidense,Iberia Tbilisi,2,0,"('conference league', '2026-10-15', 'sint-truidense', 'iberia tbilisi')",H
+Conference League,2026-10-15,Twente,Thun,1,0,"('conference league', '2026-10-15', 'twente', 'thun')",H
+Conference League,2026-10-15,U. Craiova,Getafe,1,1,"('conference league', '2026-10-15', 'u. craiova', 'getafe')",D
+Europa League,2026-10-15,AZ Alkmaar,H. Beer-Sheva,2,1,"('europa league', '2026-10-15', 'az alkmaar', 'h. beer-sheva')",H
+Europa League,2026-10-15,Benfica,Celtic,4,1,"('europa league', '2026-10-15', 'benfica', 'celtic')",H
+Europa League,2026-10-15,Bournemouth,Sturm Graz,3,0,"('europa league', '2026-10-15', 'bournemouth', 'sturm graz')",H
+Europa League,2026-10-15,Celje,Omonia,0,3,"('europa league', '2026-10-15', 'celje', 'omonia')",A
+Europa League,2026-10-15,Celta,Juventus,1,2,"('europa league', '2026-10-15', 'celta', 'juventus')",A
+Europa League,2026-10-15,Ferencváros,Viktoria Plzen,2,1,"('europa league', '2026-10-15', 'ferencváros', 'viktoria plzen')",H
+Europa League,2026-10-15,GNK Dinamo,Anderlecht,1,0,"('europa league', '2026-10-15', 'gnk dinamo', 'anderlecht')",H
+Europa League,2026-10-15,Hoffenheim,Besiktas,2,3,"('europa league', '2026-10-15', 'hoffenheim', 'besiktas')",A
+Europa League,2026-10-15,Jagiellonia,Ararat-Armenia,3,1,"('europa league', '2026-10-15', 'jagiellonia', 'ararat-armenia')",H
+Europa League,2026-10-15,Lech Poznan,Leverkusen,0,4,"('europa league', '2026-10-15', 'lech poznan', 'leverkusen')",A
+Europa League,2026-10-15,Lyon,Crystal Palace,3,2,"('europa league', '2026-10-15', 'lyon', 'crystal palace')",H
+Europa League,2026-10-15,Marseille,Olympiacos,0,1,"('europa league', '2026-10-15', 'marseille', 'olympiacos')",A
+Europa League,2026-10-15,N.E.C.,Levski Sofia,1,1,"('europa league', '2026-10-15', 'n.e.c.', 'levski sofia')",D
+Europa League,2026-10-15,Rennes,OFI Crete,2,1,"('europa league', '2026-10-15', 'rennes', 'ofi crete')",H
+Europa League,2026-10-15,Salzburg,Milan,0,4,"('europa league', '2026-10-15', 'salzburg', 'milan')",A
+Europa League,2026-10-15,Sparta Praha,Lillestrøm,1,1,"('europa league', '2026-10-15', 'sparta praha', 'lillestrøm')",D
+Europa League,2026-10-15,Torreense,Sunderland,1,2,"('europa league', '2026-10-15', 'torreense', 'sunderland')",A
+Europa League,2026-10-15,Union SG,Real Sociedad,1,1,"('europa league', '2026-10-15', 'union sg', 'real sociedad')",D
 Bundesliga,2026-10-16,Ein Frankfurt,FC Koln,1,0,"('bundesliga', '2026-10-16', 'ein frankfurt', 'fc koln')",H
+EFL Championship,2026-10-16,Burnley,Wolves,1,2,"('efl championship', '2026-10-16', 'burnley', 'wolves')",A
+Eredivisie,2026-10-16,Heerenveen,Excelsior,4,0,"('eredivisie', '2026-10-16', 'heerenveen', 'excelsior')",H
 La Liga,2026-10-16,La Coruna,Levante,1,1,"('la liga', '2026-10-16', 'la coruna', 'levante')",D
 Ligue 1,2026-10-16,Le Mans FC,Toulouse,0,3,"('ligue 1', '2026-10-16', 'le mans fc', 'toulouse')",A
 Serie A,2026-10-16,Frosinone,Sassuolo,4,2,"('serie a', '2026-10-16', 'frosinone', 'sassuolo')",H
+Super Lig,2026-10-16,Çorum,Rizespor,2,1,"('super lig', '2026-10-16', 'çorum', 'rizespor')",H
 Bundesliga,2026-10-17,Bayern Munich,RB Leipzig,6,1,"('bundesliga', '2026-10-17', 'bayern munich', 'rb leipzig')",H
 Bundesliga,2026-10-17,Hamburg,Stuttgart,1,0,"('bundesliga', '2026-10-17', 'hamburg', 'stuttgart')",H
 Bundesliga,2026-10-17,SV 07 Elversberg,Augsburg,4,3,"('bundesliga', '2026-10-17', 'sv 07 elversberg', 'augsburg')",H
 Bundesliga,2026-10-17,Schalke 04,Mainz,0,1,"('bundesliga', '2026-10-17', 'schalke 04', 'mainz')",A
 Bundesliga,2026-10-17,Union Berlin,Dortmund,0,0,"('bundesliga', '2026-10-17', 'union berlin', 'dortmund')",D
 Bundesliga,2026-10-17,Werder Bremen,Paderborn,2,2,"('bundesliga', '2026-10-17', 'werder bremen', 'paderborn')",D
+EFL Championship,2026-10-17,Birmingham,QPR,3,0,"('efl championship', '2026-10-17', 'birmingham', 'qpr')",H
+EFL Championship,2026-10-17,Bristol City,Sheffield United,0,1,"('efl championship', '2026-10-17', 'bristol city', 'sheffield united')",A
+EFL Championship,2026-10-17,Derby,Stoke,0,1,"('efl championship', '2026-10-17', 'derby', 'stoke')",A
+EFL Championship,2026-10-17,Middlesbrough,Cardiff,2,2,"('efl championship', '2026-10-17', 'middlesbrough', 'cardiff')",D
+EFL Championship,2026-10-17,Millwall,Lincoln City,2,2,"('efl championship', '2026-10-17', 'millwall', 'lincoln city')",D
+EFL Championship,2026-10-17,Norwich,Portsmouth,0,1,"('efl championship', '2026-10-17', 'norwich', 'portsmouth')",A
+EFL Championship,2026-10-17,Southampton,Bolton,0,0,"('efl championship', '2026-10-17', 'southampton', 'bolton')",D
+EFL Championship,2026-10-17,Swansea,West Ham,0,1,"('efl championship', '2026-10-17', 'swansea', 'west ham')",A
+EFL Championship,2026-10-17,Watford,Charlton,2,0,"('efl championship', '2026-10-17', 'watford', 'charlton')",H
+EFL Championship,2026-10-17,West Brom,Blackburn,3,2,"('efl championship', '2026-10-17', 'west brom', 'blackburn')",H
+EFL Championship,2026-10-17,Wrexham,Preston,4,1,"('efl championship', '2026-10-17', 'wrexham', 'preston')",H
+Eredivisie,2026-10-17,Den Haag,PSV Eindhoven,2,1,"('eredivisie', '2026-10-17', 'den haag', 'psv eindhoven')",H
+Eredivisie,2026-10-17,Sparta Rotterdam,Willem II,3,2,"('eredivisie', '2026-10-17', 'sparta rotterdam', 'willem ii')",H
+Eredivisie,2026-10-17,Telstar,Feyenoord,3,4,"('eredivisie', '2026-10-17', 'telstar', 'feyenoord')",A
 La Liga,2026-10-17,Betis,Barcelona,2,5,"('la liga', '2026-10-17', 'betis', 'barcelona')",A
 La Liga,2026-10-17,Espanol,Ath Madrid,0,1,"('la liga', '2026-10-17', 'espanol', 'ath madrid')",A
 La Liga,2026-10-17,Valencia,Ath Bilbao,0,0,"('la liga', '2026-10-17', 'valencia', 'ath bilbao')",D
 La Liga,2026-10-17,Villarreal,Elche,0,0,"('la liga', '2026-10-17', 'villarreal', 'elche')",D
+Ligue 1,2026-10-17,ESTAC Troyes,Lens,1,3,"('ligue 1', '2026-10-17', 'estac troyes', 'lens')",A
 Ligue 1,2026-10-17,Lille,Brest,1,1,"('ligue 1', '2026-10-17', 'lille', 'brest')",D
 Ligue 1,2026-10-17,Strasbourg,Paris SG,1,3,"('ligue 1', '2026-10-17', 'strasbourg', 'paris sg')",A
 Ligue 1,2026-10-17,Troyes,Lens,1,3,"('ligue 1', '2026-10-17', 'troyes', 'lens')",A
@@ -29211,11 +29770,25 @@ Premier League,2026-10-17,Everton,Chelsea,0,2,"('premier league', '2026-10-17', 
 Premier League,2026-10-17,Fulham,Hull,1,0,"('premier league', '2026-10-17', 'fulham', 'hull')",H
 Premier League,2026-10-17,Man City,Ipswich,3,2,"('premier league', '2026-10-17', 'man city', 'ipswich')",H
 Premier League,2026-10-17,Newcastle,Aston Villa,0,1,"('premier league', '2026-10-17', 'newcastle', 'aston villa')",A
+Scottish Premiership,2026-10-17,Aberdeen,St Mirren,3,1,"('scottish premiership', '2026-10-17', 'aberdeen', 'st mirren')",H
+Scottish Premiership,2026-10-17,Dundee,Rangers,2,2,"('scottish premiership', '2026-10-17', 'dundee', 'rangers')",D
+Scottish Premiership,2026-10-17,Hibernian,Falkirk,1,2,"('scottish premiership', '2026-10-17', 'hibernian', 'falkirk')",A
+Scottish Premiership,2026-10-17,Kilmarnock,Motherwell,3,2,"('scottish premiership', '2026-10-17', 'kilmarnock', 'motherwell')",H
+Scottish Premiership,2026-10-17,St Johnstone,Dundee United,1,1,"('scottish premiership', '2026-10-17', 'st johnstone', 'dundee united')",D
 Serie A,2026-10-17,Bologna,Inter,1,3,"('serie a', '2026-10-17', 'bologna', 'inter')",A
 Serie A,2026-10-17,Roma,Genoa,2,0,"('serie a', '2026-10-17', 'roma', 'genoa')",H
 Serie A,2026-10-17,Venezia,Napoli,1,0,"('serie a', '2026-10-17', 'venezia', 'napoli')",H
+Super Lig,2026-10-17,Amedspor,Konyaspor,1,0,"('super lig', '2026-10-17', 'amedspor', 'konyaspor')",H
+Super Lig,2026-10-17,Erzurum BB,Eyupspor,2,0,"('super lig', '2026-10-17', 'erzurum bb', 'eyupspor')",H
+Super Lig,2026-10-17,Fenerbahce,Alanyaspor,3,0,"('super lig', '2026-10-17', 'fenerbahce', 'alanyaspor')",H
+Super Lig,2026-10-17,Genclerbirligi,Galatasaray,0,1,"('super lig', '2026-10-17', 'genclerbirligi', 'galatasaray')",A
 Bundesliga,2026-10-18,Leverkusen,Freiburg,2,1,"('bundesliga', '2026-10-18', 'leverkusen', 'freiburg')",H
 Bundesliga,2026-10-18,M'gladbach,Hoffenheim,1,2,"('bundesliga', '2026-10-18', ""m'gladbach"", 'hoffenheim')",A
+Eredivisie,2026-10-18,Cambuur,AZ Alkmaar,2,2,"('eredivisie', '2026-10-18', 'cambuur', 'az alkmaar')",D
+Eredivisie,2026-10-18,Groningen,Ajax,2,5,"('eredivisie', '2026-10-18', 'groningen', 'ajax')",A
+Eredivisie,2026-10-18,Nijmegen,For Sittard,2,2,"('eredivisie', '2026-10-18', 'nijmegen', 'for sittard')",D
+Eredivisie,2026-10-18,Twente,Utrecht,1,2,"('eredivisie', '2026-10-18', 'twente', 'utrecht')",A
+Eredivisie,2026-10-18,Zwolle,Go Ahead Eagles,4,1,"('eredivisie', '2026-10-18', 'zwolle', 'go ahead eagles')",H
 La Liga,2026-10-18,Celta,Alaves,2,1,"('la liga', '2026-10-18', 'celta', 'alaves')",H
 La Liga,2026-10-18,Malaga,Sociedad,2,5,"('la liga', '2026-10-18', 'malaga', 'sociedad')",A
 La Liga,2026-10-18,Osasuna,Santander,2,0,"('la liga', '2026-10-18', 'osasuna', 'santander')",H
@@ -29229,26 +29802,109 @@ Premier League,2026-10-18,Bournemouth,Sunderland,2,0,"('premier league', '2026-1
 Premier League,2026-10-18,Brighton,Crystal Palace,5,0,"('premier league', '2026-10-18', 'brighton', 'crystal palace')",H
 Premier League,2026-10-18,Leeds,Man United,1,1,"('premier league', '2026-10-18', 'leeds', 'man united')",D
 Premier League,2026-10-18,Nott'm Forest,Arsenal,0,1,"('premier league', '2026-10-18', ""nott'm forest"", 'arsenal')",A
+Scottish Premiership,2026-10-18,Celtic,Hearts,7,1,"('scottish premiership', '2026-10-18', 'celtic', 'hearts')",H
 Serie A,2026-10-18,Fiorentina,Como,1,3,"('serie a', '2026-10-18', 'fiorentina', 'como')",A
 Serie A,2026-10-18,Juventus,Lazio,0,3,"('serie a', '2026-10-18', 'juventus', 'lazio')",A
 Serie A,2026-10-18,Milan,Atalanta,3,2,"('serie a', '2026-10-18', 'milan', 'atalanta')",H
 Serie A,2026-10-18,Udinese,Lecce,0,3,"('serie a', '2026-10-18', 'udinese', 'lecce')",A
+Super Lig,2026-10-18,Buyuksehyr,Gaziantep,2,1,"('super lig', '2026-10-18', 'buyuksehyr', 'gaziantep')",H
+Super Lig,2026-10-18,Kasimpasa,Samsunspor,4,1,"('super lig', '2026-10-18', 'kasimpasa', 'samsunspor')",H
+Super Lig,2026-10-18,Kocaelispor,Goztep,1,2,"('super lig', '2026-10-18', 'kocaelispor', 'goztep')",A
 La Liga,2026-10-19,Getafe,Vallecano,1,1,"('la liga', '2026-10-19', 'getafe', 'vallecano')",D
 Premier League,2026-10-19,Tottenham,Coventry,3,1,"('premier league', '2026-10-19', 'tottenham', 'coventry')",H
+Primeira Liga,2026-10-19,Sp Braga,Gil Vicente,1,2,"('primeira liga', '2026-10-19', 'sp braga', 'gil vicente')",A
 Serie A,2026-10-19,Monza,Cagliari,4,0,"('serie a', '2026-10-19', 'monza', 'cagliari')",H
 Serie A,2026-10-19,Parma,Torino,0,3,"('serie a', '2026-10-19', 'parma', 'torino')",A
+Super Lig,2026-10-19,Trabzonspor,Besiktas,2,0,"('super lig', '2026-10-19', 'trabzonspor', 'besiktas')",H
+Champions League,2026-10-20,Fenerbahçe,Slavia Praha,2,2,"('champions league', '2026-10-20', 'fenerbahçe', 'slavia praha')",D
+Champions League,2026-10-20,Liverpool,Villarreal,4,3,"('champions league', '2026-10-20', 'liverpool', 'villarreal')",H
+Champions League,2026-10-20,Man City,AEK Athens,5,1,"('champions league', '2026-10-20', 'man city', 'aek athens')",H
+Champions League,2026-10-20,Napoli,Bodø/Glimt,4,3,"('champions league', '2026-10-20', 'napoli', 'bodø/glimt')",H
+Champions League,2026-10-20,Paris,Barcelona,4,2,"('champions league', '2026-10-20', 'paris', 'barcelona')",H
+Champions League,2026-10-20,Porto,PSV,0,1,"('champions league', '2026-10-20', 'porto', 'psv')",A
+Champions League,2026-10-20,Roma,S. Bratislava,4,0,"('champions league', '2026-10-20', 'roma', 's. bratislava')",H
+Champions League,2026-10-20,Sabah,B. Dortmund,1,2,"('champions league', '2026-10-20', 'sabah', 'b. dortmund')",A
+Champions League,2026-10-20,Stuttgart,Atleti,1,1,"('champions league', '2026-10-20', 'stuttgart', 'atleti')",D
+EFL Championship,2026-10-20,Wolves,Portsmouth,1,1,"('efl championship', '2026-10-20', 'wolves', 'portsmouth')",D
+Champions League,2026-10-21,Aston Villa,Viking,3,1,"('champions league', '2026-10-21', 'aston villa', 'viking')",H
+Champions League,2026-10-21,Bayern München,Arsenal,2,2,"('champions league', '2026-10-21', 'bayern münchen', 'arsenal')",D
+Champions League,2026-10-21,Club Brugge,Lens,3,0,"('champions league', '2026-10-21', 'club brugge', 'lens')",H
+Champions League,2026-10-21,Como,Man Utd,4,1,"('champions league', '2026-10-21', 'como', 'man utd')",H
+Champions League,2026-10-21,Inter,Shakhtar,1,0,"('champions league', '2026-10-21', 'inter', 'shakhtar')",H
+Champions League,2026-10-21,Lille,Galatasaray,2,4,"('champions league', '2026-10-21', 'lille', 'galatasaray')",A
+Champions League,2026-10-21,Real Betis,Feyenoord,1,0,"('champions league', '2026-10-21', 'real betis', 'feyenoord')",H
+Champions League,2026-10-21,Real Madrid,Leipzig,4,1,"('champions league', '2026-10-21', 'real madrid', 'leipzig')",H
+Champions League,2026-10-21,Sporting CP,LASK,2,3,"('champions league', '2026-10-21', 'sporting cp', 'lask')",A
 La Liga,2026-10-21,Levante,Ath Bilbao,3,1,"('la liga', '2026-10-21', 'levante', 'ath bilbao')",H
+Conference League,2026-10-22,Aarhus,Egnatia,1,1,"('conference league', '2026-10-22', 'aarhus', 'egnatia')",D
+Conference League,2026-10-22,Ajax,Atalanta,2,0,"('conference league', '2026-10-22', 'ajax', 'atalanta')",H
+Conference League,2026-10-22,Borac,KuPS Kuopio,2,0,"('conference league', '2026-10-22', 'borac', 'kups kuopio')",H
+Conference League,2026-10-22,Braga,Gent,2,0,"('conference league', '2026-10-22', 'braga', 'gent')",H
+Conference League,2026-10-22,Crvena Zvezda,Copenhagen,2,2,"('conference league', '2026-10-22', 'crvena zvezda', 'copenhagen')",D
+Conference League,2026-10-22,Getafe,Lugano,2,5,"('conference league', '2026-10-22', 'getafe', 'lugano')",A
+Conference League,2026-10-22,Iberia Tbilisi,Mjällby,1,1,"('conference league', '2026-10-22', 'iberia tbilisi', 'mjällby')",D
+Conference League,2026-10-22,Inter Escaldes,U. Craiova,1,3,"('conference league', '2026-10-22', 'inter escaldes', 'u. craiova')",A
+Conference League,2026-10-22,Jablonec,Brighton,0,0,"('conference league', '2026-10-22', 'jablonec', 'brighton')",D
+Conference League,2026-10-22,Kairat Almaty,Panathinaikos,1,5,"('conference league', '2026-10-22', 'kairat almaty', 'panathinaikos')",A
+Conference League,2026-10-22,Kauno Žalgiris,Brann,1,4,"('conference league', '2026-10-22', 'kauno žalgiris', 'brann')",A
+Conference League,2026-10-22,L. Red Imps,Twente,1,4,"('conference league', '2026-10-22', 'l. red imps', 'twente')",A
+Conference League,2026-10-22,Midtjylland,Sint-Truidense,0,1,"('conference league', '2026-10-22', 'midtjylland', 'sint-truidense')",A
+Conference League,2026-10-22,Monaco,Freiburg,3,0,"('conference league', '2026-10-22', 'monaco', 'freiburg')",H
+Conference League,2026-10-22,Nordsjælland,CSKA Sofia,2,2,"('conference league', '2026-10-22', 'nordsjælland', 'cska sofia')",D
+Conference League,2026-10-22,Pafos,Riga,1,1,"('conference league', '2026-10-22', 'pafos', 'riga')",D
+Conference League,2026-10-22,Thun,Hajduk Split,0,1,"('conference league', '2026-10-22', 'thun', 'hajduk split')",A
+Conference League,2026-10-22,Trabzonspor,Hearts,2,0,"('conference league', '2026-10-22', 'trabzonspor', 'hearts')",H
+Europa League,2026-10-22,Ararat-Armenia,AZ Alkmaar,0,4,"('europa league', '2026-10-22', 'ararat-armenia', 'az alkmaar')",A
+Europa League,2026-10-22,Besiktas,Crystal Palace,2,2,"('europa league', '2026-10-22', 'besiktas', 'crystal palace')",D
+Europa League,2026-10-22,Bournemouth,Milan,3,0,"('europa league', '2026-10-22', 'bournemouth', 'milan')",H
+Europa League,2026-10-22,Celje,Salzburg,2,2,"('europa league', '2026-10-22', 'celje', 'salzburg')",D
+Europa League,2026-10-22,Celtic,Celta,1,2,"('europa league', '2026-10-22', 'celtic', 'celta')",A
+Europa League,2026-10-22,Ferencváros,Torreense,4,1,"('europa league', '2026-10-22', 'ferencváros', 'torreense')",H
+Europa League,2026-10-22,GNK Dinamo,N.E.C.,2,4,"('europa league', '2026-10-22', 'gnk dinamo', 'n.e.c.')",A
+Europa League,2026-10-22,Hoffenheim,Lyon,3,0,"('europa league', '2026-10-22', 'hoffenheim', 'lyon')",H
+Europa League,2026-10-22,Jagiellonia,Anderlecht,0,3,"('europa league', '2026-10-22', 'jagiellonia', 'anderlecht')",A
+Europa League,2026-10-22,Juventus,Rennes,2,2,"('europa league', '2026-10-22', 'juventus', 'rennes')",D
+Europa League,2026-10-22,Lech Poznan,Sunderland,1,1,"('europa league', '2026-10-22', 'lech poznan', 'sunderland')",D
+Europa League,2026-10-22,Lillestrøm,Real Sociedad,0,6,"('europa league', '2026-10-22', 'lillestrøm', 'real sociedad')",A
+Europa League,2026-10-22,OFI Crete,Leverkusen,0,2,"('europa league', '2026-10-22', 'ofi crete', 'leverkusen')",A
+Europa League,2026-10-22,Olympiacos,Sparta Praha,1,0,"('europa league', '2026-10-22', 'olympiacos', 'sparta praha')",H
+Europa League,2026-10-22,Omonia,Benfica,1,4,"('europa league', '2026-10-22', 'omonia', 'benfica')",A
+Europa League,2026-10-22,Sturm Graz,Marseille,1,0,"('europa league', '2026-10-22', 'sturm graz', 'marseille')",H
+Europa League,2026-10-22,Union SG,H. Beer-Sheva,4,0,"('europa league', '2026-10-22', 'union sg', 'h. beer-sheva')",H
+Europa League,2026-10-22,Viktoria Plzen,Levski Sofia,1,2,"('europa league', '2026-10-22', 'viktoria plzen', 'levski sofia')",A
 Bundesliga,2026-10-23,Stuttgart,M'gladbach,2,3,"('bundesliga', '2026-10-23', 'stuttgart', ""m'gladbach"")",A
+EFL Championship,2026-10-23,Bolton,Middlesbrough,1,5,"('efl championship', '2026-10-23', 'bolton', 'middlesbrough')",A
+Eredivisie,2026-10-23,Go Ahead Eagles,Telstar,3,2,"('eredivisie', '2026-10-23', 'go ahead eagles', 'telstar')",H
 La Liga,2026-10-23,Alaves,Malaga,1,1,"('la liga', '2026-10-23', 'alaves', 'malaga')",D
 Ligue 1,2026-10-23,Brest,Nice,1,2,"('ligue 1', '2026-10-23', 'brest', 'nice')",A
 Premier League,2026-10-23,Ipswich,Nott'm Forest,1,1,"('premier league', '2026-10-23', 'ipswich', ""nott'm forest"")",D
+Primeira Liga,2026-10-23,Guimaraes,Maritimo,5,0,"('primeira liga', '2026-10-23', 'guimaraes', 'maritimo')",H
 Serie A,2026-10-23,Torino,Monza,3,2,"('serie a', '2026-10-23', 'torino', 'monza')",H
+Super Lig,2026-10-23,Alanyaspor,Kocaelispor,1,2,"('super lig', '2026-10-23', 'alanyaspor', 'kocaelispor')",A
+Belgian Pro League,2026-10-24,Antwerp,Charleroi,3,0,"('belgian pro league', '2026-10-24', 'antwerp', 'charleroi')",H
+Belgian Pro League,2026-10-24,Oud-Heverlee Leuven,Lommel SK,2,2,"('belgian pro league', '2026-10-24', 'oud-heverlee leuven', 'lommel sk')",D
+Belgian Pro League,2026-10-24,RAAL La Louviere,Waregem,3,0,"('belgian pro league', '2026-10-24', 'raal la louviere', 'waregem')",H
+Belgian Pro League,2026-10-24,Westerlo,Waasland-Beveren,4,4,"('belgian pro league', '2026-10-24', 'westerlo', 'waasland-beveren')",D
 Bundesliga,2026-10-24,Augsburg,Union Berlin,1,1,"('bundesliga', '2026-10-24', 'augsburg', 'union berlin')",D
 Bundesliga,2026-10-24,Dortmund,Ein Frankfurt,1,0,"('bundesliga', '2026-10-24', 'dortmund', 'ein frankfurt')",H
 Bundesliga,2026-10-24,FC Koln,Schalke 04,0,0,"('bundesliga', '2026-10-24', 'fc koln', 'schalke 04')",D
 Bundesliga,2026-10-24,Mainz,Werder Bremen,2,3,"('bundesliga', '2026-10-24', 'mainz', 'werder bremen')",A
 Bundesliga,2026-10-24,Paderborn,Hamburg,1,0,"('bundesliga', '2026-10-24', 'paderborn', 'hamburg')",H
 Bundesliga,2026-10-24,RB Leipzig,SV 07 Elversberg,4,0,"('bundesliga', '2026-10-24', 'rb leipzig', 'sv 07 elversberg')",H
+EFL Championship,2026-10-24,Blackburn,Wrexham,2,0,"('efl championship', '2026-10-24', 'blackburn', 'wrexham')",H
+EFL Championship,2026-10-24,Cardiff,Birmingham,1,0,"('efl championship', '2026-10-24', 'cardiff', 'birmingham')",H
+EFL Championship,2026-10-24,Charlton,Norwich,1,3,"('efl championship', '2026-10-24', 'charlton', 'norwich')",A
+EFL Championship,2026-10-24,Lincoln City,Burnley,4,1,"('efl championship', '2026-10-24', 'lincoln city', 'burnley')",H
+EFL Championship,2026-10-24,Portsmouth,Millwall,2,1,"('efl championship', '2026-10-24', 'portsmouth', 'millwall')",H
+EFL Championship,2026-10-24,Preston,West Brom,1,1,"('efl championship', '2026-10-24', 'preston', 'west brom')",D
+EFL Championship,2026-10-24,QPR,Swansea,5,0,"('efl championship', '2026-10-24', 'qpr', 'swansea')",H
+EFL Championship,2026-10-24,Sheffield United,Derby,1,1,"('efl championship', '2026-10-24', 'sheffield united', 'derby')",D
+EFL Championship,2026-10-24,Stoke,Bristol City,0,0,"('efl championship', '2026-10-24', 'stoke', 'bristol city')",D
+EFL Championship,2026-10-24,West Ham,Southampton,2,3,"('efl championship', '2026-10-24', 'west ham', 'southampton')",A
+EFL Championship,2026-10-24,Wolves,Watford,1,0,"('efl championship', '2026-10-24', 'wolves', 'watford')",H
+Eredivisie,2026-10-24,Den Haag,Heerenveen,2,3,"('eredivisie', '2026-10-24', 'den haag', 'heerenveen')",A
+Eredivisie,2026-10-24,Utrecht,Zwolle,1,1,"('eredivisie', '2026-10-24', 'utrecht', 'zwolle')",D
+Eredivisie,2026-10-24,Willem II,Cambuur,1,6,"('eredivisie', '2026-10-24', 'willem ii', 'cambuur')",A
 La Liga,2026-10-24,Ath Madrid,La Coruna,1,0,"('la liga', '2026-10-24', 'ath madrid', 'la coruna')",H
 La Liga,2026-10-24,Santander,Espanol,2,1,"('la liga', '2026-10-24', 'santander', 'espanol')",H
 La Liga,2026-10-24,Valencia,Villarreal,1,2,"('la liga', '2026-10-24', 'valencia', 'villarreal')",A
@@ -29258,12 +29914,31 @@ Premier League,2026-10-24,Arsenal,Everton,2,0,"('premier league', '2026-10-24', 
 Premier League,2026-10-24,Aston Villa,Man City,2,1,"('premier league', '2026-10-24', 'aston villa', 'man city')",H
 Premier League,2026-10-24,Chelsea,Tottenham,0,2,"('premier league', '2026-10-24', 'chelsea', 'tottenham')",A
 Premier League,2026-10-24,Coventry,Fulham,0,1,"('premier league', '2026-10-24', 'coventry', 'fulham')",A
+Primeira Liga,2026-10-24,Alverca,Arouca,0,1,"('primeira liga', '2026-10-24', 'alverca', 'arouca')",A
+Primeira Liga,2026-10-24,Estrela,Casa Pia,0,2,"('primeira liga', '2026-10-24', 'estrela', 'casa pia')",A
+Primeira Liga,2026-10-24,Gil Vicente,Porto,0,1,"('primeira liga', '2026-10-24', 'gil vicente', 'porto')",A
+Scottish Premiership,2026-10-24,Dundee United,Aberdeen,3,2,"('scottish premiership', '2026-10-24', 'dundee united', 'aberdeen')",H
+Scottish Premiership,2026-10-24,Falkirk,Kilmarnock,3,0,"('scottish premiership', '2026-10-24', 'falkirk', 'kilmarnock')",H
+Scottish Premiership,2026-10-24,Rangers,St Johnstone,4,0,"('scottish premiership', '2026-10-24', 'rangers', 'st johnstone')",H
+Scottish Premiership,2026-10-24,St Mirren,Dundee,2,1,"('scottish premiership', '2026-10-24', 'st mirren', 'dundee')",H
 Serie A,2026-10-24,Cagliari,Bologna,0,2,"('serie a', '2026-10-24', 'cagliari', 'bologna')",A
 Serie A,2026-10-24,Como,Sassuolo,2,0,"('serie a', '2026-10-24', 'como', 'sassuolo')",H
 Serie A,2026-10-24,Lazio,Parma,2,1,"('serie a', '2026-10-24', 'lazio', 'parma')",H
 Serie A,2026-10-24,Napoli,Roma,3,3,"('serie a', '2026-10-24', 'napoli', 'roma')",D
+Super Lig,2026-10-24,Eyupspor,Kasimpasa,0,1,"('super lig', '2026-10-24', 'eyupspor', 'kasimpasa')",A
+Super Lig,2026-10-24,Gaziantep,Erzurum BB,1,3,"('super lig', '2026-10-24', 'gaziantep', 'erzurum bb')",A
+Super Lig,2026-10-24,Samsunspor,Amedspor,1,2,"('super lig', '2026-10-24', 'samsunspor', 'amedspor')",A
+Belgian Pro League,2026-10-25,Club Brugge,St Truiden,3,2,"('belgian pro league', '2026-10-25', 'club brugge', 'st truiden')",H
+Belgian Pro League,2026-10-25,Genk,Standard,2,1,"('belgian pro league', '2026-10-25', 'genk', 'standard')",H
+Belgian Pro League,2026-10-25,Gent,Anderlecht,4,0,"('belgian pro league', '2026-10-25', 'gent', 'anderlecht')",H
+Belgian Pro League,2026-10-25,St. Gilloise,Cercle Brugge,5,2,"('belgian pro league', '2026-10-25', 'st. gilloise', 'cercle brugge')",H
 Bundesliga,2026-10-25,Freiburg,Bayern Munich,1,3,"('bundesliga', '2026-10-25', 'freiburg', 'bayern munich')",A
 Bundesliga,2026-10-25,Hoffenheim,Leverkusen,3,0,"('bundesliga', '2026-10-25', 'hoffenheim', 'leverkusen')",H
+Eredivisie,2026-10-25,AZ Alkmaar,Twente,0,2,"('eredivisie', '2026-10-25', 'az alkmaar', 'twente')",A
+Eredivisie,2026-10-25,For Sittard,Excelsior,1,0,"('eredivisie', '2026-10-25', 'for sittard', 'excelsior')",H
+Eredivisie,2026-10-25,Nijmegen,Groningen,2,2,"('eredivisie', '2026-10-25', 'nijmegen', 'groningen')",D
+Eredivisie,2026-10-25,PSV Eindhoven,Feyenoord,1,1,"('eredivisie', '2026-10-25', 'psv eindhoven', 'feyenoord')",D
+Eredivisie,2026-10-25,Sparta Rotterdam,Ajax,1,2,"('eredivisie', '2026-10-25', 'sparta rotterdam', 'ajax')",A
 La Liga,2026-10-25,Ath Bilbao,Getafe,4,0,"('la liga', '2026-10-25', 'ath bilbao', 'getafe')",H
 La Liga,2026-10-25,Barcelona,Real Madrid,1,2,"('la liga', '2026-10-25', 'barcelona', 'real madrid')",A
 La Liga,2026-10-25,Celta,Betis,0,0,"('la liga', '2026-10-25', 'celta', 'betis')",D
@@ -29274,21 +29949,40 @@ Ligue 1,2026-10-25,Marseille,Le Havre,4,3,"('ligue 1', '2026-10-25', 'marseille'
 Ligue 1,2026-10-25,Monaco,Lille,1,1,"('ligue 1', '2026-10-25', 'monaco', 'lille')",D
 Ligue 1,2026-10-25,Rennes,Strasbourg,3,0,"('ligue 1', '2026-10-25', 'rennes', 'strasbourg')",H
 Ligue 1,2026-10-25,Toulouse,Troyes,0,0,"('ligue 1', '2026-10-25', 'toulouse', 'troyes')",D
+Ligue 1,2026-10-25,Toulouse,ESTAC Troyes,0,0,"('ligue 1', '2026-10-25', 'toulouse', 'estac troyes')",D
 Premier League,2026-10-25,Crystal Palace,Newcastle,0,2,"('premier league', '2026-10-25', 'crystal palace', 'newcastle')",A
 Premier League,2026-10-25,Hull,Brentford,1,1,"('premier league', '2026-10-25', 'hull', 'brentford')",D
 Premier League,2026-10-25,Liverpool,Brighton,2,0,"('premier league', '2026-10-25', 'liverpool', 'brighton')",H
 Premier League,2026-10-25,Man United,Bournemouth,0,3,"('premier league', '2026-10-25', 'man united', 'bournemouth')",A
 Premier League,2026-10-25,Sunderland,Leeds,0,0,"('premier league', '2026-10-25', 'sunderland', 'leeds')",D
+Primeira Liga,2026-10-25,Estoril,Moreirense,1,3,"('primeira liga', '2026-10-25', 'estoril', 'moreirense')",A
+Primeira Liga,2026-10-25,Nacional,Sp Braga,1,0,"('primeira liga', '2026-10-25', 'nacional', 'sp braga')",H
+Primeira Liga,2026-10-25,Rio Ave,Famalicao,0,4,"('primeira liga', '2026-10-25', 'rio ave', 'famalicao')",A
+Primeira Liga,2026-10-25,Sp Lisbon,Academica,1,2,"('primeira liga', '2026-10-25', 'sp lisbon', 'academica')",A
+Scottish Premiership,2026-10-25,Hibernian,Celtic,1,2,"('scottish premiership', '2026-10-25', 'hibernian', 'celtic')",A
+Scottish Premiership,2026-10-25,Motherwell,Hearts,0,2,"('scottish premiership', '2026-10-25', 'motherwell', 'hearts')",A
 Serie A,2026-10-25,Atalanta,Frosinone,4,4,"('serie a', '2026-10-25', 'atalanta', 'frosinone')",D
 Serie A,2026-10-25,Genoa,Venezia,1,0,"('serie a', '2026-10-25', 'genoa', 'venezia')",H
 Serie A,2026-10-25,Inter,Fiorentina,2,1,"('serie a', '2026-10-25', 'inter', 'fiorentina')",H
 Serie A,2026-10-25,Lecce,Juventus,0,2,"('serie a', '2026-10-25', 'lecce', 'juventus')",A
 Serie A,2026-10-25,Udinese,Milan,0,2,"('serie a', '2026-10-25', 'udinese', 'milan')",A
+Super Lig,2026-10-25,Goztep,Çorum,2,0,"('super lig', '2026-10-25', 'goztep', 'çorum')",H
+Super Lig,2026-10-25,Konyaspor,Genclerbirligi,2,0,"('super lig', '2026-10-25', 'konyaspor', 'genclerbirligi')",H
 La Liga,2026-10-26,Sevilla,Osasuna,2,0,"('la liga', '2026-10-26', 'sevilla', 'osasuna')",H
 Ligue 1,2026-10-26,Paris SG,Lyon,2,0,"('ligue 1', '2026-10-26', 'paris sg', 'lyon')",H
+Primeira Liga,2026-10-26,Santa Clara,Benfica,1,2,"('primeira liga', '2026-10-26', 'santa clara', 'benfica')",A
+Super Lig,2026-10-26,Besiktas,Buyuksehyr,2,0,"('super lig', '2026-10-26', 'besiktas', 'buyuksehyr')",H
+Super Lig,2026-10-26,Galatasaray,Fenerbahce,2,1,"('super lig', '2026-10-26', 'galatasaray', 'fenerbahce')",H
+Super Lig,2026-10-26,Rizespor,Trabzonspor,3,4,"('super lig', '2026-10-26', 'rizespor', 'trabzonspor')",A
 Serie A,2026-10-27,Roma,Cagliari,4,2,"('serie a', '2026-10-27', 'roma', 'cagliari')",H
 Serie A,2026-10-27,Sassuolo,Lazio,2,6,"('serie a', '2026-10-27', 'sassuolo', 'lazio')",A
 Serie A,2026-10-27,Torino,Como,1,3,"('serie a', '2026-10-27', 'torino', 'como')",A
+Scottish Premiership,2026-10-28,Aberdeen,Falkirk,0,1,"('scottish premiership', '2026-10-28', 'aberdeen', 'falkirk')",A
+Scottish Premiership,2026-10-28,Celtic,Dundee United,2,2,"('scottish premiership', '2026-10-28', 'celtic', 'dundee united')",D
+Scottish Premiership,2026-10-28,Dundee,Kilmarnock,3,1,"('scottish premiership', '2026-10-28', 'dundee', 'kilmarnock')",H
+Scottish Premiership,2026-10-28,Hearts,Rangers,2,2,"('scottish premiership', '2026-10-28', 'hearts', 'rangers')",D
+Scottish Premiership,2026-10-28,St Johnstone,Motherwell,2,2,"('scottish premiership', '2026-10-28', 'st johnstone', 'motherwell')",D
+Scottish Premiership,2026-10-28,St Mirren,Hibernian,1,1,"('scottish premiership', '2026-10-28', 'st mirren', 'hibernian')",D
 Serie A,2026-10-28,Genoa,Juventus,2,0,"('serie a', '2026-10-28', 'genoa', 'juventus')",H
 Serie A,2026-10-28,Milan,Bologna,2,4,"('serie a', '2026-10-28', 'milan', 'bologna')",A
 Serie A,2026-10-28,Monza,Napoli,1,4,"('serie a', '2026-10-28', 'monza', 'napoli')",A
@@ -29296,21 +29990,46 @@ Serie A,2026-10-28,Parma,Udinese,0,0,"('serie a', '2026-10-28', 'parma', 'udines
 Serie A,2026-10-28,Venezia,Inter,0,2,"('serie a', '2026-10-28', 'venezia', 'inter')",A
 Serie A,2026-10-29,Fiorentina,Atalanta,2,2,"('serie a', '2026-10-29', 'fiorentina', 'atalanta')",D
 Serie A,2026-10-29,Frosinone,Lecce,5,1,"('serie a', '2026-10-29', 'frosinone', 'lecce')",H
+Belgian Pro League,2026-10-30,Waregem,Club Brugge,2,4,"('belgian pro league', '2026-10-30', 'waregem', 'club brugge')",A
 Bundesliga,2026-10-30,SV 07 Elversberg,Mainz,4,1,"('bundesliga', '2026-10-30', 'sv 07 elversberg', 'mainz')",H
+EFL Championship,2026-10-30,Sheffield United,Wrexham,1,0,"('efl championship', '2026-10-30', 'sheffield united', 'wrexham')",H
 La Liga,2026-10-30,Villarreal,Espanol,0,1,"('la liga', '2026-10-30', 'villarreal', 'espanol')",A
 Ligue 1,2026-10-30,Le Havre,Paris SG,1,5,"('ligue 1', '2026-10-30', 'le havre', 'paris sg')",A
 Ligue 1,2026-10-30,Lille,Lens,1,0,"('ligue 1', '2026-10-30', 'lille', 'lens')",H
 Ligue 1,2026-10-30,Nice,Rennes,5,2,"('ligue 1', '2026-10-30', 'nice', 'rennes')",H
+Primeira Liga,2026-10-30,Casa Pia,Sp Lisbon,0,2,"('primeira liga', '2026-10-30', 'casa pia', 'sp lisbon')",A
+Super Lig,2026-10-30,Konyaspor,Galatasaray,0,4,"('super lig', '2026-10-30', 'konyaspor', 'galatasaray')",A
+Belgian Pro League,2026-10-31,Anderlecht,Westerlo,4,1,"('belgian pro league', '2026-10-31', 'anderlecht', 'westerlo')",H
+Belgian Pro League,2026-10-31,Mechelen,Genk,1,0,"('belgian pro league', '2026-10-31', 'mechelen', 'genk')",H
+Belgian Pro League,2026-10-31,Standard,Kortrijk,1,1,"('belgian pro league', '2026-10-31', 'standard', 'kortrijk')",D
+Belgian Pro League,2026-10-31,Waasland-Beveren,St. Gilloise,1,2,"('belgian pro league', '2026-10-31', 'waasland-beveren', 'st. gilloise')",A
 Bundesliga,2026-10-31,Augsburg,Freiburg,1,2,"('bundesliga', '2026-10-31', 'augsburg', 'freiburg')",A
 Bundesliga,2026-10-31,Bayern Munich,Dortmund,2,2,"('bundesliga', '2026-10-31', 'bayern munich', 'dortmund')",D
 Bundesliga,2026-10-31,Leverkusen,Stuttgart,2,4,"('bundesliga', '2026-10-31', 'leverkusen', 'stuttgart')",A
 Bundesliga,2026-10-31,M'gladbach,Paderborn,0,0,"('bundesliga', '2026-10-31', ""m'gladbach"", 'paderborn')",D
 Bundesliga,2026-10-31,Schalke 04,RB Leipzig,0,2,"('bundesliga', '2026-10-31', 'schalke 04', 'rb leipzig')",A
 Bundesliga,2026-10-31,Werder Bremen,Hoffenheim,2,0,"('bundesliga', '2026-10-31', 'werder bremen', 'hoffenheim')",H
+EFL Championship,2026-10-31,Bolton,Bristol City,2,3,"('efl championship', '2026-10-31', 'bolton', 'bristol city')",A
+EFL Championship,2026-10-31,Burnley,Portsmouth,0,0,"('efl championship', '2026-10-31', 'burnley', 'portsmouth')",D
+EFL Championship,2026-10-31,Lincoln City,Birmingham,1,3,"('efl championship', '2026-10-31', 'lincoln city', 'birmingham')",A
+EFL Championship,2026-10-31,Middlesbrough,Charlton,3,0,"('efl championship', '2026-10-31', 'middlesbrough', 'charlton')",H
+EFL Championship,2026-10-31,Millwall,Derby,4,1,"('efl championship', '2026-10-31', 'millwall', 'derby')",H
+EFL Championship,2026-10-31,Norwich,Watford,3,2,"('efl championship', '2026-10-31', 'norwich', 'watford')",H
+EFL Championship,2026-10-31,Southampton,QPR,4,1,"('efl championship', '2026-10-31', 'southampton', 'qpr')",H
+EFL Championship,2026-10-31,Stoke,Preston,2,0,"('efl championship', '2026-10-31', 'stoke', 'preston')",H
+EFL Championship,2026-10-31,Swansea,Blackburn,4,0,"('efl championship', '2026-10-31', 'swansea', 'blackburn')",H
+EFL Championship,2026-10-31,West Ham,West Brom,1,3,"('efl championship', '2026-10-31', 'west ham', 'west brom')",A
+EFL Championship,2026-10-31,Wolves,Cardiff,3,0,"('efl championship', '2026-10-31', 'wolves', 'cardiff')",H
+Eredivisie,2026-10-31,Ajax,AZ Alkmaar,1,0,"('eredivisie', '2026-10-31', 'ajax', 'az alkmaar')",H
+Eredivisie,2026-10-31,Cambuur,Go Ahead Eagles,4,0,"('eredivisie', '2026-10-31', 'cambuur', 'go ahead eagles')",H
+Eredivisie,2026-10-31,Feyenoord,For Sittard,1,1,"('eredivisie', '2026-10-31', 'feyenoord', 'for sittard')",D
+Eredivisie,2026-10-31,Heerenveen,Nijmegen,1,0,"('eredivisie', '2026-10-31', 'heerenveen', 'nijmegen')",H
+Eredivisie,2026-10-31,PSV Eindhoven,Willem II,7,0,"('eredivisie', '2026-10-31', 'psv eindhoven', 'willem ii')",H
 La Liga,2026-10-31,Barcelona,Alaves,6,1,"('la liga', '2026-10-31', 'barcelona', 'alaves')",H
 La Liga,2026-10-31,Betis,Malaga,2,1,"('la liga', '2026-10-31', 'betis', 'malaga')",H
 La Liga,2026-10-31,Levante,Ath Madrid,0,2,"('la liga', '2026-10-31', 'levante', 'ath madrid')",A
 La Liga,2026-10-31,Vallecano,Celta,3,0,"('la liga', '2026-10-31', 'vallecano', 'celta')",H
+Ligue 1,2026-10-31,ESTAC Troyes,Le Mans FC,2,0,"('ligue 1', '2026-10-31', 'estac troyes', 'le mans fc')",H
 Ligue 1,2026-10-31,Troyes,Le Mans FC,2,0,"('ligue 1', '2026-10-31', 'troyes', 'le mans fc')",H
 Premier League,2026-10-31,Aston Villa,Fulham,1,1,"('premier league', '2026-10-31', 'aston villa', 'fulham')",D
 Premier League,2026-10-31,Bournemouth,Leeds,2,0,"('premier league', '2026-10-31', 'bournemouth', 'leeds')",H
@@ -29320,11 +30039,26 @@ Premier League,2026-10-31,Coventry,Sunderland,3,1,"('premier league', '2026-10-3
 Premier League,2026-10-31,Hull,Ipswich,2,2,"('premier league', '2026-10-31', 'hull', 'ipswich')",D
 Premier League,2026-10-31,Man City,Brighton,0,1,"('premier league', '2026-10-31', 'man city', 'brighton')",A
 Premier League,2026-10-31,Tottenham,Crystal Palace,2,0,"('premier league', '2026-10-31', 'tottenham', 'crystal palace')",H
+Primeira Liga,2026-10-31,Moreirense,Estrela,2,1,"('primeira liga', '2026-10-31', 'moreirense', 'estrela')",H
+Primeira Liga,2026-10-31,Porto,Estoril,4,0,"('primeira liga', '2026-10-31', 'porto', 'estoril')",H
+Scottish Premiership,2026-10-31,Kilmarnock,St Johnstone,2,2,"('scottish premiership', '2026-10-31', 'kilmarnock', 'st johnstone')",D
+Scottish Premiership,2026-10-31,Motherwell,St Mirren,1,0,"('scottish premiership', '2026-10-31', 'motherwell', 'st mirren')",H
 Serie A,2026-10-31,Bologna,Monza,2,1,"('serie a', '2026-10-31', 'bologna', 'monza')",H
 Serie A,2026-10-31,Milan,Inter,3,1,"('serie a', '2026-10-31', 'milan', 'inter')",H
 Serie A,2026-10-31,Udinese,Roma,2,5,"('serie a', '2026-10-31', 'udinese', 'roma')",A
+Super Lig,2026-10-31,Erzurum BB,Çorum,1,3,"('super lig', '2026-10-31', 'erzurum bb', 'çorum')",A
+Super Lig,2026-10-31,Fenerbahce,Goztep,1,2,"('super lig', '2026-10-31', 'fenerbahce', 'goztep')",A
+Super Lig,2026-10-31,Kocaelispor,Rizespor,0,0,"('super lig', '2026-10-31', 'kocaelispor', 'rizespor')",D
+Belgian Pro League,2026-11-01,Cercle Brugge,Antwerp,2,1,"('belgian pro league', '2026-11-01', 'cercle brugge', 'antwerp')",H
+Belgian Pro League,2026-11-01,Charleroi,RAAL La Louviere,5,2,"('belgian pro league', '2026-11-01', 'charleroi', 'raal la louviere')",H
+Belgian Pro League,2026-11-01,Lommel SK,Gent,2,0,"('belgian pro league', '2026-11-01', 'lommel sk', 'gent')",H
+Belgian Pro League,2026-11-01,St Truiden,Oud-Heverlee Leuven,1,2,"('belgian pro league', '2026-11-01', 'st truiden', 'oud-heverlee leuven')",A
 Bundesliga,2026-11-01,Ein Frankfurt,Hamburg,3,1,"('bundesliga', '2026-11-01', 'ein frankfurt', 'hamburg')",H
 Bundesliga,2026-11-01,Union Berlin,FC Koln,1,1,"('bundesliga', '2026-11-01', 'union berlin', 'fc koln')",D
+Eredivisie,2026-11-01,Excelsior,Twente,0,9,"('eredivisie', '2026-11-01', 'excelsior', 'twente')",A
+Eredivisie,2026-11-01,Groningen,Sparta Rotterdam,2,3,"('eredivisie', '2026-11-01', 'groningen', 'sparta rotterdam')",A
+Eredivisie,2026-11-01,Telstar,Utrecht,4,2,"('eredivisie', '2026-11-01', 'telstar', 'utrecht')",H
+Eredivisie,2026-11-01,Zwolle,Den Haag,1,0,"('eredivisie', '2026-11-01', 'zwolle', 'den haag')",H
 La Liga,2026-11-01,Ath Bilbao,Sociedad,2,1,"('la liga', '2026-11-01', 'ath bilbao', 'sociedad')",H
 La Liga,2026-11-01,Elche,Valencia,0,1,"('la liga', '2026-11-01', 'elche', 'valencia')",A
 La Liga,2026-11-01,Getafe,Sevilla,3,1,"('la liga', '2026-11-01', 'getafe', 'sevilla')",H
@@ -29334,43 +30068,165 @@ Ligue 1,2026-11-01,Marseille,Toulouse,2,0,"('ligue 1', '2026-11-01', 'marseille'
 Ligue 1,2026-11-01,Paris FC,Monaco,3,1,"('ligue 1', '2026-11-01', 'paris fc', 'monaco')",H
 Ligue 1,2026-11-01,Strasbourg,Auxerre,5,1,"('ligue 1', '2026-11-01', 'strasbourg', 'auxerre')",H
 Premier League,2026-11-01,Liverpool,Arsenal,0,1,"('premier league', '2026-11-01', 'liverpool', 'arsenal')",A
+Primeira Liga,2026-11-01,Academica,Rio Ave,2,1,"('primeira liga', '2026-11-01', 'academica', 'rio ave')",H
+Primeira Liga,2026-11-01,Arouca,Nacional,1,0,"('primeira liga', '2026-11-01', 'arouca', 'nacional')",H
+Primeira Liga,2026-11-01,Maritimo,Santa Clara,0,2,"('primeira liga', '2026-11-01', 'maritimo', 'santa clara')",A
+Primeira Liga,2026-11-01,Sp Braga,Famalicao,3,0,"('primeira liga', '2026-11-01', 'sp braga', 'famalicao')",H
+Scottish Premiership,2026-11-01,Falkirk,Celtic,2,0,"('scottish premiership', '2026-11-01', 'falkirk', 'celtic')",H
 Serie A,2026-11-01,Como,Venezia,1,0,"('serie a', '2026-11-01', 'como', 'venezia')",H
 Serie A,2026-11-01,Frosinone,Torino,2,0,"('serie a', '2026-11-01', 'frosinone', 'torino')",H
 Serie A,2026-11-01,Juventus,Napoli,2,0,"('serie a', '2026-11-01', 'juventus', 'napoli')",H
 Serie A,2026-11-01,Lazio,Cagliari,2,1,"('serie a', '2026-11-01', 'lazio', 'cagliari')",H
 Serie A,2026-11-01,Lecce,Genoa,1,2,"('serie a', '2026-11-01', 'lecce', 'genoa')",A
+Super Lig,2026-11-01,Amedspor,Eyupspor,5,1,"('super lig', '2026-11-01', 'amedspor', 'eyupspor')",H
+Super Lig,2026-11-01,Buyuksehyr,Samsunspor,5,2,"('super lig', '2026-11-01', 'buyuksehyr', 'samsunspor')",H
+Super Lig,2026-11-01,Kasimpasa,Besiktas,2,2,"('super lig', '2026-11-01', 'kasimpasa', 'besiktas')",D
+Super Lig,2026-11-01,Trabzonspor,Gaziantep,2,0,"('super lig', '2026-11-01', 'trabzonspor', 'gaziantep')",H
 La Liga,2026-11-02,La Coruna,Osasuna,2,1,"('la liga', '2026-11-02', 'la coruna', 'osasuna')",H
 Ligue 1,2026-11-02,Lorient,Brest,0,2,"('ligue 1', '2026-11-02', 'lorient', 'brest')",A
 Premier League,2026-11-02,Newcastle,Everton,0,1,"('premier league', '2026-11-02', 'newcastle', 'everton')",A
+Primeira Liga,2026-11-02,Benfica,Alverca,1,0,"('primeira liga', '2026-11-02', 'benfica', 'alverca')",H
+Primeira Liga,2026-11-02,Gil Vicente,Guimaraes,0,0,"('primeira liga', '2026-11-02', 'gil vicente', 'guimaraes')",D
 Serie A,2026-11-02,Atalanta,Parma,0,3,"('serie a', '2026-11-02', 'atalanta', 'parma')",A
 Serie A,2026-11-02,Sassuolo,Fiorentina,2,4,"('serie a', '2026-11-02', 'sassuolo', 'fiorentina')",A
+Super Lig,2026-11-02,Genclerbirligi,Alanyaspor,5,0,"('super lig', '2026-11-02', 'genclerbirligi', 'alanyaspor')",H
+Champions League,2026-11-03,Atleti,Bayern München,0,2,"('champions league', '2026-11-03', 'atleti', 'bayern münchen')",A
+Champions League,2026-11-03,Barcelona,Aston Villa,3,0,"('champions league', '2026-11-03', 'barcelona', 'aston villa')",H
+Champions League,2026-11-03,Bodø/Glimt,Lille,0,0,"('champions league', '2026-11-03', 'bodø/glimt', 'lille')",D
+Champions League,2026-11-03,Feyenoord,Inter,0,3,"('champions league', '2026-11-03', 'feyenoord', 'inter')",A
+Champions League,2026-11-03,Galatasaray,Stuttgart,2,0,"('champions league', '2026-11-03', 'galatasaray', 'stuttgart')",H
+Champions League,2026-11-03,LASK,S. Bratislava,4,0,"('champions league', '2026-11-03', 'lask', 's. bratislava')",H
+Champions League,2026-11-03,Man Utd,Roma,3,2,"('champions league', '2026-11-03', 'man utd', 'roma')",H
+Champions League,2026-11-03,Shakhtar,Sporting CP,0,1,"('champions league', '2026-11-03', 'shakhtar', 'sporting cp')",A
+Champions League,2026-11-03,Villarreal,Paris,0,6,"('champions league', '2026-11-03', 'villarreal', 'paris')",A
+EFL Championship,2026-11-03,Birmingham,Millwall,3,0,"('efl championship', '2026-11-03', 'birmingham', 'millwall')",H
+EFL Championship,2026-11-03,Blackburn,Stoke,1,2,"('efl championship', '2026-11-03', 'blackburn', 'stoke')",A
+EFL Championship,2026-11-03,Charlton,Bolton,0,1,"('efl championship', '2026-11-03', 'charlton', 'bolton')",A
+EFL Championship,2026-11-03,Derby,Norwich,0,4,"('efl championship', '2026-11-03', 'derby', 'norwich')",A
+EFL Championship,2026-11-03,Portsmouth,Swansea,3,1,"('efl championship', '2026-11-03', 'portsmouth', 'swansea')",H
+EFL Championship,2026-11-03,Preston,Sheffield United,2,3,"('efl championship', '2026-11-03', 'preston', 'sheffield united')",A
+EFL Championship,2026-11-03,QPR,Burnley,1,1,"('efl championship', '2026-11-03', 'qpr', 'burnley')",D
+EFL Championship,2026-11-03,Watford,Lincoln City,1,0,"('efl championship', '2026-11-03', 'watford', 'lincoln city')",H
+EFL Championship,2026-11-03,West Brom,Southampton,1,1,"('efl championship', '2026-11-03', 'west brom', 'southampton')",D
+Belgian Pro League,2026-11-04,Kortrijk,Mechelen,1,3,"('belgian pro league', '2026-11-04', 'kortrijk', 'mechelen')",A
+Champions League,2026-11-04,AEK Athens,Real Madrid,2,3,"('champions league', '2026-11-04', 'aek athens', 'real madrid')",A
+Champions League,2026-11-04,B. Dortmund,Real Betis,2,1,"('champions league', '2026-11-04', 'b. dortmund', 'real betis')",H
+Champions League,2026-11-04,Fenerbahçe,Liverpool,3,2,"('champions league', '2026-11-04', 'fenerbahçe', 'liverpool')",H
+Champions League,2026-11-04,Leipzig,Man City,2,3,"('champions league', '2026-11-04', 'leipzig', 'man city')",A
+Champions League,2026-11-04,Lens,Como,1,9,"('champions league', '2026-11-04', 'lens', 'como')",A
+Champions League,2026-11-04,PSV,Club Brugge,1,2,"('champions league', '2026-11-04', 'psv', 'club brugge')",A
+Champions League,2026-11-04,Porto,Napoli,4,1,"('champions league', '2026-11-04', 'porto', 'napoli')",H
+Champions League,2026-11-04,Slavia Praha,Arsenal,1,2,"('champions league', '2026-11-04', 'slavia praha', 'arsenal')",A
+Champions League,2026-11-04,Viking,Sabah,4,1,"('champions league', '2026-11-04', 'viking', 'sabah')",H
+EFL Championship,2026-11-04,Bristol City,Wolves,1,2,"('efl championship', '2026-11-04', 'bristol city', 'wolves')",A
+EFL Championship,2026-11-04,Cardiff,West Ham,3,3,"('efl championship', '2026-11-04', 'cardiff', 'west ham')",D
+EFL Championship,2026-11-04,Wrexham,Middlesbrough,2,0,"('efl championship', '2026-11-04', 'wrexham', 'middlesbrough')",H
+Europa League,2026-11-04,Rennes,Olympiacos,0,0,"('europa league', '2026-11-04', 'rennes', 'olympiacos')",D
+Conference League,2026-11-05,Aarhus,Braga,0,0,"('conference league', '2026-11-05', 'aarhus', 'braga')",D
+Conference League,2026-11-05,Atalanta,Kairat Almaty,1,1,"('conference league', '2026-11-05', 'atalanta', 'kairat almaty')",D
+Conference League,2026-11-05,Copenhagen,Iberia Tbilisi,2,1,"('conference league', '2026-11-05', 'copenhagen', 'iberia tbilisi')",H
+Conference League,2026-11-05,Crvena Zvezda,Inter Escaldes,2,1,"('conference league', '2026-11-05', 'crvena zvezda', 'inter escaldes')",H
+Conference League,2026-11-05,Getafe,Brighton,0,1,"('conference league', '2026-11-05', 'getafe', 'brighton')",A
+Conference League,2026-11-05,KuPS Kuopio,Gent,0,0,"('conference league', '2026-11-05', 'kups kuopio', 'gent')",D
+Conference League,2026-11-05,L. Red Imps,Hajduk Split,1,0,"('conference league', '2026-11-05', 'l. red imps', 'hajduk split')",H
+Conference League,2026-11-05,Lugano,Kauno Žalgiris,3,0,"('conference league', '2026-11-05', 'lugano', 'kauno žalgiris')",H
+Conference League,2026-11-05,Midtjylland,Ajax,1,6,"('conference league', '2026-11-05', 'midtjylland', 'ajax')",A
+Conference League,2026-11-05,Mjällby,Borac,2,0,"('conference league', '2026-11-05', 'mjällby', 'borac')",H
+Conference League,2026-11-05,Monaco,Nordsjælland,2,0,"('conference league', '2026-11-05', 'monaco', 'nordsjælland')",H
+Conference League,2026-11-05,Panathinaikos,CSKA Sofia,2,1,"('conference league', '2026-11-05', 'panathinaikos', 'cska sofia')",H
+Conference League,2026-11-05,Riga,Jablonec,1,1,"('conference league', '2026-11-05', 'riga', 'jablonec')",D
+Conference League,2026-11-05,Sint-Truidense,Brann,1,1,"('conference league', '2026-11-05', 'sint-truidense', 'brann')",D
+Conference League,2026-11-05,Thun,Hearts,3,1,"('conference league', '2026-11-05', 'thun', 'hearts')",H
+Conference League,2026-11-05,Trabzonspor,Freiburg,0,1,"('conference league', '2026-11-05', 'trabzonspor', 'freiburg')",A
+Conference League,2026-11-05,Twente,Pafos,3,1,"('conference league', '2026-11-05', 'twente', 'pafos')",H
+Conference League,2026-11-05,U. Craiova,Egnatia,2,0,"('conference league', '2026-11-05', 'u. craiova', 'egnatia')",H
+Europa League,2026-11-05,AZ Alkmaar,Juventus,1,2,"('europa league', '2026-11-05', 'az alkmaar', 'juventus')",A
+Europa League,2026-11-05,Anderlecht,Salzburg,2,0,"('europa league', '2026-11-05', 'anderlecht', 'salzburg')",H
+Europa League,2026-11-05,Benfica,Lech Poznan,3,1,"('europa league', '2026-11-05', 'benfica', 'lech poznan')",H
+Europa League,2026-11-05,Celta,Union SG,1,2,"('europa league', '2026-11-05', 'celta', 'union sg')",A
+Europa League,2026-11-05,Celtic,Besiktas,3,2,"('europa league', '2026-11-05', 'celtic', 'besiktas')",H
+Europa League,2026-11-05,Crystal Palace,Hoffenheim,1,1,"('europa league', '2026-11-05', 'crystal palace', 'hoffenheim')",D
+Europa League,2026-11-05,H. Beer-Sheva,OFI Crete,0,2,"('europa league', '2026-11-05', 'h. beer-sheva', 'ofi crete')",A
+Europa League,2026-11-05,Leverkusen,Marseille,0,1,"('europa league', '2026-11-05', 'leverkusen', 'marseille')",A
+Europa League,2026-11-05,Levski Sofia,Jagiellonia,1,0,"('europa league', '2026-11-05', 'levski sofia', 'jagiellonia')",H
+Europa League,2026-11-05,Lillestrøm,Viktoria Plzen,0,1,"('europa league', '2026-11-05', 'lillestrøm', 'viktoria plzen')",A
+Europa League,2026-11-05,Milan,Ferencváros,0,2,"('europa league', '2026-11-05', 'milan', 'ferencváros')",A
+Europa League,2026-11-05,N.E.C.,Omonia,3,1,"('europa league', '2026-11-05', 'n.e.c.', 'omonia')",H
+Europa League,2026-11-05,Real Sociedad,Lyon,1,1,"('europa league', '2026-11-05', 'real sociedad', 'lyon')",D
+Europa League,2026-11-05,Sparta Praha,Bournemouth,1,3,"('europa league', '2026-11-05', 'sparta praha', 'bournemouth')",A
+Europa League,2026-11-05,Sturm Graz,Celje,2,3,"('europa league', '2026-11-05', 'sturm graz', 'celje')",A
+Europa League,2026-11-05,Sunderland,GNK Dinamo,0,2,"('europa league', '2026-11-05', 'sunderland', 'gnk dinamo')",A
+Europa League,2026-11-05,Torreense,Ararat-Armenia,3,2,"('europa league', '2026-11-05', 'torreense', 'ararat-armenia')",H
+Belgian Pro League,2026-11-06,Standard,Waasland-Beveren,3,0,"('belgian pro league', '2026-11-06', 'standard', 'waasland-beveren')",H
 Bundesliga,2026-11-06,Hamburg,M'gladbach,3,1,"('bundesliga', '2026-11-06', 'hamburg', ""m'gladbach"")",H
+EFL Championship,2026-11-06,Derby,Bolton,3,1,"('efl championship', '2026-11-06', 'derby', 'bolton')",H
+Eredivisie,2026-11-06,Willem II,Zwolle,1,1,"('eredivisie', '2026-11-06', 'willem ii', 'zwolle')",D
 La Liga,2026-11-06,Sevilla,Alaves,0,0,"('la liga', '2026-11-06', 'sevilla', 'alaves')",D
 Ligue 1,2026-11-06,Toulouse,Strasbourg,3,1,"('ligue 1', '2026-11-06', 'toulouse', 'strasbourg')",H
 Premier League,2026-11-06,Everton,Coventry,3,1,"('premier league', '2026-11-06', 'everton', 'coventry')",H
+Primeira Liga,2026-11-06,Famalicao,Arouca,1,0,"('primeira liga', '2026-11-06', 'famalicao', 'arouca')",H
 Serie A,2026-11-06,Venezia,Udinese,2,1,"('serie a', '2026-11-06', 'venezia', 'udinese')",H
+Super Lig,2026-11-06,Gaziantep,Kasimpasa,0,2,"('super lig', '2026-11-06', 'gaziantep', 'kasimpasa')",A
+Belgian Pro League,2026-11-07,Antwerp,Lommel SK,2,2,"('belgian pro league', '2026-11-07', 'antwerp', 'lommel sk')",D
+Belgian Pro League,2026-11-07,Oud-Heverlee Leuven,Mechelen,2,0,"('belgian pro league', '2026-11-07', 'oud-heverlee leuven', 'mechelen')",H
+Belgian Pro League,2026-11-07,RAAL La Louviere,Cercle Brugge,0,1,"('belgian pro league', '2026-11-07', 'raal la louviere', 'cercle brugge')",A
+Belgian Pro League,2026-11-07,Westerlo,Charleroi,1,5,"('belgian pro league', '2026-11-07', 'westerlo', 'charleroi')",A
 Bundesliga,2026-11-07,Dortmund,SV 07 Elversberg,2,1,"('bundesliga', '2026-11-07', 'dortmund', 'sv 07 elversberg')",H
 Bundesliga,2026-11-07,Mainz,Bayern Munich,1,2,"('bundesliga', '2026-11-07', 'mainz', 'bayern munich')",A
 Bundesliga,2026-11-07,Paderborn,Ein Frankfurt,2,2,"('bundesliga', '2026-11-07', 'paderborn', 'ein frankfurt')",D
 Bundesliga,2026-11-07,RB Leipzig,Augsburg,5,2,"('bundesliga', '2026-11-07', 'rb leipzig', 'augsburg')",H
 Bundesliga,2026-11-07,Stuttgart,Werder Bremen,1,0,"('bundesliga', '2026-11-07', 'stuttgart', 'werder bremen')",H
+EFL Championship,2026-11-07,Birmingham,Swansea,2,1,"('efl championship', '2026-11-07', 'birmingham', 'swansea')",H
+EFL Championship,2026-11-07,Blackburn,West Ham,2,1,"('efl championship', '2026-11-07', 'blackburn', 'west ham')",H
+EFL Championship,2026-11-07,Bristol City,Norwich,0,5,"('efl championship', '2026-11-07', 'bristol city', 'norwich')",A
+EFL Championship,2026-11-07,Cardiff,Burnley,5,4,"('efl championship', '2026-11-07', 'cardiff', 'burnley')",H
+EFL Championship,2026-11-07,Charlton,Sheffield United,2,1,"('efl championship', '2026-11-07', 'charlton', 'sheffield united')",H
+EFL Championship,2026-11-07,Portsmouth,Stoke,1,2,"('efl championship', '2026-11-07', 'portsmouth', 'stoke')",A
+EFL Championship,2026-11-07,Preston,Southampton,1,0,"('efl championship', '2026-11-07', 'preston', 'southampton')",H
+EFL Championship,2026-11-07,QPR,Lincoln City,2,1,"('efl championship', '2026-11-07', 'qpr', 'lincoln city')",H
+EFL Championship,2026-11-07,Watford,Middlesbrough,0,0,"('efl championship', '2026-11-07', 'watford', 'middlesbrough')",D
+EFL Championship,2026-11-07,West Brom,Millwall,3,0,"('efl championship', '2026-11-07', 'west brom', 'millwall')",H
+EFL Championship,2026-11-07,Wrexham,Wolves,1,1,"('efl championship', '2026-11-07', 'wrexham', 'wolves')",D
+Eredivisie,2026-11-07,Den Haag,Sparta Rotterdam,3,1,"('eredivisie', '2026-11-07', 'den haag', 'sparta rotterdam')",H
+Eredivisie,2026-11-07,Excelsior,Go Ahead Eagles,0,1,"('eredivisie', '2026-11-07', 'excelsior', 'go ahead eagles')",A
+Eredivisie,2026-11-07,For Sittard,Telstar,2,2,"('eredivisie', '2026-11-07', 'for sittard', 'telstar')",D
 La Liga,2026-11-07,Espanol,La Coruna,0,0,"('la liga', '2026-11-07', 'espanol', 'la coruna')",D
 La Liga,2026-11-07,Malaga,Santander,1,2,"('la liga', '2026-11-07', 'malaga', 'santander')",A
 La Liga,2026-11-07,Osasuna,Ath Bilbao,1,1,"('la liga', '2026-11-07', 'osasuna', 'ath bilbao')",D
 La Liga,2026-11-07,Valencia,Real Madrid,0,3,"('la liga', '2026-11-07', 'valencia', 'real madrid')",A
 Ligue 1,2026-11-07,Auxerre,Paris FC,0,1,"('ligue 1', '2026-11-07', 'auxerre', 'paris fc')",A
 Ligue 1,2026-11-07,Paris SG,Troyes,1,0,"('ligue 1', '2026-11-07', 'paris sg', 'troyes')",H
+Ligue 1,2026-11-07,Paris SG,ESTAC Troyes,1,0,"('ligue 1', '2026-11-07', 'paris sg', 'estac troyes')",H
 Premier League,2026-11-07,Arsenal,Hull,1,0,"('premier league', '2026-11-07', 'arsenal', 'hull')",H
 Premier League,2026-11-07,Fulham,Newcastle,1,1,"('premier league', '2026-11-07', 'fulham', 'newcastle')",D
 Premier League,2026-11-07,Leeds,Tottenham,1,0,"('premier league', '2026-11-07', 'leeds', 'tottenham')",H
 Premier League,2026-11-07,Nott'm Forest,Man City,3,1,"('premier league', '2026-11-07', ""nott'm forest"", 'man city')",H
+Primeira Liga,2026-11-07,Alverca,Casa Pia,1,1,"('primeira liga', '2026-11-07', 'alverca', 'casa pia')",D
+Primeira Liga,2026-11-07,Sp Lisbon,Moreirense,1,0,"('primeira liga', '2026-11-07', 'sp lisbon', 'moreirense')",H
+Scottish Premiership,2026-11-07,Aberdeen,Hibernian,0,4,"('scottish premiership', '2026-11-07', 'aberdeen', 'hibernian')",A
+Scottish Premiership,2026-11-07,Dundee United,Motherwell,1,1,"('scottish premiership', '2026-11-07', 'dundee united', 'motherwell')",D
+Scottish Premiership,2026-11-07,St Johnstone,Dundee,2,1,"('scottish premiership', '2026-11-07', 'st johnstone', 'dundee')",H
+Scottish Premiership,2026-11-07,St Mirren,Rangers,0,2,"('scottish premiership', '2026-11-07', 'st mirren', 'rangers')",A
 Serie A,2026-11-07,Cagliari,Frosinone,1,0,"('serie a', '2026-11-07', 'cagliari', 'frosinone')",H
 Serie A,2026-11-07,Parma,Bologna,1,2,"('serie a', '2026-11-07', 'parma', 'bologna')",A
 Serie A,2026-11-07,Roma,Sassuolo,3,0,"('serie a', '2026-11-07', 'roma', 'sassuolo')",H
 Serie A,2026-11-07,Torino,Lecce,1,1,"('serie a', '2026-11-07', 'torino', 'lecce')",D
+Super Lig,2026-11-07,Eyupspor,Kocaelispor,0,2,"('super lig', '2026-11-07', 'eyupspor', 'kocaelispor')",A
+Super Lig,2026-11-07,Galatasaray,Amedspor,4,3,"('super lig', '2026-11-07', 'galatasaray', 'amedspor')",H
+Super Lig,2026-11-07,Goztep,Buyuksehyr,1,2,"('super lig', '2026-11-07', 'goztep', 'buyuksehyr')",A
+Super Lig,2026-11-07,Samsunspor,Konyaspor,1,0,"('super lig', '2026-11-07', 'samsunspor', 'konyaspor')",H
+Belgian Pro League,2026-11-08,Club Brugge,Anderlecht,1,1,"('belgian pro league', '2026-11-08', 'club brugge', 'anderlecht')",D
+Belgian Pro League,2026-11-08,Gent,Kortrijk,1,0,"('belgian pro league', '2026-11-08', 'gent', 'kortrijk')",H
+Belgian Pro League,2026-11-08,St Truiden,Waregem,4,1,"('belgian pro league', '2026-11-08', 'st truiden', 'waregem')",H
+Belgian Pro League,2026-11-08,St. Gilloise,Genk,1,0,"('belgian pro league', '2026-11-08', 'st. gilloise', 'genk')",H
 Bundesliga,2026-11-08,FC Koln,Leverkusen,1,2,"('bundesliga', '2026-11-08', 'fc koln', 'leverkusen')",A
 Bundesliga,2026-11-08,Freiburg,Union Berlin,2,0,"('bundesliga', '2026-11-08', 'freiburg', 'union berlin')",H
 Bundesliga,2026-11-08,Hoffenheim,Schalke 04,2,1,"('bundesliga', '2026-11-08', 'hoffenheim', 'schalke 04')",H
+Eredivisie,2026-11-08,AZ Alkmaar,Groningen,4,3,"('eredivisie', '2026-11-08', 'az alkmaar', 'groningen')",H
+Eredivisie,2026-11-08,Cambuur,PSV Eindhoven,2,5,"('eredivisie', '2026-11-08', 'cambuur', 'psv eindhoven')",A
+Eredivisie,2026-11-08,Heerenveen,Feyenoord,5,3,"('eredivisie', '2026-11-08', 'heerenveen', 'feyenoord')",H
+Eredivisie,2026-11-08,Twente,Ajax,2,2,"('eredivisie', '2026-11-08', 'twente', 'ajax')",D
+Eredivisie,2026-11-08,Utrecht,Nijmegen,2,3,"('eredivisie', '2026-11-08', 'utrecht', 'nijmegen')",A
 La Liga,2026-11-08,Ath Madrid,Barcelona,1,2,"('la liga', '2026-11-08', 'ath madrid', 'barcelona')",A
 La Liga,2026-11-08,Celta,Levante,0,0,"('la liga', '2026-11-08', 'celta', 'levante')",D
 La Liga,2026-11-08,Elche,Betis,0,2,"('la liga', '2026-11-08', 'elche', 'betis')",A
@@ -29387,20 +30243,53 @@ Premier League,2026-11-08,Crystal Palace,Liverpool,1,3,"('premier league', '2026
 Premier League,2026-11-08,Ipswich,Bournemouth,1,2,"('premier league', '2026-11-08', 'ipswich', 'bournemouth')",A
 Premier League,2026-11-08,Man United,Aston Villa,4,4,"('premier league', '2026-11-08', 'man united', 'aston villa')",D
 Premier League,2026-11-08,Sunderland,Chelsea,1,0,"('premier league', '2026-11-08', 'sunderland', 'chelsea')",H
+Primeira Liga,2026-11-08,Estrela,Benfica,2,3,"('primeira liga', '2026-11-08', 'estrela', 'benfica')",A
+Primeira Liga,2026-11-08,Guimaraes,Porto,1,2,"('primeira liga', '2026-11-08', 'guimaraes', 'porto')",A
+Primeira Liga,2026-11-08,Nacional,Academica,1,0,"('primeira liga', '2026-11-08', 'nacional', 'academica')",H
+Primeira Liga,2026-11-08,Rio Ave,Sp Braga,0,1,"('primeira liga', '2026-11-08', 'rio ave', 'sp braga')",A
+Primeira Liga,2026-11-08,Santa Clara,Gil Vicente,1,2,"('primeira liga', '2026-11-08', 'santa clara', 'gil vicente')",A
+Scottish Premiership,2026-11-08,Celtic,Kilmarnock,1,0,"('scottish premiership', '2026-11-08', 'celtic', 'kilmarnock')",H
+Scottish Premiership,2026-11-08,Hearts,Falkirk,2,5,"('scottish premiership', '2026-11-08', 'hearts', 'falkirk')",A
 Serie A,2026-11-08,Fiorentina,Juventus,2,2,"('serie a', '2026-11-08', 'fiorentina', 'juventus')",D
 Serie A,2026-11-08,Genoa,Milan,1,2,"('serie a', '2026-11-08', 'genoa', 'milan')",A
 Serie A,2026-11-08,Inter,Como,2,0,"('serie a', '2026-11-08', 'inter', 'como')",H
 Serie A,2026-11-08,Monza,Atalanta,0,1,"('serie a', '2026-11-08', 'monza', 'atalanta')",A
 Serie A,2026-11-08,Napoli,Lazio,1,1,"('serie a', '2026-11-08', 'napoli', 'lazio')",D
+Super Lig,2026-11-08,Alanyaspor,Trabzonspor,0,2,"('super lig', '2026-11-08', 'alanyaspor', 'trabzonspor')",A
+Super Lig,2026-11-08,Besiktas,Genclerbirligi,3,0,"('super lig', '2026-11-08', 'besiktas', 'genclerbirligi')",H
+Super Lig,2026-11-08,Rizespor,Erzurum BB,2,1,"('super lig', '2026-11-08', 'rizespor', 'erzurum bb')",H
+Super Lig,2026-11-08,Çorum,Fenerbahce,0,5,"('super lig', '2026-11-08', 'çorum', 'fenerbahce')",A
+Belgian Pro League,2026-11-20,Cercle Brugge,Westerlo,1,0,"('belgian pro league', '2026-11-20', 'cercle brugge', 'westerlo')",H
 Bundesliga,2026-11-20,Bayern Munich,FC Koln,1,1,"('bundesliga', '2026-11-20', 'bayern munich', 'fc koln')",D
 La Liga,2026-11-20,Ath Bilbao,Espanol,0,1,"('la liga', '2026-11-20', 'ath bilbao', 'espanol')",A
+Ligue 1,2026-11-20,ESTAC Troyes,Le Havre,3,1,"('ligue 1', '2026-11-20', 'estac troyes', 'le havre')",H
 Ligue 1,2026-11-20,Troyes,Le Havre,3,1,"('ligue 1', '2026-11-20', 'troyes', 'le havre')",H
+Belgian Pro League,2026-11-21,Charleroi,St Truiden,2,2,"('belgian pro league', '2026-11-21', 'charleroi', 'st truiden')",D
+Belgian Pro League,2026-11-21,Genk,RAAL La Louviere,3,0,"('belgian pro league', '2026-11-21', 'genk', 'raal la louviere')",H
+Belgian Pro League,2026-11-21,Mechelen,Club Brugge,1,5,"('belgian pro league', '2026-11-21', 'mechelen', 'club brugge')",A
+Belgian Pro League,2026-11-21,Waregem,Antwerp,2,2,"('belgian pro league', '2026-11-21', 'waregem', 'antwerp')",D
 Bundesliga,2026-11-21,Ein Frankfurt,Hoffenheim,1,0,"('bundesliga', '2026-11-21', 'ein frankfurt', 'hoffenheim')",H
 Bundesliga,2026-11-21,Leverkusen,Paderborn,4,0,"('bundesliga', '2026-11-21', 'leverkusen', 'paderborn')",H
 Bundesliga,2026-11-21,M'gladbach,Dortmund,0,1,"('bundesliga', '2026-11-21', ""m'gladbach"", 'dortmund')",A
 Bundesliga,2026-11-21,SV 07 Elversberg,Freiburg,0,1,"('bundesliga', '2026-11-21', 'sv 07 elversberg', 'freiburg')",A
 Bundesliga,2026-11-21,Schalke 04,Stuttgart,0,0,"('bundesliga', '2026-11-21', 'schalke 04', 'stuttgart')",D
 Bundesliga,2026-11-21,Union Berlin,RB Leipzig,1,5,"('bundesliga', '2026-11-21', 'union berlin', 'rb leipzig')",A
+EFL Championship,2026-11-21,Bolton,Portsmouth,1,1,"('efl championship', '2026-11-21', 'bolton', 'portsmouth')",D
+EFL Championship,2026-11-21,Lincoln City,Wrexham,0,1,"('efl championship', '2026-11-21', 'lincoln city', 'wrexham')",A
+EFL Championship,2026-11-21,Middlesbrough,Bristol City,2,0,"('efl championship', '2026-11-21', 'middlesbrough', 'bristol city')",H
+EFL Championship,2026-11-21,Millwall,QPR,0,1,"('efl championship', '2026-11-21', 'millwall', 'qpr')",A
+EFL Championship,2026-11-21,Norwich,Cardiff,2,1,"('efl championship', '2026-11-21', 'norwich', 'cardiff')",H
+EFL Championship,2026-11-21,Sheffield United,Watford,4,0,"('efl championship', '2026-11-21', 'sheffield united', 'watford')",H
+EFL Championship,2026-11-21,Southampton,Derby,2,0,"('efl championship', '2026-11-21', 'southampton', 'derby')",H
+EFL Championship,2026-11-21,Stoke,Birmingham,1,0,"('efl championship', '2026-11-21', 'stoke', 'birmingham')",H
+EFL Championship,2026-11-21,Swansea,West Brom,2,2,"('efl championship', '2026-11-21', 'swansea', 'west brom')",D
+EFL Championship,2026-11-21,West Ham,Preston,1,1,"('efl championship', '2026-11-21', 'west ham', 'preston')",D
+EFL Championship,2026-11-21,Wolves,Charlton,2,1,"('efl championship', '2026-11-21', 'wolves', 'charlton')",H
+Eredivisie,2026-11-21,Feyenoord,Excelsior,2,3,"('eredivisie', '2026-11-21', 'feyenoord', 'excelsior')",A
+Eredivisie,2026-11-21,Groningen,Heerenveen,1,3,"('eredivisie', '2026-11-21', 'groningen', 'heerenveen')",A
+Eredivisie,2026-11-21,Nijmegen,PSV Eindhoven,1,4,"('eredivisie', '2026-11-21', 'nijmegen', 'psv eindhoven')",A
+Eredivisie,2026-11-21,Telstar,Zwolle,1,3,"('eredivisie', '2026-11-21', 'telstar', 'zwolle')",A
+Eredivisie,2026-11-21,Utrecht,Cambuur,2,3,"('eredivisie', '2026-11-21', 'utrecht', 'cambuur')",A
 La Liga,2026-11-21,Alaves,La Coruna,3,1,"('la liga', '2026-11-21', 'alaves', 'la coruna')",H
 La Liga,2026-11-21,Real Madrid,Celta,2,1,"('la liga', '2026-11-21', 'real madrid', 'celta')",H
 La Liga,2026-11-21,Sevilla,Betis,1,1,"('la liga', '2026-11-21', 'sevilla', 'betis')",D
@@ -29417,12 +30306,31 @@ Premier League,2026-11-21,Coventry,Crystal Palace,3,2,"('premier league', '2026-
 Premier League,2026-11-21,Man City,Fulham,1,1,"('premier league', '2026-11-21', 'man city', 'fulham')",D
 Premier League,2026-11-21,Newcastle,Arsenal,2,2,"('premier league', '2026-11-21', 'newcastle', 'arsenal')",D
 Premier League,2026-11-21,Tottenham,Ipswich,2,0,"('premier league', '2026-11-21', 'tottenham', 'ipswich')",H
+Scottish Premiership,2026-11-21,Celtic,St Mirren,4,1,"('scottish premiership', '2026-11-21', 'celtic', 'st mirren')",H
+Scottish Premiership,2026-11-21,Dundee,Hearts,0,8,"('scottish premiership', '2026-11-21', 'dundee', 'hearts')",A
+Scottish Premiership,2026-11-21,Falkirk,St Johnstone,2,1,"('scottish premiership', '2026-11-21', 'falkirk', 'st johnstone')",H
+Scottish Premiership,2026-11-21,Hibernian,Dundee United,0,4,"('scottish premiership', '2026-11-21', 'hibernian', 'dundee united')",A
+Scottish Premiership,2026-11-21,Kilmarnock,Aberdeen,2,4,"('scottish premiership', '2026-11-21', 'kilmarnock', 'aberdeen')",A
+Scottish Premiership,2026-11-21,Motherwell,Rangers,1,2,"('scottish premiership', '2026-11-21', 'motherwell', 'rangers')",A
 Serie A,2026-11-21,Como,Cagliari,2,0,"('serie a', '2026-11-21', 'como', 'cagliari')",H
 Serie A,2026-11-21,Lazio,Lecce,3,0,"('serie a', '2026-11-21', 'lazio', 'lecce')",H
 Serie A,2026-11-21,Napoli,Torino,1,0,"('serie a', '2026-11-21', 'napoli', 'torino')",H
 Serie A,2026-11-21,Parma,Roma,1,5,"('serie a', '2026-11-21', 'parma', 'roma')",A
+Super Lig,2026-11-21,Amedspor,Rizespor,0,2,"('super lig', '2026-11-21', 'amedspor', 'rizespor')",A
+Super Lig,2026-11-21,Galatasaray,Samsunspor,2,1,"('super lig', '2026-11-21', 'galatasaray', 'samsunspor')",H
+Super Lig,2026-11-21,Genclerbirligi,Gaziantep,1,0,"('super lig', '2026-11-21', 'genclerbirligi', 'gaziantep')",H
+Super Lig,2026-11-21,Kocaelispor,Fenerbahce,2,2,"('super lig', '2026-11-21', 'kocaelispor', 'fenerbahce')",D
+Belgian Pro League,2026-11-22,Anderlecht,Oud-Heverlee Leuven,1,0,"('belgian pro league', '2026-11-22', 'anderlecht', 'oud-heverlee leuven')",H
+Belgian Pro League,2026-11-22,Kortrijk,St. Gilloise,0,1,"('belgian pro league', '2026-11-22', 'kortrijk', 'st. gilloise')",A
+Belgian Pro League,2026-11-22,Lommel SK,Standard,1,2,"('belgian pro league', '2026-11-22', 'lommel sk', 'standard')",A
+Belgian Pro League,2026-11-22,Waasland-Beveren,Gent,1,0,"('belgian pro league', '2026-11-22', 'waasland-beveren', 'gent')",H
 Bundesliga,2026-11-22,Augsburg,Mainz,3,1,"('bundesliga', '2026-11-22', 'augsburg', 'mainz')",H
 Bundesliga,2026-11-22,Werder Bremen,Hamburg,4,0,"('bundesliga', '2026-11-22', 'werder bremen', 'hamburg')",H
+EFL Championship,2026-11-22,Burnley,Blackburn,2,2,"('efl championship', '2026-11-22', 'burnley', 'blackburn')",D
+Eredivisie,2026-11-22,Ajax,Den Haag,3,0,"('eredivisie', '2026-11-22', 'ajax', 'den haag')",H
+Eredivisie,2026-11-22,Go Ahead Eagles,For Sittard,0,1,"('eredivisie', '2026-11-22', 'go ahead eagles', 'for sittard')",A
+Eredivisie,2026-11-22,Sparta Rotterdam,AZ Alkmaar,1,5,"('eredivisie', '2026-11-22', 'sparta rotterdam', 'az alkmaar')",A
+Eredivisie,2026-11-22,Twente,Willem II,2,1,"('eredivisie', '2026-11-22', 'twente', 'willem ii')",H
 La Liga,2026-11-22,Barcelona,Villarreal,3,2,"('la liga', '2026-11-22', 'barcelona', 'villarreal')",H
 La Liga,2026-11-22,Getafe,Ath Madrid,0,3,"('la liga', '2026-11-22', 'getafe', 'ath madrid')",A
 La Liga,2026-11-22,Osasuna,Malaga,1,0,"('la liga', '2026-11-22', 'osasuna', 'malaga')",H
@@ -29437,19 +30345,115 @@ Serie A,2026-11-22,Bologna,Udinese,1,1,"('serie a', '2026-11-22', 'bologna', 'ud
 Serie A,2026-11-22,Juventus,Venezia,4,0,"('serie a', '2026-11-22', 'juventus', 'venezia')",H
 Serie A,2026-11-22,Milan,Frosinone,5,1,"('serie a', '2026-11-22', 'milan', 'frosinone')",H
 Serie A,2026-11-22,Sassuolo,Genoa,0,2,"('serie a', '2026-11-22', 'sassuolo', 'genoa')",A
+Super Lig,2026-11-22,Erzurum BB,Goztep,0,1,"('super lig', '2026-11-22', 'erzurum bb', 'goztep')",A
+Super Lig,2026-11-22,Kasimpasa,Alanyaspor,2,1,"('super lig', '2026-11-22', 'kasimpasa', 'alanyaspor')",H
+Super Lig,2026-11-22,Konyaspor,Besiktas,2,4,"('super lig', '2026-11-22', 'konyaspor', 'besiktas')",A
+Super Lig,2026-11-22,Trabzonspor,Eyupspor,1,0,"('super lig', '2026-11-22', 'trabzonspor', 'eyupspor')",H
 La Liga,2026-11-23,Levante,Elche,1,1,"('la liga', '2026-11-23', 'levante', 'elche')",D
 Premier League,2026-11-23,Brentford,Everton,4,0,"('premier league', '2026-11-23', 'brentford', 'everton')",H
 Serie A,2026-11-23,Monza,Fiorentina,3,0,"('serie a', '2026-11-23', 'monza', 'fiorentina')",H
+Super Lig,2026-11-23,Buyuksehyr,Çorum,4,2,"('super lig', '2026-11-23', 'buyuksehyr', 'çorum')",H
+Champions League,2026-11-24,Arsenal,B. Dortmund,1,1,"('champions league', '2026-11-24', 'arsenal', 'b. dortmund')",D
+Champions League,2026-11-24,Bodø/Glimt,LASK,1,0,"('champions league', '2026-11-24', 'bodø/glimt', 'lask')",H
+Champions League,2026-11-24,Como,AEK Athens,1,0,"('champions league', '2026-11-24', 'como', 'aek athens')",H
+Champions League,2026-11-24,Feyenoord,Porto,0,1,"('champions league', '2026-11-24', 'feyenoord', 'porto')",A
+Champions League,2026-11-24,Galatasaray,Aston Villa,1,0,"('champions league', '2026-11-24', 'galatasaray', 'aston villa')",H
+Champions League,2026-11-24,Leipzig,Lens,3,1,"('champions league', '2026-11-24', 'leipzig', 'lens')",H
+Champions League,2026-11-24,Man City,Napoli,2,2,"('champions league', '2026-11-24', 'man city', 'napoli')",D
+Champions League,2026-11-24,Real Madrid,PSV,5,1,"('champions league', '2026-11-24', 'real madrid', 'psv')",H
+Champions League,2026-11-24,S. Bratislava,Real Betis,0,2,"('champions league', '2026-11-24', 's. bratislava', 'real betis')",A
+EFL Championship,2026-11-24,Bristol City,Wrexham,1,1,"('efl championship', '2026-11-24', 'bristol city', 'wrexham')",D
+EFL Championship,2026-11-24,Cardiff,Preston,0,4,"('efl championship', '2026-11-24', 'cardiff', 'preston')",A
+EFL Championship,2026-11-24,Charlton,Lincoln City,4,0,"('efl championship', '2026-11-24', 'charlton', 'lincoln city')",H
+EFL Championship,2026-11-24,Middlesbrough,Swansea,2,1,"('efl championship', '2026-11-24', 'middlesbrough', 'swansea')",H
+EFL Championship,2026-11-24,Norwich,QPR,1,1,"('efl championship', '2026-11-24', 'norwich', 'qpr')",D
+EFL Championship,2026-11-24,Portsmouth,West Ham,1,0,"('efl championship', '2026-11-24', 'portsmouth', 'west ham')",H
+EFL Championship,2026-11-24,Sheffield United,Southampton,1,1,"('efl championship', '2026-11-24', 'sheffield united', 'southampton')",D
+EFL Championship,2026-11-24,Wolves,Derby,3,0,"('efl championship', '2026-11-24', 'wolves', 'derby')",H
+Scottish Premiership,2026-11-24,Hibernian,Dundee,2,1,"('scottish premiership', '2026-11-24', 'hibernian', 'dundee')",H
+Scottish Premiership,2026-11-24,Rangers,Aberdeen,3,2,"('scottish premiership', '2026-11-24', 'rangers', 'aberdeen')",H
+Champions League,2026-11-25,Atleti,Viking,2,0,"('champions league', '2026-11-25', 'atleti', 'viking')",H
+Champions League,2026-11-25,Club Brugge,Liverpool,0,3,"('champions league', '2026-11-25', 'club brugge', 'liverpool')",A
+Champions League,2026-11-25,Inter,Stuttgart,2,0,"('champions league', '2026-11-25', 'inter', 'stuttgart')",H
+Champions League,2026-11-25,Lille,Bayern München,2,1,"('champions league', '2026-11-25', 'lille', 'bayern münchen')",H
+Champions League,2026-11-25,Paris,Roma,2,2,"('champions league', '2026-11-25', 'paris', 'roma')",D
+Champions League,2026-11-25,Sabah,Barcelona,1,4,"('champions league', '2026-11-25', 'sabah', 'barcelona')",A
+Champions League,2026-11-25,Shakhtar,Fenerbahçe,0,1,"('champions league', '2026-11-25', 'shakhtar', 'fenerbahçe')",A
+Champions League,2026-11-25,Slavia Praha,Villarreal,0,1,"('champions league', '2026-11-25', 'slavia praha', 'villarreal')",A
+Champions League,2026-11-25,Sporting CP,Man Utd,2,2,"('champions league', '2026-11-25', 'sporting cp', 'man utd')",D
+EFL Championship,2026-11-25,Bolton,West Brom,1,3,"('efl championship', '2026-11-25', 'bolton', 'west brom')",A
+EFL Championship,2026-11-25,Burnley,Birmingham,0,2,"('efl championship', '2026-11-25', 'burnley', 'birmingham')",A
+EFL Championship,2026-11-25,Stoke,Millwall,2,1,"('efl championship', '2026-11-25', 'stoke', 'millwall')",H
+EFL Championship,2026-11-25,Watford,Blackburn,0,1,"('efl championship', '2026-11-25', 'watford', 'blackburn')",A
+Conference League,2026-11-26,Ajax,Thun,4,0,"('conference league', '2026-11-26', 'ajax', 'thun')",H
+Conference League,2026-11-26,Borac,Atalanta,2,3,"('conference league', '2026-11-26', 'borac', 'atalanta')",A
+Conference League,2026-11-26,Braga,KuPS Kuopio,4,0,"('conference league', '2026-11-26', 'braga', 'kups kuopio')",H
+Conference League,2026-11-26,Brann,Aarhus,1,4,"('conference league', '2026-11-26', 'brann', 'aarhus')",A
+Conference League,2026-11-26,Brighton,U. Craiova,4,0,"('conference league', '2026-11-26', 'brighton', 'u. craiova')",H
+Conference League,2026-11-26,CSKA Sofia,Trabzonspor,1,2,"('conference league', '2026-11-26', 'cska sofia', 'trabzonspor')",A
+Conference League,2026-11-26,Egnatia,L. Red Imps,2,1,"('conference league', '2026-11-26', 'egnatia', 'l. red imps')",H
+Conference League,2026-11-26,Freiburg,Twente,2,1,"('conference league', '2026-11-26', 'freiburg', 'twente')",H
+Conference League,2026-11-26,Gent,Crvena Zvezda,1,1,"('conference league', '2026-11-26', 'gent', 'crvena zvezda')",D
+Conference League,2026-11-26,Hajduk Split,Sint-Truidense,0,2,"('conference league', '2026-11-26', 'hajduk split', 'sint-truidense')",A
+Conference League,2026-11-26,Hearts,Monaco,2,3,"('conference league', '2026-11-26', 'hearts', 'monaco')",A
+Conference League,2026-11-26,Iberia Tbilisi,Getafe,1,0,"('conference league', '2026-11-26', 'iberia tbilisi', 'getafe')",H
+Conference League,2026-11-26,Inter Escaldes,Copenhagen,2,0,"('conference league', '2026-11-26', 'inter escaldes', 'copenhagen')",H
+Conference League,2026-11-26,Jablonec,Lugano,2,0,"('conference league', '2026-11-26', 'jablonec', 'lugano')",H
+Conference League,2026-11-26,Kairat Almaty,Mjällby,1,0,"('conference league', '2026-11-26', 'kairat almaty', 'mjällby')",H
+Conference League,2026-11-26,Kauno Žalgiris,Riga,2,0,"('conference league', '2026-11-26', 'kauno žalgiris', 'riga')",H
+Conference League,2026-11-26,Nordsjælland,Panathinaikos,3,2,"('conference league', '2026-11-26', 'nordsjælland', 'panathinaikos')",H
+Conference League,2026-11-26,Pafos,Midtjylland,0,2,"('conference league', '2026-11-26', 'pafos', 'midtjylland')",A
+Europa League,2026-11-26,Besiktas,H. Beer-Sheva,2,1,"('europa league', '2026-11-26', 'besiktas', 'h. beer-sheva')",H
+Europa League,2026-11-26,Celta,Bournemouth,1,2,"('europa league', '2026-11-26', 'celta', 'bournemouth')",A
+Europa League,2026-11-26,Crystal Palace,Real Sociedad,2,1,"('europa league', '2026-11-26', 'crystal palace', 'real sociedad')",H
+Europa League,2026-11-26,Ferencváros,Celje,0,0,"('europa league', '2026-11-26', 'ferencváros', 'celje')",D
+Europa League,2026-11-26,GNK Dinamo,Leverkusen,0,2,"('europa league', '2026-11-26', 'gnk dinamo', 'leverkusen')",A
+Europa League,2026-11-26,Hoffenheim,Sturm Graz,3,1,"('europa league', '2026-11-26', 'hoffenheim', 'sturm graz')",H
+Europa League,2026-11-26,Juventus,Omonia,4,1,"('europa league', '2026-11-26', 'juventus', 'omonia')",H
+Europa League,2026-11-26,Lyon,Lillestrøm,0,0,"('europa league', '2026-11-26', 'lyon', 'lillestrøm')",D
+Europa League,2026-11-26,Marseille,Levski Sofia,1,0,"('europa league', '2026-11-26', 'marseille', 'levski sofia')",H
+Europa League,2026-11-26,N.E.C.,Rennes,3,1,"('europa league', '2026-11-26', 'n.e.c.', 'rennes')",H
+Europa League,2026-11-26,OFI Crete,Anderlecht,1,3,"('europa league', '2026-11-26', 'ofi crete', 'anderlecht')",A
+Europa League,2026-11-26,Olympiacos,Milan,2,4,"('europa league', '2026-11-26', 'olympiacos', 'milan')",A
+Europa League,2026-11-26,Salzburg,Ararat-Armenia,2,0,"('europa league', '2026-11-26', 'salzburg', 'ararat-armenia')",H
+Europa League,2026-11-26,Sparta Praha,AZ Alkmaar,2,4,"('europa league', '2026-11-26', 'sparta praha', 'az alkmaar')",A
+Europa League,2026-11-26,Sunderland,Jagiellonia,1,1,"('europa league', '2026-11-26', 'sunderland', 'jagiellonia')",D
+Europa League,2026-11-26,Torreense,Celtic,1,2,"('europa league', '2026-11-26', 'torreense', 'celtic')",A
+Europa League,2026-11-26,Union SG,Lech Poznan,2,2,"('europa league', '2026-11-26', 'union sg', 'lech poznan')",D
+Europa League,2026-11-26,Viktoria Plzen,Benfica,4,0,"('europa league', '2026-11-26', 'viktoria plzen', 'benfica')",H
+Belgian Pro League,2026-11-27,Oud-Heverlee Leuven,Kortrijk,2,2,"('belgian pro league', '2026-11-27', 'oud-heverlee leuven', 'kortrijk')",D
 Bundesliga,2026-11-27,Werder Bremen,M'gladbach,3,3,"('bundesliga', '2026-11-27', 'werder bremen', ""m'gladbach"")",D
+EFL Championship,2026-11-27,Southampton,Middlesbrough,2,0,"('efl championship', '2026-11-27', 'southampton', 'middlesbrough')",H
+Eredivisie,2026-11-27,Groningen,Willem II,1,1,"('eredivisie', '2026-11-27', 'groningen', 'willem ii')",D
 La Liga,2026-11-27,Levante,Santander,1,3,"('la liga', '2026-11-27', 'levante', 'santander')",A
 Ligue 1,2026-11-27,Brest,Paris FC,1,0,"('ligue 1', '2026-11-27', 'brest', 'paris fc')",H
 Premier League,2026-11-27,Nott'm Forest,Chelsea,3,2,"('premier league', '2026-11-27', ""nott'm forest"", 'chelsea')",H
+Primeira Liga,2026-11-27,Maritimo,Nacional,1,2,"('primeira liga', '2026-11-27', 'maritimo', 'nacional')",A
 Serie A,2026-11-27,Venezia,Bologna,0,0,"('serie a', '2026-11-27', 'venezia', 'bologna')",D
+Super Lig,2026-11-27,Alanyaspor,Konyaspor,1,2,"('super lig', '2026-11-27', 'alanyaspor', 'konyaspor')",A
+Super Lig,2026-11-27,Rizespor,Kasimpasa,3,2,"('super lig', '2026-11-27', 'rizespor', 'kasimpasa')",H
+Belgian Pro League,2026-11-28,Cercle Brugge,Mechelen,3,1,"('belgian pro league', '2026-11-28', 'cercle brugge', 'mechelen')",H
+Belgian Pro League,2026-11-28,Charleroi,Waasland-Beveren,0,0,"('belgian pro league', '2026-11-28', 'charleroi', 'waasland-beveren')",D
+Belgian Pro League,2026-11-28,Lommel SK,Waregem,0,1,"('belgian pro league', '2026-11-28', 'lommel sk', 'waregem')",A
+Belgian Pro League,2026-11-28,Westerlo,RAAL La Louviere,0,2,"('belgian pro league', '2026-11-28', 'westerlo', 'raal la louviere')",A
 Bundesliga,2026-11-28,FC Koln,SV 07 Elversberg,5,0,"('bundesliga', '2026-11-28', 'fc koln', 'sv 07 elversberg')",H
 Bundesliga,2026-11-28,Hamburg,Bayern Munich,0,0,"('bundesliga', '2026-11-28', 'hamburg', 'bayern munich')",D
 Bundesliga,2026-11-28,Mainz,Union Berlin,2,1,"('bundesliga', '2026-11-28', 'mainz', 'union berlin')",H
 Bundesliga,2026-11-28,Paderborn,Schalke 04,8,1,"('bundesliga', '2026-11-28', 'paderborn', 'schalke 04')",H
 Bundesliga,2026-11-28,Stuttgart,Ein Frankfurt,2,2,"('bundesliga', '2026-11-28', 'stuttgart', 'ein frankfurt')",D
+EFL Championship,2026-11-28,Birmingham,Bolton,2,4,"('efl championship', '2026-11-28', 'birmingham', 'bolton')",A
+EFL Championship,2026-11-28,Blackburn,Charlton,1,0,"('efl championship', '2026-11-28', 'blackburn', 'charlton')",H
+EFL Championship,2026-11-28,Derby,Watford,0,0,"('efl championship', '2026-11-28', 'derby', 'watford')",D
+EFL Championship,2026-11-28,Lincoln City,Wolves,0,0,"('efl championship', '2026-11-28', 'lincoln city', 'wolves')",D
+EFL Championship,2026-11-28,Millwall,Burnley,0,1,"('efl championship', '2026-11-28', 'millwall', 'burnley')",A
+EFL Championship,2026-11-28,Preston,Norwich,1,1,"('efl championship', '2026-11-28', 'preston', 'norwich')",D
+EFL Championship,2026-11-28,QPR,Sheffield United,1,1,"('efl championship', '2026-11-28', 'qpr', 'sheffield united')",D
+EFL Championship,2026-11-28,West Brom,Bristol City,1,0,"('efl championship', '2026-11-28', 'west brom', 'bristol city')",H
+EFL Championship,2026-11-28,West Ham,Stoke,1,0,"('efl championship', '2026-11-28', 'west ham', 'stoke')",H
+EFL Championship,2026-11-28,Wrexham,Portsmouth,1,0,"('efl championship', '2026-11-28', 'wrexham', 'portsmouth')",H
+Eredivisie,2026-11-28,Cambuur,Sparta Rotterdam,2,2,"('eredivisie', '2026-11-28', 'cambuur', 'sparta rotterdam')",D
+Eredivisie,2026-11-28,Excelsior,Telstar,1,0,"('eredivisie', '2026-11-28', 'excelsior', 'telstar')",H
+Eredivisie,2026-11-28,PSV Eindhoven,Go Ahead Eagles,4,0,"('eredivisie', '2026-11-28', 'psv eindhoven', 'go ahead eagles')",H
 La Liga,2026-11-28,Betis,Vallecano,0,1,"('la liga', '2026-11-28', 'betis', 'vallecano')",A
 La Liga,2026-11-28,Elche,Ath Madrid,2,3,"('la liga', '2026-11-28', 'elche', 'ath madrid')",A
 La Liga,2026-11-28,Malaga,Ath Bilbao,3,4,"('la liga', '2026-11-28', 'malaga', 'ath bilbao')",A
@@ -29458,16 +30462,38 @@ Ligue 1,2026-11-28,Angers,Lens,2,5,"('ligue 1', '2026-11-28', 'angers', 'lens')"
 Ligue 1,2026-11-28,Le Havre,Strasbourg,1,3,"('ligue 1', '2026-11-28', 'le havre', 'strasbourg')",A
 Ligue 1,2026-11-28,Le Mans FC,Lille,2,1,"('ligue 1', '2026-11-28', 'le mans fc', 'lille')",H
 Ligue 1,2026-11-28,Nice,Troyes,4,1,"('ligue 1', '2026-11-28', 'nice', 'troyes')",H
+Ligue 1,2026-11-28,Nice,ESTAC Troyes,4,1,"('ligue 1', '2026-11-28', 'nice', 'estac troyes')",H
 Ligue 1,2026-11-28,Paris SG,Lorient,2,0,"('ligue 1', '2026-11-28', 'paris sg', 'lorient')",H
 Premier League,2026-11-28,Ipswich,Aston Villa,2,2,"('premier league', '2026-11-28', 'ipswich', 'aston villa')",D
 Premier League,2026-11-28,Leeds,Coventry,3,0,"('premier league', '2026-11-28', 'leeds', 'coventry')",H
 Premier League,2026-11-28,Man United,Brentford,0,4,"('premier league', '2026-11-28', 'man united', 'brentford')",A
+Primeira Liga,2026-11-28,Academica,Alverca,1,2,"('primeira liga', '2026-11-28', 'academica', 'alverca')",A
+Primeira Liga,2026-11-28,Arouca,Rio Ave,0,0,"('primeira liga', '2026-11-28', 'arouca', 'rio ave')",D
+Primeira Liga,2026-11-28,Guimaraes,Estrela,1,1,"('primeira liga', '2026-11-28', 'guimaraes', 'estrela')",D
+Primeira Liga,2026-11-28,Moreirense,Santa Clara,0,2,"('primeira liga', '2026-11-28', 'moreirense', 'santa clara')",A
+Scottish Premiership,2026-11-28,Aberdeen,Dundee,2,0,"('scottish premiership', '2026-11-28', 'aberdeen', 'dundee')",H
+Scottish Premiership,2026-11-28,Dundee United,St Johnstone,2,7,"('scottish premiership', '2026-11-28', 'dundee united', 'st johnstone')",A
+Scottish Premiership,2026-11-28,Motherwell,Hibernian,3,0,"('scottish premiership', '2026-11-28', 'motherwell', 'hibernian')",H
+Scottish Premiership,2026-11-28,Rangers,Falkirk,2,1,"('scottish premiership', '2026-11-28', 'rangers', 'falkirk')",H
+Scottish Premiership,2026-11-28,St Mirren,Kilmarnock,1,4,"('scottish premiership', '2026-11-28', 'st mirren', 'kilmarnock')",A
 Serie A,2026-11-28,Frosinone,Parma,3,0,"('serie a', '2026-11-28', 'frosinone', 'parma')",H
 Serie A,2026-11-28,Inter,Genoa,4,0,"('serie a', '2026-11-28', 'inter', 'genoa')",H
 Serie A,2026-11-28,Torino,Lazio,1,2,"('serie a', '2026-11-28', 'torino', 'lazio')",A
+Super Lig,2026-11-28,Gaziantep,Amedspor,1,2,"('super lig', '2026-11-28', 'gaziantep', 'amedspor')",A
+Super Lig,2026-11-28,Samsunspor,Genclerbirligi,3,1,"('super lig', '2026-11-28', 'samsunspor', 'genclerbirligi')",H
+Belgian Pro League,2026-11-29,Antwerp,Anderlecht,0,1,"('belgian pro league', '2026-11-29', 'antwerp', 'anderlecht')",A
+Belgian Pro League,2026-11-29,St Truiden,Genk,3,3,"('belgian pro league', '2026-11-29', 'st truiden', 'genk')",D
+Belgian Pro League,2026-11-29,St. Gilloise,Gent,3,1,"('belgian pro league', '2026-11-29', 'st. gilloise', 'gent')",H
+Belgian Pro League,2026-11-29,Standard,Club Brugge,3,1,"('belgian pro league', '2026-11-29', 'standard', 'club brugge')",H
 Bundesliga,2026-11-29,Dortmund,Leverkusen,1,2,"('bundesliga', '2026-11-29', 'dortmund', 'leverkusen')",A
 Bundesliga,2026-11-29,Freiburg,RB Leipzig,2,2,"('bundesliga', '2026-11-29', 'freiburg', 'rb leipzig')",D
 Bundesliga,2026-11-29,Hoffenheim,Augsburg,0,4,"('bundesliga', '2026-11-29', 'hoffenheim', 'augsburg')",A
+EFL Championship,2026-11-29,Swansea,Cardiff,3,0,"('efl championship', '2026-11-29', 'swansea', 'cardiff')",H
+Eredivisie,2026-11-29,Den Haag,Utrecht,3,4,"('eredivisie', '2026-11-29', 'den haag', 'utrecht')",A
+Eredivisie,2026-11-29,Feyenoord,Ajax,1,1,"('eredivisie', '2026-11-29', 'feyenoord', 'ajax')",D
+Eredivisie,2026-11-29,For Sittard,Heerenveen,1,2,"('eredivisie', '2026-11-29', 'for sittard', 'heerenveen')",A
+Eredivisie,2026-11-29,Nijmegen,Twente,0,1,"('eredivisie', '2026-11-29', 'nijmegen', 'twente')",A
+Eredivisie,2026-11-29,Zwolle,AZ Alkmaar,1,1,"('eredivisie', '2026-11-29', 'zwolle', 'az alkmaar')",D
 La Liga,2026-11-29,Celta,Villarreal,1,2,"('la liga', '2026-11-29', 'celta', 'villarreal')",A
 La Liga,2026-11-29,La Coruna,Barcelona,1,5,"('la liga', '2026-11-29', 'la coruna', 'barcelona')",A
 La Liga,2026-11-29,Sociedad,Sevilla,2,4,"('la liga', '2026-11-29', 'sociedad', 'sevilla')",A
@@ -29481,10 +30507,124 @@ Premier League,2026-11-29,Crystal Palace,Hull,2,3,"('premier league', '2026-11-2
 Premier League,2026-11-29,Everton,Liverpool,1,1,"('premier league', '2026-11-29', 'everton', 'liverpool')",D
 Premier League,2026-11-29,Fulham,Bournemouth,1,2,"('premier league', '2026-11-29', 'fulham', 'bournemouth')",A
 Premier League,2026-11-29,Sunderland,Tottenham,0,2,"('premier league', '2026-11-29', 'sunderland', 'tottenham')",A
+Primeira Liga,2026-11-29,Gil Vicente,Estoril,4,1,"('primeira liga', '2026-11-29', 'gil vicente', 'estoril')",H
+Primeira Liga,2026-11-29,Porto,Sp Lisbon,2,0,"('primeira liga', '2026-11-29', 'porto', 'sp lisbon')",H
+Scottish Premiership,2026-11-29,Hearts,Celtic,3,1,"('scottish premiership', '2026-11-29', 'hearts', 'celtic')",H
 Serie A,2026-11-29,Como,Juventus,3,0,"('serie a', '2026-11-29', 'como', 'juventus')",H
 Serie A,2026-11-29,Roma,Monza,4,0,"('serie a', '2026-11-29', 'roma', 'monza')",H
 Serie A,2026-11-29,Sassuolo,Napoli,0,0,"('serie a', '2026-11-29', 'sassuolo', 'napoli')",D
 Serie A,2026-11-29,Udinese,Fiorentina,1,0,"('serie a', '2026-11-29', 'udinese', 'fiorentina')",H
+Super Lig,2026-11-29,Eyupspor,Buyuksehyr,1,5,"('super lig', '2026-11-29', 'eyupspor', 'buyuksehyr')",A
+Super Lig,2026-11-29,Fenerbahce,Erzurum BB,3,0,"('super lig', '2026-11-29', 'fenerbahce', 'erzurum bb')",H
+Super Lig,2026-11-29,Çorum,Kocaelispor,0,1,"('super lig', '2026-11-29', 'çorum', 'kocaelispor')",A
 La Liga,2026-11-30,Espanol,Getafe,0,0,"('la liga', '2026-11-30', 'espanol', 'getafe')",D
+Primeira Liga,2026-11-30,Benfica,Famalicao,4,0,"('primeira liga', '2026-11-30', 'benfica', 'famalicao')",H
+Primeira Liga,2026-11-30,Casa Pia,Sp Braga,1,1,"('primeira liga', '2026-11-30', 'casa pia', 'sp braga')",D
 Serie A,2026-11-30,Cagliari,Milan,0,1,"('serie a', '2026-11-30', 'cagliari', 'milan')",A
 Serie A,2026-11-30,Lecce,Atalanta,1,2,"('serie a', '2026-11-30', 'lecce', 'atalanta')",A
+Super Lig,2026-11-30,Besiktas,Galatasaray,1,1,"('super lig', '2026-11-30', 'besiktas', 'galatasaray')",D
+Super Lig,2026-11-30,Goztep,Trabzonspor,0,1,"('super lig', '2026-11-30', 'goztep', 'trabzonspor')",A
+Premier League,2026-12-01,Coventry,Ipswich,2,0,"('premier league', '2026-12-01', 'coventry', 'ipswich')",H
+La Liga,2026-12-02,Barcelona,Ath Madrid,2,1,"('la liga', '2026-12-02', 'barcelona', 'ath madrid')",H
+La Liga,2026-12-02,Sociedad,Real Madrid,0,4,"('la liga', '2026-12-02', 'sociedad', 'real madrid')",A
+Premier League,2026-12-02,Aston Villa,Everton,2,1,"('premier league', '2026-12-02', 'aston villa', 'everton')",H
+Premier League,2026-12-02,Bournemouth,Brighton,0,0,"('premier league', '2026-12-02', 'bournemouth', 'brighton')",D
+Premier League,2026-12-02,Brentford,Arsenal,1,1,"('premier league', '2026-12-02', 'brentford', 'arsenal')",D
+Premier League,2026-12-02,Chelsea,Crystal Palace,2,1,"('premier league', '2026-12-02', 'chelsea', 'crystal palace')",H
+Premier League,2026-12-02,Hull,Nott'm Forest,1,1,"('premier league', '2026-12-02', 'hull', ""nott'm forest"")",D
+Premier League,2026-12-02,Liverpool,Sunderland,2,1,"('premier league', '2026-12-02', 'liverpool', 'sunderland')",H
+Premier League,2026-12-02,Man City,Leeds,2,0,"('premier league', '2026-12-02', 'man city', 'leeds')",H
+Premier League,2026-12-02,Newcastle,Man United,2,1,"('premier league', '2026-12-02', 'newcastle', 'man united')",H
+Scottish Premiership,2026-12-02,Dundee,Celtic,1,3,"('scottish premiership', '2026-12-02', 'dundee', 'celtic')",A
+Scottish Premiership,2026-12-02,Falkirk,Motherwell,1,1,"('scottish premiership', '2026-12-02', 'falkirk', 'motherwell')",D
+Scottish Premiership,2026-12-02,Hearts,Aberdeen,4,1,"('scottish premiership', '2026-12-02', 'hearts', 'aberdeen')",H
+Scottish Premiership,2026-12-02,Kilmarnock,Hibernian,1,2,"('scottish premiership', '2026-12-02', 'kilmarnock', 'hibernian')",A
+Scottish Premiership,2026-12-02,Rangers,Dundee United,3,0,"('scottish premiership', '2026-12-02', 'rangers', 'dundee united')",H
+Scottish Premiership,2026-12-02,St Johnstone,St Mirren,1,4,"('scottish premiership', '2026-12-02', 'st johnstone', 'st mirren')",A
+Premier League,2026-12-03,Tottenham,Fulham,1,1,"('premier league', '2026-12-03', 'tottenham', 'fulham')",D
+Bundesliga,2026-12-04,Bayern Munich,Paderborn,1,0,"('bundesliga', '2026-12-04', 'bayern munich', 'paderborn')",H
+EFL Championship,2026-12-04,Sheffield United,West Ham,1,1,"('efl championship', '2026-12-04', 'sheffield united', 'west ham')",D
+Eredivisie,2026-12-04,Telstar,Groningen,1,1,"('eredivisie', '2026-12-04', 'telstar', 'groningen')",D
+La Liga,2026-12-04,Alaves,Espanol,2,2,"('la liga', '2026-12-04', 'alaves', 'espanol')",D
+Ligue 1,2026-12-04,Toulouse,Paris SG,0,2,"('ligue 1', '2026-12-04', 'toulouse', 'paris sg')",A
+Primeira Liga,2026-12-04,Sp Lisbon,Maritimo,3,2,"('primeira liga', '2026-12-04', 'sp lisbon', 'maritimo')",H
+Serie A,2026-12-04,Bologna,Roma,1,0,"('serie a', '2026-12-04', 'bologna', 'roma')",H
+Super Lig,2026-12-04,Galatasaray,Rizespor,3,2,"('super lig', '2026-12-04', 'galatasaray', 'rizespor')",H
+Bundesliga,2026-12-05,Augsburg,FC Koln,2,0,"('bundesliga', '2026-12-05', 'augsburg', 'fc koln')",H
+Bundesliga,2026-12-05,Ein Frankfurt,Werder Bremen,2,1,"('bundesliga', '2026-12-05', 'ein frankfurt', 'werder bremen')",H
+Bundesliga,2026-12-05,Freiburg,Hoffenheim,1,1,"('bundesliga', '2026-12-05', 'freiburg', 'hoffenheim')",D
+Bundesliga,2026-12-05,Leverkusen,M'gladbach,3,1,"('bundesliga', '2026-12-05', 'leverkusen', ""m'gladbach"")",H
+Bundesliga,2026-12-05,RB Leipzig,Mainz,1,3,"('bundesliga', '2026-12-05', 'rb leipzig', 'mainz')",A
+Bundesliga,2026-12-05,Union Berlin,Hamburg,1,2,"('bundesliga', '2026-12-05', 'union berlin', 'hamburg')",A
+EFL Championship,2026-12-05,Bolton,Blackburn,3,1,"('efl championship', '2026-12-05', 'bolton', 'blackburn')",H
+EFL Championship,2026-12-05,Bristol City,Swansea,2,4,"('efl championship', '2026-12-05', 'bristol city', 'swansea')",A
+EFL Championship,2026-12-05,Cardiff,Lincoln City,3,2,"('efl championship', '2026-12-05', 'cardiff', 'lincoln city')",H
+EFL Championship,2026-12-05,Charlton,Birmingham,2,1,"('efl championship', '2026-12-05', 'charlton', 'birmingham')",H
+EFL Championship,2026-12-05,Middlesbrough,Derby,1,1,"('efl championship', '2026-12-05', 'middlesbrough', 'derby')",D
+EFL Championship,2026-12-05,Norwich,Wrexham,1,1,"('efl championship', '2026-12-05', 'norwich', 'wrexham')",D
+EFL Championship,2026-12-05,Portsmouth,West Brom,0,2,"('efl championship', '2026-12-05', 'portsmouth', 'west brom')",A
+EFL Championship,2026-12-05,Stoke,QPR,1,0,"('efl championship', '2026-12-05', 'stoke', 'qpr')",H
+EFL Championship,2026-12-05,Watford,Millwall,1,2,"('efl championship', '2026-12-05', 'watford', 'millwall')",A
+EFL Championship,2026-12-05,Wolves,Southampton,4,1,"('efl championship', '2026-12-05', 'wolves', 'southampton')",H
+Eredivisie,2026-12-05,AZ Alkmaar,PSV Eindhoven,1,2,"('eredivisie', '2026-12-05', 'az alkmaar', 'psv eindhoven')",A
+Eredivisie,2026-12-05,For Sittard,Zwolle,0,0,"('eredivisie', '2026-12-05', 'for sittard', 'zwolle')",D
+Eredivisie,2026-12-05,Sparta Rotterdam,Nijmegen,0,3,"('eredivisie', '2026-12-05', 'sparta rotterdam', 'nijmegen')",A
+Eredivisie,2026-12-05,Willem II,Feyenoord,1,0,"('eredivisie', '2026-12-05', 'willem ii', 'feyenoord')",H
+La Liga,2026-12-05,Barcelona,Celta,4,1,"('la liga', '2026-12-05', 'barcelona', 'celta')",H
+La Liga,2026-12-05,Santander,La Coruna,1,2,"('la liga', '2026-12-05', 'santander', 'la coruna')",A
+La Liga,2026-12-05,Vallecano,Levante,2,1,"('la liga', '2026-12-05', 'vallecano', 'levante')",H
+La Liga,2026-12-05,Villarreal,Sociedad,3,1,"('la liga', '2026-12-05', 'villarreal', 'sociedad')",H
+Ligue 1,2026-12-05,Lens,Le Havre,0,1,"('ligue 1', '2026-12-05', 'lens', 'le havre')",A
+Ligue 1,2026-12-05,Lille,Auxerre,1,1,"('ligue 1', '2026-12-05', 'lille', 'auxerre')",D
+Ligue 1,2026-12-05,Monaco,Angers,2,1,"('ligue 1', '2026-12-05', 'monaco', 'angers')",H
+Ligue 1,2026-12-05,Paris FC,Le Mans FC,0,0,"('ligue 1', '2026-12-05', 'paris fc', 'le mans fc')",D
+Ligue 1,2026-12-05,Strasbourg,Lorient,0,2,"('ligue 1', '2026-12-05', 'strasbourg', 'lorient')",A
+Premier League,2026-12-05,Aston Villa,Crystal Palace,3,3,"('premier league', '2026-12-05', 'aston villa', 'crystal palace')",D
+Premier League,2026-12-05,Bournemouth,Hull,0,2,"('premier league', '2026-12-05', 'bournemouth', 'hull')",A
+Premier League,2026-12-05,Brentford,Man City,1,1,"('premier league', '2026-12-05', 'brentford', 'man city')",D
+Premier League,2026-12-05,Chelsea,Liverpool,3,0,"('premier league', '2026-12-05', 'chelsea', 'liverpool')",H
+Premier League,2026-12-05,Leeds,Ipswich,2,1,"('premier league', '2026-12-05', 'leeds', 'ipswich')",H
+Premier League,2026-12-05,Man United,Coventry,3,1,"('premier league', '2026-12-05', 'man united', 'coventry')",H
+Premier League,2026-12-05,Nott'm Forest,Brighton,0,0,"('premier league', '2026-12-05', ""nott'm forest"", 'brighton')",D
+Primeira Liga,2026-12-05,Nacional,Benfica,0,4,"('primeira liga', '2026-12-05', 'nacional', 'benfica')",A
+Primeira Liga,2026-12-05,Santa Clara,Porto,2,2,"('primeira liga', '2026-12-05', 'santa clara', 'porto')",D
+Primeira Liga,2026-12-05,Sp Braga,Arouca,3,2,"('primeira liga', '2026-12-05', 'sp braga', 'arouca')",H
+Scottish Premiership,2026-12-05,Aberdeen,Dundee United,1,2,"('scottish premiership', '2026-12-05', 'aberdeen', 'dundee united')",A
+Scottish Premiership,2026-12-05,Celtic,St Johnstone,5,1,"('scottish premiership', '2026-12-05', 'celtic', 'st johnstone')",H
+Scottish Premiership,2026-12-05,Dundee,Falkirk,1,0,"('scottish premiership', '2026-12-05', 'dundee', 'falkirk')",H
+Scottish Premiership,2026-12-05,Motherwell,Kilmarnock,0,1,"('scottish premiership', '2026-12-05', 'motherwell', 'kilmarnock')",A
+Scottish Premiership,2026-12-05,St Mirren,Hearts,0,5,"('scottish premiership', '2026-12-05', 'st mirren', 'hearts')",A
+Serie A,2026-12-05,Frosinone,Inter,4,4,"('serie a', '2026-12-05', 'frosinone', 'inter')",D
+Serie A,2026-12-05,Monza,Como,2,0,"('serie a', '2026-12-05', 'monza', 'como')",H
+Serie A,2026-12-05,Napoli,Lecce,0,1,"('serie a', '2026-12-05', 'napoli', 'lecce')",A
+Super Lig,2026-12-05,Amedspor,Alanyaspor,1,1,"('super lig', '2026-12-05', 'amedspor', 'alanyaspor')",D
+Super Lig,2026-12-05,Buyuksehyr,Fenerbahce,2,2,"('super lig', '2026-12-05', 'buyuksehyr', 'fenerbahce')",D
+Super Lig,2026-12-05,Konyaspor,Gaziantep,2,0,"('super lig', '2026-12-05', 'konyaspor', 'gaziantep')",H
+Bundesliga,2026-12-06,SV 07 Elversberg,Stuttgart,5,2,"('bundesliga', '2026-12-06', 'sv 07 elversberg', 'stuttgart')",H
+Bundesliga,2026-12-06,Schalke 04,Dortmund,0,1,"('bundesliga', '2026-12-06', 'schalke 04', 'dortmund')",A
+EFL Championship,2026-12-06,Burnley,Preston,1,1,"('efl championship', '2026-12-06', 'burnley', 'preston')",D
+Eredivisie,2026-12-06,Ajax,Utrecht,4,0,"('eredivisie', '2026-12-06', 'ajax', 'utrecht')",H
+Eredivisie,2026-12-06,Go Ahead Eagles,Twente,3,2,"('eredivisie', '2026-12-06', 'go ahead eagles', 'twente')",H
+Eredivisie,2026-12-06,Heerenveen,Cambuur,2,1,"('eredivisie', '2026-12-06', 'heerenveen', 'cambuur')",H
+La Liga,2026-12-06,Ath Bilbao,Real Madrid,1,1,"('la liga', '2026-12-06', 'ath bilbao', 'real madrid')",D
+La Liga,2026-12-06,Ath Madrid,Betis,5,6,"('la liga', '2026-12-06', 'ath madrid', 'betis')",A
+La Liga,2026-12-06,Getafe,Valencia,0,3,"('la liga', '2026-12-06', 'getafe', 'valencia')",A
+La Liga,2026-12-06,Osasuna,Elche,2,0,"('la liga', '2026-12-06', 'osasuna', 'elche')",H
+Ligue 1,2026-12-06,ESTAC Troyes,Lyon,1,2,"('ligue 1', '2026-12-06', 'estac troyes', 'lyon')",A
+Ligue 1,2026-12-06,Marseille,Nice,1,0,"('ligue 1', '2026-12-06', 'marseille', 'nice')",H
+Ligue 1,2026-12-06,Rennes,Brest,4,3,"('ligue 1', '2026-12-06', 'rennes', 'brest')",H
+Premier League,2026-12-06,Everton,Fulham,2,2,"('premier league', '2026-12-06', 'everton', 'fulham')",D
+Premier League,2026-12-06,Newcastle,Sunderland,0,1,"('premier league', '2026-12-06', 'newcastle', 'sunderland')",A
+Premier League,2026-12-06,Tottenham,Arsenal,1,1,"('premier league', '2026-12-06', 'tottenham', 'arsenal')",D
+Primeira Liga,2026-12-06,Estoril,Guimaraes,0,0,"('primeira liga', '2026-12-06', 'estoril', 'guimaraes')",D
+Primeira Liga,2026-12-06,Estrela,Gil Vicente,1,0,"('primeira liga', '2026-12-06', 'estrela', 'gil vicente')",H
+Primeira Liga,2026-12-06,Famalicao,Academica,3,1,"('primeira liga', '2026-12-06', 'famalicao', 'academica')",H
+Primeira Liga,2026-12-06,Rio Ave,Casa Pia,2,2,"('primeira liga', '2026-12-06', 'rio ave', 'casa pia')",D
+Serie A,2026-12-06,Genoa,Torino,2,2,"('serie a', '2026-12-06', 'genoa', 'torino')",D
+Serie A,2026-12-06,Juventus,Udinese,4,0,"('serie a', '2026-12-06', 'juventus', 'udinese')",H
+Serie A,2026-12-06,Lazio,Atalanta,2,2,"('serie a', '2026-12-06', 'lazio', 'atalanta')",D
+Serie A,2026-12-06,Milan,Parma,1,0,"('serie a', '2026-12-06', 'milan', 'parma')",H
+Super Lig,2026-12-06,Besiktas,Samsunspor,6,2,"('super lig', '2026-12-06', 'besiktas', 'samsunspor')",H
+Super Lig,2026-12-06,Erzurum BB,Kocaelispor,2,2,"('super lig', '2026-12-06', 'erzurum bb', 'kocaelispor')",D
+Super Lig,2026-12-06,Genclerbirligi,Eyupspor,0,0,"('super lig', '2026-12-06', 'genclerbirligi', 'eyupspor')",D
+Super Lig,2026-12-06,Trabzonspor,Çorum,3,0,"('super lig', '2026-12-06', 'trabzonspor', 'çorum')",H

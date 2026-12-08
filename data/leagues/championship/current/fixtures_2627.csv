@@ -1,0 +1,337 @@
+match_date,kickoff_time,home_team,away_team
+2026-12-04,21:00,Sheffield United,West Ham United
+2026-12-05,13:30,Bolton Wanderers,Blackburn Rovers
+2026-12-05,13:30,Bristol City,Swansea City
+2026-12-05,16:00,Cardiff City,Lincoln City
+2026-12-05,16:00,Charlton Athletic,Birmingham City
+2026-12-05,13:30,Middlesbrough,Derby County
+2026-12-05,16:00,Norwich City,Wrexham
+2026-12-05,16:00,Portsmouth,West Bromwich Albion
+2026-12-05,16:00,Stoke City,Queens Park Rangers
+2026-12-05,13:30,Watford,Millwall
+2026-12-05,16:00,Wolverhampton Wanderers,Southampton
+2026-12-06,13:00,Burnley,Preston North End
+2026-12-08,21:00,Birmingham City,Watford
+2026-12-08,20:45,Blackburn Rovers,Norwich City
+2026-12-08,20:45,Millwall,Sheffield United
+2026-12-08,20:45,Queens Park Rangers,Wolverhampton Wanderers
+2026-12-08,20:45,Swansea City,Bolton Wanderers
+2026-12-08,20:45,West Bromwich Albion,Cardiff City
+2026-12-08,21:00,West Ham United,Middlesbrough
+2026-12-08,20:45,Wrexham,Charlton Athletic
+2026-12-09,20:45,Derby County,Bristol City
+2026-12-09,20:45,Lincoln City,Stoke City
+2026-12-09,20:45,Preston North End,Portsmouth
+2026-12-09,21:00,Southampton,Burnley
+2026-12-11,21:00,Bolton Wanderers,Wrexham
+2026-12-12,16:00,Blackburn Rovers,Derby County
+2026-12-12,16:00,Cardiff City,Southampton
+2026-12-12,16:00,Charlton Athletic,Swansea City
+2026-12-12,16:00,Portsmouth,Birmingham City
+2026-12-12,13:30,Preston North End,Middlesbrough
+2026-12-12,13:30,Queens Park Rangers,Watford
+2026-12-12,16:00,Sheffield United,Burnley
+2026-12-12,13:30,Stoke City,West Bromwich Albion
+2026-12-12,16:00,West Ham United,Bristol City
+2026-12-12,16:00,Wolverhampton Wanderers,Millwall
+2026-12-13,15:00,Lincoln City,Norwich City
+2026-12-18,21:00,West Bromwich Albion,Sheffield United
+2026-12-19,13:30,Birmingham City,West Ham United
+2026-12-19,13:30,Bristol City,Cardiff City
+2026-12-19,16:00,Burnley,Stoke City
+2026-12-19,16:00,Derby County,Lincoln City
+2026-12-19,16:00,Middlesbrough,Portsmouth
+2026-12-19,13:30,Millwall,Charlton Athletic
+2026-12-19,16:00,Norwich City,Wolverhampton Wanderers
+2026-12-19,16:00,Southampton,Blackburn Rovers
+2026-12-19,13:30,Swansea City,Preston North End
+2026-12-19,13:30,Watford,Bolton Wanderers
+2026-12-19,16:00,Wrexham,Queens Park Rangers
+2026-12-26,16:00,Blackburn Rovers,Birmingham City
+2026-12-26,13:30,Bolton Wanderers,Burnley
+2026-12-26,16:00,Cardiff City,Millwall
+2026-12-26,16:00,Charlton Athletic,Southampton
+2026-12-26,16:00,Lincoln City,West Bromwich Albion
+2026-12-26,16:00,Portsmouth,Watford
+2026-12-26,16:00,Preston North End,Derby County
+2026-12-26,16:00,Queens Park Rangers,Bristol City
+2026-12-26,13:30,Sheffield United,Middlesbrough
+2026-12-26,16:00,Stoke City,Wrexham
+2026-12-26,16:00,West Ham United,Norwich City
+2026-12-26,16:00,Wolverhampton Wanderers,Swansea City
+2026-12-29,21:00,Birmingham City,Cardiff City
+2026-12-29,20:45,Bristol City,Stoke City
+2026-12-29,20:45,Burnley,Lincoln City
+2026-12-29,20:45,Derby County,Sheffield United
+2026-12-29,20:45,Middlesbrough,Bolton Wanderers
+2026-12-29,20:45,Millwall,Portsmouth
+2026-12-29,20:45,Norwich City,Charlton Athletic
+2026-12-29,21:15,Southampton,West Ham United
+2026-12-29,20:45,Swansea City,Queens Park Rangers
+2026-12-29,20:45,Watford,Wolverhampton Wanderers
+2026-12-29,20:45,West Bromwich Albion,Preston North End
+2026-12-29,19:00,Wrexham,Blackburn Rovers
+2027-01-01,16:00,Birmingham City,Portsmouth
+2027-01-01,16:00,Bristol City,West Ham United
+2027-01-01,18:30,Burnley,Sheffield United
+2027-01-01,16:00,Derby County,Blackburn Rovers
+2027-01-01,16:00,Middlesbrough,Preston North End
+2027-01-01,13:30,Millwall,Wolverhampton Wanderers
+2027-01-01,16:00,Norwich City,Lincoln City
+2027-01-01,16:00,Southampton,Cardiff City
+2027-01-01,16:00,Swansea City,Charlton Athletic
+2027-01-01,16:00,Watford,Queens Park Rangers
+2027-01-01,16:00,West Bromwich Albion,Stoke City
+2027-01-01,16:00,Wrexham,Bolton Wanderers
+2027-01-15,21:00,West Ham United,Swansea City
+2027-01-16,16:00,Blackburn Rovers,West Bromwich Albion
+2027-01-16,16:00,Bolton Wanderers,Southampton
+2027-01-16,16:00,Cardiff City,Middlesbrough
+2027-01-16,16:00,Lincoln City,Millwall
+2027-01-16,16:00,Portsmouth,Norwich City
+2027-01-16,16:00,Preston North End,Wrexham
+2027-01-16,13:30,Queens Park Rangers,Birmingham City
+2027-01-16,16:00,Sheffield United,Bristol City
+2027-01-16,13:30,Stoke City,Derby County
+2027-01-16,13:30,Wolverhampton Wanderers,Burnley
+2027-01-17,13:00,Charlton Athletic,Watford
+2027-01-22,21:00,Preston North End,Stoke City
+2027-01-23,13:30,Birmingham City,Lincoln City
+2027-01-23,16:00,Blackburn Rovers,Swansea City
+2027-01-23,16:00,Bristol City,Bolton Wanderers
+2027-01-23,16:00,Charlton Athletic,Middlesbrough
+2027-01-23,16:00,Derby County,Millwall
+2027-01-23,16:00,Portsmouth,Burnley
+2027-01-23,13:30,Queens Park Rangers,Southampton
+2027-01-23,16:00,Watford,Norwich City
+2027-01-23,13:30,West Bromwich Albion,West Ham United
+2027-01-23,16:00,Wrexham,Sheffield United
+2027-01-24,13:00,Cardiff City,Wolverhampton Wanderers
+2027-01-26,20:45,Bolton Wanderers,Charlton Athletic
+2027-01-26,20:45,Burnley,Queens Park Rangers
+2027-01-26,20:45,Lincoln City,Watford
+2027-01-26,20:45,Millwall,Birmingham City
+2027-01-26,21:00,Norwich City,Derby County
+2027-01-26,20:45,Sheffield United,Preston North End
+2027-01-26,20:45,Southampton,West Bromwich Albion
+2027-01-26,20:45,Stoke City,Blackburn Rovers
+2027-01-27,20:45,Middlesbrough,Wrexham
+2027-01-27,21:00,Swansea City,Portsmouth
+2027-01-27,20:45,West Ham United,Cardiff City
+2027-01-27,20:45,Wolverhampton Wanderers,Bristol City
+2027-01-29,21:00,Lincoln City,Queens Park Rangers
+2027-01-30,13:30,Bolton Wanderers,Derby County
+2027-01-30,16:00,Burnley,Cardiff City
+2027-01-30,16:00,Middlesbrough,Watford
+2027-01-30,16:00,Millwall,West Bromwich Albion
+2027-01-30,16:00,Sheffield United,Charlton Athletic
+2027-01-30,16:00,Southampton,Preston North End
+2027-01-30,16:00,Stoke City,Portsmouth
+2027-01-30,13:30,Swansea City,Birmingham City
+2027-01-30,16:00,West Ham United,Blackburn Rovers
+2027-01-30,13:30,Wolverhampton Wanderers,Wrexham
+2027-01-31,13:00,Norwich City,Bristol City
+2027-02-05,21:00,Bristol City,Middlesbrough
+2027-02-06,16:00,Birmingham City,Stoke City
+2027-02-06,16:00,Cardiff City,Norwich City
+2027-02-06,13:30,Charlton Athletic,Wolverhampton Wanderers
+2027-02-06,16:00,Derby County,Southampton
+2027-02-06,16:00,Portsmouth,Bolton Wanderers
+2027-02-06,16:00,Preston North End,West Ham United
+2027-02-06,16:00,Queens Park Rangers,Millwall
+2027-02-06,13:30,Watford,Sheffield United
+2027-02-06,16:00,West Bromwich Albion,Swansea City
+2027-02-06,13:30,Wrexham,Lincoln City
+2027-02-07,13:00,Blackburn Rovers,Burnley
+2027-02-12,21:00,Birmingham City,Derby County
+2027-02-13,13:30,Bristol City,Southampton
+2027-02-13,16:00,Burnley,Swansea City
+2027-02-13,18:30,Lincoln City,Preston North End
+2027-02-13,13:30,Millwall,Blackburn Rovers
+2027-02-13,16:00,Norwich City,Middlesbrough
+2027-02-13,13:30,Portsmouth,Charlton Athletic
+2027-02-13,16:00,Queens Park Rangers,West Bromwich Albion
+2027-02-13,16:00,Stoke City,Watford
+2027-02-13,16:00,Wolverhampton Wanderers,Sheffield United
+2027-02-13,16:00,Wrexham,West Ham United
+2027-02-14,13:00,Cardiff City,Bolton Wanderers
+2027-02-16,21:00,Blackburn Rovers,Bristol City
+2027-02-16,20:45,Charlton Athletic,Burnley
+2027-02-16,20:45,Derby County,Queens Park Rangers
+2027-02-16,20:45,Middlesbrough,Stoke City
+2027-02-16,20:45,Preston North End,Birmingham City
+2027-02-16,20:45,Sheffield United,Portsmouth
+2027-02-16,20:45,West Bromwich Albion,Wrexham
+2027-02-16,20:45,West Ham United,Lincoln City
+2027-02-17,20:45,Bolton Wanderers,Wolverhampton Wanderers
+2027-02-17,20:45,Southampton,Norwich City
+2027-02-17,20:45,Swansea City,Millwall
+2027-02-17,21:00,Watford,Cardiff City
+2027-02-19,21:00,Middlesbrough,Birmingham City
+2027-02-20,16:00,Blackburn Rovers,Portsmouth
+2027-02-20,16:00,Bolton Wanderers,Norwich City
+2027-02-20,16:00,Charlton Athletic,Cardiff City
+2027-02-20,16:00,Derby County,Burnley
+2027-02-20,16:00,Preston North End,Queens Park Rangers
+2027-02-20,13:30,Sheffield United,Stoke City
+2027-02-20,16:00,Southampton,Wrexham
+2027-02-20,16:00,Swansea City,Lincoln City
+2027-02-20,13:30,Watford,Bristol City
+2027-02-20,13:30,West Bromwich Albion,Wolverhampton Wanderers
+2027-02-21,13:00,West Ham United,Millwall
+2027-02-26,21:00,Birmingham City,West Bromwich Albion
+2027-02-27,13:30,Bristol City,Charlton Athletic
+2027-02-27,16:00,Burnley,Watford
+2027-02-27,16:00,Cardiff City,Blackburn Rovers
+2027-02-27,16:00,Lincoln City,Sheffield United
+2027-02-27,16:00,Millwall,Preston North End
+2027-02-27,13:30,Norwich City,Swansea City
+2027-02-27,13:30,Queens Park Rangers,West Ham United
+2027-02-27,16:00,Stoke City,Bolton Wanderers
+2027-02-27,16:00,Wolverhampton Wanderers,Middlesbrough
+2027-02-27,16:00,Wrexham,Derby County
+2027-02-28,13:00,Portsmouth,Southampton
+2027-03-02,20:45,Bolton Wanderers,Queens Park Rangers
+2027-03-02,21:00,Bristol City,Birmingham City
+2027-03-02,20:45,Burnley,West Bromwich Albion
+2027-03-02,20:45,Cardiff City,Derby County
+2027-03-02,20:45,Charlton Athletic,West Ham United
+2027-03-02,20:45,Middlesbrough,Blackburn Rovers
+2027-03-02,20:45,Norwich City,Millwall
+2027-03-02,20:45,Watford,Wrexham
+2027-03-03,21:00,Portsmouth,Lincoln City
+2027-03-03,20:45,Sheffield United,Swansea City
+2027-03-03,20:45,Stoke City,Southampton
+2027-03-03,20:45,Wolverhampton Wanderers,Preston North End
+2027-03-06,16:00,Birmingham City,Sheffield United
+2027-03-06,16:00,Blackburn Rovers,Wolverhampton Wanderers
+2027-03-06,16:00,Derby County,Charlton Athletic
+2027-03-06,16:00,Lincoln City,Middlesbrough
+2027-03-06,16:00,Millwall,Bristol City
+2027-03-06,16:00,Preston North End,Bolton Wanderers
+2027-03-06,16:00,Queens Park Rangers,Portsmouth
+2027-03-06,16:00,Southampton,Watford
+2027-03-06,16:00,Swansea City,Stoke City
+2027-03-06,16:00,West Bromwich Albion,Norwich City
+2027-03-06,16:00,West Ham United,Burnley
+2027-03-06,16:00,Wrexham,Cardiff City
+2027-03-13,16:00,Bolton Wanderers,Birmingham City
+2027-03-13,16:00,Bristol City,West Bromwich Albion
+2027-03-13,16:00,Burnley,Millwall
+2027-03-13,16:00,Cardiff City,Swansea City
+2027-03-13,16:00,Charlton Athletic,Blackburn Rovers
+2027-03-13,16:00,Middlesbrough,Southampton
+2027-03-13,16:00,Norwich City,Preston North End
+2027-03-13,16:00,Portsmouth,Wrexham
+2027-03-13,16:00,Sheffield United,Queens Park Rangers
+2027-03-13,16:00,Stoke City,West Ham United
+2027-03-13,16:00,Watford,Derby County
+2027-03-13,16:00,Wolverhampton Wanderers,Lincoln City
+2027-03-16,20:45,Derby County,Middlesbrough
+2027-03-16,20:45,Lincoln City,Cardiff City
+2027-03-16,20:45,Preston North End,Burnley
+2027-03-16,20:45,Queens Park Rangers,Stoke City
+2027-03-16,20:45,Southampton,Wolverhampton Wanderers
+2027-03-16,20:45,Swansea City,Bristol City
+2027-03-16,20:45,West Bromwich Albion,Portsmouth
+2027-03-16,20:45,Wrexham,Norwich City
+2027-03-17,21:00,Birmingham City,Charlton Athletic
+2027-03-17,20:45,Blackburn Rovers,Bolton Wanderers
+2027-03-17,20:45,Millwall,Watford
+2027-03-17,20:45,West Ham United,Sheffield United
+2027-03-20,16:00,Birmingham City,Blackburn Rovers
+2027-03-20,16:00,Bristol City,Queens Park Rangers
+2027-03-20,16:00,Burnley,Bolton Wanderers
+2027-03-20,16:00,Derby County,Preston North End
+2027-03-20,16:00,Middlesbrough,Sheffield United
+2027-03-20,16:00,Millwall,Cardiff City
+2027-03-20,16:00,Norwich City,West Ham United
+2027-03-20,16:00,Southampton,Charlton Athletic
+2027-03-20,16:00,Swansea City,Wolverhampton Wanderers
+2027-03-20,16:00,Watford,Portsmouth
+2027-03-20,16:00,West Bromwich Albion,Lincoln City
+2027-03-20,16:00,Wrexham,Stoke City
+2027-04-03,15:00,Blackburn Rovers,Southampton
+2027-04-03,15:00,Bolton Wanderers,Watford
+2027-04-03,15:00,Cardiff City,Bristol City
+2027-04-03,12:30,Charlton Athletic,Millwall
+2027-04-03,15:00,Lincoln City,Derby County
+2027-04-03,15:00,Portsmouth,Middlesbrough
+2027-04-03,15:00,Preston North End,Swansea City
+2027-04-03,15:00,Queens Park Rangers,Wrexham
+2027-04-03,15:00,Sheffield United,West Bromwich Albion
+2027-04-03,15:00,Stoke City,Burnley
+2027-04-03,15:00,West Ham United,Birmingham City
+2027-04-03,15:00,Wolverhampton Wanderers,Norwich City
+2027-04-06,19:45,Burnley,Wrexham
+2027-04-06,19:45,Lincoln City,Bristol City
+2027-04-06,19:45,Millwall,Middlesbrough
+2027-04-06,19:45,Portsmouth,Wolverhampton Wanderers
+2027-04-06,19:45,Queens Park Rangers,Charlton Athletic
+2027-04-06,19:45,Stoke City,Cardiff City
+2027-04-06,19:45,Swansea City,Southampton
+2027-04-06,19:45,West Ham United,Bolton Wanderers
+2027-04-07,20:00,Birmingham City,Norwich City
+2027-04-07,19:45,Preston North End,Watford
+2027-04-07,19:45,Sheffield United,Blackburn Rovers
+2027-04-07,19:45,West Bromwich Albion,Derby County
+2027-04-10,15:00,Blackburn Rovers,Preston North End
+2027-04-10,15:00,Bolton Wanderers,Millwall
+2027-04-10,15:00,Bristol City,Burnley
+2027-04-10,15:00,Cardiff City,Portsmouth
+2027-04-10,15:00,Charlton Athletic,Stoke City
+2027-04-10,15:00,Derby County,West Ham United
+2027-04-10,15:00,Middlesbrough,Queens Park Rangers
+2027-04-10,15:00,Norwich City,Sheffield United
+2027-04-10,15:00,Southampton,Lincoln City
+2027-04-10,15:00,Watford,West Bromwich Albion
+2027-04-10,15:00,Wolverhampton Wanderers,Birmingham City
+2027-04-10,15:00,Wrexham,Swansea City
+2027-04-17,15:00,Birmingham City,Wrexham
+2027-04-17,15:00,Burnley,Norwich City
+2027-04-17,15:00,Lincoln City,Bolton Wanderers
+2027-04-17,15:00,Millwall,Southampton
+2027-04-17,15:00,Portsmouth,Bristol City
+2027-04-17,15:00,Preston North End,Charlton Athletic
+2027-04-17,15:00,Queens Park Rangers,Blackburn Rovers
+2027-04-17,15:00,Sheffield United,Cardiff City
+2027-04-17,15:00,Stoke City,Wolverhampton Wanderers
+2027-04-17,15:00,Swansea City,Derby County
+2027-04-17,15:00,West Bromwich Albion,Middlesbrough
+2027-04-17,15:00,West Ham United,Watford
+2027-04-20,19:45,Bolton Wanderers,Sheffield United
+2027-04-20,19:45,Charlton Athletic,West Bromwich Albion
+2027-04-20,19:45,Derby County,Portsmouth
+2027-04-20,19:45,Middlesbrough,Burnley
+2027-04-20,19:45,Norwich City,Stoke City
+2027-04-20,19:45,Southampton,Birmingham City
+2027-04-20,19:45,Wolverhampton Wanderers,West Ham United
+2027-04-20,19:45,Wrexham,Millwall
+2027-04-21,19:45,Blackburn Rovers,Lincoln City
+2027-04-21,19:45,Bristol City,Preston North End
+2027-04-21,19:45,Cardiff City,Queens Park Rangers
+2027-04-21,19:45,Watford,Swansea City
+2027-04-24,15:00,Bolton Wanderers,Swansea City
+2027-04-24,15:00,Bristol City,Derby County
+2027-04-24,15:00,Burnley,Southampton
+2027-04-24,15:00,Cardiff City,West Bromwich Albion
+2027-04-24,15:00,Charlton Athletic,Wrexham
+2027-04-24,15:00,Middlesbrough,West Ham United
+2027-04-24,15:00,Norwich City,Blackburn Rovers
+2027-04-24,15:00,Portsmouth,Preston North End
+2027-04-24,15:00,Sheffield United,Millwall
+2027-04-24,15:00,Stoke City,Lincoln City
+2027-04-24,15:00,Watford,Birmingham City
+2027-04-24,15:00,Wolverhampton Wanderers,Queens Park Rangers
+2027-05-01,12:30,Birmingham City,Burnley
+2027-05-01,12:30,Blackburn Rovers,Watford
+2027-05-01,12:30,Derby County,Wolverhampton Wanderers
+2027-05-01,12:30,Lincoln City,Charlton Athletic
+2027-05-01,12:30,Millwall,Stoke City
+2027-05-01,12:30,Preston North End,Cardiff City
+2027-05-01,12:30,Queens Park Rangers,Norwich City
+2027-05-01,12:30,Southampton,Sheffield United
+2027-05-01,12:30,Swansea City,Middlesbrough
+2027-05-01,12:30,West Bromwich Albion,Bolton Wanderers
+2027-05-01,12:30,West Ham United,Portsmouth
+2027-05-01,12:30,Wrexham,Bristol City

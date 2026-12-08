@@ -14,6 +14,12 @@ LEAGUES = [
     "bundesliga",
     "serie_a",
     "ligue_1",
+    "championship",
+    "eredivisie",
+    "primeira_liga",
+    "pro_league",
+    "super_lig",
+    "scottish_premiership",
 ]
 
 WINDOW = 5

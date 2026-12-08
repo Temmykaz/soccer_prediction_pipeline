@@ -27,6 +27,30 @@ LEAGUES = {
         "football_data_code": "F1",
         "open_matchday_folder": "FRA_1_ligue-1",
     },
+    "championship": {
+        "football_data_code": "E1",
+        "open_matchday_folder": "ENG_2_championship",
+    },
+    "eredivisie": {
+        "football_data_code": "N1",
+        "open_matchday_folder": "NED_1_eredivisie",
+    },
+    "primeira_liga": {
+        "football_data_code": "P1",
+        "open_matchday_folder": "POR_1_primeira-liga",
+    },
+    "pro_league": {
+        "football_data_code": "B1",
+        "open_matchday_folder": "BEL_1_pro-league",
+    },
+    "super_lig": {
+        "football_data_code": "T1",
+        "open_matchday_folder": "TUR_1_super-lig",
+    },
+    "scottish_premiership": {
+        "football_data_code": "SC0",
+        "open_matchday_folder": "SCO_1_premiership",
+    },
 }
 
 BASE_FD = "https://www.football-data.co.uk/mmz4281"

@@ -1,0 +1,190 @@
+match_date,kickoff_time,home_team,away_team,league,home_probability,draw_probability,away_probability,predicted_outcome,prediction_confidence,model_training_end,historical_matches_used
+2026-12-11,20:45,Genk,Oud-Heverlee Leuven,pro_league,0.4549,0.2207,0.3244,H,0.4549,2026-11-29,4362
+2026-12-12,16:00,Kortrijk,Lommel SK,pro_league,0.304,0.2795,0.4165,A,0.4165,2026-11-29,4362
+2026-12-12,18:15,RAAL La Louviere,Antwerp,pro_league,0.2657,0.2758,0.4585,A,0.4585,2026-11-29,4362
+2026-12-12,20:45,Waasland-Beveren,Cercle Brugge,pro_league,0.2852,0.2746,0.4402,A,0.4402,2026-11-29,4362
+2026-12-12,20:45,Waregem,Standard,pro_league,0.2554,0.24,0.5047,A,0.5047,2026-11-29,4362
+2026-12-13,13:30,Anderlecht,Charleroi,pro_league,0.4323,0.2604,0.3073,H,0.4323,2026-11-29,4362
+2026-12-13,16:00,Club Brugge,Westerlo,pro_league,0.5976,0.2427,0.1597,H,0.5976,2026-11-29,4362
+2026-12-13,18:30,Mechelen,St. Gilloise,pro_league,0.2154,0.1754,0.6092,A,0.6092,2026-11-29,4362
+2026-12-13,19:15,Gent,St Truiden,pro_league,0.4096,0.2697,0.3208,H,0.4096,2026-11-29,4362
+2026-12-18,20:45,Antwerp,Oud-Heverlee Leuven,pro_league,0.3886,0.2791,0.3322,H,0.3886,2026-11-29,4362
+2026-12-19,16:00,Waasland-Beveren,Mechelen,pro_league,0.2955,0.2461,0.4584,A,0.4584,2026-11-29,4362
+2026-12-19,18:15,Cercle Brugge,Waregem,pro_league,0.4058,0.293,0.3013,H,0.4058,2026-11-29,4362
+2026-12-19,20:45,Charleroi,Genk,pro_league,0.3697,0.2672,0.3631,H,0.3697,2026-11-29,4362
+2026-12-19,20:45,Lommel SK,RAAL La Louviere,pro_league,0.421,0.3244,0.2546,H,0.421,2026-11-29,4362
+2026-12-20,13:30,Standard,Anderlecht,pro_league,0.3419,0.2903,0.3678,A,0.3678,2026-11-29,4362
+2026-12-20,16:00,St Truiden,Kortrijk,pro_league,0.4915,0.2422,0.2663,H,0.4915,2026-11-29,4362
+2026-12-20,18:30,St. Gilloise,Club Brugge,pro_league,0.5582,0.2541,0.1877,H,0.5582,2026-11-29,4362
+2026-12-20,19:15,Westerlo,Gent,pro_league,0.3252,0.2612,0.4136,A,0.4136,2026-11-29,4362
+2026-12-26,13:30,Club Brugge,Charleroi,pro_league,0.5169,0.2164,0.2667,H,0.5169,2026-11-29,4362
+2026-12-26,16:00,Kortrijk,Cercle Brugge,pro_league,0.2846,0.2658,0.4496,A,0.4496,2026-11-29,4362
+2026-12-26,18:15,Oud-Heverlee Leuven,Westerlo,pro_league,0.2715,0.2757,0.4528,A,0.4528,2026-11-29,4362
+2026-12-26,20:45,RAAL La Louviere,Waasland-Beveren,pro_league,0.3795,0.326,0.2945,H,0.3795,2026-11-29,4362
+2026-12-26,20:45,Standard,St. Gilloise,pro_league,0.2683,0.2684,0.4633,A,0.4633,2026-11-29,4362
+2026-12-27,13:30,Anderlecht,St Truiden,pro_league,0.4347,0.2449,0.3204,H,0.4347,2026-11-29,4362
+2026-12-27,16:00,Genk,Lommel SK,pro_league,0.4534,0.2187,0.3279,H,0.4534,2026-11-29,4362
+2026-12-27,18:30,Gent,Antwerp,pro_league,0.3941,0.2221,0.3838,H,0.3941,2026-11-29,4362
+2026-12-27,19:15,Mechelen,Waregem,pro_league,0.369,0.2571,0.3739,A,0.3739,2026-11-29,4362
+2027-01-15,20:45,Waasland-Beveren,Club Brugge,pro_league,0.2035,0.2039,0.5926,A,0.5926,2026-11-29,4362
+2027-01-16,16:00,Lommel SK,Anderlecht,pro_league,0.2663,0.3094,0.4243,A,0.4243,2026-11-29,4362
+2027-01-16,18:15,St. Gilloise,RAAL La Louviere,pro_league,0.577,0.2644,0.1587,H,0.577,2026-11-29,4362
+2027-01-16,20:45,Antwerp,Mechelen,pro_league,0.3092,0.2835,0.4073,A,0.4073,2026-11-29,4362
+2027-01-16,20:45,Westerlo,Kortrijk,pro_league,0.3651,0.2904,0.3445,H,0.3651,2026-11-29,4362
+2027-01-17,13:30,St Truiden,Standard,pro_league,0.3499,0.3059,0.3442,H,0.3499,2026-11-29,4362
+2027-01-17,16:00,Cercle Brugge,Genk,pro_league,0.3094,0.2783,0.4123,A,0.4123,2026-11-29,4362
+2027-01-17,18:30,Charleroi,Gent,pro_league,0.3645,0.2976,0.3379,H,0.3645,2026-11-29,4362
+2027-01-17,19:15,Waregem,Oud-Heverlee Leuven,pro_league,0.3985,0.253,0.3484,H,0.3985,2026-11-29,4362
+2027-01-23,21:00,Charleroi,Antwerp,pro_league,0.3977,0.2322,0.3701,H,0.3977,2026-11-29,4362
+2027-01-23,21:00,Club Brugge,RAAL La Louviere,pro_league,0.5468,0.2477,0.2055,H,0.5468,2026-11-29,4362
+2027-01-23,21:00,Genk,Waregem,pro_league,0.4281,0.2297,0.3421,H,0.4281,2026-11-29,4362
+2027-01-23,21:00,Gent,Cercle Brugge,pro_league,0.394,0.2544,0.3516,H,0.394,2026-11-29,4362
+2027-01-23,21:00,Kortrijk,Anderlecht,pro_league,0.2815,0.2239,0.4946,A,0.4946,2026-11-29,4362
+2027-01-23,21:00,Mechelen,Lommel SK,pro_league,0.3214,0.2661,0.4125,A,0.4125,2026-11-29,4362
+2027-01-23,21:00,Oud-Heverlee Leuven,St Truiden,pro_league,0.2806,0.2453,0.474,A,0.474,2026-11-29,4362
+2027-01-23,21:00,St. Gilloise,Waasland-Beveren,pro_league,0.5646,0.2872,0.1482,H,0.5646,2026-11-29,4362
+2027-01-23,21:00,Standard,Westerlo,pro_league,0.3839,0.2696,0.3465,H,0.3839,2026-11-29,4362
+2027-01-30,21:00,Anderlecht,Gent,pro_league,0.4041,0.2563,0.3396,H,0.4041,2026-11-29,4362
+2027-01-30,21:00,Antwerp,Club Brugge,pro_league,0.2251,0.2282,0.5468,A,0.5468,2026-11-29,4362
+2027-01-30,21:00,Cercle Brugge,Standard,pro_league,0.3086,0.311,0.3804,A,0.3804,2026-11-29,4362
+2027-01-30,21:00,Lommel SK,Oud-Heverlee Leuven,pro_league,0.4055,0.2793,0.3152,H,0.4055,2026-11-29,4362
+2027-01-30,21:00,RAAL La Louviere,Charleroi,pro_league,0.2628,0.2798,0.4574,A,0.4574,2026-11-29,4362
+2027-01-30,21:00,St Truiden,Mechelen,pro_league,0.3925,0.2679,0.3397,H,0.3925,2026-11-29,4362
+2027-01-30,21:00,Waasland-Beveren,Kortrijk,pro_league,0.3509,0.3226,0.3265,H,0.3509,2026-11-29,4362
+2027-01-30,21:00,Waregem,St. Gilloise,pro_league,0.2146,0.2104,0.575,A,0.575,2026-11-29,4362
+2027-01-30,21:00,Westerlo,Genk,pro_league,0.3181,0.2688,0.4131,A,0.4131,2026-11-29,4362
+2027-02-06,21:00,Charleroi,Westerlo,pro_league,0.3791,0.2723,0.3486,H,0.3791,2026-11-29,4362
+2027-02-06,21:00,Club Brugge,Standard,pro_league,0.5344,0.2317,0.2339,H,0.5344,2026-11-29,4362
+2027-02-06,21:00,Genk,Antwerp,pro_league,0.3822,0.2157,0.4021,A,0.4021,2026-11-29,4362
+2027-02-06,21:00,Gent,Waasland-Beveren,pro_league,0.4423,0.2532,0.3045,H,0.4423,2026-11-29,4362
+2027-02-06,21:00,Kortrijk,RAAL La Louviere,pro_league,0.3508,0.2914,0.3578,A,0.3578,2026-11-29,4362
+2027-02-06,21:00,Mechelen,Cercle Brugge,pro_league,0.2922,0.2815,0.4263,A,0.4263,2026-11-29,4362
+2027-02-06,21:00,Oud-Heverlee Leuven,Anderlecht,pro_league,0.3039,0.2653,0.4308,A,0.4308,2026-11-29,4362
+2027-02-06,21:00,St. Gilloise,St Truiden,pro_league,0.5963,0.2695,0.1342,H,0.5963,2026-11-29,4362
+2027-02-06,21:00,Waregem,Lommel SK,pro_league,0.3196,0.2575,0.4229,A,0.4229,2026-11-29,4362
+2027-02-13,21:00,Anderlecht,Mechelen,pro_league,0.3781,0.2351,0.3867,A,0.3867,2026-11-29,4362
+2027-02-13,21:00,Antwerp,Kortrijk,pro_league,0.3735,0.2691,0.3574,H,0.3735,2026-11-29,4362
+2027-02-13,21:00,Cercle Brugge,Charleroi,pro_league,0.2896,0.2622,0.4482,A,0.4482,2026-11-29,4362
+2027-02-13,21:00,Lommel SK,St. Gilloise,pro_league,0.2126,0.2791,0.5084,A,0.5084,2026-11-29,4362
+2027-02-13,21:00,RAAL La Louviere,Oud-Heverlee Leuven,pro_league,0.2985,0.3214,0.3802,A,0.3802,2026-11-29,4362
+2027-02-13,21:00,St Truiden,Gent,pro_league,0.3499,0.2731,0.377,A,0.377,2026-11-29,4362
+2027-02-13,21:00,Standard,Waregem,pro_league,0.4115,0.2659,0.3226,H,0.4115,2026-11-29,4362
+2027-02-13,21:00,Waasland-Beveren,Genk,pro_league,0.3267,0.2287,0.4446,A,0.4446,2026-11-29,4362
+2027-02-13,21:00,Westerlo,Club Brugge,pro_league,0.2414,0.2108,0.5478,A,0.5478,2026-11-29,4362
+2027-02-20,21:00,Charleroi,Standard,pro_league,0.4259,0.2833,0.2908,H,0.4259,2026-11-29,4362
+2027-02-20,21:00,Club Brugge,Lommel SK,pro_league,0.554,0.2137,0.2324,H,0.554,2026-11-29,4362
+2027-02-20,21:00,Gent,RAAL La Louviere,pro_league,0.5036,0.2313,0.2651,H,0.5036,2026-11-29,4362
+2027-02-20,21:00,Kortrijk,Genk,pro_league,0.3198,0.2338,0.4464,A,0.4464,2026-11-29,4362
+2027-02-20,21:00,Mechelen,Waasland-Beveren,pro_league,0.3841,0.2797,0.3363,H,0.3841,2026-11-29,4362
+2027-02-20,21:00,Oud-Heverlee Leuven,Antwerp,pro_league,0.2743,0.2917,0.434,A,0.434,2026-11-29,4362
+2027-02-20,21:00,St Truiden,Cercle Brugge,pro_league,0.4213,0.2512,0.3275,H,0.4213,2026-11-29,4362
+2027-02-20,21:00,St. Gilloise,Westerlo,pro_league,0.6213,0.2523,0.1264,H,0.6213,2026-11-29,4362
+2027-02-20,21:00,Waregem,Anderlecht,pro_league,0.3076,0.2675,0.4249,A,0.4249,2026-11-29,4362
+2027-02-27,21:00,Anderlecht,Club Brugge,pro_league,0.309,0.3239,0.3671,A,0.3671,2026-11-29,4362
+2027-02-27,21:00,Antwerp,Waregem,pro_league,0.3488,0.3115,0.3397,H,0.3488,2026-11-29,4362
+2027-02-27,21:00,Cercle Brugge,Oud-Heverlee Leuven,pro_league,0.3904,0.2795,0.33,H,0.3904,2026-11-29,4362
+2027-02-27,21:00,Genk,St. Gilloise,pro_league,0.2573,0.3127,0.4299,A,0.4299,2026-11-29,4362
+2027-02-27,21:00,Lommel SK,Kortrijk,pro_league,0.4276,0.2644,0.308,H,0.4276,2026-11-29,4362
+2027-02-27,21:00,RAAL La Louviere,St Truiden,pro_league,0.2994,0.3112,0.3894,A,0.3894,2026-11-29,4362
+2027-02-27,21:00,Standard,Gent,pro_league,0.3417,0.3356,0.3228,H,0.3417,2026-11-29,4362
+2027-02-27,21:00,Waasland-Beveren,Charleroi,pro_league,0.2776,0.2589,0.4635,A,0.4635,2026-11-29,4362
+2027-02-27,21:00,Westerlo,Mechelen,pro_league,0.309,0.28,0.411,A,0.411,2026-11-29,4362
+2027-03-06,21:00,Club Brugge,Waasland-Beveren,pro_league,0.5243,0.2702,0.2055,H,0.5243,2026-11-29,4362
+2027-03-06,21:00,Gent,Charleroi,pro_league,0.3692,0.2977,0.3331,H,0.3692,2026-11-29,4362
+2027-03-06,21:00,Mechelen,Kortrijk,pro_league,0.3676,0.2822,0.3502,H,0.3676,2026-11-29,4362
+2027-03-06,21:00,Oud-Heverlee Leuven,Genk,pro_league,0.3111,0.2879,0.401,A,0.401,2026-11-29,4362
+2027-03-06,21:00,RAAL La Louviere,Lommel SK,pro_league,0.2633,0.3411,0.3956,A,0.3956,2026-11-29,4362
+2027-03-06,21:00,St Truiden,Antwerp,pro_league,0.4158,0.2413,0.3428,H,0.4158,2026-11-29,4362
+2027-03-06,21:00,St. Gilloise,Standard,pro_league,0.6022,0.2288,0.1689,H,0.6022,2026-11-29,4362
+2027-03-06,21:00,Waregem,Cercle Brugge,pro_league,0.3176,0.2795,0.403,A,0.403,2026-11-29,4362
+2027-03-06,21:00,Westerlo,Anderlecht,pro_league,0.3183,0.2799,0.4019,A,0.4019,2026-11-29,4362
+2027-03-13,21:00,Anderlecht,Lommel SK,pro_league,0.4369,0.2035,0.3596,H,0.4369,2026-11-29,4362
+2027-03-13,21:00,Antwerp,RAAL La Louviere,pro_league,0.4416,0.2517,0.3067,H,0.4416,2026-11-29,4362
+2027-03-13,21:00,Cercle Brugge,St. Gilloise,pro_league,0.2541,0.228,0.5179,A,0.5179,2026-11-29,4362
+2027-03-13,21:00,Charleroi,Club Brugge,pro_league,0.3412,0.2336,0.4252,A,0.4252,2026-11-29,4362
+2027-03-13,21:00,Genk,St Truiden,pro_league,0.4331,0.2609,0.3059,H,0.4331,2026-11-29,4362
+2027-03-13,21:00,Gent,Waregem,pro_league,0.4198,0.2516,0.3287,H,0.4198,2026-11-29,4362
+2027-03-13,21:00,Kortrijk,Oud-Heverlee Leuven,pro_league,0.3311,0.2529,0.416,A,0.416,2026-11-29,4362
+2027-03-13,21:00,Standard,Mechelen,pro_league,0.3798,0.2629,0.3573,H,0.3798,2026-11-29,4362
+2027-03-13,21:00,Waasland-Beveren,Westerlo,pro_league,0.2723,0.2697,0.458,A,0.458,2026-11-29,4362
+2027-03-20,19:00,Anderlecht,Standard,pro_league,0.4186,0.2405,0.3408,H,0.4186,2026-11-29,4362
+2027-03-20,19:00,Club Brugge,Gent,pro_league,0.5137,0.2305,0.2558,H,0.5137,2026-11-29,4362
+2027-03-20,19:00,Lommel SK,Antwerp,pro_league,0.3081,0.3263,0.3655,A,0.3655,2026-11-29,4362
+2027-03-20,19:00,Mechelen,Charleroi,pro_league,0.2526,0.2679,0.4795,A,0.4795,2026-11-29,4362
+2027-03-20,19:00,Oud-Heverlee Leuven,St. Gilloise,pro_league,0.239,0.22,0.541,A,0.541,2026-11-29,4362
+2027-03-20,19:00,RAAL La Louviere,Genk,pro_league,0.3166,0.2752,0.4082,A,0.4082,2026-11-29,4362
+2027-03-20,19:00,St Truiden,Waasland-Beveren,pro_league,0.4954,0.2189,0.2857,H,0.4954,2026-11-29,4362
+2027-03-20,19:00,Waregem,Kortrijk,pro_league,0.3919,0.2605,0.3476,H,0.3919,2026-11-29,4362
+2027-03-20,19:00,Westerlo,Cercle Brugge,pro_league,0.3365,0.2855,0.378,A,0.378,2026-11-29,4362
+2027-04-03,19:00,Cercle Brugge,RAAL La Louviere,pro_league,0.4378,0.2704,0.2917,H,0.4378,2026-11-29,4362
+2027-04-03,19:00,Charleroi,Lommel SK,pro_league,0.4224,0.2557,0.3219,H,0.4224,2026-11-29,4362
+2027-04-03,19:00,Genk,Anderlecht,pro_league,0.3644,0.3157,0.3199,H,0.3644,2026-11-29,4362
+2027-04-03,19:00,Gent,Westerlo,pro_league,0.3827,0.2377,0.3796,H,0.3827,2026-11-29,4362
+2027-04-03,19:00,Kortrijk,Club Brugge,pro_league,0.2271,0.2345,0.5383,A,0.5383,2026-11-29,4362
+2027-04-03,19:00,Oud-Heverlee Leuven,Waregem,pro_league,0.2783,0.2785,0.4432,A,0.4432,2026-11-29,4362
+2027-04-03,19:00,St. Gilloise,Mechelen,pro_league,0.6046,0.2533,0.1421,H,0.6046,2026-11-29,4362
+2027-04-03,19:00,Standard,St Truiden,pro_league,0.3395,0.3343,0.3262,H,0.3395,2026-11-29,4362
+2027-04-03,19:00,Waasland-Beveren,Antwerp,pro_league,0.2893,0.2846,0.4261,A,0.4261,2026-11-29,4362
+2027-04-10,19:00,Anderlecht,Waasland-Beveren,pro_league,0.4895,0.2022,0.3083,H,0.4895,2026-11-29,4362
+2027-04-10,19:00,Antwerp,Cercle Brugge,pro_league,0.3224,0.308,0.3696,A,0.3696,2026-11-29,4362
+2027-04-10,19:00,Club Brugge,Oud-Heverlee Leuven,pro_league,0.5051,0.2867,0.2082,H,0.5051,2026-11-29,4362
+2027-04-10,19:00,Kortrijk,Standard,pro_league,0.3144,0.2551,0.4306,A,0.4306,2026-11-29,4362
+2027-04-10,19:00,Lommel SK,Genk,pro_league,0.2887,0.3505,0.3608,A,0.3608,2026-11-29,4362
+2027-04-10,19:00,Mechelen,Gent,pro_league,0.2809,0.2532,0.4659,A,0.4659,2026-11-29,4362
+2027-04-10,19:00,RAAL La Louviere,St. Gilloise,pro_league,0.2249,0.1727,0.6024,A,0.6024,2026-11-29,4362
+2027-04-10,19:00,St Truiden,Charleroi,pro_league,0.3556,0.2847,0.3597,A,0.3597,2026-11-29,4362
+2027-04-10,19:00,Waregem,Westerlo,pro_league,0.2599,0.2554,0.4847,A,0.4847,2026-11-29,4362
+2027-04-17,19:00,Cercle Brugge,Kortrijk,pro_league,0.3743,0.2514,0.3743,A,0.3743,2026-11-29,4362
+2027-04-17,19:00,Charleroi,Anderlecht,pro_league,0.3849,0.2747,0.3404,H,0.3849,2026-11-29,4362
+2027-04-17,19:00,Genk,Club Brugge,pro_league,0.2937,0.324,0.3823,A,0.3823,2026-11-29,4362
+2027-04-17,19:00,Gent,Lommel SK,pro_league,0.4107,0.2241,0.3652,H,0.4107,2026-11-29,4362
+2027-04-17,19:00,Mechelen,RAAL La Louviere,pro_league,0.4565,0.2453,0.2982,H,0.4565,2026-11-29,4362
+2027-04-17,19:00,St. Gilloise,Antwerp,pro_league,0.5507,0.252,0.1973,H,0.5507,2026-11-29,4362
+2027-04-17,19:00,Standard,Oud-Heverlee Leuven,pro_league,0.3655,0.2417,0.3929,A,0.3929,2026-11-29,4362
+2027-04-17,19:00,Waasland-Beveren,Waregem,pro_league,0.2748,0.2718,0.4534,A,0.4534,2026-11-29,4362
+2027-04-17,19:00,Westerlo,St Truiden,pro_league,0.2997,0.2958,0.4045,A,0.4045,2026-11-29,4362
+2027-04-24,19:00,Anderlecht,Cercle Brugge,pro_league,0.3791,0.2285,0.3924,A,0.3924,2026-11-29,4362
+2027-04-24,19:00,Antwerp,Gent,pro_league,0.316,0.2872,0.3968,A,0.3968,2026-11-29,4362
+2027-04-24,19:00,Club Brugge,St. Gilloise,pro_league,0.3746,0.3222,0.3032,H,0.3746,2026-11-29,4362
+2027-04-24,19:00,Genk,Charleroi,pro_league,0.3866,0.3059,0.3075,H,0.3866,2026-11-29,4362
+2027-04-24,19:00,Kortrijk,Westerlo,pro_league,0.2933,0.2598,0.4469,A,0.4469,2026-11-29,4362
+2027-04-24,19:00,Lommel SK,St Truiden,pro_league,0.3114,0.2963,0.3923,A,0.3923,2026-11-29,4362
+2027-04-24,19:00,Oud-Heverlee Leuven,Waasland-Beveren,pro_league,0.3604,0.2646,0.375,A,0.375,2026-11-29,4362
+2027-04-24,19:00,RAAL La Louviere,Standard,pro_league,0.2974,0.3163,0.3862,A,0.3862,2026-11-29,4362
+2027-04-24,19:00,Waregem,Mechelen,pro_league,0.2968,0.275,0.4282,A,0.4282,2026-11-29,4362
+2027-05-01,19:00,Cercle Brugge,Club Brugge,pro_league,0.2596,0.2396,0.5009,A,0.5009,2026-11-29,4362
+2027-05-01,19:00,Charleroi,Waregem,pro_league,0.3669,0.2815,0.3516,H,0.3669,2026-11-29,4362
+2027-05-01,19:00,Gent,Genk,pro_league,0.3339,0.3196,0.3465,A,0.3465,2026-11-29,4362
+2027-05-01,19:00,Mechelen,Antwerp,pro_league,0.265,0.277,0.4581,A,0.4581,2026-11-29,4362
+2027-05-01,19:00,St Truiden,Anderlecht,pro_league,0.3378,0.2849,0.3773,A,0.3773,2026-11-29,4362
+2027-05-01,19:00,St. Gilloise,Kortrijk,pro_league,0.5989,0.241,0.1602,H,0.5989,2026-11-29,4362
+2027-05-01,19:00,Standard,Lommel SK,pro_league,0.4096,0.2387,0.3516,H,0.4096,2026-11-29,4362
+2027-05-01,19:00,Waasland-Beveren,RAAL La Louviere,pro_league,0.3277,0.3177,0.3546,A,0.3546,2026-11-29,4362
+2027-05-01,19:00,Westerlo,Oud-Heverlee Leuven,pro_league,0.3717,0.2521,0.3762,A,0.3762,2026-11-29,4362
+2027-05-08,19:00,Anderlecht,St. Gilloise,pro_league,0.2626,0.3195,0.4179,A,0.4179,2026-11-29,4362
+2027-05-08,19:00,Antwerp,Standard,pro_league,0.314,0.3198,0.3662,A,0.3662,2026-11-29,4362
+2027-05-08,19:00,Club Brugge,Mechelen,pro_league,0.5065,0.2722,0.2213,H,0.5065,2026-11-29,4362
+2027-05-08,19:00,Genk,Cercle Brugge,pro_league,0.3835,0.2413,0.3752,H,0.3835,2026-11-29,4362
+2027-05-08,19:00,Kortrijk,Gent,pro_league,0.3227,0.2381,0.4392,A,0.4392,2026-11-29,4362
+2027-05-08,19:00,Lommel SK,Waasland-Beveren,pro_league,0.4035,0.2665,0.3301,H,0.4035,2026-11-29,4362
+2027-05-08,19:00,Oud-Heverlee Leuven,Charleroi,pro_league,0.28,0.2987,0.4213,A,0.4213,2026-11-29,4362
+2027-05-08,19:00,RAAL La Louviere,Westerlo,pro_league,0.2576,0.3221,0.4203,A,0.4203,2026-11-29,4362
+2027-05-08,19:00,Waregem,St Truiden,pro_league,0.2578,0.2764,0.4658,A,0.4658,2026-11-29,4362
+2027-05-15,19:00,Anderlecht,Antwerp,pro_league,0.3614,0.2141,0.4245,A,0.4245,2026-11-29,4362
+2027-05-15,19:00,Cercle Brugge,Waasland-Beveren,pro_league,0.3612,0.2861,0.3528,H,0.3612,2026-11-29,4362
+2027-05-15,19:00,Charleroi,Kortrijk,pro_league,0.5035,0.176,0.3205,H,0.5035,2026-11-29,4362
+2027-05-15,19:00,Gent,St. Gilloise,pro_league,0.2355,0.2924,0.4721,A,0.4721,2026-11-29,4362
+2027-05-15,19:00,Mechelen,Oud-Heverlee Leuven,pro_league,0.3674,0.255,0.3776,A,0.3776,2026-11-29,4362
+2027-05-15,19:00,St Truiden,Club Brugge,pro_league,0.2735,0.2113,0.5152,A,0.5152,2026-11-29,4362
+2027-05-15,19:00,Standard,Genk,pro_league,0.336,0.3502,0.3138,D,0.3502,2026-11-29,4362
+2027-05-15,19:00,Waregem,RAAL La Louviere,pro_league,0.4637,0.2156,0.3207,H,0.4637,2026-11-29,4362
+2027-05-15,19:00,Westerlo,Lommel SK,pro_league,0.3586,0.266,0.3754,A,0.3754,2026-11-29,4362
+2027-05-22,19:00,Antwerp,Westerlo,pro_league,0.2637,0.2749,0.4614,A,0.4614,2026-11-29,4362
+2027-05-22,19:00,Club Brugge,Waregem,pro_league,0.5265,0.2765,0.197,H,0.5265,2026-11-29,4362
+2027-05-22,19:00,Genk,Mechelen,pro_league,0.3702,0.2434,0.3864,A,0.3864,2026-11-29,4362
+2027-05-22,19:00,Kortrijk,St Truiden,pro_league,0.3016,0.2738,0.4246,A,0.4246,2026-11-29,4362
+2027-05-22,19:00,Lommel SK,Cercle Brugge,pro_league,0.3273,0.3265,0.3462,A,0.3462,2026-11-29,4362
+2027-05-22,19:00,Oud-Heverlee Leuven,Gent,pro_league,0.3015,0.2998,0.3987,A,0.3987,2026-11-29,4362
+2027-05-22,19:00,RAAL La Louviere,Anderlecht,pro_league,0.3033,0.2911,0.4057,A,0.4057,2026-11-29,4362
+2027-05-22,19:00,St. Gilloise,Charleroi,pro_league,0.5207,0.1962,0.2831,H,0.5207,2026-11-29,4362
+2027-05-22,19:00,Waasland-Beveren,Standard,pro_league,0.3091,0.2821,0.4088,A,0.4088,2026-11-29,4362
